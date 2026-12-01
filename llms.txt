@@ -1,0 +1,34 @@
+# CSLB Prep
+
+> Study site for the California contractor license (CSLB) exams, Law & Business and General Building (B), in English, Chinese and Spanish: practice questions by section, timed mock exams, study notes and a license application guide. An independent study site, not affiliated with the California Contractors State License Board (CSLB).
+
+Questions are original practice items written from public law, not actual CSLB exam questions; figures are as of 2026. For official applications and exams, rely on https://www.cslb.ca.gov. Nothing here is legal advice.
+
+Every page below also exists in Chinese under /zh/ and in Spanish under /es/ with the same file name (Chinese home: https://cslbexam.org/zh/, Spanish home: https://cslbexam.org/es/). The links below are the English versions.
+
+## Study notes
+
+- [Study notes](https://cslbexam.org/notes.html): The deadlines, dollar amounts and code dimensions the exams test, organized by section of the CSLB outline, all chapters on one page
+- [Law & Business · Licensing and business organization](https://cslbexam.org/notes-org.html): Law & Business exam chapter
+- [Business finances](https://cslbexam.org/notes-fin.html): Law & Business exam chapter
+- [Employment](https://cslbexam.org/notes-emp.html): Law & Business exam chapter
+- [Insurance and liens](https://cslbexam.org/notes-lien.html): Law & Business exam chapter
+- [Contracts](https://cslbexam.org/notes-con.html): Law & Business exam chapter
+- [Public works](https://cslbexam.org/notes-pub.html): Law & Business exam chapter
+- [Safety](https://cslbexam.org/notes-safe.html): Law & Business exam chapter
+- [General Building (B)](https://cslbexam.org/notes-b.html): General Building (B) exam chapter
+
+## Practice and mock exam
+
+- [Practice by section](https://cslbexam.org/practice.html): Pick an exam and a section; each answer is checked right away with an explanation, and missed questions are saved to a review list on the device
+- [Mock exam](https://cslbexam.org/exam.html): A full timed test for Law & Business, General Building (B) or both combined; flag and skip questions, then see your score by section
+
+## License guide
+
+- [California B license application guide](https://cslbexam.org/guide.html): Application steps, documents, official fees, qualifier rules, exam waivers and exams
+
+## About
+
+- [Home](https://cslbexam.org/): What the Law & Business and General Building (B) exams cover, with section weights from the official CSLB study guides
+- [Source on GitHub](https://github.com/sissit/cslb): Code MIT; questions and notes CC BY-NC-SA 4.0
+- [CSLB official website](https://www.cslb.ca.gov): The official source for applications and exams

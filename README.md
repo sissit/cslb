@@ -12,7 +12,9 @@ A free California contractor license (CSLB) study site in English, Chinese and S
 
 ## 修改页面
 
-页面源文件在 `src/`（每页含三种语言）。改完运行 `python3 scripts/build.py`，生成英文版（根目录）、`zh/`、`es/`、各章讲义页和 sitemap。不要直接改生成的文件。
+页面源文件在 `src/`（每页含三种语言）。改完运行 `python3 scripts/build.py`，生成英文版（根目录）、`zh/`、`es/`、各章讲义页、sitemap、robots.txt 和 llms.txt。不要直接改生成的文件。
+
+- 2026-12-01：新增 `llms.txt`（给 AI 读的站点目录）；每页加一段 JSON-LD 结构化数据（@graph：WebSite、WebPage、面包屑，讲义章节为 LearningResource，练习和模拟考为 WebApplication），都由 `scripts/build.py` 生成。
 
 ## 添加题目
 
