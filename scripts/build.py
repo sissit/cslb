@@ -22,15 +22,15 @@ PAGES = ['index', 'practice', 'exam', 'notes', 'guide']
 TODAY = '2026-11-23'
 
 TITLE = {
-    'index': {'en': 'CSLB Prep · California contractor license practice in English, Chinese and Spanish',
-              'zh': 'CSLB 备考 · 加州承包商执照考试中英西三语题库',
-              'es': 'CSLB Prep · Examen de licencia de contratista de California en inglés, chino y español'},
-    'practice': {'en': 'CSLB practice questions by section · CSLB Prep',
-                 'zh': 'CSLB 考试章节练习题 · CSLB 备考',
-                 'es': 'Preguntas de práctica CSLB por sección · CSLB Prep'},
-    'exam': {'en': 'CSLB mock exam · CSLB Prep',
-             'zh': 'CSLB 模拟考试 · CSLB 备考',
-             'es': 'Examen de prueba CSLB · CSLB Prep'},
+    'index': {'en': 'Free CSLB Practice Test in English, Chinese & Spanish | CSLB Prep',
+              'zh': 'CSLB 加州承包商执照考试免费中文题库 · 中英对照 | CSLB 备考',
+              'es': 'Examen CSLB en español: preguntas de práctica gratis | CSLB Prep'},
+    'practice': {'en': 'Free CSLB Law & Business and B Practice Questions | CSLB Prep',
+                 'zh': 'CSLB 法律与商务、B 类练习题（中英对照）· CSLB 备考',
+                 'es': 'Preguntas de práctica CSLB gratis: Leyes y Negocios y B | CSLB Prep'},
+    'exam': {'en': 'Free Timed CSLB Mock Exam, No Signup | CSLB Prep',
+             'zh': 'CSLB 免费限时模拟考试（中英对照）· CSLB 备考',
+             'es': 'Examen de prueba CSLB gratis y cronometrado | CSLB Prep'},
     'notes': {'en': 'CSLB exam study notes · CSLB Prep',
               'zh': 'CSLB 考试知识点讲义 · CSLB 备考',
               'es': 'Apuntes para el examen CSLB · CSLB Prep'},
@@ -41,7 +41,7 @@ TITLE = {
 DESC = {
     'index': {'en': 'Free CSLB exam prep in English, Chinese and Spanish: Law & Business and General Building (B) practice questions, mock exams, study notes and a license guide.',
               'zh': '免费的加州 CSLB 承包商执照备考网站：法律与商务、B 类总包中英西三语题库，模拟考试，知识点讲义和执照申请指南。',
-              'es': 'Preparación gratuita para el examen CSLB en inglés, chino y español: preguntas de Leyes y Negocios y Construcción General (B), exámenes de prueba, apuntes y guía de licencia.'},
+              'es': 'Preparación gratuita para el examen CSLB en español, inglés y chino: preguntas de Leyes y Negocios y B, exámenes de prueba, apuntes y guía.'},
     'practice': {'en': 'Practice CSLB Law & Business and General Building (B) questions by section, with instant explanations, sources and a wrong-answer list.',
                  'zh': '按 CSLB 考试大纲分章节练习法律与商务、B 类总包题目，中英对照，当场看解析和出处，错题自动收进错题本。',
                  'es': 'Practique preguntas CSLB de Leyes y Negocios y Construcción General (B) por sección, con explicación inmediata, fuente y lista de errores.'},
@@ -245,6 +245,20 @@ def llms(chs):
     return '\n'.join(out)
 
 
+def lastmod(paths):
+    """Date the content of these source files last changed: today if they have uncommitted edits, else the last commit date."""
+    import subprocess, datetime
+    paths = [os.path.join(ROOT, p) for p in paths]
+    if subprocess.run(['git', '-C', ROOT, 'diff', '--quiet', 'HEAD', '--'] + paths).returncode:
+        return datetime.date.today().isoformat()
+    out = subprocess.run(['git', '-C', ROOT, 'log', '-1', '--format=%cs', '--'] + paths, capture_output=True, text=True).stdout.strip()
+    return out or datetime.date.today().isoformat()
+
+
+DEPS = {'index': ['src/index.html', 'content/questions.js'], 'practice': ['src/practice.html', 'content/questions.js', 'content/questions.es.js'],
+        'exam': ['src/exam.html', 'content/questions.js', 'content/questions.es.js'], 'notes': ['src/notes.html'], 'guide': ['src/guide.html']}
+
+
 def main():
     sitemap = []
     notes_src = open(os.path.join(ROOT, 'src', 'notes.html')).read()
@@ -255,6 +269,8 @@ def main():
         alts = {l: url(l, page) for l in LANGS}
         for lang in LANGS:
             s = strip_langs(src, lang)
+            if lang != 'es':  # only the Spanish pages need the Spanish question text
+                s = s.replace('<script src="/content/questions.es.js"></script>\n', '')
             if page == 'notes':
                 # add a link from each chapter heading to its own page
                 s = re.sub(r'<h2 id="([a-z]+)((?:-\w+)?)">(.*?)</h2>',
@@ -271,7 +287,7 @@ def main():
             g = graph(lang, page, TITLE[page][lang], DESC[page][lang], alts[lang], crumbs, main_node)
             s = put_head(s, lang, head(lang, page, TITLE[page][lang], DESC[page][lang], alts, g))
             write(PREFIX[lang].lstrip('/') + page + '.html', s)
-        sitemap.append(alts)
+        sitemap.append((alts, lastmod(DEPS[page])))
 
     # chapter pages
     shell = clean_head(notes_src)
@@ -296,7 +312,7 @@ def main():
                          f'  <p><a class="btn pri" href="practice.html">{t["cta"]}</a></p>\n'
                          f'  <div class="qnav">{"".join(nav)}</div>\n</div>\n</main>')
             s = shell.replace('@@MAIN@@', main_html)
-            title = t['title'].format(h=plain)
+            title = t['title'].format(h=topic)  # chapter name without the exam prefix keeps titles short
             desc = t['desc'].format(h=topic, x=t[exam])
             url_, home = alts[lang], SITE + PREFIX[lang]
             lr = {'@type': 'LearningResource', '@id': url_ + '#notes', 'name': plain, 'url': url_,
@@ -308,13 +324,13 @@ def main():
             s = put_head(s, lang, head(lang, 'chapter', title, desc, alts, g))
             write(PREFIX[lang].lstrip('/') + f'notes-{slug}.html', s)
         if lang == 'en':
-            sitemap += [{l: SITE + PREFIX[l] + f'notes-{c[0]}.html' for l in LANGS} for c in chs]
+            sitemap += [({l: SITE + PREFIX[l] + f'notes-{c[0]}.html' for l in LANGS}, lastmod(DEPS['notes'])) for c in chs]
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for alts in sitemap:
+    for alts, day in sitemap:
         for lang in LANGS:
-            sm.append(f'  <url><loc>{alts[lang]}</loc><lastmod>{TODAY}</lastmod>')
+            sm.append(f'  <url><loc>{alts[lang]}</loc><lastmod>{day}</lastmod>')
             sm += [f'    <xhtml:link rel="alternate" hreflang="{HREFLANG[l]}" href="{alts[l]}"/>' for l in LANGS]
             sm.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{alts["en"]}"/>')
             sm.append('  </url>')
