@@ -136,3 +136,16 @@ ul.links{columns:2;column-gap:32px;padding-inline-start:18px}ul.links li{break-i
 .fbmsg{margin:0;font-size:14px;min-height:1em}
 @media print{.fbbtn{display:none}}
 h2 .h2link{font:400 14px/1 var(--sans);margin-inline-start:8px;white-space:nowrap}
+/* static question pages */
+.sq{border-top:1px solid var(--rule);padding:18px 0}
+.sq .qn{font:500 13px/1 var(--sans);color:var(--mute);margin:0 0 8px}
+.sq .qq{font-weight:600;margin:0}
+.qalt{display:block;color:var(--mute);font-size:.92em}
+.sq .qalt{margin:2px 0 0}
+.qo{margin:10px 0;padding-inline-start:1.6em}
+.qo li{margin:4px 0}
+.sq details{margin-top:6px}
+.sq summary{cursor:pointer;color:var(--red);font-weight:500}
+.sq details p{margin:8px 0}
+.footlinks a{margin:0 2px}
+.badge{font:500 12px/1 var(--sans);background:var(--panel);padding:3px 8px;margin-inline-start:6px;vertical-align:middle}

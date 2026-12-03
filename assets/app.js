@@ -45,7 +45,7 @@ const S={
 const t=S[lang];
 const PAGES=['index.html','practice.html','exam.html','notes.html','guide.html'];
 let here=location.pathname.split('/').pop()||'index.html';if(!here.endsWith('.html'))here+='.html';
-const section=/^notes-/.test(here)?'notes.html':here;
+const section=/^notes-/.test(here)?'notes.html':/^questions/.test(here)?'practice.html':here;
 
 document.addEventListener('DOMContentLoaded',()=>{
   const h=document.getElementById('top');
@@ -57,7 +57,10 @@ document.addEventListener('DOMContentLoaded',()=>{
   }
   for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const hd=c.closest('table').rows[0].cells[i];c.dataset.l=hd?hd.innerText.trim():''}
   const f=document.getElementById('foot');
-  if(f)f.innerHTML=`<div class="wrap"><p>${t.foot1}</p><p>${t.foot2}</p></div>`;
+  const FL={zh:[['questions.html','全部练习题'],['glossary.html','术语表'],['exam-outline.html','考试大纲对照'],['translator.html','带翻译考试']],
+    en:[['questions.html','All practice questions'],['glossary.html','Glossary'],['exam-outline.html','Exam outline'],['translator.html','Exam with a translator']],
+    es:[['questions.html','Todas las preguntas'],['glossary.html','Glosario'],['exam-outline.html','Temario'],['translator.html','Examen con traductor']]}[lang];
+  if(f)f.innerHTML=`<div class="wrap"><p class="footlinks">${FL.map(([u,n])=>`<a href="${u}">${n}</a>`).join(' · ')}</p><p>${t.foot1}</p><p>${t.foot2}</p></div>`;
   const tt=document.querySelector(`meta[name=title-${lang}]`);if(lang!=='en'&&tt)document.title=tt.content;
   if(h)feedbackUI();
   if(h)track({ref:document.referrer,nv:newVisitor});

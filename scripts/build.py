@@ -245,6 +245,11 @@ def llms(chs):
     return '\n'.join(out)
 
 
+QLINK = {'org': 'questions-licensing.html', 'fin': 'questions-business-finance.html', 'emp': 'questions-employment.html',
+         'lien': 'questions-insurance-liens.html', 'con': 'questions-contracts.html', 'pub': 'questions-public-works.html',
+         'safe': 'questions-safety.html'}
+
+
 def lastmod(paths):
     """Date the content of these source files last changed: today if they have uncommitted edits, else the last commit date."""
     import subprocess, datetime
@@ -269,6 +274,10 @@ def main():
         alts = {l: url(l, page) for l in LANGS}
         for lang in LANGS:
             s = strip_langs(src, lang)
+            if page == 'practice':
+                more = {'zh': '按章节看全部题目和答案 →', 'en': 'Browse every question and answer by chapter →',
+                        'es': 'Ver todas las preguntas y respuestas por capítulo →'}[lang]
+                s = s.replace('</main>', f'<p class="small"><a href="questions.html">{more}</a></p>\n</main>', 1)
             if lang != 'es':  # only the Spanish pages need the Spanish question text
                 s = s.replace('<script src="/content/questions.es.js"></script>\n', '')
             if page == 'notes':
@@ -309,7 +318,7 @@ def main():
             main_html = (f'<main class="wrap narrow band">\n<div class="l-{lang}">\n'
                          f'  <p class="small"><a href="notes.html">{t["back"]}</a> · {t[exam]}</p>\n'
                          f'  <h1>{heading}</h1>\n{body}\n'
-                         f'  <p><a class="btn pri" href="practice.html">{t["cta"]}</a></p>\n'
+                         f'  <p><a class="btn pri" href="{QLINK.get(slug, "questions.html#b")}">{t["cta"]}</a></p>\n'
                          f'  <div class="qnav">{"".join(nav)}</div>\n</div>\n</main>')
             s = shell.replace('@@MAIN@@', main_html)
             title = t['title'].format(h=topic)  # chapter name without the exam prefix keeps titles short
@@ -325,6 +334,11 @@ def main():
             write(PREFIX[lang].lstrip('/') + f'notes-{slug}.html', s)
         if lang == 'en':
             sitemap += [({l: SITE + PREFIX[l] + f'notes-{c[0]}.html' for l in LANGS}, lastmod(DEPS['notes'])) for c in chs]
+
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import pages_extra
+    pages_extra.build_extra(sys.modules[__name__], shell, sitemap)
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']

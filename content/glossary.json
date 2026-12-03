@@ -1,0 +1,741 @@
+{
+ "sources": [
+  "https://cslb.ca.gov/Resources/StudyGuides/LAW_ES_StudyGuide.pdf",
+  "https://cslb.ca.gov/Resources/StudyGuides/B_ES_StudyGuide.pdf",
+  "https://cslb.ca.gov/Resources/GuidesAndPublications/HomeImprovementContractsConsumerGuide.pdf",
+  "https://cslb.ca.gov/consumers/legal_issues_for_consumers/mechanics_lien/how_to_prevent_a_mechanics_lien.aspx",
+  "https://cslb.ca.gov/Resources/GuidesAndPublications/Mechanics_LiensSP.pdf",
+  "https://www.cslb.ca.gov/Resources/MediaRoom/DisasterHelp/ContractPaymentRules.Spanish.pdf",
+  "https://cslb.ca.gov/Contractors/maintain_license/bond_information/bond_requirements.aspx",
+  "https://www.cslb.ca.gov/About_US/FAQS/Terms_And_Definitions.aspx",
+  "https://dir.ca.gov/dlse/FAQ_overtime.htm",
+  "https://www.dir.ca.gov/Public-Works/PublicWorksSB854FAQ.html",
+  "https://www.dir.ca.gov/title8/1620.html",
+  "https://dir.ca.gov/Title8/1541_1.html",
+  "https://dir.ca.gov/Title8/3395.html",
+  "https://dir.ca.gov/Title8/3276.html",
+  "https://dir.ca.gov/dosh/dosh_publications/Fall-Protection-in-Construction-fs.pdf"
+ ],
+ "terms": [
+  {
+   "g": "org",
+   "en": "Responsible Managing Officer (RMO)",
+   "zh": "负责人担保（RMO）",
+   "es": "Oficial Gerente Responsable (RMO)",
+   "def_zh": "以公司或 LLC 高管、经理身份为执照担保的人，须直接监督和控制施工。",
+   "def_en": "An officer who serves as the qualifying individual on a corporation or LLC license.",
+   "def_es": "Oficial que actúa como persona calificadora de la licencia de una corporación o LLC."
+  },
+  {
+   "g": "org",
+   "en": "Responsible Managing Employee (RME)",
+   "zh": "员工担保（RME）",
+   "es": "Empleado Gerente Responsable (RME)",
+   "def_zh": "以正式员工身份为执照担保的人，每周至少 32 小时或营业时间的 80%。",
+   "def_en": "An employee who serves as the license's qualifying individual and actively supervises the construction work.",
+   "def_es": "Empleado que actúa como persona calificadora de la licencia y supervisa activamente el trabajo de construcción."
+  },
+  {
+   "g": "org",
+   "en": "qualifier (qualifying individual)",
+   "zh": "执照担保人（qualifier）",
+   "es": "calificador (persona calificadora)",
+   "def_zh": "用自己的经验和考试为执照担保的人；有效执照必须有担保人。",
+   "def_en": "The person whose experience and exams qualify the license; every active license must have one.",
+   "def_es": "Persona cuya experiencia y exámenes califican la licencia; toda licencia activa debe tener una."
+  },
+  {
+   "g": "org",
+   "en": "contractor's bond (license bond)",
+   "zh": "承包商执照保证金（Bond）",
+   "es": "fianza del contratista",
+   "def_zh": "执照必备的$25,000担保，用于赔偿因违法受损的消费者等。",
+   "def_en": "A required $25,000 surety bond that protects consumers and others harmed by license-law violations.",
+   "def_es": "Fianza obligatoria de $25,000 que protege a consumidores y otros perjudicados por violaciones a la ley de licencias."
+  },
+  {
+   "g": "org",
+   "en": "sole ownership (sole proprietorship)",
+   "zh": "独资经营",
+   "es": "propietario único",
+   "def_zh": "发给个人的执照类型，业主个人承担全部责任。",
+   "def_en": "A license issued to one individual, who is personally responsible for the business.",
+   "def_es": "Licencia emitida a una sola persona, que es personalmente responsable del negocio."
+  },
+  {
+   "g": "org",
+   "en": "limited liability company (LLC)",
+   "zh": "有限责任公司（LLC）",
+   "es": "compañía de responsabilidad limitada (LLC)",
+   "def_zh": "兼具合伙与公司特点的组织；CSLB另有保险和工人保证金要求。",
+   "def_en": "A business blending partnership and corporate features; CSLB requires extra liability insurance and a worker bond.",
+   "def_es": "Empresa que combina rasgos de sociedad y corporación; CSLB exige seguro de responsabilidad adicional y una fianza para trabajadores."
+  },
+  {
+   "g": "org",
+   "en": "home improvement salesperson (HIS)",
+   "zh": "家装销售员（HIS）",
+   "es": "vendedor de mejoras para el hogar (HIS)",
+   "def_zh": "在CSLB登记、受雇于持照承包商、推销家装合同的人。",
+   "def_en": "A CSLB-registered person employed by a licensed contractor to sell or negotiate home improvement contracts.",
+   "def_es": "Persona registrada en CSLB, empleada por un contratista con licencia para vender o negociar contratos de mejoras del hogar."
+  },
+  {
+   "g": "fin",
+   "en": "accounts receivable",
+   "zh": "应收账款",
+   "es": "cuentas por cobrar",
+   "def_zh": "客户欠公司、尚未收回的款项，属于资产。",
+   "def_en": "Money customers owe the business for work already billed; an asset.",
+   "def_es": "Dinero que los clientes deben al negocio por trabajo ya facturado; es un activo."
+  },
+  {
+   "g": "fin",
+   "en": "depreciation",
+   "zh": "折旧",
+   "es": "depreciación",
+   "def_zh": "把设备等固定资产成本分摊到其使用年限内的费用。",
+   "def_en": "Spreading the cost of equipment or other fixed assets over their useful life as an expense.",
+   "def_es": "Distribuir el costo del equipo u otros activos fijos como gasto durante su vida útil."
+  },
+  {
+   "g": "fin",
+   "en": "cash flow",
+   "zh": "现金流",
+   "es": "flujo de efectivo",
+   "def_zh": "一段时间内现金的流入与流出；有利润也可能缺现金。",
+   "def_en": "Cash coming in and going out over a period; a profitable job can still run short of cash.",
+   "def_es": "Entradas y salidas de efectivo en un período; un trabajo rentable aún puede quedarse sin efectivo."
+  },
+  {
+   "g": "fin",
+   "en": "overhead (general and administrative costs)",
+   "zh": "管理费（间接费用）",
+   "es": "costos generales y administrativos (gastos generales)",
+   "def_zh": "不直接属于某个工程的经营成本，如办公室租金、文员工资。",
+   "def_en": "Business costs not tied to one job, such as office rent, insurance and office salaries.",
+   "def_es": "Costos del negocio no ligados a un trabajo específico, como renta de oficina, seguros y sueldos administrativos."
+  },
+  {
+   "g": "fin",
+   "en": "markup (vs. margin)",
+   "zh": "加价率（对比利润率）",
+   "es": "recargo (vs. margen)",
+   "def_zh": "加价按成本算，利润率按售价算；25%加价等于20%利润率。",
+   "def_en": "Markup is a percentage of cost; margin is a percentage of price. A 25% markup equals 20% margin.",
+   "def_es": "El recargo es un porcentaje del costo; el margen, del precio. Un recargo de 25% equivale a 20% de margen."
+  },
+  {
+   "g": "emp",
+   "en": "independent contractor (ABC test)",
+   "zh": "独立承包人（ABC测试）",
+   "es": "contratista independiente (prueba ABC)",
+   "def_zh": "加州用ABC测试判断；三项不全满足即视为雇员。",
+   "def_en": "California presumes a worker is an employee unless all three parts of the ABC test are met.",
+   "def_es": "California presume que el trabajador es empleado a menos que se cumplan las tres partes de la prueba ABC."
+  },
+  {
+   "g": "emp",
+   "en": "Form W-2 vs. Form 1099",
+   "zh": "W-2雇员与1099承包人",
+   "es": "empleado W-2 vs. contratista 1099",
+   "def_zh": "W-2报雇员工资和代扣税；1099报付给非雇员的款项。",
+   "def_en": "Form W-2 reports employee wages and withholding; Form 1099 reports payments to non-employees.",
+   "def_es": "El formulario W-2 reporta salarios y retenciones de empleados; el 1099 reporta pagos a no empleados."
+  },
+  {
+   "g": "emp",
+   "en": "overtime",
+   "zh": "加班费",
+   "es": "tiempo extra (horas extras)",
+   "def_zh": "日超8小时或周超40小时付1.5倍；日超12小时付2倍。",
+   "def_en": "1.5 times pay over 8 hours a day or 40 a week; double pay over 12 hours a day.",
+   "def_es": "Pago de 1.5 veces después de 8 horas al día o 40 a la semana; doble después de 12 horas diarias."
+  },
+  {
+   "g": "emp",
+   "en": "payroll records",
+   "zh": "工资记录",
+   "es": "registros de nómina",
+   "def_zh": "雇主须保存的工时、工资和扣款记录，供员工和政府查核。",
+   "def_en": "Employer records of hours, pay rates, wages and deductions that must be kept for inspection.",
+   "def_es": "Registros del empleador de horas, tarifas, salarios y deducciones que deben guardarse para inspección."
+  },
+  {
+   "g": "ins",
+   "en": "workers' compensation insurance",
+   "zh": "劳工赔偿险（工伤保险）",
+   "es": "seguro de compensación de trabajadores",
+   "def_zh": "有雇员必须投保，支付员工因工受伤的医疗和误工补偿。",
+   "def_en": "Required insurance when you have employees; pays medical care and lost wages for job injuries.",
+   "def_es": "Seguro obligatorio si tiene empleados; paga atención médica y salarios perdidos por lesiones de trabajo."
+  },
+  {
+   "g": "ins",
+   "en": "general liability insurance",
+   "zh": "一般责任险",
+   "es": "seguro de responsabilidad civil general",
+   "def_zh": "赔偿施工造成第三方人身伤害或财产损失的保险。",
+   "def_en": "Insurance covering injury or property damage your work causes to other people.",
+   "def_es": "Seguro que cubre lesiones o daños a la propiedad que su trabajo cause a terceros."
+  },
+  {
+   "g": "ins",
+   "en": "mechanics lien",
+   "zh": "施工留置权（Mechanics Lien）",
+   "es": "gravamen de constructor (mechanics lien)",
+   "def_zh": "未获付款者对工程物业登记的债权；无完工通知时完工后90天内登记。",
+   "def_en": "An unpaid claimant's claim recorded against the property; without a notice of completion, record within 90 days after completion.",
+   "def_es": "Reclamo registrado contra la propiedad por quien no recibió pago; sin aviso de terminación, se registra en 90 días tras terminar."
+  },
+  {
+   "g": "ins",
+   "en": "preliminary notice (20-day notice)",
+   "zh": "初步通知（20天通知）",
+   "es": "aviso preliminar (notificación preliminar)",
+   "def_zh": "首次提供人工或材料后20天内发出，保留留置权等权利。",
+   "def_en": "Notice given within 20 days of first furnishing labor or materials to preserve lien rights.",
+   "def_es": "Aviso dado dentro de 20 días de empezar a suministrar mano de obra o materiales para conservar el derecho de gravamen."
+  },
+  {
+   "g": "ins",
+   "en": "stop payment notice",
+   "zh": "停止付款通知",
+   "es": "aviso de suspensión de pago (stop payment notice)",
+   "def_zh": "未获付款者要求业主或贷款方从工程款中扣留其欠款的通知。",
+   "def_en": "A claimant's notice telling the owner or lender to withhold unpaid amounts from construction funds.",
+   "def_es": "Aviso de un reclamante que pide al dueño o prestamista retener lo adeudado de los fondos de la obra."
+  },
+  {
+   "g": "ins",
+   "en": "notice of completion",
+   "zh": "完工通知",
+   "es": "notificación de finalización (aviso de terminación)",
+   "def_zh": "业主完工后15天内登记；总包留置期缩为60天，分包和供应商30天。",
+   "def_en": "Owner records it within 15 days of completion; lien deadline drops to 60 days for direct contractors, 30 for others.",
+   "def_es": "El dueño la registra en 15 días tras terminar; el plazo baja a 60 días al contratista directo y 30 a otros."
+  },
+  {
+   "g": "ins",
+   "en": "conditional waiver and release",
+   "zh": "有条件放弃与解除（留置权）",
+   "es": "renuncia y liberación condicional",
+   "def_zh": "仅在实际收到所列款项后才生效的留置权放弃书。",
+   "def_en": "A lien release that takes effect only when the stated payment is actually received.",
+   "def_es": "Liberación del gravamen que solo entra en vigor cuando realmente se recibe el pago indicado."
+  },
+  {
+   "g": "ins",
+   "en": "unconditional waiver and release",
+   "zh": "无条件放弃与解除（留置权）",
+   "es": "renuncia y liberación incondicional",
+   "def_zh": "签字即生效、不论是否收款；应在收到款项后才签。",
+   "def_en": "A lien release effective when signed, paid or not; sign only after payment clears.",
+   "def_es": "Liberación válida al firmarse, haya pago o no; fírmela solo después de cobrar."
+  },
+  {
+   "g": "con",
+   "en": "home improvement contract",
+   "zh": "家装合同（住宅改善合同）",
+   "es": "contrato de mejoras para el hogar",
+   "def_zh": "超过$500的住宅改善工程须签含法定条款的书面合同。",
+   "def_en": "Home improvement work over $500 (labor and materials) must be in a written contract with required notices.",
+   "def_es": "Trabajos de mejoras del hogar de más de $500 (mano de obra y materiales) requieren contrato escrito con avisos obligatorios."
+  },
+  {
+   "g": "con",
+   "en": "three-day right to cancel",
+   "zh": "三天撤销权",
+   "es": "derecho a cancelar en tres días",
+   "def_zh": "买方签约后3个工作日内可撤销；65岁以上为5个工作日。",
+   "def_en": "The buyer may cancel within 3 business days of signing; 5 business days if 65 or older.",
+   "def_es": "El comprador puede cancelar dentro de 3 días hábiles tras firmar; 5 días hábiles si tiene 65 años o más."
+  },
+  {
+   "g": "con",
+   "en": "down payment",
+   "zh": "首付款（定金）",
+   "es": "pago inicial (anticipo)",
+   "def_zh": "家装合同首付不得超过$1,000或合同价10%，取较少者。",
+   "def_en": "For home improvement, no more than $1,000 or 10% of the contract price, whichever is less.",
+   "def_es": "En mejoras del hogar, no más de $1,000 o el 10% del precio del contrato, lo que sea menor."
+  },
+  {
+   "g": "con",
+   "en": "change order",
+   "zh": "变更单",
+   "es": "orden de cambio",
+   "def_zh": "对合同范围、价格或工期的书面修改，须双方签字。",
+   "def_en": "A written change to the contract's scope, price or schedule, signed by both parties.",
+   "def_es": "Cambio por escrito al alcance, precio o plazo del contrato, firmado por ambas partes."
+  },
+  {
+   "g": "con",
+   "en": "retention (retainage)",
+   "zh": "保留金（质保金）",
+   "es": "retención",
+   "def_zh": "每期进度款中暂扣的一部分，完工后再支付。",
+   "def_en": "A portion of each progress payment withheld until the work is completed.",
+   "def_es": "Parte de cada pago parcial que se retiene hasta que se termina el trabajo."
+  },
+  {
+   "g": "con",
+   "en": "liquidated damages",
+   "zh": "约定违约金（误期赔偿）",
+   "es": "daños y perjuicios liquidados",
+   "def_zh": "合同预先约定的金额，如工程延误按天扣款。",
+   "def_en": "A dollar amount set in the contract in advance, such as a daily charge for late completion.",
+   "def_es": "Monto fijado de antemano en el contrato, como un cargo diario por terminar tarde."
+  },
+  {
+   "g": "con",
+   "en": "arbitration",
+   "zh": "仲裁",
+   "es": "arbitraje",
+   "def_zh": "由中立仲裁员而非法院裁决纠纷，通常为终局。",
+   "def_en": "Settling a dispute before a neutral arbitrator instead of a court; the decision is usually final.",
+   "def_es": "Resolver una disputa ante un árbitro neutral en lugar de un tribunal; la decisión suele ser definitiva."
+  },
+  {
+   "g": "pub",
+   "en": "prevailing wage",
+   "zh": "现行工资（政府规定工资）",
+   "es": "salario prevaleciente",
+   "def_zh": "公共工程必须按DIR公布的当地工种最低工资标准支付工人。",
+   "def_en": "The minimum wage rates DIR sets for each craft and area that must be paid on public works.",
+   "def_es": "Salarios mínimos que el DIR fija por oficio y zona y que deben pagarse en obras públicas."
+  },
+  {
+   "g": "pub",
+   "en": "certified payroll",
+   "zh": "认证工资单",
+   "es": "nómina certificada",
+   "def_zh": "公共工程工资记录，须通过DIR网站至少每月电子提交。",
+   "def_en": "Public works payroll records submitted electronically to DIR at least monthly.",
+   "def_es": "Registros de nómina de obras públicas que se presentan electrónicamente al DIR al menos cada mes."
+  },
+  {
+   "g": "pub",
+   "en": "DIR public works contractor registration",
+   "zh": "DIR公共工程承包商注册",
+   "es": "registro de contratista de obras públicas en el DIR",
+   "def_zh": "投标或承接公共工程（含分包）前须向DIR注册。",
+   "def_en": "Contractors and subcontractors must register with DIR before bidding on or performing public works.",
+   "def_es": "Contratistas y subcontratistas deben registrarse en el DIR antes de licitar o realizar obras públicas."
+  },
+  {
+   "g": "pub",
+   "en": "bid bond",
+   "zh": "投标保函",
+   "es": "fianza de licitación",
+   "def_zh": "保证中标人会签约；不签则赔偿业主的担保。",
+   "def_en": "Guarantees the low bidder will sign the contract; pays the owner if the bidder backs out.",
+   "def_es": "Garantiza que el licitante ganador firmará el contrato; paga al dueño si se retira."
+  },
+  {
+   "g": "pub",
+   "en": "performance bond",
+   "zh": "履约保函",
+   "es": "fianza de cumplimiento",
+   "def_zh": "保证承包商按合同完成工程的担保。",
+   "def_en": "Guarantees the contractor will complete the work according to the contract.",
+   "def_es": "Garantiza que el contratista terminará el trabajo según el contrato."
+  },
+  {
+   "g": "pub",
+   "en": "payment bond",
+   "zh": "付款保函",
+   "es": "fianza de pago",
+   "def_zh": "保证承包商付清分包、工人和材料商的担保。",
+   "def_en": "Guarantees the contractor will pay subcontractors, workers and suppliers.",
+   "def_es": "Garantiza que el contratista pagará a subcontratistas, trabajadores y proveedores."
+  },
+  {
+   "g": "pub",
+   "en": "Subletting and Subcontracting Fair Practices Act",
+   "zh": "分包公平实践法",
+   "es": "Ley de Prácticas Justas de Subarrendamiento y Subcontratación",
+   "def_zh": "公共工程总包须在投标中列出分包商，且不得随意更换。",
+   "def_en": "Requires prime bidders on public works to list subcontractors in the bid and limits substitutions.",
+   "def_es": "Obliga al licitante principal en obras públicas a nombrar subcontratistas en su oferta y limita sustituirlos."
+  },
+  {
+   "g": "safe",
+   "en": "Injury and Illness Prevention Program (IIPP)",
+   "zh": "伤害与疾病预防计划（IIPP）",
+   "es": "Programa de Prevención de Lesiones y Enfermedades (IIPP)",
+   "def_zh": "Cal/OSHA要求每个雇主制定的书面安全计划。",
+   "def_en": "The written safety program Cal/OSHA requires every employer to have.",
+   "def_es": "Programa de seguridad por escrito que Cal/OSHA exige a todo empleador."
+  },
+  {
+   "g": "safe",
+   "en": "competent person",
+   "zh": "合格人员（胜任人员）",
+   "es": "persona competente",
+   "def_zh": "能识别危险并有权立即纠正的人，如每日检查沟槽。",
+   "def_en": "A person able to identify hazards and authorized to correct them, such as daily trench inspection.",
+   "def_es": "Persona capaz de identificar peligros y autorizada para corregirlos, como inspeccionar zanjas a diario."
+  },
+  {
+   "g": "safe",
+   "en": "fall protection",
+   "zh": "防坠落保护",
+   "es": "protección contra caídas",
+   "def_zh": "护栏、安全网或个人防坠系统；施工中一般7.5英尺以上需要。",
+   "def_en": "Guardrails, nets or personal fall arrest; generally required above 7.5 feet in California construction.",
+   "def_es": "Barandales, redes o sistema personal anticaídas; generalmente requerido arriba de 7.5 pies en construcción en California."
+  },
+  {
+   "g": "safe",
+   "en": "heat illness prevention",
+   "zh": "中暑预防",
+   "es": "prevención de enfermedades por calor",
+   "def_zh": "提供水、休息和阴凉；气温超过80°F须有遮阴。",
+   "def_en": "Water, rest and shade for outdoor workers; shade must be present above 80°F.",
+   "def_es": "Agua, descanso y sombra para trabajadores al aire libre; debe haber sombra arriba de 80°F."
+  },
+  {
+   "g": "safe",
+   "en": "lockout/tagout (LOTO)",
+   "zh": "上锁挂牌",
+   "es": "bloqueo y etiquetado",
+   "def_zh": "维修前切断能源并上锁挂牌，防止设备意外启动。",
+   "def_en": "Shutting off and locking energy sources before servicing equipment so it cannot start unexpectedly.",
+   "def_es": "Desconectar y bloquear las fuentes de energía antes de dar servicio al equipo para que no arranque."
+  },
+  {
+   "g": "safe",
+   "en": "sloping, shoring and shielding",
+   "zh": "放坡、支撑与防护箱",
+   "es": "taludes, apuntalamiento y blindaje",
+   "def_zh": "防沟槽塌方的保护系统；一般深5英尺及以上必须采用。",
+   "def_en": "Cave-in protective systems for excavations; generally required at 5 feet deep or more.",
+   "def_es": "Sistemas de protección contra derrumbes en excavaciones; generalmente obligatorios desde 5 pies de profundidad."
+  },
+  {
+   "g": "safe",
+   "en": "Safety Data Sheet (SDS)",
+   "zh": "安全数据表（SDS）",
+   "es": "hoja de datos de seguridad (SDS)",
+   "def_zh": "说明化学品危害、防护和急救方法的文件，须让员工可查阅。",
+   "def_en": "A document describing a chemical's hazards, protection and first aid; must be available to workers.",
+   "def_es": "Documento sobre peligros, protección y primeros auxilios de un químico; debe estar disponible para los trabajadores."
+  },
+  {
+   "g": "plan",
+   "en": "quantity takeoff",
+   "zh": "工程量计算（算量）",
+   "es": "cuantificación de materiales (takeoff)",
+   "def_zh": "按图纸逐项计算材料数量，是估价的第一步。",
+   "def_en": "Measuring and counting materials from the plans; the first step of an estimate.",
+   "def_es": "Medir y contar materiales a partir de los planos; primer paso de una estimación."
+  },
+  {
+   "g": "plan",
+   "en": "critical path method (CPM)",
+   "zh": "关键路径法",
+   "es": "método de la ruta crítica",
+   "def_zh": "找出决定总工期的连续工序；其上任一延误都会推迟完工。",
+   "def_en": "Scheduling that finds the chain of tasks controlling the finish date; any delay there delays the job.",
+   "def_es": "Programación que identifica las tareas que controlan la fecha final; cualquier retraso ahí retrasa la obra."
+  },
+  {
+   "g": "plan",
+   "en": "submittal",
+   "zh": "送审资料",
+   "es": "documentos para aprobación (submittal)",
+   "def_zh": "施工前报设计方批准的产品资料、样品或加工图。",
+   "def_en": "Product data, samples or shop drawings sent to the architect or engineer for approval before installation.",
+   "def_es": "Datos de productos, muestras o planos de taller enviados al arquitecto o ingeniero para aprobar antes de instalar."
+  },
+  {
+   "g": "plan",
+   "en": "request for information (RFI)",
+   "zh": "信息请求单（RFI）",
+   "es": "solicitud de información (RFI)",
+   "def_zh": "图纸或规范不清时，向设计方提出的书面问题。",
+   "def_en": "A written question to the designer when plans or specifications are unclear or conflict.",
+   "def_es": "Pregunta por escrito al diseñador cuando los planos o especificaciones no son claros o se contradicen."
+  },
+  {
+   "g": "plan",
+   "en": "setback",
+   "zh": "退界距离",
+   "es": "retiro (distancia de separación)",
+   "def_zh": "规划规定建筑物与地界线之间必须保留的最小距离。",
+   "def_en": "The minimum distance zoning requires between a building and the property line.",
+   "def_es": "Distancia mínima que exige la zonificación entre un edificio y el límite de la propiedad."
+  },
+  {
+   "g": "plan",
+   "en": "easement",
+   "zh": "地役权",
+   "es": "servidumbre",
+   "def_zh": "他人为特定用途使用某块土地的权利，如公用管线通道。",
+   "def_en": "A right for others to use part of a property for a specific purpose, such as utility lines.",
+   "def_es": "Derecho de otros a usar parte de una propiedad para un fin específico, como líneas de servicios."
+  },
+  {
+   "g": "plan",
+   "en": "building permit",
+   "zh": "建筑许可（施工许可证）",
+   "es": "permiso de construcción",
+   "def_zh": "开工前向地方建筑部门申请的批准，施工中须接受检查。",
+   "def_en": "Approval from the local building department before work starts; the work is then inspected.",
+   "def_es": "Aprobación del departamento de construcción local antes de empezar; luego el trabajo se inspecciona."
+  },
+  {
+   "g": "frame",
+   "en": "sill plate (mudsill)",
+   "zh": "地梁板（底槛）",
+   "es": "solera inferior (de cimiento)",
+   "def_zh": "用锚栓固定在基础上的水平木料，通常须为防腐处理木。",
+   "def_en": "The horizontal board bolted to the foundation; usually must be pressure-treated wood.",
+   "def_es": "Pieza horizontal anclada con pernos a la cimentación; normalmente debe ser madera tratada."
+  },
+  {
+   "g": "frame",
+   "en": "top plate",
+   "zh": "顶梁板",
+   "es": "solera superior",
+   "def_zh": "墙骨柱顶部的水平木料，通常为双层，承托楼板或屋架。",
+   "def_en": "The horizontal framing on top of wall studs, usually doubled, supporting joists or rafters.",
+   "def_es": "Pieza horizontal sobre los montantes del muro, normalmente doble, que soporta viguetas o cabios."
+  },
+  {
+   "g": "frame",
+   "en": "header",
+   "zh": "过梁",
+   "es": "dintel (cabezal)",
+   "def_zh": "门窗洞口上方承担上部荷载的水平构件。",
+   "def_en": "A horizontal member over a door or window opening that carries the load above.",
+   "def_es": "Elemento horizontal sobre una puerta o ventana que soporta la carga de arriba."
+  },
+  {
+   "g": "frame",
+   "en": "joist",
+   "zh": "搁栅（楼板梁）",
+   "es": "vigueta",
+   "def_zh": "平行排列、支承楼板或顶棚的水平构件。",
+   "def_en": "One of a series of parallel horizontal members that support a floor or ceiling.",
+   "def_es": "Uno de varios elementos horizontales paralelos que soportan un piso o techo interior."
+  },
+  {
+   "g": "frame",
+   "en": "rafter",
+   "zh": "椽子",
+   "es": "cabio (viga de techo)",
+   "def_zh": "从屋脊斜向墙顶、支承屋面板的斜梁。",
+   "def_en": "A sloped framing member running from the ridge to the wall that supports roof sheathing.",
+   "def_es": "Elemento inclinado que va de la cumbrera al muro y soporta el revestimiento del techo."
+  },
+  {
+   "g": "frame",
+   "en": "truss",
+   "zh": "桁架",
+   "es": "armadura (cercha)",
+   "def_zh": "工厂预制的三角形构件组；未经工程师批准不得切改。",
+   "def_en": "A prefabricated triangulated frame; never cut or alter without engineer approval.",
+   "def_es": "Armazón triangulado prefabricado; nunca se corta ni modifica sin aprobación de un ingeniero."
+  },
+  {
+   "g": "frame",
+   "en": "shear wall",
+   "zh": "剪力墙",
+   "es": "muro de corte",
+   "def_zh": "按规定钉覆面板的墙，抵抗地震和风的水平力。",
+   "def_en": "A wall sheathed and nailed to a set schedule to resist lateral earthquake and wind forces.",
+   "def_es": "Muro con revestimiento clavado según un patrón fijo para resistir fuerzas laterales de sismo y viento."
+  },
+  {
+   "g": "frame",
+   "en": "hold-down",
+   "zh": "抗拔件（Hold-down）",
+   "es": "anclaje de sujeción (hold-down)",
+   "def_zh": "把剪力墙端部立柱拉结到基础、防止上拔的金属件。",
+   "def_en": "A steel connector tying a shear wall's end post to the foundation to resist uplift.",
+   "def_es": "Conector de acero que une el poste extremo de un muro de corte a la cimentación contra el levantamiento."
+  },
+  {
+   "g": "frame",
+   "en": "sheathing (plywood / OSB)",
+   "zh": "覆面板（胶合板/OSB定向刨花板）",
+   "es": "revestimiento estructural (contrachapado / OSB)",
+   "def_zh": "钉在墙、楼板或屋面框架上的结构板材，常用胶合板或OSB。",
+   "def_en": "Structural panels, usually plywood or OSB, nailed over wall, floor or roof framing.",
+   "def_es": "Paneles estructurales, normalmente contrachapado u OSB, clavados sobre el armazón de muros, pisos o techos."
+  },
+  {
+   "g": "frame",
+   "en": "nominal size",
+   "zh": "名义尺寸",
+   "es": "medida nominal",
+   "def_zh": "木料的称呼尺寸；2x4实际约1½x3½英寸。",
+   "def_en": "The name size of lumber; a 2x4 actually measures about 1½ by 3½ inches.",
+   "def_es": "Medida de nombre de la madera; un 2x4 mide en realidad unas 1½ por 3½ pulgadas."
+  },
+  {
+   "g": "core",
+   "en": "rebar (reinforcing bar)",
+   "zh": "钢筋",
+   "es": "varilla de refuerzo",
+   "def_zh": "埋入混凝土中承受拉力的钢筋；编号n表示直径n/8英寸。",
+   "def_en": "Steel bar in concrete that resists tension; bar number n means n/8-inch diameter.",
+   "def_es": "Varilla de acero en el concreto que resiste tensión; el número n indica n/8 de pulgada de diámetro."
+  },
+  {
+   "g": "core",
+   "en": "slump (slump test)",
+   "zh": "坍落度（试验）",
+   "es": "revenimiento (prueba de revenimiento)",
+   "def_zh": "衡量新拌混凝土稠度和和易性的试验。",
+   "def_en": "A test measuring the consistency and workability of fresh concrete.",
+   "def_es": "Prueba que mide la consistencia y trabajabilidad del concreto fresco."
+  },
+  {
+   "g": "core",
+   "en": "footing",
+   "zh": "基脚（基础底板）",
+   "es": "zapata",
+   "def_zh": "基础最底部加宽的部分，把荷载分散到土层。",
+   "def_en": "The widened bottom part of a foundation that spreads the load into the soil.",
+   "def_es": "Parte inferior ensanchada de la cimentación que reparte la carga en el suelo."
+  },
+  {
+   "g": "core",
+   "en": "slab-on-grade",
+   "zh": "地面板（落地混凝土板）",
+   "es": "losa sobre el terreno",
+   "def_zh": "直接浇筑在压实地基上的混凝土楼地面板。",
+   "def_en": "A concrete floor slab poured directly on compacted ground.",
+   "def_es": "Losa de concreto colada directamente sobre el terreno compactado."
+  },
+  {
+   "g": "core",
+   "en": "vapor retarder (vapor barrier)",
+   "zh": "防潮层（隔汽层）",
+   "es": "barrera de vapor",
+   "def_zh": "阻止水汽进入楼板或墙体的薄膜，如板下塑料膜。",
+   "def_en": "A membrane, such as plastic sheeting under a slab, that limits moisture vapor movement.",
+   "def_es": "Membrana, como plástico bajo una losa, que limita el paso de vapor de humedad."
+  },
+  {
+   "g": "core",
+   "en": "flashing",
+   "zh": "泛水板",
+   "es": "tapajuntas",
+   "def_zh": "安装在接缝、门窗和屋面交接处、把水导出的金属或防水片。",
+   "def_en": "Metal or membrane pieces at joints, openings and roof intersections that direct water out.",
+   "def_es": "Piezas de metal o membrana en juntas, aberturas e intersecciones del techo que desvían el agua."
+  },
+  {
+   "g": "core",
+   "en": "underlayment (roofing felt)",
+   "zh": "屋面垫层（油毡）",
+   "es": "capa base (fieltro para techo)",
+   "def_zh": "铺在屋面板上、屋面材料下面的防水层。",
+   "def_en": "The water-resistant layer laid over roof sheathing beneath the roof covering.",
+   "def_es": "Capa resistente al agua colocada sobre el revestimiento del techo, debajo del material de cubierta."
+  },
+  {
+   "g": "core",
+   "en": "concrete masonry unit (CMU)",
+   "zh": "混凝土砌块（CMU）",
+   "es": "bloque de concreto (CMU)",
+   "def_zh": "空心混凝土砌块；配筋孔内须灌浆（grout）。",
+   "def_en": "Hollow concrete block; cells with rebar are filled with grout.",
+   "def_es": "Bloque hueco de concreto; las celdas con varilla se rellenan con lechada (grout)."
+  },
+  {
+   "g": "finish",
+   "en": "drywall (gypsum board)",
+   "zh": "石膏板",
+   "es": "paneles de yeso",
+   "def_zh": "室内墙和顶棚面板；接缝贴带并刮腻子（taping）。",
+   "def_en": "Gypsum panels for interior walls and ceilings; joints are taped and finished with compound.",
+   "def_es": "Paneles de yeso para muros y techos interiores; las juntas se encintan y se cubren con compuesto."
+  },
+  {
+   "g": "finish",
+   "en": "R-value",
+   "zh": "热阻值（R值）",
+   "es": "valor R",
+   "def_zh": "保温材料阻止热量传递的能力；数值越高越保温。",
+   "def_en": "A material's resistance to heat flow; the higher the number, the better it insulates.",
+   "def_es": "Resistencia de un material al paso del calor; cuanto más alto, mejor aísla."
+  },
+  {
+   "g": "finish",
+   "en": "egress window (emergency escape opening)",
+   "zh": "逃生窗",
+   "es": "ventana de escape (de egreso)",
+   "def_zh": "卧室内足够大、可供人逃出和消防员进入的窗。",
+   "def_en": "A sleeping-room window large enough for occupants to escape and firefighters to enter.",
+   "def_es": "Ventana de dormitorio lo bastante grande para que los ocupantes salgan y los bomberos entren."
+  },
+  {
+   "g": "finish",
+   "en": "tempered glass (safety glazing)",
+   "zh": "钢化玻璃（安全玻璃）",
+   "es": "vidrio templado (vidrio de seguridad)",
+   "def_zh": "破碎成小颗粒的安全玻璃，用于门、淋浴间等危险位置。",
+   "def_en": "Safety glass that breaks into small pieces; required in hazardous spots like doors and showers.",
+   "def_es": "Vidrio de seguridad que se rompe en pedazos pequeños; obligatorio en lugares de riesgo como puertas y duchas."
+  },
+  {
+   "g": "finish",
+   "en": "ground-fault circuit interrupter (GFCI)",
+   "zh": "漏电保护器（GFCI插座）",
+   "es": "interruptor de circuito por falla a tierra (GFCI)",
+   "def_zh": "检测漏电后迅速断电的装置，用于浴室、厨房台面、户外等。",
+   "def_en": "A device that cuts power on a ground fault; used in bathrooms, kitchen counters and outdoors.",
+   "def_es": "Dispositivo que corta la corriente ante una falla a tierra; se usa en baños, cocinas y exteriores."
+  },
+  {
+   "g": "finish",
+   "en": "carbon monoxide (CO) alarm",
+   "zh": "一氧化碳报警器",
+   "es": "alarma de monóxido de carbono",
+   "def_zh": "住宅有燃气设备或附属车库时，在卧室附近安装的报警器。",
+   "def_en": "An alarm installed outside sleeping areas in homes with fuel-burning appliances or attached garages.",
+   "def_es": "Alarma instalada fuera de los dormitorios en viviendas con aparatos de combustión o cochera adjunta."
+  },
+  {
+   "g": "bsafe",
+   "en": "scaffold",
+   "zh": "脚手架",
+   "es": "andamio",
+   "def_zh": "临时高处作业平台；须由合格人员搭设和检查。",
+   "def_en": "A temporary elevated work platform; must be erected and inspected under a competent person.",
+   "def_es": "Plataforma de trabajo elevada y temporal; debe armarse e inspeccionarse bajo una persona competente."
+  },
+  {
+   "g": "bsafe",
+   "en": "guardrail height",
+   "zh": "护栏高度",
+   "es": "altura del barandal",
+   "def_zh": "护栏顶杆高42至45英寸，中间加设中杆。",
+   "def_en": "The top rail must be 42 to 45 inches high, with a midrail.",
+   "def_es": "El pasamanos superior debe medir de 42 a 45 pulgadas de alto, con un travesaño intermedio."
+  },
+  {
+   "g": "bsafe",
+   "en": "ladder 3-foot extension",
+   "zh": "梯子伸出3英尺",
+   "es": "extensión de 3 pies de la escalera",
+   "def_zh": "上平台用的梯子，侧梁须高出平台至少3英尺。",
+   "def_en": "Ladder side rails must extend at least 3 feet above the upper landing.",
+   "def_es": "Los largueros de la escalera deben sobresalir al menos 3 pies sobre el descanso superior."
+  },
+  {
+   "g": "bsafe",
+   "en": "respirable crystalline silica",
+   "zh": "可吸入结晶二氧化硅（矽尘）",
+   "es": "sílice cristalina respirable",
+   "def_zh": "切割混凝土、砖石产生的粉尘，可致矽肺；用湿法或吸尘控制。",
+   "def_en": "Dust from cutting concrete or masonry that causes lung disease; control with water or vacuum.",
+   "def_es": "Polvo al cortar concreto o mampostería que causa enfermedad pulmonar; se controla con agua o aspiración."
+  }
+ ]
+}

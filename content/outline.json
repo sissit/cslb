@@ -1,0 +1,186 @@
+{
+  "source": {
+    "law": {
+      "url": "https://cslb.ca.gov/Resources/StudyGuides/LawStudyGuide.pdf",
+      "title": "Law and Business Examination Study Guide",
+      "version": "13E-LAW (03-2026)",
+      "applies_to": "For examinations scheduled on or after December 1, 2021",
+      "exam_facts": {
+        "questions": null,
+        "time": null,
+        "time_note": "Guide gives no time limit; says plenty of time is provided.",
+        "format": "Multiple choice, 4 options, one BEST answer; some questions need math; no penalty for guessing; calculator provided.",
+        "reference_materials": "Closed book; no reference materials allowed in the exam.",
+        "weights_note": "CSLB states the percentages are approximate."
+      }
+    },
+    "b": {
+      "url": "https://cslb.ca.gov/Resources/StudyGuides/BStudyGuide.pdf",
+      "title": "General Building (B) Examination Study Guide",
+      "version": "13E-B (03-2026)",
+      "applies_to": "For examinations scheduled on or after January 1, 2025",
+      "exam_facts": {
+        "questions": null,
+        "time": null,
+        "time_note": "Guide gives no time limit; says plenty of time is provided.",
+        "format": "Multiple choice, 4 options, one BEST answer; some questions need math; no penalty for guessing; calculator provided.",
+        "reference_materials": "Closed book; no reference materials allowed in the exam.",
+        "weights_note": "CSLB states the percentages are approximate."
+      }
+    },
+    "retrieved": "2026-12-03"
+  },
+  "law": [
+    {
+      "key": "org",
+      "official": "Business Organization and Licensing",
+      "weight": "13%",
+      "items": [
+        {"en": "Company organization", "zh": "公司组织形式", "es": "Organización de la empresa"},
+        {"en": "Licensing requirements", "zh": "执照要求", "es": "Requisitos de licencia"},
+        {"en": "Advertising and subcontracting", "zh": "广告与分包", "es": "Publicidad y subcontratación"}
+      ],
+      "secondary": []
+    },
+    {
+      "key": "fin",
+      "official": "Business Finances",
+      "weight": "15%",
+      "items": [
+        {"en": "Cash management", "zh": "现金管理", "es": "Gestión del efectivo"},
+        {"en": "Budget and planning", "zh": "预算与规划", "es": "Presupuesto y planificación"},
+        {"en": "Taxes", "zh": "税务", "es": "Impuestos"},
+        {"en": "Financial reporting", "zh": "财务报告", "es": "Informes financieros"}
+      ],
+      "secondary": []
+    },
+    {
+      "key": "emp",
+      "official": "Employment Requirements",
+      "weight": "20%",
+      "items": [
+        {"en": "Hiring employees", "zh": "雇用员工", "es": "Contratación de empleados"},
+        {"en": "Supervising and training employees", "zh": "员工监督与培训", "es": "Supervisión y capacitación de empleados"},
+        {"en": "Evaluation and record-keeping", "zh": "考核与记录保存", "es": "Evaluación y registros"},
+        {"en": "Payroll", "zh": "工资发放", "es": "Nómina"}
+      ],
+      "secondary": []
+    },
+    {
+      "key": "ins",
+      "official": "Insurance and Liens",
+      "weight": "12%",
+      "items": [
+        {"en": "Workers' compensation insurance", "zh": "工伤赔偿保险", "es": "Seguro de compensación laboral"},
+        {"en": "Business insurance", "zh": "企业保险", "es": "Seguros empresariales"},
+        {"en": "Liens and other remedies", "zh": "留置权及其他救济手段", "es": "Gravámenes (liens) y otros recursos"}
+      ],
+      "secondary": []
+    },
+    {
+      "key": "con",
+      "official": "Contract Requirements and Execution",
+      "weight": "21%",
+      "items": [
+        {"en": "Bidding", "zh": "投标", "es": "Licitación"},
+        {"en": "Cost control", "zh": "成本控制", "es": "Control de costos"},
+        {"en": "Project organization", "zh": "项目组织", "es": "Organización del proyecto"},
+        {"en": "Contracts", "zh": "合同", "es": "Contratos"},
+        {"en": "Payments", "zh": "付款", "es": "Pagos"}
+      ],
+      "secondary": []
+    },
+    {
+      "key": "pub",
+      "official": "Public Works",
+      "weight": "5%",
+      "items": [
+        {"en": "Prevailing wage requirements", "zh": "现行工资（prevailing wage）要求", "es": "Requisitos de salario prevaleciente"},
+        {"en": "Bonding requirements", "zh": "担保（保证金）要求", "es": "Requisitos de fianzas"},
+        {"en": "Insurance requirements", "zh": "保险要求", "es": "Requisitos de seguros"}
+      ],
+      "secondary": []
+    },
+    {
+      "key": "safe",
+      "official": "Safety",
+      "weight": "14%",
+      "items": [
+        {"en": "Training and reporting requirements", "zh": "安全培训与上报要求", "es": "Requisitos de capacitación y reporte"},
+        {"en": "General safety", "zh": "一般安全", "es": "Seguridad general"},
+        {"en": "Hazardous/unknown materials", "zh": "危险/不明材料", "es": "Materiales peligrosos o desconocidos"}
+      ],
+      "secondary": []
+    }
+  ],
+  "b": [
+    {
+      "key": "plan",
+      "official": "Planning and Estimating",
+      "weight": "15%",
+      "items": [
+        {"en": "Scope of work and code compliance", "zh": "工作范围与规范合规", "es": "Alcance del trabajo y cumplimiento del código"},
+        {"en": "Identifying design and construction errors", "zh": "识别设计与施工错误", "es": "Identificar errores de diseño y construcción"},
+        {"en": "Shop drawings, plans, and specifications", "zh": "加工图、图纸与技术规范", "es": "Planos de taller, planos y especificaciones"},
+        {"en": "Performing field inspections", "zh": "现场检查", "es": "Realizar inspecciones en obra"},
+        {"en": "Project coordination", "zh": "项目协调", "es": "Coordinación del proyecto"},
+        {"en": "Estimating material, equipment, and labor costs", "zh": "材料、设备与人工成本估算", "es": "Estimación de costos de materiales, equipo y mano de obra"}
+      ],
+      "secondary": []
+    },
+    {
+      "key": "frame",
+      "official": "Framing and Structural Components",
+      "weight": "20%",
+      "items": [
+        {"en": "Subfloor and wall framing", "zh": "底层地板与墙体框架", "es": "Contrapiso y estructura de muros"},
+        {"en": "Roof framing", "zh": "屋顶框架", "es": "Estructura del techo"},
+        {"en": "Seismic hardware requirements and installation", "zh": "抗震连接件要求与安装", "es": "Herrajes sísmicos: requisitos e instalación"},
+        {"en": "Siding and stucco", "zh": "外墙挂板与灰泥（stucco）", "es": "Revestimiento exterior y estuco"},
+        {"en": "Decks and stairs", "zh": "露台与楼梯", "es": "Terrazas (decks) y escaleras"}
+      ],
+      "secondary": []
+    },
+    {
+      "key": "core",
+      "official": "Core Trades",
+      "weight": "30%",
+      "items": [
+        {"en": "Plumbing", "zh": "给排水", "es": "Plomería"},
+        {"en": "Electrical", "zh": "电气", "es": "Electricidad"},
+        {"en": "HVAC", "zh": "暖通空调", "es": "Climatización (HVAC)"},
+        {"en": "Concrete", "zh": "混凝土", "es": "Concreto"},
+        {"en": "Earthwork and surveying", "zh": "土方与测量", "es": "Movimiento de tierras y topografía"},
+        {"en": "Insulation, acoustical, and weatherproofing", "zh": "保温、隔声与防水防潮", "es": "Aislamiento, acústica e impermeabilización"},
+        {"en": "Roofing", "zh": "屋面工程", "es": "Techado"}
+      ],
+      "secondary": []
+    },
+    {
+      "key": "finish",
+      "official": "Finish Trades",
+      "weight": "20%",
+      "items": [
+        {"en": "Painting, staining, coatings, and interior wall coverings", "zh": "油漆、染色、涂层与室内墙面覆盖", "es": "Pintura, tintes, recubrimientos y revestimientos de pared interior"},
+        {"en": "Tile and stone", "zh": "瓷砖与石材", "es": "Azulejo y piedra"},
+        {"en": "Floor covering", "zh": "地面铺装", "es": "Revestimiento de pisos"},
+        {"en": "Cabinetry and millwork", "zh": "橱柜与木作", "es": "Gabinetes y carpintería fina"},
+        {"en": "Plaster, drywall, and ceilings", "zh": "抹灰、石膏板与吊顶", "es": "Yeso, paneles de yeso (drywall) y cielos rasos"},
+        {"en": "Windows, skylights, and doors", "zh": "窗、天窗与门", "es": "Ventanas, tragaluces y puertas"},
+        {"en": "Landscaping", "zh": "园林景观", "es": "Paisajismo"}
+      ],
+      "secondary": []
+    },
+    {
+      "key": "bsafe",
+      "official": "Safety",
+      "weight": "15%",
+      "items": [
+        {"en": "Personnel safety", "zh": "人员安全", "es": "Seguridad del personal"},
+        {"en": "Transportation and traffic control", "zh": "运输与交通管制", "es": "Transporte y control de tráfico"},
+        {"en": "Environmental safety", "zh": "环境安全", "es": "Seguridad ambiental"}
+      ],
+      "secondary": []
+    }
+  ]
+}
