@@ -93,7 +93,7 @@ def build_extra(b, shell, sitemap):
 
     def page(lang, name, title, desc, main_html, crumbs, node, page_kind='chapter'):
         alts = {l: b.SITE + b.PREFIX[l] + name for l in b.LANGS}
-        s = shell.replace('@@MAIN@@', f'<main class="wrap narrow band">\n<div class="l-{lang}">\n{main_html}\n</div>\n</main>')
+        s = shell.replace('@@MAIN@@', f'<main id="main" class="wrap narrow band">\n<div class="l-{lang}">\n{main_html}\n</div>\n</main>')
         g = b.graph(lang, page_kind, title, desc, alts[lang], crumbs, node)
         s = b.put_head(s, lang, b.head(lang, page_kind, title, desc, alts, g))
         b.write(b.PREFIX[lang].lstrip('/') + name, s)

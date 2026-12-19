@@ -190,6 +190,8 @@ def put_head(s, lang, block):
     s = re.sub(r'<html lang="[^"]*">', f'<html lang="{HTML_LANG[lang]}">', s, count=1)
     s = s.replace('<meta name="viewport" content="width=device-width,initial-scale=1">',
                   '<meta name="viewport" content="width=device-width,initial-scale=1">\n' + block, 1)
+    import datetime
+    s = s.replace('<meta name="viewport"', f'<meta name="updated" content="{datetime.date.today().isoformat()}">\n<meta name="viewport"', 1)
     return s.replace('<!DOCTYPE html>\n', '<!DOCTYPE html>\n' + GEN, 1)
 
 
@@ -283,7 +285,7 @@ def main():
             if page == 'notes':
                 # add a link from each chapter heading to its own page
                 s = re.sub(r'<h2 id="([a-z]+)((?:-\w+)?)">(.*?)</h2>',
-                           lambda m: f'<h2 id="{m.group(1)}{m.group(2)}">{m.group(3)} <a class="h2link" href="notes-{m.group(1)}.html">{CH[lang]["own"]} →</a></h2>', s)
+                           lambda m: f'<h2 id="{m.group(1)}{m.group(2)}">{m.group(3)} <a class="h2link" href="{'glossary.html' if m.group(1) == 'terms' else 'notes-' + m.group(1) + '.html'}">{CH[lang]["own"] if m.group(1) != 'terms' else {'zh': '完整术语表', 'en': 'Full glossary', 'es': 'Glosario completo'}[lang]} →</a></h2>', s)
             home = SITE + PREFIX[lang]
             crumbs = [(NAV[lang]['index'], home)] + ([] if page == 'index' else [(NAV[lang][page], alts[lang])])
             main_node = app_node(lang, page, alts[lang], DESC[page][lang]) if page in APP else None
@@ -315,7 +317,7 @@ def main():
             nav.append(f'<a class="btn" href="notes.html">{t["back"]}</a>')
             if k < len(chs) - 1:
                 nav.append(f'<a class="btn" href="notes-{chs[k+1][0]}.html">{t["next"]} →</a>')
-            main_html = (f'<main class="wrap narrow band">\n<div class="l-{lang}">\n'
+            main_html = (f'<main id="main" class="wrap narrow band">\n<div class="l-{lang}">\n'
                          f'  <p class="small"><a href="notes.html">{t["back"]}</a> · {t[exam]}</p>\n'
                          f'  <h1>{heading}</h1>\n{body}\n'
                          f'  <p><a class="btn pri" href="{QLINK.get(slug, "questions.html#b")}">{t["cta"]}</a></p>\n'

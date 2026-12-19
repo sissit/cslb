@@ -43,6 +43,10 @@ const S={
     review:'Repaso de preguntas falladas',src:'Fuente',your:'Su respuesta: ',none:'en blanco',right2:'Correcta: ',all:'Todas correctas.',again:'Otra vez',towrong:'Lista de repaso',qlabel:k=>`Pregunta ${k}`}
 };
 const t=S[lang];
+const OFF=[['https://www.cslb.ca.gov/',{zh:'CSLB 官网',en:'CSLB website',es:'Sitio de CSLB'}],['https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx',{zh:'执照查询',en:'License check',es:'Consultar licencia'}],['https://test-takers.psiexams.com/cacon',{zh:'PSI 考试预约',en:'Schedule with PSI',es:'Programar con PSI'}],['https://www.cslb.ca.gov/contractors/applicants/examination_study_guides',{zh:'CSLB 学习指南',en:'CSLB study guides',es:'Guías de estudio de CSLB'}]].map(([u,n])=>[u,typeof n==='string'?n:n[lang]]);
+const UI={zh:{skip:'跳到正文',menu:'菜单',close:'关闭',groups:[['练习',[['practice.html','章节练习'],['exam.html','模拟考试'],['questions.html','全部题目和答案']]],['资料',[['notes.html','知识点讲义'],['glossary.html','中英西术语表'],['exam-outline.html','官方考试大纲对照']]],['申请执照',[['guide.html','申请指南'],['translator.html','带翻译考试']]],['官方链接',OFF]]},
+  en:{skip:'Skip to content',menu:'Menu',close:'Close',groups:[['Practice',[['practice.html','Practice by section'],['exam.html','Mock exam'],['questions.html','All questions with answers']]],['Study materials',[['notes.html','Study notes'],['glossary.html','Glossary'],['exam-outline.html','Official exam outline']]],['Getting licensed',[['guide.html','License guide'],['translator.html','Exam with a translator']]],['Official links',OFF]]},
+  es:{skip:'Ir al contenido',menu:'Menú',close:'Cerrar',groups:[['Práctica',[['practice.html','Práctica por sección'],['exam.html','Examen de prueba'],['questions.html','Todas las preguntas']]],['Materiales',[['notes.html','Apuntes'],['glossary.html','Glosario'],['exam-outline.html','Temario oficial']]],['Obtener la licencia',[['guide.html','Guía de licencia'],['translator.html','Examen con traductor']]],['Enlaces oficiales',OFF]]}}[lang];
 const PAGES=['index.html','practice.html','exam.html','notes.html','guide.html'];
 let here=location.pathname.split('/').pop()||'index.html';if(!here.endsWith('.html'))here+='.html';
 const section=/^notes-/.test(here)?'notes.html':/^questions/.test(here)?'practice.html':here;
@@ -50,17 +54,28 @@ const section=/^notes-/.test(here)?'notes.html':/^questions/.test(here)?'practic
 document.addEventListener('DOMContentLoaded',()=>{
   const h=document.getElementById('top');
   if(h){
+    h.insertAdjacentHTML('beforebegin',`<a class="skip" href="#main">${UI.skip}</a>`);
     h.innerHTML=`<div class="wrap"><a class="mark" href="./"><i></i><span>${t.brand}</span></a>
+      <button type="button" class="menubtn" aria-expanded="false" aria-controls="menu">${UI.menu}</button>
       <nav class="nav" aria-label="${t.navl}">${PAGES.map((u,k)=>`<a href="${u==='index.html'?'./':u}"${section===u?' aria-current="page"':''}>${t.nav[k]}</a>`).join('')}</nav>
       <div class="langs" role="group" aria-label="Language">${[['en','EN'],['zh','中文'],['es','ES']].map(([k,n])=>`<button class="lang" data-lang="${k}" aria-pressed="${lang===k}">${n}</button>`).join('')}</div></div>`;
+    const groups=UI.groups.map(([g,items])=>`<div><h2>${g}</h2>${items.map(([u,n])=>`<a href="${u}"${/^http/.test(u)?' target="_blank" rel="noopener"':''}>${n}</a>`).join('')}</div>`).join('');
+    document.body.insertAdjacentHTML('beforeend',`<div class="menu" id="menu" hidden><div class="menu-top"><span class="mark"><i></i><span>${t.brand}</span></span><button type="button" class="menuclose">${UI.close}</button></div>
+      <nav aria-label="${t.navl}">${PAGES.map((u,k)=>`<a class="big" href="${u==='index.html'?'./':u}"${section===u?' aria-current="page"':''}>${t.nav[k]}</a>`).join('')}</nav>
+      <div class="menu-more">${groups}</div><button type="button" class="btn menufb">${t.fb}</button></div>`);
+    const menu=document.getElementById('menu'),mb=h.querySelector('.menubtn');
+    const setMenu=o=>{menu.hidden=!o;mb.setAttribute('aria-expanded',o);document.documentElement.classList.toggle('menu-open',o);if(o)menu.querySelector('.menuclose').focus();else mb.focus()};
+    mb.onclick=()=>setMenu(true);menu.querySelector('.menuclose').onclick=()=>setMenu(false);
+    menu.querySelector('.menufb').onclick=()=>{setMenu(false);openFeedback()};
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden)setMenu(false)});
     h.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{const k=b.dataset.lang;if(k===lang)return;track({type:'ev',name:'lang',detail:k});store.set('lang',k);location.href=(k==='en'?'/':'/'+k+'/')+(here==='index.html'?'':here)+(location.hash?location.hash.replace(/-(en|es)$/,'')+(k==='zh'?'':'-'+k):'')});
   }
   for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const hd=c.closest('table').rows[0].cells[i];c.dataset.l=hd?hd.innerText.trim():''}
   const f=document.getElementById('foot');
-  const FL={zh:[['questions.html','全部练习题'],['glossary.html','术语表'],['exam-outline.html','考试大纲对照'],['translator.html','带翻译考试']],
-    en:[['questions.html','All practice questions'],['glossary.html','Glossary'],['exam-outline.html','Exam outline'],['translator.html','Exam with a translator']],
-    es:[['questions.html','Todas las preguntas'],['glossary.html','Glosario'],['exam-outline.html','Temario'],['translator.html','Examen con traductor']]}[lang];
-  if(f)f.innerHTML=`<div class="wrap"><p class="footlinks">${FL.map(([u,n])=>`<a href="${u}">${n}</a>`).join(' · ')}</p><p>${t.foot1}</p><p>${t.foot2}</p></div>`;
+  const upd=(document.querySelector('meta[name=updated]')||{}).content||'';
+  if(f){f.innerHTML=`<div class="wrap"><div class="footcols">${UI.groups.map(([g,items])=>`<div><h2>${g}</h2><ul>${items.map(([u,n])=>`<li><a href="${u}"${/^http/.test(u)?' target="_blank" rel="noopener"':''}>${n}</a></li>`).join('')}</ul></div>`).join('')}</div>
+    <div class="footlegal"><p>${t.foot1}</p><p>${upd?t.foot2.replace(/\d{4}-\d{2}-\d{2}/,upd):t.foot2.replace(/^[^·]*· /,'')} · <button type="button" class="linkbtn footfb">${t.fb}</button></p></div></div>`;
+    f.querySelector('.footfb').onclick=()=>openFeedback();}
   const tt=document.querySelector(`meta[name=title-${lang}]`);if(lang!=='en'&&tt)document.title=tt.content;
   if(h)feedbackUI();
   if(h)track({ref:document.referrer,nv:newVisitor});
