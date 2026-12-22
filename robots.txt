@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /api/
 Disallow: /src/
 
-Sitemap: https://cslbexam.org/sitemap.xml
+Sitemap: https://constructionexam.org/sitemap.xml

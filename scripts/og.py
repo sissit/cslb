@@ -27,5 +27,5 @@ for lang,(brand,h,sub,chips,foot) in T.items():
     for c in chips:
         w=d.textlength(c,font=fc)+40;d.rectangle([x,470,x+w,520],fill=PANEL);d.text((x+20,478),c,font=fc,fill=INK);x+=w+14
     d.text((80,560),foot,font=ImageFont.truetype(CJK_R,26),fill=MUTE)
-    d.text((1120,560),'cslbexam.org',font=ImageFont.truetype(CJK_B,26),fill=RED,anchor='ra')
+    d.text((1120,560),'constructionexam.org/ca',font=ImageFont.truetype(CJK_B,26),fill=RED,anchor='ra')
     im.save(f'assets/og-{lang}.png',optimize=True)

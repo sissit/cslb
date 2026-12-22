@@ -48,33 +48,46 @@ const UI={zh:{skip:'跳到正文',menu:'菜单',close:'关闭',groups:[['练习'
   en:{skip:'Skip to content',menu:'Menu',close:'Close',groups:[['Practice',[['practice.html','Practice by section'],['exam.html','Mock exam'],['questions.html','All questions with answers']]],['Study materials',[['notes.html','Study notes'],['glossary.html','Glossary'],['exam-outline.html','Official exam outline']]],['Getting licensed',[['guide.html','License guide'],['translator.html','Exam with a translator']]],['Official links',OFF]]},
   es:{skip:'Ir al contenido',menu:'Menú',close:'Cerrar',groups:[['Práctica',[['practice.html','Práctica por sección'],['exam.html','Examen de prueba'],['questions.html','Todas las preguntas']]],['Materiales',[['notes.html','Apuntes'],['glossary.html','Glosario'],['exam-outline.html','Temario oficial']]],['Obtener la licencia',[['guide.html','Guía de licencia'],['translator.html','Examen con traductor']]],['Enlaces oficiales',OFF]]}}[lang];
 const PAGES=['index.html','practice.html','exam.html','notes.html','guide.html'];
+/* site home (/, /zh/, /es/) lists every exam section; the California (CSLB) section lives under ca/ */
+const HUB=document.body&&document.body.hasAttribute('data-hub');
+const HUBT={zh:{brand:'ConstructionExam<span class="tld">.org</span>',nav:[['./','首页'],['ca/','加州 CSLB']],all:'全部考试',
+    groups:[['加州 CSLB',[['ca/','加州首页'],['ca/practice.html','章节练习'],['ca/exam.html','模拟考试'],['ca/notes.html','知识点讲义'],['ca/guide.html','申请指南']]]],
+    foot1:'本站为独立的备考学习网站，与任何州的执照管理机构无关。题目为根据公开法规原创编写的练习题，不是真题；正式申请和考试请以各州官方网站为准。本站内容不构成法律意见。'},
+  en:{brand:'ConstructionExam<span class="tld">.org</span>',nav:[['./','Home'],['ca/','California CSLB']],all:'All exams',
+    groups:[['California CSLB',[['ca/','California home'],['ca/practice.html','Practice by section'],['ca/exam.html','Mock exam'],['ca/notes.html','Study notes'],['ca/guide.html','License guide']]]],
+    foot1:'An independent study site, not affiliated with any state contractor licensing board. Questions are original practice items written from public law, not actual exam questions; for official applications and exams, rely on each state’s official website. Nothing here is legal advice.'},
+  es:{brand:'ConstructionExam<span class="tld">.org</span>',nav:[['./','Inicio'],['ca/','California CSLB']],all:'Todos los exámenes',
+    groups:[['California CSLB',[['ca/','Inicio de California'],['ca/practice.html','Práctica por sección'],['ca/exam.html','Examen de prueba'],['ca/notes.html','Apuntes'],['ca/guide.html','Guía de licencia']]]],
+    foot1:'Sitio de estudio independiente, sin relación con ninguna junta estatal de licencias. Las preguntas son de práctica, escritas a partir de leyes públicas; no son preguntas reales. Para solicitudes y exámenes oficiales, consulte el sitio oficial de cada estado. Nada aquí es asesoría legal.'}}[lang];
+if(HUB){t.brand=HUBT.brand;t.foot1=HUBT.foot1;UI.groups=HUBT.groups}
 let here=location.pathname.split('/').pop()||'index.html';if(!here.endsWith('.html'))here+='.html';
-const section=/^notes-/.test(here)?'notes.html':/^questions/.test(here)?'practice.html':here;
+const section=HUB?'hub':/^notes-/.test(here)?'notes.html':/^questions/.test(here)?'practice.html':here;
 
 document.addEventListener('DOMContentLoaded',()=>{
   const h=document.getElementById('top');
+  const navItems=HUB?HUBT.nav.map(([u,n],k)=>[u,n,k===0]):PAGES.map((u,k)=>[u==='index.html'?'./':u,t.nav[k],section===u]);
   if(h){
     h.insertAdjacentHTML('beforebegin',`<a class="skip" href="#main">${UI.skip}</a>`);
     h.innerHTML=`<div class="wrap"><a class="mark" href="./"><i></i><span>${t.brand}</span></a>
       <button type="button" class="menubtn" aria-expanded="false" aria-controls="menu">${UI.menu}</button>
-      <nav class="nav" aria-label="${t.navl}">${PAGES.map((u,k)=>`<a href="${u==='index.html'?'./':u}"${section===u?' aria-current="page"':''}>${t.nav[k]}</a>`).join('')}</nav>
+      <nav class="nav" aria-label="${t.navl}">${navItems.map(([u,n,cur])=>`<a href="${u}"${cur?' aria-current="page"':''}>${n}</a>`).join('')}</nav>
       <div class="langs" role="group" aria-label="Language">${[['en','EN'],['zh','中文'],['es','ES']].map(([k,n])=>`<button class="lang" data-lang="${k}" aria-pressed="${lang===k}">${n}</button>`).join('')}</div></div>`;
     const groups=UI.groups.map(([g,items])=>`<div><h2>${g}</h2>${items.map(([u,n])=>`<a href="${u}"${/^http/.test(u)?' target="_blank" rel="noopener"':''}>${n}</a>`).join('')}</div>`).join('');
     document.body.insertAdjacentHTML('beforeend',`<div class="menu" id="menu" hidden><div class="menu-top"><span class="mark"><i></i><span>${t.brand}</span></span><button type="button" class="menuclose">${UI.close}</button></div>
-      <nav aria-label="${t.navl}">${PAGES.map((u,k)=>`<a class="big" href="${u==='index.html'?'./':u}"${section===u?' aria-current="page"':''}>${t.nav[k]}</a>`).join('')}</nav>
+      <nav aria-label="${t.navl}">${navItems.map(([u,n,cur])=>`<a class="big" href="${u}"${cur?' aria-current="page"':''}>${n}</a>`).join('')}</nav>
       <div class="menu-more">${groups}</div><button type="button" class="btn menufb">${t.fb}</button></div>`);
     const menu=document.getElementById('menu'),mb=h.querySelector('.menubtn');
     const setMenu=o=>{menu.hidden=!o;mb.setAttribute('aria-expanded',o);document.documentElement.classList.toggle('menu-open',o);if(o)menu.querySelector('.menuclose').focus();else mb.focus()};
     mb.onclick=()=>setMenu(true);menu.querySelector('.menuclose').onclick=()=>setMenu(false);
     menu.querySelector('.menufb').onclick=()=>{setMenu(false);openFeedback()};
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden)setMenu(false)});
-    h.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{const k=b.dataset.lang;if(k===lang)return;track({type:'ev',name:'lang',detail:k});store.set('lang',k);location.href=(k==='en'?'/':'/'+k+'/')+(here==='index.html'?'':here)+(location.hash?location.hash.replace(/-(en|es)$/,'')+(k==='zh'?'':'-'+k):'')});
+    h.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{const k=b.dataset.lang;if(k===lang)return;track({type:'ev',name:'lang',detail:k});store.set('lang',k);location.href=(k==='en'?'':'/'+k)+location.pathname.replace(/^\/(zh|es)(?=\/)/,'').replace(/index\.html$/,'')+(location.hash?location.hash.replace(/-(en|es)$/,'')+(k==='zh'?'':'-'+k):'')});
   }
   for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const hd=c.closest('table').rows[0].cells[i];c.dataset.l=hd?hd.innerText.trim():''}
   const f=document.getElementById('foot');
   const upd=(document.querySelector('meta[name=updated]')||{}).content||'';
   if(f){f.innerHTML=`<div class="wrap"><div class="footcols">${UI.groups.map(([g,items])=>`<div><h2>${g}</h2><ul>${items.map(([u,n])=>`<li><a href="${u}"${/^http/.test(u)?' target="_blank" rel="noopener"':''}>${n}</a></li>`).join('')}</ul></div>`).join('')}</div>
-    <div class="footlegal"><p>${t.foot1}</p><p>${upd?t.foot2.replace(/\d{4}-\d{2}-\d{2}/,upd):t.foot2.replace(/^[^·]*· /,'')} · <button type="button" class="linkbtn footfb">${t.fb}</button></p></div></div>`;
+    <div class="footlegal"><p>${t.foot1}</p><p>${HUB?'':`<a href="../">ConstructionExam.org · ${HUBT.all}</a> · `}${upd?t.foot2.replace(/\d{4}-\d{2}-\d{2}/,upd):t.foot2.replace(/^[^·]*· /,'')} · <button type="button" class="linkbtn footfb">${t.fb}</button></p></div></div>`;
     f.querySelector('.footfb').onclick=()=>openFeedback();}
   const tt=document.querySelector(`meta[name=title-${lang}]`);if(lang!=='en'&&tt)document.title=tt.content;
   if(h)feedbackUI();
