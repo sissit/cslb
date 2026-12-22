@@ -4,6 +4,7 @@
     { "source": "/", "has": [{ "type": "host", "value": "(cslbexam\\.org|cslb\\.vercel\\.app)" }], "destination": "https://constructionexam.org/ca/", "statusCode": 301 },
     { "source": "/index.html", "has": [{ "type": "host", "value": "(cslbexam\\.org|cslb\\.vercel\\.app)" }], "destination": "https://constructionexam.org/ca/", "statusCode": 301 },
     { "source": "/:lang(zh|es)", "has": [{ "type": "host", "value": "(cslbexam\\.org|cslb\\.vercel\\.app)" }], "destination": "https://constructionexam.org/:lang/ca/", "statusCode": 301 },
+    { "source": "/:lang(zh|es)/", "has": [{ "type": "host", "value": "(cslbexam\\.org|cslb\\.vercel\\.app)" }], "destination": "https://constructionexam.org/:lang/ca/", "statusCode": 301 },
     { "source": "/:lang(zh|es)/index.html", "has": [{ "type": "host", "value": "(cslbexam\\.org|cslb\\.vercel\\.app)" }], "destination": "https://constructionexam.org/:lang/ca/", "statusCode": 301 },
     { "source": "/:lang(zh|es)/:page*", "has": [{ "type": "host", "value": "(cslbexam\\.org|cslb\\.vercel\\.app)" }], "destination": "https://constructionexam.org/:lang/ca/:page*", "statusCode": 301 },
     { "source": "/:dir(assets|content|admin)/:rest*", "has": [{ "type": "host", "value": "(cslbexam\\.org|cslb\\.vercel\\.app)" }], "destination": "https://constructionexam.org/:dir/:rest*", "statusCode": 301 },
