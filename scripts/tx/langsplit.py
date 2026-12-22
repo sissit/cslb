@@ -44,6 +44,8 @@ def new_path(path):
         return "tx/"
     if name.startswith("epa-608-certification"):
         return f"us/{name}.html"
+    if name.startswith("nascla-commercial"):
+        return f"us/{name}.html"
     if name.startswith("texas-"):
         return f"tx/{name[6:]}.html"
     raise ValueError("unmapped exam page: " + path)
@@ -131,6 +133,19 @@ def split(html, path, l, descs=None):
         s = s.replace(f'"{SITE}/"', f'"{SITE}{"" if l == "en" else "/" + l}/"')
         s = s.replace('"name": "Exam practice"', '"name": "' + {"en": "Texas", "es": "Texas", "zh": "德州"}[l] + '"')
         return f'<script type="application/ld+json">{s}</script>'
+    nascla = path.startswith("exam-prep/nascla")
+    if nascla:
+        # multi-state exam: no "Texas" breadcrumb level, no trade-worker sign-up box
+        out = re.sub(r'(<nav class="crumbs"[^>]*>.*?)<a href="(?:/(?:es|zh))?/exam-prep(?:#(?:en|es|zh))?">[^<]*</a><span>/</span>', r'\1', out, flags=re.S)
+        out = re.sub(r'\s*<div class="cta"><div><b>.*?</b><p>.*?</p></div><a href="[^"]*">.*?</a></div>', "", out, flags=re.S)
+        def drop_crumb(m):
+            d = json.loads(m.group(1))
+            for o in (d if isinstance(d, list) else [d]):
+                if o.get("@type") == "BreadcrumbList":
+                    o["itemListElement"] = [i for i in o["itemListElement"] if i.get("name") != "Exam practice"]
+                    for n, i in enumerate(o["itemListElement"], 1): i["position"] = n
+            return f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>'
+        out = re.sub(r'<script type="application/ld\+json">(.*?)</script>', drop_crumb, out, flags=re.S)
     out = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, out, flags=re.S)
 
     # partner sign-up box: same wording on every exam page

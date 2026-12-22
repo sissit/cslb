@@ -207,3 +207,11 @@ html.menu-open{overflow:hidden}
 @media(max-width:760px){.top .wrap{flex-wrap:nowrap;gap:8px}.mark{font-size:17px}.langs{gap:3px}.lang{min-width:40px;padding:0 6px;font-size:13px}.menubtn{padding:0 10px}}
 @media(max-width:760px){.langs{order:1}.menubtn{order:2}.hero .row .btn{flex:1 1 100%}}
 @media(max-width:420px){.mark .tld{display:none}[data-hub] .top .mark>span{font-size:14px;letter-spacing:-.01em}[data-hub] .top .mark>i{display:none}.menubtn{white-space:nowrap}}
+/* home question card */
+.qcard .opt{cursor:pointer;background:var(--bg)}
+.qcard .opt:disabled{cursor:default}
+.qcard .opt.right{background:var(--okbg)}.qcard .opt.wrong{background:var(--badbg)}
+.qcard ol.opts{margin-top:12px}
+.qcard .qc-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:14px}
+.qcard .qc-all{font-weight:600}
+.qcard .qc-score{margin:10px 0 0}

@@ -114,6 +114,7 @@ function evText(e){
   if(e.name==='practice_start'){const w=d.startsWith('wrong ');const [xs,tp]=d.replace('wrong ','').split(':');const x=xs.split('+').map(k=>PAPER[k]||k).join('+');return `${w?'错题本':'开始练习'} ${x}${tp?' · '+((TOP[xs]||{})[tp]||tp):''}（${e.n} 题）`}
   if(e.name==='exam_start')return `开始模拟考试 ${PAPER[d]||d}（${e.n} 题）`;
   if(e.name==='out')return `外链 ${esc(d)}`;
+  if(e.name==='qcard'){const [q,ok]=d.split(':');return `首页答题卡 ${esc(q)} ${ok==='1'?'答对':'答错'}`}
   return e.name||e.type;
 }
 function visitHTML(v){

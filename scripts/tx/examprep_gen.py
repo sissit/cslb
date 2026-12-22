@@ -37,6 +37,7 @@ def bank_js(cfg, TR):
     if cfg.get("mocks"): data["mocks"] = cfg["mocks"]
     if cfg.get("labels"): data["labels"] = cfg["labels"]
     if cfg.get("pass"): data["pass"] = cfg["pass"]
+    if cfg.get("passfrac"): data["passfrac"] = cfg["passfrac"]   # exact pass mark, e.g. 81/115
     return (f"/* {cfg['about']} practice questions. Original questions by ConstructionExam.org; not actual or recalled exam items. */\n"
             "window.XPDATA=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
 

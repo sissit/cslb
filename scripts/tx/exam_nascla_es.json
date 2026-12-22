@@ -1,0 +1,1328 @@
+{
+ "areas": {
+  "1": "Requisitos generales",
+  "2": "Obras del sitio",
+  "3": "Concreto",
+  "4": "Mampostería",
+  "5": "Metales",
+  "6": "Madera",
+  "7": "Protección térmica y contra la humedad",
+  "8": "Puertas, ventanas y vidrios",
+  "9": "Acabados",
+  "10": "Sistemas mecánicos y de plomería",
+  "11": "Sistemas eléctricos",
+  "12": "Adquisiciones y contratación"
+ },
+ "q": {
+  "NG01": {
+   "q": "Una red de proyecto tiene estas actividades. Actividades (duración en días; predecesoras): A 3 (ninguna), B 4 (A), C 6 (A), D 5 (B), E 2 (C), F 3 (D y E). ¿Cuál es la duración más corta del proyecto?",
+   "o": [
+    "15 días",
+    "14 días",
+    "16 días",
+    "23 días"
+   ],
+   "e": "Cálculo hacia adelante: A 0–3; B 3–7; C 3–9; D 7–12; E 9–11; F empieza cuando termina la más tardía entre D y E (12) y termina en 12 + 3 = 15. La ruta A-B-D-F = 3+4+5+3 = 15 días es la ruta más larga, así que el proyecto dura 15 días."
+  },
+  "NG02": {
+   "q": "Una red de proyecto tiene estas actividades (duración en días; predecesoras): A 3 (ninguna), B 4 (A), C 6 (A), D 5 (B), E 2 (C), F 3 (D y E). ¿Cuál es la holgura total (total float) de la actividad C?",
+   "o": [
+    "1 día",
+    "0 días",
+    "2 días",
+    "3 días"
+   ],
+   "e": "C tiene inicio temprano (ES) 3 y terminación temprana (EF) 9. Cálculo hacia atrás: el inicio tardío (LS) de F = 12, así que la terminación tardía (LF) de E = 12 y su LS = 10; la LF de C = 10 y su LS = 4. Holgura total = LS − ES = 4 − 3 = 1 día."
+  },
+  "NG03": {
+   "q": "En un programa de obra por el método de la ruta crítica (CPM), un superintendente se entera de que una actividad de la ruta crítica terminará 3 días tarde. Si nada más cambia, ¿qué pasa con la fecha de terminación del proyecto?",
+   "o": [
+    "Se atrasa 3 días",
+    "Sigue igual porque la holgura absorbe el atraso",
+    "Se atrasa 1.5 días",
+    "Se atrasa solo si la actividad es un hito"
+   ],
+   "e": "Las actividades críticas tienen holgura total cero, así que cualquier atraso en ellas atrasa la terminación del proyecto en la misma cantidad (3 días)."
+  },
+  "NG04": {
+   "q": "Para acortar un programa en un día, un programador puede acelerar (crash) cualquiera de dos actividades críticas. Actividad P: normal 10 días a $6,000, acelerada 8 días a $9,000. Actividad Q: normal 6 días a $4,000, acelerada 4 días a $5,200. ¿Qué opción es la más barata por día ahorrado?",
+   "o": [
+    "Acelerar Q a $600 por día",
+    "Acelerar P a $1,500 por día",
+    "Acelerar P a $3,000 por día",
+    "Acelerar Q a $1,200 por día"
+   ],
+   "e": "Pendiente de costo = (costo acelerado − costo normal) ÷ (tiempo normal − tiempo acelerado). P: (9,000 − 6,000) ÷ (10 − 8) = $1,500/día. Q: (5,200 − 4,000) ÷ (6 − 4) = $600/día. Primero se acelera la actividad crítica con la menor pendiente de costo."
+  },
+  "NG05": {
+   "q": "¿Cuál es la principal debilidad de un diagrama de barras simple (Gantt) comparado con un programa de red CPM?",
+   "o": [
+    "No muestra con claridad los vínculos lógicos entre actividades",
+    "No puede mostrar la fecha planeada de inicio y terminación de cada actividad",
+    "No se puede dibujar a escala de tiempo",
+    "Las cuadrillas de campo no lo pueden entender"
+   ],
+   "e": "Un diagrama de Gantt es fácil de leer y está a escala de tiempo, pero un diagrama de barras básico no muestra qué actividades dependen de cuáles, así que la ruta crítica y la holgura no se ven."
+  },
+  "NG06": {
+   "q": "Durante la construcción, el contratista encuentra que una medida de un muro en los planos arquitectónicos no coincide con los planos estructurales. ¿Cuál es el documento correcto para enviar al equipo de diseño?",
+   "o": [
+    "Una solicitud de información (RFI)",
+    "Un certificado de terminación sustancial",
+    "Un desglose de valores (schedule of values)",
+    "Un aviso de intención de gravamen"
+   ],
+   "e": "Una RFI le pide al arquitecto o ingeniero que aclare un conflicto, error u omisión en los documentos del contrato; la respuesta queda documentada y puede llevar a una orden de cambio (change order) si afecta el costo o el plazo."
+  },
+  "NG07": {
+   "q": "Un fabricante de acero prepara los planos de taller (shop drawings) de un proyecto. ¿Cuál es el orden normal de revisión antes de fabricar?",
+   "o": [
+    "Primero revisa el contratista y luego el arquitecto o ingeniero revisa la intención del diseño",
+    "Primero revisa el funcionario de construcción y luego el dueño los firma y los devuelve al fabricante",
+    "Primero revisa el arquitecto o ingeniero y luego el fabricante les pone su sello",
+    "Revisa el dueño y luego la afianzadora los aprueba"
+   ],
+   "e": "Los planos de taller los prepara el subcontratista o proveedor, los revisa y sella el contratista general, y luego se entregan al arquitecto o ingeniero, quien los revisa para verificar que cumplan en general con la intención del diseño."
+  },
+  "NG08": {
+   "q": "¿Por qué un superintendente debe llevar una bitácora diaria detallada (clima, número de trabajadores, equipo, entregas, visitantes, problemas)?",
+   "o": [
+    "Es un registro hecho en el momento que respalda reclamos por atrasos y cambios",
+    "Elimina la necesidad de órdenes de cambio por escrito firmadas por el dueño y el arquitecto",
+    "Se exige para obtener el permiso de construcción",
+    "Fija el precio del contrato para el trabajo adicional"
+   ],
+   "e": "Los reportes diarios hechos en el momento de los hechos son una prueba fuerte de las condiciones de la obra y se usan comúnmente para respaldar o defenderse de reclamos por atrasos, interrupciones y cambios."
+  },
+  "NG10": {
+   "q": "Según las reglas de construcción de OSHA, ¿a partir de qué altura sobre un nivel inferior se debe proteger contra caídas a un trabajador que está en una superficie de tránsito o de trabajo con un lado o borde desprotegido?",
+   "o": [
+    "6 ft o más",
+    "4 ft o más",
+    "10 ft o más",
+    "15 ft o más"
+   ],
+   "e": "29 CFR 1926.501(b)(1) exige barandales, redes de seguridad o sistemas personales de detención de caídas en lados y bordes desprotegidos que estén a 6 ft o más sobre un nivel inferior."
+  },
+  "NG11": {
+   "q": "Una cuadrilla instala un sistema de barandal en el borde de un piso. ¿Qué altura del pasamanos superior, medida desde la superficie de tránsito, cumple con 29 CFR 1926.502?",
+   "o": [
+    "44 in.",
+    "36 in.",
+    "38 in.",
+    "48 in."
+   ],
+   "e": "El borde superior de un barandal debe estar a 42 in. más o menos 3 in. (de 39 a 45 in.) sobre el nivel de tránsito o de trabajo, así que 44 in. es aceptable."
+  },
+  "NG12": {
+   "q": "Al cierre del proyecto, ¿qué son los planos as-built (planos de registro)?",
+   "o": [
+    "Planos marcados para mostrar cómo se instaló realmente el trabajo",
+    "Planos que el arquitecto entrega a los licitantes antes de adjudicar el contrato a alguien",
+    "Planos de taller preparados antes de fabricar",
+    "Croquis anexos a una solicitud de información"
+   ],
+   "e": "Los planos de registro muestran las ubicaciones y tamaños reales y los cambios hechos durante la construcción (por ejemplo, servicios trazados en campo) y se entregan al dueño al cierre para la operación y trabajos futuros."
+  },
+  "NG13": {
+   "q": "Si no la diseña una persona calificada como parte de un sistema completo, ¿qué resistencia mínima debe tener el anclaje de un sistema personal de detención de caídas por cada empleado conectado?",
+   "o": [
+    "5,000 libras",
+    "1,800 libras",
+    "3,000 libras",
+    "2,500 libras"
+   ],
+   "e": "29 CFR 1926.502(d)(15): los anclajes deben soportar al menos 5,000 libras por empleado conectado, o diseñarse, instalarse y usarse bajo la supervisión de una persona calificada con un factor de seguridad de al menos dos."
+  },
+  "NG14": {
+   "q": "Un sistema personal de detención de caídas se debe instalar de modo que el trabajador no supere cierta caída libre ni cierta distancia de desaceleración. ¿Cuáles son esas distancias máximas?",
+   "o": [
+    "Caída libre de 6 ft, desaceleración de 3.5 ft",
+    "Caída libre de 4 ft, desaceleración de 6 ft",
+    "Caída libre de 10 ft, desaceleración de 3.5 ft",
+    "Caída libre de 6 ft, desaceleración de 6 ft"
+   ],
+   "e": "29 CFR 1926.502(d)(16)(iii) limita la caída libre a 6 ft (y sin contacto con un nivel inferior); (d)(16)(iv) limita la distancia de desaceleración a 3.5 ft."
+  },
+  "NG15": {
+   "q": "Se usa una escalera de extensión portátil para subir a un techo. ¿Cuánto deben sobresalir los largueros por encima de la superficie del descanso superior?",
+   "o": [
+    "Al menos 3 ft",
+    "Al menos 1 ft",
+    "Al menos 2 ft",
+    "Al menos 4 ft"
+   ],
+   "e": "29 CFR 1926.1053(b)(1): los largueros deben sobresalir al menos 3 ft por encima del descanso superior; si eso no es posible, la escalera debe asegurarse en la parte de arriba y se debe colocar un dispositivo para agarrarse."
+  },
+  "NG16": {
+   "q": "Una escalera que no se sostiene sola tiene una longitud de trabajo de 24 ft desde el pie hasta el apoyo superior. ¿Aproximadamente a qué distancia de la pared se debe colocar su pie?",
+   "o": [
+    "6 ft",
+    "4 ft",
+    "8 ft",
+    "12 ft"
+   ],
+   "e": "29 CFR 1926.1053(b)(5)(i) pide una distancia horizontal de aproximadamente una cuarta parte de la longitud de trabajo: 24 ft ÷ 4 = 6 ft."
+  },
+  "NG17": {
+   "q": "¿A partir de qué altura se debe proteger contra caídas a un nivel inferior a cada empleado que trabaja en un andamio?",
+   "o": [
+    "Más de 10 ft",
+    "Más de 6 ft",
+    "Más de 4 ft",
+    "Más de 15 ft"
+   ],
+   "e": "29 CFR 1926.451(g)(1): cada empleado en un andamio a más de 10 ft sobre un nivel inferior debe estar protegido con barandales o un sistema personal de detención de caídas, o ambos, según el tipo de andamio."
+  },
+  "NG18": {
+   "q": "La carga máxima prevista en un andamio es de 625 libras. Además de su propio peso, ¿qué carga mínima debe poder soportar el andamio?",
+   "o": [
+    "2,500 libras",
+    "1,250 libras",
+    "1,875 libras",
+    "3,125 libras"
+   ],
+   "e": "29 CFR 1926.451(a)(1): cada andamio debe soportar su propio peso y al menos 4 veces la carga máxima prevista: 4 × 625 = 2,500 lb."
+  },
+  "NG19": {
+   "q": "Un andamio apoyado tiene un ancho mínimo de base de 5 ft. ¿A partir de qué altura se debe sujetar contra volcaduras con vientos (tensores), amarres o arriostramiento?",
+   "o": [
+    "20 ft",
+    "10 ft",
+    "15 ft",
+    "25 ft"
+   ],
+   "e": "29 CFR 1926.451(c)(1): los andamios apoyados con una relación de altura a ancho de base mayor de 4:1 deben sujetarse. 4 × 5 ft = 20 ft, así que un andamio de más de 20 ft de altura necesita sujeción."
+  },
+  "NG20": {
+   "q": "Según las definiciones de construcción de OSHA, ¿qué distingue a una persona competente (competent person)?",
+   "o": [
+    "Puede identificar peligros y tiene autorización para corregirlos de inmediato",
+    "Tiene licencia de ingeniero profesional emitida en el estado donde está el proyecto",
+    "Terminó un curso de OSHA de 30 horas en los últimos tres años",
+    "Es el supervisor mejor pagado en la obra"
+   ],
+   "e": "29 CFR 1926.32(f): una persona competente puede identificar peligros existentes y previsibles y tiene autorización para tomar medidas correctivas inmediatas para eliminarlos. La definición no exige ninguna licencia ni curso específico."
+  },
+  "NG21": {
+   "q": "Según la norma de Comunicación de Peligros de OSHA, ¿cómo deben los empleadores mantener las hojas de datos de seguridad (SDS) de los productos químicos peligrosos que se usan en el trabajo?",
+   "o": [
+    "Fácilmente accesibles para los empleados en su área de trabajo durante cada turno",
+    "Archivadas en la oficina central y enviadas por correo al empleado dentro de 30 días de una solicitud por escrito",
+    "Publicadas solo en el tablero de la oficina principal",
+    "Guardadas por el proveedor y mostradas en las inspecciones"
+   ],
+   "e": "29 CFR 1910.1200(g)(8) (que se aplica a la construcción mediante 1926.59) exige que las SDS estén fácilmente accesibles durante cada turno para los empleados en sus áreas de trabajo; se permite el acceso electrónico si no crea ninguna barrera."
+  },
+  "NG22": {
+   "q": "En un edificio en construcción, ¿cuál es la distancia máxima de recorrido desde cualquier punto del área protegida hasta el extintor más cercano?",
+   "o": [
+    "100 ft",
+    "50 ft",
+    "75 ft",
+    "150 ft"
+   ],
+   "e": "29 CFR 1926.150(c)(1)(i): la distancia de recorrido desde cualquier punto del área protegida hasta el extintor más cercano no debe pasar de 100 ft."
+  },
+  "NG23": {
+   "q": "Un edificio de un piso en construcción tiene un área protegida de 20,000 pies cuadrados. Tomando en cuenta solo el área, ¿cuál es el número mínimo de extintores con clasificación 2A que se requieren?",
+   "o": [
+    "7",
+    "6",
+    "5",
+    "10"
+   ],
+   "e": "29 CFR 1926.150(c)(1)(i) exige un extintor con clasificación mínima de 2A por cada 3,000 pies cuadrados de área protegida del edificio o fracción mayor. 20,000 ÷ 3,000 = 6 unidades completas y sobran 2,000 pies cuadrados; 2,000 pies cuadrados es una fracción mayor de 3,000 (más de 1,500), así que 6 + 1 = 7. También se debe cumplir el límite de 100 ft de distancia de recorrido."
+  },
+  "NG24": {
+   "q": "Una obra tiene 65 trabajadores. Según la Tabla D-1 de 29 CFR 1926.51, ¿cuál es el requisito mínimo de sanitarios?",
+   "o": [
+    "2 inodoros y 2 mingitorios",
+    "1 inodoro y 1 mingitorio",
+    "2 inodoros y 1 mingitorio",
+    "3 inodoros y 3 mingitorios"
+   ],
+   "e": "Tabla D-1: para 20 trabajadores o más, 1 inodoro y 1 mingitorio por cada 40 trabajadores. 65 ÷ 40 = 1.6, se redondea hacia arriba a 2 de cada uno."
+  },
+  "NG25": {
+   "q": "Una grúa va a trabajar cerca de una línea eléctrica aérea de menos de 350 kV. En lugar de determinar el voltaje de la línea y usar las distancias de la Tabla A, el empleador elige la opción de distancia fija. ¿Qué tan cerca de la línea puede llegar cualquier parte de la grúa, del cable de carga o de la carga?",
+   "o": [
+    "No a menos de 20 ft",
+    "No a menos de 10 ft",
+    "No a menos de 6 ft",
+    "No a menos de 15 ft"
+   ],
+   "e": "29 CFR 1926.1408(a)(2)(ii), Opción (2): ninguna parte del equipo, del cable de carga ni de la carga puede acercarse a menos de 20 ft de la línea eléctrica (1926.1408 cubre líneas de hasta 350 kV). Las distancias más cortas de la Tabla A, como 10 ft para líneas de hasta 50 kV, solo se pueden usar con la Opción (3), después de determinar el voltaje."
+  },
+  "NG26": {
+   "q": "Según la norma de ruido para la construcción, ¿cuál es la exposición diaria permitida a un nivel de sonido de 95 dBA (respuesta lenta)?",
+   "o": [
+    "4 horas",
+    "8 horas",
+    "2 horas",
+    "1 hora"
+   ],
+   "e": "29 CFR 1926.52 Tabla D-2: 90 dBA por 8 horas, 95 dBA por 4 horas, 100 dBA por 2 horas. Por encima de estos niveles se requieren controles factibles y un programa de conservación de la audición."
+  },
+  "NG27": {
+   "q": "¿Qué hecho marca con más frecuencia la terminación sustancial (substantial completion) de un proyecto?",
+   "o": [
+    "El dueño puede ocupar o usar la obra para el fin previsto",
+    "Todos los pendientes de la lista de pendientes (punch list) se corrigieron y el arquitecto los aceptó por escrito",
+    "Se liberaron el pago final y la retención",
+    "Terminó el período de garantía de todo el equipo"
+   ],
+   "e": "La terminación sustancial es cuando la obra está lo bastante completa para que el dueño la ocupe o la use como se previó; los pendientes de la lista de pendientes se terminan después. A menudo marca el inicio de las garantías y detiene los daños liquidados."
+  },
+  "NG28": {
+   "q": "En el programa LEED del U.S. Green Building Council, ¿cuáles son los niveles de certificación, del más bajo al más alto?",
+   "o": [
+    "Certified, Silver, Gold, Platinum",
+    "Bronze, Silver, Gold, Platinum",
+    "Basic, Silver, Gold, Diamond",
+    "Certified, Gold, Platinum, Diamond"
+   ],
+   "e": "Los sistemas de calificación LEED otorgan puntos; los proyectos que alcanzan los umbrales obtienen Certified, Silver, Gold o Platinum, en ese orden."
+  },
+  "NS01": {
+   "q": "Una zanja en suelo (no roca estable) tendrá 4.5 ft de profundidad. ¿Cuándo pueden entrar los trabajadores sin un sistema de protección contra derrumbes?",
+   "o": [
+    "Solo si una persona competente (competent person) examina el terreno y no encuentra señales de derrumbe",
+    "Nunca; toda zanja de cualquier profundidad necesita apuntalamiento, taludes o una caja de zanja antes de entrar",
+    "Siempre que la zanja tenga menos de 6 ft de profundidad",
+    "Solo si el montón de tierra excavada está al menos a 4 ft del borde"
+   ],
+   "e": "29 CFR 1926.652(a)(1)(ii): no se requiere un sistema de protección en excavaciones de menos de 5 ft de profundidad cuando el examen de una persona competente no muestra indicios de un posible derrumbe."
+  },
+  "NS02": {
+   "q": "Un suelo cohesivo tiene una resistencia a la compresión no confinada de 1.8 toneladas por pie cuadrado, no está fisurado y nunca ha sido alterado. ¿Cómo se clasifica según el Apéndice A de la Subparte P de OSHA?",
+   "o": [
+    "Tipo A",
+    "Tipo B",
+    "Tipo C",
+    "Roca estable"
+   ],
+   "e": "Apéndice A: el Tipo A es suelo cohesivo con resistencia a la compresión no confinada de 1.5 tsf o más (y que no esté fisurado, alterado ni sujeto a vibración). El Tipo B es de más de 0.5 pero menos de 1.5 tsf; el Tipo C es de 0.5 tsf o menos."
+  },
+  "NS03": {
+   "q": "Una arcilla que da más de 1.5 tsf en las pruebas está junto a una carretera con mucho tráfico de camiones que causa vibración. ¿Cómo se debe clasificar?",
+   "o": [
+    "No puede ser Tipo A; se clasifica, como mucho, como Tipo B",
+    "Sigue siendo Tipo A porque la clasificación depende solo de la resistencia a la compresión no confinada",
+    "Se debe tratar como roca estable",
+    "Pasa automáticamente a Tipo C"
+   ],
+   "e": "El Apéndice A dice que ningún suelo es Tipo A si está sujeto a vibración por tráfico pesado, hincado de pilotes o efectos parecidos. La definición del Tipo B incluye expresamente el suelo que cumple el requisito de resistencia del Tipo A pero está fisurado o sujeto a vibración, así que esta arcilla se clasifica, como mucho, como Tipo B."
+  },
+  "NS04": {
+   "q": "Una excavación de 8 ft de profundidad en suelo Tipo C se protegerá con taludes simples según el Apéndice B. ¿Qué distancia horizontal debe abarcar cada talud lateral medida desde el borde del fondo?",
+   "o": [
+    "12 ft",
+    "8 ft",
+    "6 ft",
+    "16 ft"
+   ],
+   "e": "El Apéndice B permite una pendiente máxima de 1½:1 (H:V) en suelo Tipo C para excavaciones de 20 ft de profundidad o menos: 1.5 × 8 ft = 12 ft horizontales en cada lado."
+  },
+  "NS05": {
+   "q": "Una zanja de 10 ft de profundidad en suelo Tipo B tiene un fondo de 4 ft de ancho, y ambos lados tienen la pendiente máxima que permite el Apéndice B. ¿Cuál es el ancho mínimo en la parte de arriba?",
+   "o": [
+    "24 ft",
+    "14 ft",
+    "19 ft",
+    "34 ft"
+   ],
+   "e": "La pendiente máxima del Tipo B es 1:1 (H:V). Cada lado se retira 1 × 10 = 10 ft, así que el ancho superior = 4 + 2 × 10 = 24 ft."
+  },
+  "NS06": {
+   "q": "Hay trabajadores en una zanja de 5 ft de profundidad. ¿Con qué separación se deben colocar las escaleras u otros medios de salida?",
+   "o": [
+    "Que no haya que recorrer lateralmente más de 25 ft para llegar a uno",
+    "Que ningún empleado tenga que recorrer lateralmente más de 50 ft para llegar a uno",
+    "Solo uno en cada extremo de la zanja",
+    "Una escalera por cada 100 ft de zanja"
+   ],
+   "e": "29 CFR 1926.651(c)(2): las zanjas de 4 ft o más de profundidad necesitan una escalera fija, escalera de mano, rampa u otro medio de salida seguro, ubicados de modo que no haya que recorrer lateralmente más de 25 ft."
+  },
+  "NS07": {
+   "q": "Si no se usa ningún dispositivo de contención, ¿qué tan cerca del borde de una excavación se puede colocar el montón de tierra excavada?",
+   "o": [
+    "No a menos de 2 ft",
+    "No a menos de 1 ft",
+    "No a menos de 4 ft",
+    "No a menos de 5 ft"
+   ],
+   "e": "29 CFR 1926.651(j)(2): los materiales y el equipo deben mantenerse al menos a 2 ft del borde de las excavaciones, o detenerse con dispositivos de contención, o ambas cosas."
+  },
+  "NS08": {
+   "q": "Una zanja cerca de una antigua gasolinera puede tener una atmósfera con deficiencia de oxígeno o peligrosa. Antes de que entren los trabajadores, ¿cuándo se debe probar la atmósfera?",
+   "o": [
+    "Cuando la excavación tenga más de 4 ft de profundidad",
+    "Solo cuando la excavación tenga más de 20 ft de profundidad y más de 100 ft de largo",
+    "Solo después de que un trabajador reporte un olor",
+    "Cuando la zanja tenga más de 50 ft de largo"
+   ],
+   "e": "29 CFR 1926.651(g)(1)(i): donde exista o se pueda esperar razonablemente una deficiencia de oxígeno o una atmósfera peligrosa, la atmósfera se debe probar antes de que los empleados entren a excavaciones de más de 4 ft de profundidad."
+  },
+  "NS09": {
+   "q": "Una excavación saca 1,000 yardas cúbicas en banco de suelo con un factor de abundamiento (swell) del 25%. Los camiones cargan 12 yardas cúbicas sueltas por viaje. ¿Cuántos viajes de camión se necesitan?",
+   "o": [
+    "105",
+    "84",
+    "100",
+    "125"
+   ],
+   "e": "Volumen suelto = 1,000 × 1.25 = 1,250 LCY. Viajes = 1,250 ÷ 12 = 104.2, se redondea hacia arriba a 105 viajes."
+  },
+  "NS10": {
+   "q": "Una plataforma para edificio necesita 2,000 yardas cúbicas compactadas de relleno. El suelo de préstamo se contrae un 15% del estado en banco al estado compactado. ¿Aproximadamente cuántas yardas cúbicas en banco se deben excavar?",
+   "o": [
+    "2,353 BCY",
+    "2,300 BCY",
+    "1,700 BCY",
+    "2,150 BCY"
+   ],
+   "e": "Compactado = banco × (1 − 0.15), así que banco = 2,000 ÷ 0.85 = 2,352.9 ≈ 2,353 BCY."
+  },
+  "NS11": {
+   "q": "Una prueba Proctor de laboratorio da una densidad seca máxima de 118 pcf. La especificación exige el 95% de la densidad seca máxima. ¿Cuál es la densidad seca mínima aceptable en campo?",
+   "o": [
+    "112.1 pcf",
+    "113.0 pcf",
+    "110.5 pcf",
+    "124.2 pcf"
+   ],
+   "e": "Densidad requerida = 0.95 × 118 = 112.1 pcf. Las pruebas de densidad en campo (por ejemplo, con densímetro nuclear) se comparan con este valor."
+  },
+  "NS12": {
+   "q": "¿Por qué las especificaciones exigen que el relleno estructural se coloque y compacte en capas delgadas (a menudo de 6 a 12 in. sueltas) en lugar de una sola capa gruesa?",
+   "o": [
+    "La energía de compactación baja con la profundidad, así que las capas gruesas quedan sueltas abajo",
+    "Las capas delgadas dejan que el suelo se seque más rápido después de la lluvia, así que se necesita menos tiempo de camión de agua",
+    "Las capas delgadas aumentan el factor de abundamiento del suelo",
+    "Las capas delgadas reducen el número de pruebas de densidad requeridas"
+   ],
+   "e": "Los rodillos y compactadores solo son eficaces hasta cierta profundidad; colocar el relleno en capas delgadas permite que cada capa alcance la densidad especificada en todo su espesor."
+  },
+  "NS13": {
+   "q": "Antes de que un contratista empiece a excavar en un sitio comercial, ¿qué paso se requiere para localizar los servicios subterráneos?",
+   "o": [
+    "Llamar al 811 unos días hábiles antes y esperar las marcas",
+    "Confiar en las ubicaciones de servicios que muestran el levantamiento de linderos y los planos civiles",
+    "Hacer sondeos (pothole) solo donde los planos muestran líneas de gas",
+    "Llamar al 911 para reportar la excavación planeada"
+   ],
+   "e": "29 CFR 1926.651(b) exige determinar la ubicación aproximada de los servicios y comunicarse con sus dueños antes de excavar. El 811 es el servicio nacional de llamar antes de excavar; llame unos días hábiles antes de excavar y confirme que todos los servicios hayan respondido."
+  },
+  "NS14": {
+   "q": "Según las reglas federales de la Ley de Agua Limpia (Clean Water Act), ¿qué proyecto de construcción necesita cobertura de un permiso NPDES para aguas pluviales?",
+   "o": [
+    "Uno que altere 1 acre o más, o menos si es parte de un plan común más grande",
+    "Solo los proyectos que alteren 5 acres o más, sin importar si son parte de un plan de desarrollo más grande",
+    "Solo los proyectos ubicados junto a un río o lago",
+    "Cualquier proyecto que saque más de 1,000 yardas cúbicas"
+   ],
+   "e": "EPA: se requiere permiso para las descargas de aguas pluviales de obras que alteren 1 acre o más, o menos de 1 acre si son parte de un plan común de desarrollo o venta que al final alterará 1 acre o más."
+  },
+  "NS15": {
+   "q": "Según el Permiso General de Construcción (CGP) de la EPA, ¿cuándo se debe quitar el sedimento acumulado detrás de una cerca de sedimentos (silt fence) usada como control perimetral?",
+   "o": [
+    "Antes de que llegue a la mitad de la altura de la cerca sobre el suelo",
+    "Solo cuando el proyecto alcanza la estabilización final y se presenta el Aviso de Terminación (Notice of Termination)",
+    "Cuando llega a la parte de arriba de la cerca",
+    "Una vez al mes, sin importar cuánto se haya acumulado"
+   ],
+   "e": "CGP 2022 de la EPA, Parte 2.2.3b: quite el sedimento antes de que se acumule hasta la mitad de la altura sobre el suelo de cualquier control perimetral."
+  },
+  "NS16": {
+   "q": "Un sitio cubierto por el Permiso General de Construcción (CGP) de la EPA (que no descarga a aguas deterioradas ni de alta calidad) elige el calendario de inspección menos frecuente. ¿Con qué frecuencia se debe inspeccionar el sitio?",
+   "o": [
+    "Cada 14 días y dentro de las 24 horas después de una tormenta de 0.25 in.",
+    "Cada 30 días y dentro de las 24 horas después de cualquier lluvia medible en el sitio",
+    "Cada 7 días y dentro de las 48 horas después de una tormenta de 1 in.",
+    "Cada 21 días y después de cada deshielo"
+   ],
+   "e": "CGP 2022, Parte 4.2: inspeccione al menos una vez cada 7 días calendario, o una vez cada 14 días calendario y dentro de las 24 horas después de una tormenta que produzca 0.25 in. de lluvia o más en 24 horas."
+  },
+  "NS17": {
+   "q": "Un terreno de construcción tiene suelo débil cerca de la superficie y un estrato de apoyo denso a mayor profundidad. ¿Qué tipo de pilote transmite la carga principalmente por su punta a esa capa firme?",
+   "o": [
+    "Pilote de punta (end-bearing)",
+    "Pilote de fricción",
+    "Pilote inclinado usado para carga lateral",
+    "Tablestaca"
+   ],
+   "e": "Los pilotes de punta soportan la carga principalmente por la punta asentada en un estrato firme; los pilotes de fricción la soportan principalmente por la fricción lateral a lo largo de su longitud. Las tablestacas contienen la tierra en lugar de soportar cargas verticales."
+  },
+  "NC01": {
+   "q": "Una losa de un edificio mide 80 ft por 50 ft y se va a colar con un espesor de 5 in. Antes de agregar cualquier margen por desperdicio, ¿cuántas yardas cúbicas de concreto se necesitan?",
+   "o": [
+    "61.7 yardas cúbicas",
+    "74.1 yardas cúbicas",
+    "185.2 yardas cúbicas",
+    "55.6 yardas cúbicas"
+   ],
+   "e": "Volumen = 80 ft × 50 ft × (5/12) ft = 1,666.7 pies cúbicos; 1,666.7 ÷ 27 = 61.7 yardas cúbicas. Un error común es usar 6 in. (0.5 ft) en lugar de 5 in., lo que da 74.1 yardas cúbicas."
+  },
+  "NC02": {
+   "q": "Un acabador quiere agregar agua extra a una carga de concreto en la obra para que sea más fácil de colocar. ¿Cuál es el efecto principal de agregar agua por encima del diseño de mezcla aprobado?",
+   "o": [
+    "Aumenta la relación agua-cemento y reduce la resistencia",
+    "Reduce el revenimiento y hace la mezcla más difícil de colocar y de acabar",
+    "Acelera la hidratación y aumenta la resistencia temprana",
+    "Mejora la adherencia al acero de refuerzo y reduce el agrietamiento"
+   ],
+   "e": "Agregar agua aumenta la relación agua-cemento: sube el revenimiento (slump), pero baja la resistencia a la compresión y la durabilidad, y aumenta la contracción. La trabajabilidad se debe ajustar dentro del diseño de mezcla aprobado (por ejemplo, con aditivos reductores de agua). Práctica común."
+  },
+  "NC03": {
+   "q": "¿A qué edad se rompen normalmente los cilindros de prueba estándar para verificar la resistencia a la compresión especificada (f'c) del concreto estructural, salvo que las especificaciones digan otra cosa?",
+   "o": [
+    "28 días",
+    "7 días",
+    "14 días",
+    "56 días"
+   ],
+   "e": "La resistencia a la compresión especificada normalmente se basa en pruebas de cilindros a los 28 días. Con frecuencia se hacen rupturas antes (por ejemplo, a los 7 días) para seguir el aumento de resistencia, pero la aceptación por lo general se juzga a los 28 días, salvo que el proyecto especifique otra edad. Práctica común."
+  },
+  "NC04": {
+   "q": "Un pavimento exterior de concreto en un clima del norte estará expuesto a congelamiento y deshielo repetidos y a sales descongelantes. ¿Qué característica de la mezcla mejora más directamente su resistencia al daño por congelamiento y deshielo?",
+   "o": [
+    "Usar un aditivo inclusor de aire",
+    "Usar un aditivo acelerante",
+    "Aumentar el revenimiento de la mezcla",
+    "Agregar agua extra durante el acabado"
+   ],
+   "e": "La inclusión de aire crea burbujas de aire diminutas y bien repartidas que alivian la presión del agua que se congela en la pasta. Esto mejora mucho la resistencia al congelamiento-deshielo y al descascaramiento. Los acelerantes solo apresuran el fraguado, y el agua extra debilita la superficie. Práctica común."
+  },
+  "NC05": {
+   "q": "Según las reglas de OSHA para construcción con concreto, ¿qué se debe hacer con las varillas que sobresalen y sobre o dentro de las cuales podrían caer los trabajadores?",
+   "o": [
+    "Se deben proteger para eliminar el peligro de empalamiento",
+    "Se deben doblar en ángulo recto antes de empezar el trabajo",
+    "Se deben pintar de un color muy visible y marcar con banderas",
+    "Se deben cortar al ras del concreto antes de terminar cada turno"
+   ],
+   "e": "29 CFR 1926.701(b) exige que todo el acero de refuerzo que sobresale, sobre o dentro del cual puedan caer los empleados, esté protegido para eliminar el peligro de empalamiento (por ejemplo, con tapas para varilla certificadas o canaletas). Pintarlo o marcarlo con banderas no evita el empalamiento."
+  },
+  "NC06": {
+   "q": "Una cuadrilla está tensando los tendones de una losa postensada. Según OSHA, ¿qué requisito aplica durante la operación de tensado?",
+   "o": [
+    "Solo los empleados esenciales para la operación pueden estar detrás del gato",
+    "Todos los empleados deben mantenerse al menos a 50 pies del extremo de tensado",
+    "El tensado solo se puede hacer cuando la losa alcanza la resistencia de 28 días",
+    "Un ingeniero registrado debe estar junto al gato en cada tirón"
+   ],
+   "e": "29 CFR 1926.701(c)(1) prohíbe que cualquier empleado, excepto los esenciales para la operación de postensado, esté detrás del gato durante el tensado, y 1926.701(c)(2) exige letreros y barreras para limitar el acceso al área de postensado. OSHA no fija una distancia determinada."
+  },
+  "NC07": {
+   "q": "Según OSHA, ¿cuándo se pueden quitar las cimbras y puntales de una losa de concreto elevada?",
+   "o": [
+    "Cuando el empleador determina que el concreto puede soportar su peso y las cargas impuestas",
+    "Cuando el concreto ha curado al menos 7 días, sin importar los resultados de las pruebas de cilindros",
+    "Cuando la superficie del concreto está tan dura que no se puede rayar",
+    "Cuando la cuadrilla de acabado ha terminado su trabajo y ha salido del área de la losa"
+   ],
+   "e": "29 CFR 1926.703(e)(1) dice que las cimbras y puntales (excepto los de losas sobre el terreno y cimbras deslizantes) no se pueden quitar hasta que el empleador determine que el concreto ha ganado suficiente resistencia para soportar su peso y las cargas sobrepuestas, con base en los planos y especificaciones o en pruebas ASTM apropiadas de resistencia a la compresión."
+  },
+  "NM01": {
+   "q": "Un contratista de mampostería necesita el mortero de mayor resistencia a la compresión para un muro de cimentación bajo el nivel del terreno con cargas altas. ¿Qué tipo de mortero según ASTM C270 tiene la mayor resistencia a la compresión?",
+   "o": [
+    "Tipo M",
+    "Tipo S",
+    "Tipo N",
+    "Tipo O"
+   ],
+   "e": "De los tipos de mortero M, S, N y O, el Tipo M tiene la mayor resistencia a la compresión, seguido por S, N y O. Los tipos M y S se usan en cimentaciones y obras bajo el nivel del terreno; el Tipo N es un mortero de uso general sobre el nivel del terreno y el Tipo O es un mortero de baja resistencia para trabajo interior sin carga. Práctica común."
+  },
+  "NM02": {
+   "q": "Un muro de bloques de concreto (CMU) estándar (nominal 8 in. × 8 in. × 16 in.) mide 60 ft de largo y 12 ft de alto, y tiene un vano de 12 ft de ancho × 8 ft de alto. Antes del desperdicio, ¿aproximadamente cuántos bloques se necesitan?",
+   "o": [
+    "702 bloques",
+    "810 bloques",
+    "624 bloques",
+    "737 bloques"
+   ],
+   "e": "Área neta = 60 × 12 − 12 × 8 = 720 − 96 = 624 pies cuadrados. La cara nominal de cada bloque es 8 in. × 16 in. = 128 pulgadas cuadradas = 0.889 pies cuadrados, o sea 1.125 bloques por pie cuadrado; 624 × 1.125 = 702 bloques. Si se usa el área bruta (sin descontar el vano) da 810."
+  },
+  "NM03": {
+   "q": "Una cuadrilla de mampostería está levantando un muro de CMU de 14 ft de alto. Según OSHA, ¿qué ancho debe tener la zona de acceso limitado en el lado del muro que no tiene andamio?",
+   "o": [
+    "18 ft",
+    "14 ft",
+    "21 ft",
+    "28 ft"
+   ],
+   "e": "29 CFR 1926.706(a)(1)-(2) exige una zona de acceso limitado (limited access zone) siempre que se construya un muro de mampostería. Su ancho es igual a la altura del muro más 4 ft y corre a lo largo de todo el muro: 14 ft + 4 ft = 18 ft. Solo pueden entrar los empleados que están construyendo activamente el muro."
+  },
+  "NM04": {
+   "q": "En un muro de chapa de ladrillo (brick veneer) sobre un respaldo de estructura de madera, ¿cuál es el propósito principal de los amarres metálicos corrugados que se colocan en las juntas de mortero?",
+   "o": [
+    "Anclar la chapa lateralmente al muro de respaldo",
+    "Llevar el peso de la chapa hasta la cimentación",
+    "Funcionar como retardador de vapor detrás del ladrillo",
+    "Crear aberturas de drenaje (weeps) en la base del muro"
+   ],
+   "e": "Los amarres de chapa unen la chapa de ladrillo al respaldo estructural para que la chapa resista el viento y otras cargas laterales. El propio peso de la chapa lo carga la cimentación o los ángulos de repisa y dinteles. Los drenajes (weeps) y los tapajuntas (flashing) se encargan del drenaje. Práctica común."
+  },
+  "NM05": {
+   "q": "El trabajo de mampostería continuará durante clima de congelamiento. ¿Qué práctica es generalmente aceptada para la mampostería en clima frío?",
+   "o": [
+    "Evitar que los materiales se congelen y proteger la obra nueva mientras cura el mortero",
+    "Agregar anticongelantes al mortero en lugar de calentar los materiales de mampostería",
+    "Colocar piezas sobre hiladas cubiertas de nieve si la nieve se barre ligeramente",
+    "Usar agua de mezcla extra para que el mortero siga trabajable con el frío"
+   ],
+   "e": "La práctica de mampostería en clima frío pide calentar o proteger los materiales para que no estén congelados al usarlos, nunca colocar sobre superficies congeladas o cubiertas de nieve, y cubrir y proteger la obra nueva para que el mortero cure antes de congelarse. Los aditivos anticongelantes y el agua extra no son sustitutos aceptados. Práctica común."
+  },
+  "NL01": {
+   "q": "Un herrero (ironworker) está atornillando vigas sobre una superficie de tránsito/trabajo con un borde sin protección a 20 ft sobre el piso de abajo; el trabajador no es conector y no está en una zona de colocación de cubierta controlada. Según OSHA Subparte R, ¿qué se requiere?",
+   "o": [
+    "Protección contra caídas, porque el borde está a más de 15 ft sobre un nivel inferior",
+    "Ninguna protección contra caídas hasta que el trabajo esté a más de dos pisos o 30 ft sobre el piso",
+    "Protección contra caídas solo si todavía no se ha instalado la cubierta de abajo",
+    "Ninguna protección contra caídas, porque atornillar es parte del montaje de acero"
+   ],
+   "e": "29 CFR 1926.760(a)(1) exige que los empleados que hacen montaje de acero sobre una superficie de tránsito/trabajo con un lado o borde sin protección a más de 15 ft sobre un nivel inferior estén protegidos con barandales, redes de seguridad, sistemas personales de detención de caídas, de posicionamiento o de restricción de caídas. El límite de dos pisos/30 ft aplica solo a los conectores y a los trabajadores en la CDZ."
+  },
+  "NL02": {
+   "q": "Según OSHA Subparte R, ¿a partir de qué altura sobre un nivel inferior se debe proteger a los conectores contra caídas?",
+   "o": [
+    "Dos pisos o 30 ft, lo que sea menor",
+    "Dos pisos o 30 ft, lo que sea mayor",
+    "15 ft, sin importar el número de pisos",
+    "Tres pisos o 40 ft, lo que sea menor"
+   ],
+   "e": "29 CFR 1926.760(b)(1) exige proteger a los conectores contra peligros de caída de más de dos pisos o 30 ft sobre un nivel inferior, lo que sea menor. Entre 15 y 30 ft, los conectores deben tener equipo de detención, posicionamiento o restricción de caídas y poder amarrarse según 1926.760(b)(3)."
+  },
+  "NL03": {
+   "q": "Durante la colocación final de una viga de acero de alma llena, ¿cuándo se puede soltar la carga de la línea de izaje de la grúa?",
+   "o": [
+    "Después de asegurarla con al menos dos pernos apretados con llave por conexión",
+    "Después de instalar un perno en cada extremo y apretarlo a mano",
+    "Después de que el conector haya puntoeado con soldadura ambos extremos del miembro",
+    "Después de aplomar la viga e instalar y apretar por completo todo el patrón de pernos"
+   ],
+   "e": "29 CFR 1926.756(a)(1) dice que la carga no se puede soltar de la línea de izaje hasta que los miembros estén asegurados con al menos dos pernos por conexión, del tamaño y resistencia indicados en los planos de montaje, apretados con llave (wrench-tight) o con el equivalente que especifique el ingeniero estructural responsable del proyecto (structural engineer of record)."
+  },
+  "NL04": {
+   "q": "Un montador de acero establece una zona de colocación de cubierta controlada (controlled decking zone, CDZ) para instalar la cubierta metálica en el borde de avance. Según OSHA, ¿cuál es el tamaño máximo de la CDZ medido desde cualquier borde de avance?",
+   "o": [
+    "90 ft de ancho y 90 ft de fondo",
+    "60 ft de ancho y 60 ft de fondo",
+    "120 ft de ancho y 90 ft de fondo",
+    "100 ft de ancho y 100 ft de fondo"
+   ],
+   "e": "29 CFR 1926.760(c) limita la CDZ a no más de 90 ft de ancho y 90 ft de fondo desde cualquier borde de avance, marcada con líneas de control o su equivalente. Otros límites: solo se permite a más de 15 ft y hasta 30 ft sobre un nivel inferior, la cubierta sin fijar no puede pasar de 3,000 pies cuadrados y no se permite la fijación final de la cubierta dentro de la CDZ."
+  },
+  "NL05": {
+   "q": "Se están montando viguetas de acero de alma abierta (open web steel joists) con un claro igual al indicado en la Tabla A de la Subparte R de OSHA, por lo que se requiere arriostramiento diagonal atornillado de montaje. ¿Qué regla aplica hasta que ese arriostramiento esté instalado y anclado?",
+   "o": [
+    "Los cables de izaje siguen conectados y solo un empleado puede estar sobre la vigueta",
+    "Los cables de izaje se pueden soltar cuando ambos extremos de la vigueta estén soldados",
+    "Hasta dos empleados pueden caminar sobre la vigueta para instalar las demás filas de arriostramiento",
+    "Los empleados pueden usar la misma vigueta como punto de anclaje para detención de caídas"
+   ],
+   "e": "29 CFR 1926.757(d)(1) exige una fila de arriostramiento diagonal atornillado de montaje cerca del centro del claro para estas viguetas; los cables de izaje no se pueden soltar hasta que esté instalada y anclada, y no puede haber más de un empleado en estos claros hasta que se instale todo el demás arriostramiento. Según 1926.757(a)(9), las viguetas no se pueden usar como anclajes de detención de caídas sin la aprobación por escrito de una persona calificada."
+  },
+  "NL06": {
+   "q": "Después de colocar la cubierta metálica del techo, se instala una tapa temporal sobre una abertura del techo. Según OSHA Subparte R, ¿qué tan resistente debe ser la tapa?",
+   "o": [
+    "Capaz de soportar el doble del peso de los trabajadores, el equipo y los materiales",
+    "Capaz de soportar el peso de un trabajador más 50 libras de herramientas",
+    "Capaz de soportar la carga viva de diseño del techo indicada en los planos",
+    "Capaz de soportar cuatro veces el peso del trabajador más pesado que se espera en la obra"
+   ],
+   "e": "29 CFR 1926.754(e)(3)(i) exige que las tapas de aberturas en techos y pisos soporten, sin fallar, el doble del peso de los empleados, el equipo y los materiales que puedan estar sobre ellas en cualquier momento; además deben estar aseguradas para que no se muevan y marcadas con \"HOLE\" o \"COVER\" o pintadas de un color muy visible."
+  },
+  "NL07": {
+   "q": "Un paquete de estructura de piso incluye 14 vigas designadas W16x40, cada una de 28 ft de largo. ¿Cuál es el peso total de estas vigas en toneladas?",
+   "o": [
+    "7.84 toneladas",
+    "15.68 toneladas",
+    "5.10 toneladas",
+    "8.96 toneladas"
+   ],
+   "e": "En una W16x40, 16 es el peralte nominal en pulgadas y 40 es el peso en libras por pie lineal. Peso = 14 × 28 ft × 40 lb/ft = 15,680 lb; 15,680 ÷ 2,000 = 7.84 toneladas."
+  },
+  "NW01": {
+   "q": "Un plano de estructura pide viguetas de piso de 2x10 nominal de madera blanda cepillada y seca. ¿Cuáles son las dimensiones reales de cada vigueta?",
+   "o": [
+    "1-1/2 in. × 9-1/4 in.",
+    "2 in. × 10 in.",
+    "1-3/4 in. × 9-1/2 in.",
+    "1-1/2 in. × 9-1/2 in."
+   ],
+   "e": "Las medidas nominales son antes del cepillado; una 2x10 cepillada y seca mide 1-1/2 in. × 9-1/4 in. (el grueso nominal de 2 in. queda en 1-1/2 in., y los anchos de 8 in. o más pierden 3/4 in.). Práctica común según las medidas estándar de madera blanda."
+  },
+  "NW02": {
+   "q": "Un pedido pide 40 piezas de madera de 2x12, cada una de 16 ft de largo. ¿Cuántos pies tablares (board feet) hay en el pedido?",
+   "o": [
+    "1,280 pies tablares",
+    "1,024 pies tablares",
+    "900 pies tablares",
+    "15,360 pies tablares"
+   ],
+   "e": "Pies tablares = grueso (in.) × ancho (in.) × largo (ft) ÷ 12, usando medidas nominales. Cada pieza = 2 × 12 × 16 ÷ 12 = 32 BF; 40 × 32 = 1,280 BF. Si se olvida dividir entre 12, da 15,360."
+  },
+  "NW03": {
+   "q": "Una cuadrilla de estructura está colocando armaduras de techo de madera prefabricadas (trusses). Siguiendo los principios generales de BCSI, ¿qué se debe hacer con la primera armadura colocada?",
+   "o": [
+    "Arriostrarla firmemente, por ejemplo con arriostramiento al suelo, antes de colocar más armaduras",
+    "Dejarla libre para ajustarla después de colocar todas las demás armaduras",
+    "Fijar solo sus conexiones de apoyo (heel) y confiar en el entablado para la estabilidad",
+    "Usarla como punto de izaje para las siguientes armaduras del paquete"
+   ],
+   "e": "La guía BCSI trata la primera armadura como el ancla de todo el conjunto: debe estar firmemente arriostrada (por ejemplo, con arriostramiento al suelo) antes de fijarle otras armaduras, y se agregan restricción lateral temporal y arriostramiento diagonal a medida que se coloca cada armadura. Las armaduras sin arriostrar pueden caer en cadena como fichas de dominó y colapsar. Práctica común."
+  },
+  "NW04": {
+   "q": "Un plomero quiere pasar una línea de drenaje por un piso armado con viguetas I de madera prefabricadas (I-joists). ¿Qué acción prohíben generalmente los fabricantes de viguetas I?",
+   "o": [
+    "Cortar o ranurar el patín superior o inferior",
+    "Perforar un agujero redondo en el alma dentro de la zona permitida",
+    "Usar los troqueles prerrecortados (knockouts) del fabricante en el alma",
+    "Agregar bloqueo entre viguetas en los puntos de apoyo"
+   ],
+   "e": "Los patines de una vigueta I resisten la flexión, por eso los fabricantes prohíben cortarlos, ranurarlos o perforarlos. Por lo general solo se permiten agujeros en el alma, dentro de los tamaños y ubicaciones de la tabla de agujeros del fabricante. Práctica común para productos de madera de ingeniería."
+  },
+  "NW05": {
+   "q": "Una solera de madera (sill plate) va a descansar directamente sobre una cimentación de concreto. ¿Qué tipo de madera se exige comúnmente para la solera?",
+   "o": [
+    "Madera tratada con preservante o naturalmente durable",
+    "Madera tratada con retardante de fuego de cualquier especie",
+    "Madera sin tratar secada en horno con una capa de primer",
+    "LVL de ingeniería con sellador aplicado de fábrica"
+   ],
+   "e": "La madera en contacto directo con concreto o mampostería que está en contacto con el suelo puede absorber humedad y pudrirse, por eso los códigos de construcción y la práctica común exigen madera tratada con preservante (o naturalmente durable) para las soleras sobre cimentaciones. El tratamiento retardante de fuego no da resistencia a la pudrición. Los sujetadores en madera tratada deben ser resistentes a la corrosión."
+  },
+  "NW06": {
+   "q": "Una muestra de madera pesa 23.8 oz antes del secado y 20.0 oz después de secarla en horno. ¿Cuál es su contenido de humedad, usando la base estándar de peso seco al horno?",
+   "o": [
+    "19.0%",
+    "16.0%",
+    "23.8%",
+    "3.8%"
+   ],
+   "e": "Contenido de humedad = (peso húmedo − peso seco al horno) ÷ peso seco al horno × 100 = (23.8 − 20.0) ÷ 20.0 × 100 = 19.0%. Dividir entre el peso húmedo da aproximadamente 16.0%, que es un error común."
+  },
+  "NT01": {
+   "q": "Un techo a dos aguas tiene dos planos rectangulares, cada uno de 64 ft a lo largo del alero por 22 ft del alero a la cumbrera (medidos sobre la pendiente). Con un 10% de desperdicio, ¿cuántos cuadros (squares) de tejas asfálticas se deben pedir, redondeando al siguiente cuadro entero?",
+   "o": [
+    "31 cuadros",
+    "29 cuadros",
+    "28 cuadros",
+    "34 cuadros"
+   ],
+   "e": "Área del techo = 2 × 64 × 22 = 2,816 pies cuadrados = 28.16 cuadros (1 cuadro = 100 pies cuadrados). Con 10% de desperdicio: 28.16 × 1.10 = 30.98, así que se piden 31 cuadros."
+  },
+  "NT02": {
+   "q": "Un muro de sótano quedará por debajo del nivel freático y sujeto a presión hidrostática. ¿Qué protección contra la humedad bajo el nivel del terreno es la apropiada?",
+   "o": [
+    "Sistema de membrana impermeabilizante (waterproofing)",
+    "Protección contra la humedad (dampproofing) con capa asfáltica rociada",
+    "Solo un repellado (parge) cementoso",
+    "Retardador de vapor de polietileno en la cara interior"
+   ],
+   "e": "La protección contra la humedad (dampproofing) solo resiste la humedad/vapor del suelo sin presión hidrostática; donde hay presión de agua (nivel freático alto), se requiere un sistema de impermeabilización (waterproofing) diseñado para resistir la presión hidrostática. Esta es la práctica común y la distinción que usan los códigos de construcción."
+  },
+  "NT03": {
+   "q": "Donde un techo inclinado con tejas se encuentra con un muro lateral vertical, ¿qué método de tapajuntas se usa normalmente a lo largo de la intersección, con cada pieza traslapada debajo de la hilada de tejas que la cubre?",
+   "o": [
+    "Tapajuntas escalonado (step flashing) cubierto con contratapajuntas (counterflashing)",
+    "Un solo tapajuntas continuo de valle en forma de L",
+    "Borde de goteo (drip edge) instalado a lo largo del muro lateral",
+    "Caja de sellado (pitch pan) llena de sellador en cada hilada"
+   ],
+   "e": "Las piezas individuales de tapajuntas escalonado se intercalan con cada hilada de tejas para que el agua escurra techo abajo, y el contratapajuntas (o la barrera contra intemperie/revestimiento del muro) traslapa sobre las alas verticales. Una sola pieza continua llevaría el agua por detrás de las tejas. Práctica común."
+  },
+  "NT04": {
+   "q": "En un edificio de clima frío, donde predomina la calefacción, ¿dónde se debe colocar generalmente el retardador de vapor en un muro exterior aislado?",
+   "o": [
+    "En el lado cálido (interior) del aislamiento",
+    "En el lado frío (exterior) del entablado",
+    "Exactamente a la mitad del espesor del aislamiento",
+    "Justo detrás de la capa de revestimiento exterior"
+   ],
+   "e": "El aire interior cálido y húmedo se difunde hacia afuera; colocar el retardador de vapor en el lado cálido (interior) evita que el vapor llegue a superficies frías dentro del muro, donde se condensaría. Práctica común para climas de calefacción."
+  },
+  "NT05": {
+   "q": "Un ensamble de muro tiene estos valores R: película de aire interior 0.68, panel de yeso 0.45, aislamiento en colchoneta (batt) 13, entablado 0.62, aislamiento continuo 5, y revestimiento más película de aire exterior 0.25. Para 1,200 pies cuadrados de este muro y una diferencia de temperatura interior-exterior de 50°F, ¿cuál es la pérdida de calor por conducción?",
+   "o": [
+    "3,000 Btu/h",
+    "4,615 Btu/h",
+    "2,500 Btu/h",
+    "60,000 Btu/h"
+   ],
+   "e": "Los valores R en serie se suman: 0.68 + 0.45 + 13 + 0.62 + 5 + 0.25 = 20.0, así que U = 1/20 = 0.05 Btu/h·ft²·°F. Q = U × A × ΔT = 0.05 × 1,200 × 50 = 3,000 Btu/h."
+  },
+  "NT06": {
+   "q": "Al instalar una junta de sellador entre paneles prefabricados, ¿por qué se coloca un cordón de respaldo de celda cerrada (backer rod) o cinta antiadherente en la junta antes del sellador?",
+   "o": [
+    "Para evitar la adherencia en tres lados y controlar la profundidad del sellador",
+    "Para ser la barrera impermeable principal de la junta",
+    "Para servir de primer adhesivo en las dos caras de concreto de la junta",
+    "Para transferir cargas estructurales entre paneles contiguos"
+   ],
+   "e": "El cordón de respaldo fija la profundidad del sellador (perfil típico de reloj de arena) y funciona como antiadherente para que el sellador se pegue solo a las dos caras de la junta; la adherencia en tres lados restringe el movimiento y hace que el sellador se rompa. Práctica común."
+  },
+  "ND01": {
+   "q": "Los marcos de puerta de metal hueco (hollow metal) en un muro de mampostería nuevo suelen ser marcos soldados y no marcos desarmables (knock-down). ¿Cuándo se instalan normalmente?",
+   "o": [
+    "Se colocan y arriostran antes de levantar la mampostería alrededor",
+    "Se instalan después de terminar y curar el muro de mampostería",
+    "Se instalan después de la pintura final del muro",
+    "Se colocan después de colgar la hoja de la puerta y los herrajes"
+   ],
+   "e": "Los marcos soldados se colocan primero a plomo y arriostrados (con separadores), y luego el albañil levanta el muro alrededor, anclando y muchas veces rellenando con grout las jambas. Los marcos desarmables normalmente se montan sobre muros divisorios de tablaroca ya terminados. Práctica común."
+  },
+  "ND02": {
+   "q": "Un superintendente descubre que un pintor pintó encima de la etiqueta de clasificación contra fuego de un marco de puerta de metal hueco. ¿Cuál es la preocupación principal?",
+   "o": [
+    "La etiqueta debe seguir legible para demostrar que el ensamble está clasificado",
+    "La pintura anulará la garantía del fabricante de los herrajes",
+    "El marco se debe reemplazar por uno de calibre más grueso",
+    "La puerta se debe volver a colgar con tres bisagras nuevas de balero"
+   ],
+   "e": "Las etiquetas de puertas y marcos contra fuego son la prueba para el inspector de que el ensamble está listado; las etiquetas no se deben quitar, pintar encima ni dejar ilegibles (principio general de NFPA 80). Una etiqueta ilegible puede hacer que la abertura no pase la inspección o que haya que reetiquetarla en campo."
+  },
+  "ND03": {
+   "q": "¿Qué característica se requiere para que un ensamble de puerta abatible clasificada contra fuego funcione como debe?",
+   "o": [
+    "Debe ser de cierre automático (o de cierre por alarma) y de cerrojo positivo",
+    "Debe tener un panel de visión de altura completa con vidrio alambrado pulido",
+    "Debe abrir hacia el espacio con el mayor peligro de incendio",
+    "Debe tener un imán de retención abierta en cada puerta"
+   ],
+   "e": "Una puerta contra fuego solo protege la abertura cuando está cerrada y con el cerrojo puesto, así que los ensambles de puertas abatibles contra fuego deben cerrarse solos (o automáticamente al activarse la alarma) y quedar con cerrojo positivo (positive-latching). Práctica común y principio general de NFPA 80."
+  },
+  "ND04": {
+   "q": "Se está instalando vidrio en la hoja de una puerta abatible con bisagras laterales. Los códigos de construcción consideran esto un lugar peligroso. ¿Qué tipo de vidriado se requiere?",
+   "o": [
+    "Vidriado de seguridad, como vidrio templado o laminado",
+    "Vidrio flotado recocido de al menos 1/4 de pulgada de espesor nominal",
+    "Vidrio aislante Low-E con separador de borde cálido",
+    "Vidrio termoendurecido polarizado de cualquier espesor"
+   ],
+   "e": "El vidriado en puertas abatibles es un lugar peligroso donde las personas pueden golpear el vidrio, así que se requiere vidriado de seguridad (templado, laminado u otro vidriado que pase la prueba de impacto y esté marcado de forma permanente). El espesor o el vidrio recocido por sí solos no califican."
+  },
+  "ND05": {
+   "q": "¿Qué afirmación describe correctamente un sistema de muro cortina (curtain wall) de aluminio comparado con un sistema de escaparate (storefront)?",
+   "o": [
+    "Cuelga de la estructura y abarca varios pisos",
+    "Es un muro de carga que soporta la estructura de los pisos",
+    "Se coloca dentro de un vano y abarca solo la altura de un piso",
+    "Se instala solo en las entradas de la planta baja"
+   ],
+   "e": "Un muro cortina es un muro exterior que no es de carga, anclado a la estructura del edificio (por lo general a los bordes de las losas) y que pasa por varios pisos; solo carga su propio peso y las cargas de viento. El escaparate normalmente se coloca dentro de un vano entre el piso y el cabezal, a menudo a nivel de calle. Práctica común."
+  },
+  "NF01": {
+   "q": "¿Qué hace que el panel de yeso Tipo X sea adecuado para ensambles de muros y plafones con clasificación de resistencia al fuego?",
+   "o": [
+    "Su núcleo contiene fibras de vidrio y aditivos que resisten la contracción y el agrietamiento en un incendio",
+    "Su papel de las caras está tratado para resistir el moho en áreas húmedas",
+    "Su núcleo es más delgado y denso para reducir la transmisión de sonido entre cuartos de cada piso",
+    "Sus bordes largos son biselados para que las juntas se puedan acabar lisas"
+   ],
+   "e": "El panel Tipo X tiene un núcleo de fórmula especial reforzado con fibras de vidrio (y otros aditivos) que se mantiene unido más tiempo expuesto al fuego; por eso los ensambles clasificados y probados lo exigen. La resistencia al moho, los bordes biselados y las propiedades acústicas no tienen relación. Práctica común."
+  },
+  "NF02": {
+   "q": "Un muro de vestíbulo llevará pintura semibrillante y fuerte luz lateral de ventanas altas. ¿Qué nivel de acabado del panel de yeso se recomienda?",
+   "o": [
+    "Nivel 5",
+    "Nivel 4",
+    "Nivel 3",
+    "Nivel 2"
+   ],
+   "e": "Según los niveles de acabado de GA-214, el Nivel 5 agrega una capa delgada de compuesto (skim coat) sobre toda la superficie y se recomienda donde la pintura brillante/semibrillante o una iluminación crítica (rasante) dejaría ver diferencias en juntas y textura. El Nivel 4 sirve para pinturas mate e iluminación normal."
+  },
+  "NF03": {
+   "q": "Un cuarto mide 30 ft por 20 ft con muros de 10 ft de alto. Sin contar vanos ni desperdicio, ¿cuántas hojas de panel de yeso de 4 ft × 10 ft se necesitan para cubrir una cara de los cuatro muros?",
+   "o": [
+    "25 hojas",
+    "20 hojas",
+    "15 hojas",
+    "40 hojas"
+   ],
+   "e": "Perímetro = 2 × (30 + 20) = 100 ft; área de muros = 100 × 10 = 1,000 pies cuadrados. Cada hoja cubre 4 × 10 = 40 pies cuadrados, así que 1,000 ÷ 40 = 25 hojas."
+  },
+  "NF04": {
+   "q": "Los muros de un cuarto de 40 ft × 25 ft miden 12 ft de alto y tienen 180 pies cuadrados de vanos de puertas y ventanas. La pintura rinde 350 pies cuadrados por galón y se requieren dos manos. ¿Cuántos galones enteros se deben comprar?",
+   "o": [
+    "8 galones",
+    "4 galones",
+    "7 galones",
+    "9 galones"
+   ],
+   "e": "Área de muros = 2 × (40 + 25) × 12 = 1,560 pies cuadrados; neta = 1,560 − 180 = 1,380 pies cuadrados. Dos manos: 2,760 pies cuadrados ÷ 350 = 7.89 galones, así que se compran 8 galones."
+  },
+  "NF05": {
+   "q": "Un dueño quiere plafón acústico que reduzca la reverberación dentro de una oficina abierta. ¿Qué clasificación se debe comparar entre productos?",
+   "o": [
+    "Coeficiente de reducción de ruido (NRC)",
+    "Clase de atenuación de plafón (CAC)",
+    "Clase de transmisión de sonido (STC)",
+    "Valor de reflectancia de luz (LR)"
+   ],
+   "e": "El NRC es la fracción promedio del sonido que absorbe un material y es la clasificación que se usa para reducir la reverberación dentro de un cuarto. CAC y STC describen el bloqueo de la transmisión de sonido entre espacios, y LR tiene que ver con la luz. Práctica común."
+  },
+  "NF06": {
+   "q": "Antes de pegar loseta de vinil o piso flexible en rollo a una losa de concreto nueva sobre el terreno, ¿qué prueba se exige comúnmente para reducir el riesgo de falla del adhesivo?",
+   "o": [
+    "Prueba de humedad de la losa, como la humedad relativa in situ",
+    "Prueba de revenimiento del concreto usado en la losa",
+    "Prueba de compactación del suelo de subrasante debajo de la losa",
+    "Prueba con martillo de rebote en la superficie de la losa"
+   ],
+   "e": "El exceso de emisión de vapor de humedad del concreto es una causa principal de falla del adhesivo en pisos flexibles, por eso los fabricantes de pisos comúnmente exigen pruebas de humedad (sonda de HR in situ o prueba de cloruro de calcio) que cumplan sus límites antes de instalar. Práctica común."
+  },
+  "NP01": {
+   "q": "En un sistema de climatización (HVAC) de volumen de aire variable (VAV), ¿cómo responde la unidad terminal de una zona cuando la zona necesita menos enfriamiento?",
+   "o": [
+    "Reduce el volumen de aire de suministro que entrega a la zona",
+    "Sube la temperatura del aire de suministro que sale de la manejadora principal",
+    "Apaga el enfriador (chiller) central hasta que la zona se caliente",
+    "Aumenta el aire exterior que entra a esa zona"
+   ],
+   "e": "Una caja terminal VAV modula una compuerta para variar el flujo de aire a su zona con una temperatura de suministro más o menos constante; menos carga de enfriamiento significa menos aire. Práctica común."
+  },
+  "NP02": {
+   "q": "Un ducto rectangular de suministro mide 24 in × 12 in y la velocidad de aire de diseño es de 900 pies por minuto. ¿Qué flujo de aire lleva el ducto?",
+   "o": [
+    "1,800 cfm",
+    "2,160 cfm",
+    "900 cfm",
+    "259,200 cfm"
+   ],
+   "e": "Área = 24 × 12 = 288 pulgadas cuadradas ÷ 144 = 2.0 pies cuadrados. Q = V × A = 900 fpm × 2.0 pies cuadrados = 1,800 cfm."
+  },
+  "NP03": {
+   "q": "¿Por qué cada trampa (sifón) de un aparato sanitario se conecta a un ventilador de tamaño adecuado en un sistema de drenaje, desagüe y ventilación (DWV)?",
+   "o": [
+    "Para evitar que el sello de la trampa se sifone o se expulse",
+    "Para que el drenaje del aparato se vacíe más rápido de lo que se llena el suministro",
+    "Para evitar que entre aire fresco a la línea del alcantarillado del edificio",
+    "Para atrapar sólidos antes de que entren a la línea de drenaje del edificio"
+   ],
+   "e": "El sello de agua de la trampa bloquea los gases del alcantarillado; el ventilador iguala la presión para que el agua que corre aguas abajo no sifone el sello y la contrapresión no lo empuje hacia afuera. Práctica común."
+  },
+  "NP04": {
+   "q": "Una línea de suministro de agua alimenta una caldera comercial tratada con químicos, una conexión cruzada de alto riesgo sujeta a contrapresión. ¿Qué dispositivo de prevención de reflujo es generalmente el apropiado?",
+   "o": [
+    "Ensamble de zona de presión reducida (RPZ)",
+    "Rompedor de vacío atmosférico en la línea",
+    "Válvula de retención sencilla con llave de prueba",
+    "Rompedor de vacío para llave de manguera en la línea"
+   ],
+   "e": "Los ensambles RPZ protegen tanto contra la contrapresión como contra el retrosifonaje y se usan en conexiones de alto riesgo (riesgo para la salud). Los rompedores de vacío atmosféricos y los de llave de manguera solo protegen contra el retrosifonaje, y una válvula de retención sencilla, aunque tenga llave de prueba, no se acepta para protección de alto riesgo. Práctica común."
+  },
+  "NP05": {
+   "q": "Un estacionamiento sin calefacción, expuesto a congelamiento, necesita protección con rociadores automáticos. ¿Qué tipo de sistema se elige normalmente?",
+   "o": [
+    "Sistema de tubería seca",
+    "Sistema de tubería húmeda",
+    "Sistema solo de tubería vertical (standpipe)",
+    "Sistema húmedo residencial"
+   ],
+   "e": "Un sistema de tubería seca mantiene la tubería llena de aire o nitrógeno a presión; el agua entra solo cuando se abre un rociador, así que la tubería no se congela. Un sistema de tubería húmeda tiene agua todo el tiempo. Práctica común."
+  },
+  "NP06": {
+   "q": "Durante la coordinación MEP, un drenaje sanitario por gravedad debe correr 56 ft con una pendiente de 1/4 de pulgada por pie. ¿Cuánto más baja quedará la cota de fondo (invert) aguas abajo que la cota de fondo aguas arriba?",
+   "o": [
+    "14 pulgadas",
+    "11.2 pulgadas",
+    "7 pulgadas",
+    "18.7 pulgadas"
+   ],
+   "e": "Caída = 56 ft × 0.25 in/ft = 14 in (1 ft 2 in). Como la tubería por gravedad necesita esta caída continua y no se puede desviar como la tubería a presión, por lo general recibe la primera prioridad al coordinar el espacio del plafón. Práctica común."
+  },
+  "NP07": {
+   "q": "Después de instalar y poner en marcha el sistema HVAC, ¿qué actividad mide y ajusta los flujos de aire y de agua en terminales y serpentines para que coincidan con los valores de diseño?",
+   "o": [
+    "Pruebas, ajuste y balanceo (TAB)",
+    "Prueba de presión por fugas en ductos antes del aislamiento",
+    "Arranque de fábrica de las unidades de azotea",
+    "Prueba hidrostática de la tubería hidrónica"
+   ],
+   "e": "El TAB se hace en el sistema terminado y en operación para medir y fijar los flujos de aire (difusores, cajas VAV) y de agua a los valores de diseño; por lo general va antes de las pruebas funcionales finales de comisionamiento. Las pruebas de presión y de fugas se hacen antes en tuberías y ductos. Práctica común."
+  },
+  "NE01": {
+   "q": "Según OSHA, ¿qué tomacorrientes temporales en una obra deben tener protección GFCI cuando el empleador no usa un programa asegurado de conductores de puesta a tierra del equipo (assured equipment grounding conductor program)?",
+   "o": [
+    "Tomacorrientes de 120 voltios, monofásicos, de 15 y 20 amperios que no son parte del cableado permanente",
+    "Todos los tomacorrientes de cualquier voltaje, incluidos todos los circuitos permanentes del edificio",
+    "Solo los tomacorrientes trifásicos de 240 voltios para soldadoras y herramientas pesadas",
+    "Solo los tomacorrientes alimentados por generadores portátiles de más de 5 kW"
+   ],
+   "e": "29 CFR 1926.404(b)(1)(ii) exige GFCI aprobados en todos los tomacorrientes de 120 voltios, monofásicos, de 15 y 20 amperios en obras de construcción que no son parte del cableado permanente y que usan los empleados; (b)(1)(i) permite como alternativa un programa asegurado de conductores de puesta a tierra del equipo."
+  },
+  "NE02": {
+   "q": "Un electricista trabajará en un circuito que se desenergizó en un tablero. Según las reglas de construcción de OSHA sobre bloqueo y etiquetado de circuitos, ¿qué se debe hacer en los puntos donde el circuito podría energizarse?",
+   "o": [
+    "Dejarlo inoperante y colocar etiquetas ahí",
+    "Poner un letrero de advertencia en la entrada del edificio",
+    "Conectar a tierra solo el conductor neutro en el tablero",
+    "Avisar a la compañía de luz antes de empezar el trabajo"
+   ],
+   "e": "29 CFR 1926.417(b) exige que el equipo o los circuitos desenergizados se dejen inoperantes, con etiquetas colocadas en todos los puntos donde podrían energizarse, y 1926.417(c) exige etiquetas que identifiquen claramente el equipo o los circuitos en los que se trabaja."
+  },
+  "NE03": {
+   "q": "Un calentador resistivo con una resistencia de 12 ohmios se conecta a un circuito de 240 voltios. ¿Qué corriente consume y cuánta potencia usa?",
+   "o": [
+    "20 amperios y 4,800 watts",
+    "20 amperios y 2,880 watts",
+    "2,880 amperios y 240 watts",
+    "0.05 amperios y 12 watts"
+   ],
+   "e": "Ley de Ohm: I = V ÷ R = 240 ÷ 12 = 20 A. Potencia: P = V × I = 240 × 20 = 4,800 W (también V² ÷ R = 57,600 ÷ 12 = 4,800 W)."
+  },
+  "NE04": {
+   "q": "En un edificio con muros divisorios de montantes de madera o metal, ¿cuándo se debe inspeccionar la instalación eléctrica preliminar (rough-in)?",
+   "o": [
+    "Después de instalar cajas y cableado, pero antes de que el aislamiento y la tablaroca los cubran",
+    "Después de colgar la tablaroca, para revisar que las cajas queden al ras",
+    "Después de instalar dispositivos y tapas y de energizar el tablero",
+    "Antes de instalar las cajas, para aprobar la distribución de dispositivos sobre los montantes"
+   ],
+   "e": "La inspección preliminar (rough-in) debe hacerse mientras las cajas, canalizaciones y conductores siguen expuestos, así que se programa antes del aislamiento y del recubrimiento de muros y plafones; cubrir el trabajo antes de la aprobación puede obligar a quitar los acabados. Los dispositivos y accesorios se revisan después, en la inspección final. Práctica común."
+  },
+  "NK01": {
+   "q": "Dos contratistas forman juntos una LLC nacional y no presentan ninguna elección de clasificación de entidad. ¿Cómo clasifica el IRS a la LLC, por defecto, para el impuesto federal sobre la renta?",
+   "o": [
+    "Como sociedad colectiva (partnership)",
+    "Como corporación C",
+    "Como entidad no considerada (disregarded entity)",
+    "Como corporación S sujeta a impuesto a nivel de la entidad"
+   ],
+   "e": "Según las reglas del IRS, una LLC nacional con al menos dos miembros se clasifica como sociedad colectiva (partnership), a menos que presente el Formulario 8832 para que se le trate como corporación. Una LLC de un solo miembro es, por defecto, una entidad no considerada. En ambos casos, los miembros generalmente mantienen la responsabilidad limitada según la ley estatal."
+  },
+  "NK02": {
+   "q": "Un contratista general está organizado como corporación C y reparte parte de sus ganancias después de impuestos a sus accionistas como dividendos. ¿Qué resultado fiscal produce esto?",
+   "o": [
+    "La ganancia paga impuesto en la corporación y otra vez en los accionistas como dividendos",
+    "La ganancia pasa a los dueños y paga impuesto una sola vez en sus declaraciones personales",
+    "Los dividendos están libres de impuesto porque la corporación ya pagó impuesto sobre la ganancia",
+    "Solo la corporación paga impuesto, y los accionistas pagan impuesto de trabajo por cuenta propia sobre los dividendos"
+   ],
+   "e": "Según el IRS, la ganancia de una corporación paga impuesto en la corporación cuando se gana y vuelve a pagar impuesto en los accionistas cuando se reparte como dividendos. Esta es la doble tributación que generalmente evitan las entidades de transferencia (pass-through), como las sociedades colectivas y las corporaciones S."
+  },
+  "NK03": {
+   "q": "Un subcontratista firma un documento en el que se compromete a terminar un trabajo para un contratista general (GC), pero el GC no promete nada a cambio. ¿Qué elemento básico de un contrato exigible falta?",
+   "o": [
+    "La contraprestación (consideration)",
+    "La capacidad legal",
+    "El objeto lícito",
+    "El consentimiento mutuo demostrado con una firma por escrito"
+   ],
+   "e": "Un contrato exigible necesita oferta y aceptación (consentimiento mutuo), contraprestación (algo de valor que cada parte intercambia), partes con capacidad legal y un objeto lícito. Una promesa hecha sin recibir nada a cambio carece de contraprestación (derecho contractual general)."
+  },
+  "NK04": {
+   "q": "Un dueño firma un contrato de costo más honorario con precio máximo garantizado (GMP). El costo reembolsable real más el honorario supera el GMP, y no hay órdenes de cambio aprobadas. ¿Quién paga normalmente el exceso?",
+   "o": [
+    "El contratista",
+    "El dueño",
+    "El dueño y el contratista lo dividen en partes iguales",
+    "El arquitecto, a través de su póliza de responsabilidad profesional"
+   ],
+   "e": "En un contrato de costo más honorario con GMP, el dueño reembolsa el costo más el honorario solo hasta el máximo garantizado. Los costos por encima del GMP que no estén cubiertos por órdenes de cambio (change orders) son responsabilidad del contratista. Los ahorros por debajo del GMP a menudo se comparten si el contrato así lo dice (práctica contractual común)."
+  },
+  "NK05": {
+   "q": "¿Qué tipo de contrato es el más adecuado para un proyecto de carretera en el que el total de yardas cúbicas de excavación en roca no se puede saber hasta terminar el trabajo?",
+   "o": [
+    "Contrato a precios unitarios (unit price)",
+    "Contrato a suma global (lump sum o stipulated sum)",
+    "Contrato de diseño y construcción con precio fijo",
+    "Contrato de costo más honorario con precio máximo garantizado"
+   ],
+   "e": "Un contrato a precios unitarios paga un precio fijo por unidad (por ejemplo, por yarda cúbica). El pago final se basa en las cantidades medidas, así que es adecuado para trabajos con cantidades inciertas. Una suma global pone todo el riesgo de cantidades en el contratista (práctica contractual común)."
+  },
+  "NK06": {
+   "q": "Un dueño quiere que una sola empresa sea contractualmente responsable tanto del diseño como de la construcción de un nuevo almacén. ¿Qué método de entrega de proyectos es este?",
+   "o": [
+    "Diseño y construcción (design-build)",
+    "Diseño, licitación y construcción (design-bid-build)",
+    "Gerente de construcción como agente (CM as agent)",
+    "Contratación con varios contratistas principales (multiple prime)"
+   ],
+   "e": "En diseño y construcción, el dueño tiene un solo contrato con una entidad que proporciona tanto el diseño como la construcción, con un único punto de responsabilidad. En diseño, licitación y construcción, el dueño contrata por separado al diseñador y luego al constructor con la oferta más baja (práctica común)."
+  },
+  "NK07": {
+   "q": "En la modalidad de gerente de construcción a riesgo (CMAR, construction manager at risk), ¿qué papel asume normalmente el gerente de construcción cuando el diseño está suficientemente avanzado?",
+   "o": [
+    "Tiene los contratos de los oficios y se compromete a un precio máximo garantizado",
+    "Asesora al dueño a cambio de un honorario y no tiene contratos de oficios",
+    "Prepara el diseño y sella los planos de construcción",
+    "Inspecciona la obra para el departamento de construcción en lugar del personal del dueño"
+   ],
+   "e": "Un CM a riesgo da asesoría durante la preconstrucción y luego asume el riesgo de la construcción; normalmente se compromete a un GMP y tiene los subcontratos. Un CM como agente (agency CM) solo asesora al dueño y no garantiza el costo (práctica común)."
+  },
+  "NK08": {
+   "q": "El postor más bajo en un proyecto público se niega a firmar el contrato después de la apertura de ofertas. ¿A quién protege la fianza de licitación (bid bond) que presentó?",
+   "o": [
+    "Al dueño, contra el costo de que el postor no firme el contrato",
+    "A los subcontratistas y proveedores, contra la falta de pago del postor",
+    "Al dueño, contra trabajo defectuoso descubierto después de terminar y aceptar el proyecto",
+    "Al postor, contra un error en su propio presupuesto"
+   ],
+   "e": "Una fianza de licitación garantiza que el postor firmará el contrato y entregará las fianzas de cumplimiento y de pago requeridas. Si no lo hace, la afianzadora paga al dueño hasta el monto de la fianza, muchas veces la diferencia con el siguiente postor. Las fianzas de pago protegen a los subcontratistas y proveedores (práctica común)."
+  },
+  "NK09": {
+   "q": "Según la Ley Miller (Miller Act), tal como se aplica en FAR 28.102-1, ¿a partir de qué monto se exigen fianzas de cumplimiento y de pago en los contratos federales de construcción?",
+   "o": [
+    "$150,000",
+    "$35,000",
+    "$100,000",
+    "$25,000"
+   ],
+   "e": "FAR 28.102-1 exige fianzas de cumplimiento (performance bond) y de pago (payment bond) para todo contrato de construcción de más de $150,000. Para contratos de más de $35,000 y hasta $150,000, el oficial de contrataciones debe elegir dos o más protecciones de pago alternativas, como una fianza de pago o una carta de crédito irrevocable."
+  },
+  "NK10": {
+   "q": "Cinco días antes de la apertura de ofertas, el arquitecto emite un documento escrito que cambia el aislamiento de techo especificado en los documentos de licitación. ¿Cómo se llama este documento?",
+   "o": [
+    "Una adenda (addendum)",
+    "Una orden de cambio",
+    "Una directiva de cambio de construcción",
+    "Una respuesta a una solicitud de información emitida después de la adjudicación"
+   ],
+   "e": "Una adenda es un cambio por escrito a los documentos de licitación que se emite antes de la fecha límite de las ofertas, y pasa a formar parte del contrato. Por lo general, los postores deben acusar recibo en el formulario de oferta. Las órdenes de cambio (change orders) y las directivas de cambio modifican el contrato después de firmado (práctica común)."
+  },
+  "NK11": {
+   "q": "Durante la excavación, un contratista encuentra una gran cimentación de concreto enterrada que no aparecía en los documentos del contrato ni en los sondeos del suelo. Según una cláusula típica de condiciones diferentes del sitio (differing site conditions), ¿qué debe hacer primero el contratista?",
+   "o": [
+    "Avisar al dueño por escrito de inmediato, antes de alterar la condición",
+    "Quitar la cimentación y cobrarle al dueño al terminar la obra",
+    "Parar todo el trabajo y esperar a que el dueño emita un cambio deductivo",
+    "Absorber el costo, porque el riesgo del subsuelo siempre es del contratista"
+   ],
+   "e": "Una condición diferente del sitio de Tipo I es una condición física que difiere de manera importante de lo que muestran los documentos del contrato. Las cláusulas estándar exigen un aviso por escrito inmediato antes de alterar la condición, para que el dueño pueda investigar. No dar el aviso puede hacer perder un reclamo de tiempo y costo adicionales (práctica contractual común)."
+  },
+  "NK12": {
+   "q": "Un dueño termina un contrato usando una cláusula de terminación por conveniencia, y el contratista no está en incumplimiento. ¿Qué tiene derecho a cobrar normalmente el contratista?",
+   "o": [
+    "Los costos del trabajo realizado más una ganancia razonable sobre ese trabajo y los costos de liquidación",
+    "El precio total del contrato, incluida la ganancia esperada de todo el trabajo que nunca se hizo",
+    "Nada, porque el dueño terminó el contrato sin culpa alguna del contratista",
+    "Solo la retención acumulada hasta la fecha, sin el costo del trabajo ya instalado"
+   ],
+   "e": "La terminación por conveniencia permite al dueño terminar el contrato sin causa. Por lo general, el contratista recupera los costos del trabajo realizado, una ganancia razonable sobre ese trabajo y los gastos de terminación, pero no la ganancia esperada del trabajo no realizado. En cambio, la terminación por incumplimiento se basa en una falta del contratista (práctica contractual común)."
+  },
+  "NK13": {
+   "q": "Un subcontrato dice que el subcontratista va a \"defender, indemnizar y eximir de responsabilidad\" (defend, indemnify and hold harmless) al contratista general frente a reclamos que surjan del trabajo del subcontratista. ¿Qué hace esta cláusula?",
+   "o": [
+    "Pasa el costo de esos reclamos de terceros del GC al subcontratista",
+    "Hace al GC responsable de los trabajadores lesionados del subcontratista y de sus gastos médicos",
+    "Hace que el subcontratista renuncie a su derecho de presentar un gravamen de constructor",
+    "Fija un cargo diario por terminar el trabajo tarde"
+   ],
+   "e": "Una cláusula de indemnización transfiere de una parte a otra el riesgo de pérdidas por reclamos (como lesiones a terceros o daños a la propiedad). Muchos estados limitan hasta dónde puede llegar la indemnización, por ejemplo en casos de negligencia exclusiva de la parte indemnizada, así que la redacción exacta es importante (principio contractual general)."
+  },
+  "NK14": {
+   "q": "Un proveedor le entrega al GC una renuncia de gravamen (lien waiver) que entra en vigor solo cuando el cheque del proveedor realmente se cobra en el banco. ¿Qué tipo de renuncia es esta?",
+   "o": [
+    "Una renuncia condicional",
+    "Una renuncia incondicional",
+    "Una renuncia al reclamo contra la fianza de pago",
+    "Una liberación final de todos los derechos del contrato"
+   ],
+   "e": "Una renuncia de gravamen condicional solo es efectiva cuando se recibe el pago indicado. Una renuncia incondicional es efectiva al firmarla, se haya recibido o no el pago, así que solo debe entregarse a cambio de un pago ya recibido. En la mayoría de los estados, el derecho de gravamen protege a los contratistas y proveedores no pagados, al permitirles un reclamo contra la propiedad mejorada (práctica general)."
+  },
+  "NK15": {
+   "q": "¿Qué póliza de seguro está pensada para cubrir daños por incendio o viento a un edificio y a los materiales almacenados mientras el edificio todavía está en construcción?",
+   "o": [
+    "Riesgo del constructor (builder's risk)",
+    "Responsabilidad civil general comercial (CGL)",
+    "Compensación al trabajador (workers' compensation)",
+    "Responsabilidad civil de autos comerciales"
+   ],
+   "e": "El seguro de riesgo del constructor es un seguro de propiedad sobre la obra en construcción, que muchas veces incluye los materiales en el sitio y en tránsito. La CGL cubre la responsabilidad frente a terceros por lesiones corporales y daños a la propiedad; no asegura el proyecto en sí (práctica común de seguros)."
+  },
+  "NK16": {
+   "q": "Un GC quiere estar cubierto por la póliza de responsabilidad civil general comercial (CGL) de su subcontratista para reclamos que surjan del trabajo del subcontratista. ¿Qué necesita obtener el GC?",
+   "o": [
+    "Un endoso de asegurado adicional (additional insured) en la póliza del subcontratista",
+    "Un certificado de seguro que muestre al GC como titular del certificado",
+    "Una póliza paraguas (umbrella) a nombre de la propia empresa del GC",
+    "Una póliza de riesgo del constructor que nombre al subcontratista"
+   ],
+   "e": "Un endoso de asegurado adicional realmente extiende la póliza del subcontratista al GC. Un certificado de seguro (certificate of insurance) solo informa sobre la cobertura en un momento dado y no cambia ni agrega cobertura. Una póliza paraguas agrega límites por encima de las pólizas subyacentes (práctica común de seguros)."
+  },
+  "NK17": {
+   "q": "Un carpintero nuevo empieza a trabajar con pago el lunes. Según las reglas federales del Formulario I-9, ¿para cuándo debe el empleador completar la Sección 2 (revisión de los documentos de identidad y de autorización de empleo)?",
+   "o": [
+    "A más tardar al final del 3.er día hábil después del primer día de trabajo",
+    "Antes del primer día de trabajo pagado del empleado",
+    "Dentro de los 30 días calendario después de la fecha de contratación",
+    "A más tardar al final del primer período de pago completo del empleado después de la contratación"
+   ],
+   "e": "Según USCIS, el empleado completa la Sección 1 a más tardar el primer día de trabajo pagado, y el empleador completa la Sección 2 a más tardar el 3.er día hábil después de que el empleado empieza a trabajar con pago. Luego el I-9 se guarda 3 años después de la contratación o 1 año después de que termine el empleo, lo que ocurra más tarde."
+  },
+  "NK18": {
+   "q": "Un trabajador fija su propio horario, pone sus propias herramientas y decide libremente cómo terminar el trabajo. Según las reglas de derecho común (common-law) del IRS, ¿cuál es la pregunta principal para decidir si es empleado o contratista independiente?",
+   "o": [
+    "Si el negocio tiene el derecho de controlar qué se hace y cómo se hace",
+    "Si el trabajador firmó un acuerdo escrito de contratista independiente",
+    "Si al trabajador se le pagó más de cierta cantidad de dólares en el año",
+    "Si el trabajador tiene una licencia estatal de oficio a su propio nombre"
+   ],
+   "e": "El IRS dice que se debe considerar toda la evidencia del grado de control e independencia, agrupada en control del comportamiento, control financiero y tipo de relación. La etiqueta que se use en un contrato no decide por sí sola la clasificación. Los empleados reciben un W-2 (con retenciones según el Formulario W-4); los contratistas independientes se reportan en el Formulario 1099-NEC."
+  },
+  "NK19": {
+   "q": "Un contratista gana un contrato con fondos federales para construir una obra pública. ¿A partir de qué monto del contrato exigen la Ley Davis-Bacon y leyes relacionadas (Davis-Bacon and Related Acts) pagar a los obreros y mecánicos los salarios prevalecientes locales y los beneficios adicionales?",
+   "o": [
+    "$2,000",
+    "$35,000",
+    "$150,000",
+    "$100,000"
+   ],
+   "e": "Según el DOL, la Ley Davis-Bacon y leyes relacionadas se aplican a contratistas y subcontratistas en contratos con fondos o ayuda federal de más de $2,000 para la construcción, alteración o reparación de edificios públicos u obras públicas."
+  },
+  "NK20": {
+   "q": "Un empleado muere como resultado de un incidente relacionado con el trabajo en una obra. ¿Dentro de cuántas horas después de la muerte debe el empleador reportarla a OSHA?",
+   "o": [
+    "8 horas",
+    "24 horas",
+    "48 horas",
+    "72 horas, o el siguiente día hábil si es más tarde"
+   ],
+   "e": "29 CFR 1904.39 exige reportar a OSHA una muerte relacionada con el trabajo dentro de 8 horas. La hospitalización de uno o más empleados como pacientes internados, una amputación o la pérdida de un ojo se deben reportar dentro de 24 horas."
+  },
+  "NK21": {
+   "q": "Para el resumen anual del Formulario 300A de OSHA sobre las lesiones y enfermedades del año pasado, ¿cuáles son los requisitos de publicación?",
+   "o": [
+    "Certificado por un ejecutivo de la empresa y publicado del 1 de febrero al 30 de abril",
+    "Firmado por el gerente de seguridad y publicado del 1 de enero al 31 de marzo",
+    "Certificado por un ejecutivo de la empresa y publicado durante todo el año calendario siguiente",
+    "Firmado por cualquier supervisor y publicado del 1 al 28 de febrero"
+   ],
+   "e": "29 CFR 1904.32 exige que el resumen anual sea certificado por un ejecutivo de la empresa (el dueño de una empresa individual o sociedad, un funcionario de la corporación, el funcionario de más alto rango en el establecimiento o el supervisor de esa persona) y que se publique a más tardar el 1 de febrero y permanezca hasta el 30 de abril. El registro 300, el resumen y los formularios 301 se guardan 5 años después del final del año que cubren (1904.33)."
+  },
+  "NK22": {
+   "q": "Un contratista registra los ingresos cuando le factura al dueño y registra los gastos cuando recibe la factura de un proveedor, haya o no movimiento de efectivo. ¿Qué método contable es este?",
+   "o": [
+    "Base de acumulación (accrual)",
+    "Base de efectivo (cash)",
+    "Base de contrato terminado (completed-contract)",
+    "Base de efectivo modificada que ignora las cuentas por pagar"
+   ],
+   "e": "Con el método de acumulación, los ingresos se registran cuando se ganan y los gastos cuando se incurren, sin importar cuándo se recibe o paga el efectivo. Con el método de efectivo, se registran solo cuando se mueve el efectivo (práctica contable común)."
+  },
+  "NK23": {
+   "q": "Una empresa de construcción organizada como corporación C espera deber impuesto federal sobre la renta en el año. ¿A partir de qué monto de impuesto esperado le exige generalmente el IRS hacer pagos de impuesto estimado?",
+   "o": [
+    "$500",
+    "$1,000",
+    "$2,500",
+    "$5,000"
+   ],
+   "e": "El IRS dice que las corporaciones generalmente deben hacer pagos de impuesto estimado si esperan deber $500 o más de impuesto. Las personas físicas, incluidos los dueños únicos y los socios, generalmente deben hacerlo si esperan deber $1,000 o más. El año se divide en cuatro períodos de pago."
+  },
+  "NK24": {
+   "q": "La nómina bruta de un empleador en una semana es de $4,200, y ningún empleado está por encima de la base salarial del Seguro Social. ¿Cuánto es la parte propia del empleador del impuesto FICA (Seguro Social más Medicare) de la semana?",
+   "o": [
+    "$321.30",
+    "$642.60",
+    "$260.40",
+    "$283.50"
+   ],
+   "e": "Parte del empleador = 6.2% de Seguro Social + 1.45% de Medicare = 7.65%. $4,200 × 0.0765 = $321.30 ($260.40 + $60.90). El empleado paga un 7.65% igual mediante retención, así que $642.60 es el total combinado."
+  },
+  "NK25": {
+   "q": "Durante el año, un contratista pagó a tres empleados $5,000, $12,000 y $9,000. La empresa califica para el crédito estatal de desempleo completo. ¿Cuál es su impuesto FUTA neto del año?",
+   "o": [
+    "$114",
+    "$156",
+    "$1,140",
+    "$1,560"
+   ],
+   "e": "El FUTA se aplica a los primeros $7,000 de salario de cada empleado: $5,000 + $7,000 + $7,000 = $19,000. Con el crédito completo de 5.4%, la tasa neta es 6.0% − 5.4% = 0.6%. $19,000 × 0.006 = $114."
+  },
+  "NK26": {
+   "q": "Un obrero no exento que gana $28.00 por hora trabaja 47 horas en una semana laboral. Según la FLSA, ¿cuál es su salario bruto de esa semana?",
+   "o": [
+    "$1,414",
+    "$1,316",
+    "$1,512",
+    "$1,974 pagando tiempo doble por las horas extra"
+   ],
+   "e": "Las horas extra se pagan al menos a 1.5 × la tarifa regular por las horas de más de 40 en una semana laboral. Regular: 40 × $28 = $1,120. Horas extra: 7 × ($28 × 1.5 = $42) = $294. Total $1,120 + $294 = $1,414. Los registros de nómina se deben guardar al menos 3 años (DOL Fact Sheet #21)."
+  },
+  "NK27": {
+   "q": "El costo total estimado de un trabajo para un contratista es de $680,000. Quiere un margen bruto (ganancia como porcentaje del precio de venta) de 15%. ¿Qué precio de oferta debe presentar?",
+   "o": [
+    "$800,000",
+    "$782,000",
+    "$771,800",
+    "$816,000"
+   ],
+   "e": "Precio = costo ÷ (1 − margen) = $680,000 ÷ 0.85 = $800,000. Comprobación: $120,000 de ganancia ÷ $800,000 = 15%. Agregar un recargo (markup) de 15% sobre el costo ($680,000 × 1.15 = $782,000) da solo un margen de aproximadamente 13%. Un margen de 15% equivale a un recargo de 17.6% ($120,000 ÷ $680,000)."
+  },
+  "NK28": {
+   "q": "El balance general de un contratista muestra efectivo de $150,000, cuentas por cobrar de $330,000, inventario de $120,000, gastos pagados por adelantado de $30,000 y pasivos corrientes de $400,000. ¿Cuál es la razón rápida (prueba ácida)?",
+   "o": [
+    "1.20",
+    "1.58",
+    "1.50",
+    "1.28"
+   ],
+   "e": "Razón rápida = (efectivo + cuentas por cobrar) ÷ pasivos corrientes = ($150,000 + $330,000) ÷ $400,000 = 1.20. No incluye el inventario ni los gastos pagados por adelantado. La razón corriente sería $630,000 ÷ $400,000 ≈ 1.58, y el capital de trabajo sería $630,000 − $400,000 = $230,000."
+  },
+  "NK29": {
+   "q": "Un contratista tiene gastos generales fijos anuales de $360,000. En promedio, cada dólar de ingresos deja 12 centavos, después de los costos directos de obra, para cubrir gastos generales y ganancia. ¿Qué ingresos anuales necesita para llegar al punto de equilibrio?",
+   "o": [
+    "$3,000,000",
+    "$2,592,000",
+    "$4,320,000",
+    "$3,600,000"
+   ],
+   "e": "Ingresos de punto de equilibrio = costos fijos ÷ razón de margen de contribución = $360,000 ÷ 0.12 = $3,000,000. Con ese volumen, el 12% de los ingresos cubre exactamente los gastos generales y la ganancia es cero."
+  },
+  "NK30": {
+   "q": "Un contratista compra una excavadora por $95,000. Espera una vida útil de 5 años y un valor de rescate de $15,000, y usa depreciación en línea recta. ¿Cuál es el valor en libros al final del año 3?",
+   "o": [
+    "$47,000",
+    "$38,000",
+    "$57,000",
+    "$48,000"
+   ],
+   "e": "Depreciación anual = (costo − valor de rescate) ÷ vida útil = ($95,000 − $15,000) ÷ 5 = $16,000. Después de 3 años: $95,000 − 3 × $16,000 = $47,000."
+  },
+  "NK31": {
+   "q": "Un contrato a precio fijo de $2,000,000 tiene costos totales estimados de $1,600,000. Los costos a la fecha son $600,000 y el contratista ha facturado $800,000. Usando el porcentaje de avance por costo a costo (cost-to-cost), ¿cuál es la posición de facturación?",
+   "o": [
+    "Sobrefacturado por $50,000",
+    "Subfacturado por $50,000",
+    "Sobrefacturado por $200,000",
+    "Subfacturado por $150,000"
+   ],
+   "e": "Porcentaje de avance = $600,000 ÷ $1,600,000 = 37.5%. Ingreso ganado = 0.375 × $2,000,000 = $750,000. Facturado $800,000 − ganado $750,000 = $50,000 sobrefacturado, que se muestra como pasivo corriente (facturación en exceso de costos y ganancias estimadas)."
+  },
+  "NK32": {
+   "q": "Un subcontrato tiene una retención (retainage) de 10%. En la solicitud de pago n.º 4, el total de trabajo terminado a la fecha es de $400,000, y los pagos ya hechos suman $270,000. ¿Cuánto se debe en esta solicitud de pago?",
+   "o": [
+    "$90,000",
+    "$130,000",
+    "$117,000",
+    "$100,000"
+   ],
+   "e": "Terminado a la fecha $400,000 − 10% de retención ($40,000) = $360,000 ganado menos retención. $360,000 − $270,000 pagados antes = $90,000 a pagar ahora."
+  },
+  "NK33": {
+   "q": "Un contrato fija daños liquidados (liquidated damages) de $1,500 por día calendario. El proyecto alcanza la terminación sustancial (substantial completion) 25 días después de la fecha de terminación del contrato, y el dueño otorgó una extensión de plazo de 7 días por orden de cambio. ¿Cuántos daños liquidados puede cobrar el dueño?",
+   "o": [
+    "$27,000",
+    "$37,500",
+    "$10,500",
+    "$48,000"
+   ],
+   "e": "Días de atraso = 25 − 7 días de extensión aprobada = 18 días. 18 × $1,500 = $27,000. Los daños liquidados son una estimación acordada de antemano de los daños del dueño por atraso y, por lo general, deben ser un pronóstico razonable, no una penalidad (principio contractual general)."
+  },
+  "NK34": {
+   "q": "Un contratista asigna sus $240,000 de gastos generales indirectos anuales a los trabajos en proporción al costo de mano de obra directa. La mano de obra directa total del año es de $1,600,000, y el Trabajo 12 tiene $200,000 de mano de obra directa. ¿Cuántos gastos generales se asignan al Trabajo 12?",
+   "o": [
+    "$30,000",
+    "$48,000",
+    "$20,000",
+    "$37,500"
+   ],
+   "e": "Tasa de gastos generales = $240,000 ÷ $1,600,000 = 15% de la mano de obra directa. Trabajo 12: $200,000 × 0.15 = $30,000. Asignar gastos generales a los trabajos es parte del costeo por trabajo (job costing), para poder medir el costo y la ganancia reales de cada trabajo."
+  }
+ }
+}

@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto';
 import { sql, body, PAGES } from './_db.js';
 const BOT = /bot|crawl|spider|slurp|preview|facebookexternalhit|headless|lighthouse/i;
 const ID = /^[0-9a-f]{16}$/;
-const EV = ['lang', 'feedback', 'practice', 'practice_start', 'exam_start', 'out'];
+const EV = ['lang', 'feedback', 'practice', 'practice_start', 'exam_start', 'out', 'qcard'];
 const int = (v, lo, hi) => Math.max(lo, Math.min(hi, parseInt(v, 10) || 0));
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).end();

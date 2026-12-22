@@ -184,7 +184,8 @@ function results(items,ans,again){
   var right=items.filter(function(it,k){return ans[k]===it.a}).length,n=items.length,pct=Math.round(right/n*100),g={};
   items.forEach(function(it,k){var a=it.x.t;(g[a]=g[a]||{r:0,n:0}).n++;if(ans[k]===it.a)g[a].r++});
   var miss=items.map(function(it,k){return{it:it,k:k}}).filter(function(o){return ans[o.k]!==o.it.a});
-  body.innerHTML='<div class="xp-card"><p class="xp-score">'+pct+'%</p><p class="xp-verdict '+(pct>=(D.pass||70)?"ok":"no")+'">'+t.score(right,n)+" · "+(pct>=(D.pass||70)?t.pass:t.fail)+"</p>"+
+  var ok=D.passfrac?right/n>=D.passfrac-1e-9:pct>=(D.pass||70);
+  body.innerHTML='<div class="xp-card"><p class="xp-score">'+pct+'%</p><p class="xp-verdict '+(ok?"ok":"no")+'">'+t.score(right,n)+" · "+(ok?t.pass:t.fail)+"</p>"+
     "<h3>"+t.byarea+"</h3>"+Object.keys(g).sort(function(a,b){return a-b}).map(function(a){var p=Math.round(g[a].r/g[a].n*100);return '<div class="xp-bar"><div class="xp-bl"><span>'+esc(areaName(a))+"</span><span>"+g[a].r+"/"+g[a].n+'</span></div><div class="xp-m"><i style="width:'+p+'%"></i><b></b></div></div>'}).join("")+
     (miss.length?"<h3>"+t.review+"</h3>"+miss.map(function(o){var q=txt(o.it.x,"q"),ao=opt(o.it.x,0),e=txt(o.it.x,"e");return '<div class="xp-rv"><p><b>'+esc(q.m)+"</b>"+sub(q.s)+"</p><p>"+t.yours+" "+(ans[o.k]===null?t.none:LET[ans[o.k]])+" · "+t.ans+" "+LET[o.it.a]+". "+esc(ao.m)+sub(ao.s)+'</p><p class="xp-small">'+esc(e.m)+" ("+esc(o.it.x.r)+")</p></div>"}).join(""):"")+
     '<p class="xp-nav"><button type="button" class="xp-btn pri" id="xp-again">'+t.again+'</button><button type="button" class="xp-btn" id="xp-home">'+t.back+"</button></p></div>";

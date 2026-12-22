@@ -1,0 +1,1705 @@
+[
+ {
+  "id": "NG01",
+  "t": 1,
+  "q": "A project network has these activities. Activities (duration, days; predecessors): A 3 (none), B 4 (A), C 6 (A), D 5 (B), E 2 (C), F 3 (D and E). What is the shortest project duration?",
+  "o": [
+   "15 days",
+   "14 days",
+   "16 days",
+   "23 days"
+  ],
+  "e": "Forward pass: A 0–3; B 3–7; C 3–9; D 7–12; E 9–11; F starts at the later of D and E (12) and finishes at 12 + 3 = 15. Path A-B-D-F = 3+4+5+3 = 15 days is the longest path, so the project takes 15 days.",
+  "r": "Common practice (CPM scheduling)"
+ },
+ {
+  "id": "NG02",
+  "t": 1,
+  "q": "A project network has these activities (duration in days; predecessors): A 3 (none), B 4 (A), C 6 (A), D 5 (B), E 2 (C), F 3 (D and E). What is the total float of activity C?",
+  "o": [
+   "1 day",
+   "0 days",
+   "2 days",
+   "3 days"
+  ],
+  "e": "C has ES 3, EF 9. Backward pass: F LS = 12, so E LF = 12 and LS = 10; C LF = 10 and LS = 4. Total float = LS − ES = 4 − 3 = 1 day.",
+  "r": "Common practice (CPM scheduling)"
+ },
+ {
+  "id": "NG03",
+  "t": 1,
+  "q": "On a CPM schedule, a superintendent learns that an activity on the critical path will finish 3 days late. If nothing else changes, what happens to the project completion date?",
+  "o": [
+   "It moves 3 days later",
+   "It stays the same because float absorbs the delay",
+   "It moves 1.5 days later",
+   "It moves later only if the activity is a milestone"
+  ],
+  "e": "Critical activities have zero total float, so any delay to them delays project completion by the same amount (3 days).",
+  "r": "Common practice (CPM scheduling)"
+ },
+ {
+  "id": "NG04",
+  "t": 1,
+  "q": "To shorten a schedule by one day, a scheduler can crash either of two critical activities. Activity P: normal 10 days at $6,000, crash 8 days at $9,000. Activity Q: normal 6 days at $4,000, crash 4 days at $5,200. Which choice is cheapest per day saved?",
+  "o": [
+   "Crash Q at $600 per day",
+   "Crash P at $1,500 per day",
+   "Crash P at $3,000 per day",
+   "Crash Q at $1,200 per day"
+  ],
+  "e": "Cost slope = (crash cost − normal cost) ÷ (normal time − crash time). P: (9,000 − 6,000) ÷ (10 − 8) = $1,500/day. Q: (5,200 − 4,000) ÷ (6 − 4) = $600/day. Crash the critical activity with the lowest cost slope first.",
+  "r": "Common practice (CPM crashing)"
+ },
+ {
+  "id": "NG05",
+  "t": 1,
+  "q": "What is the main weakness of a simple bar (Gantt) chart compared with a CPM network schedule?",
+  "o": [
+   "It does not clearly show logic ties between activities",
+   "It cannot show the planned start and finish date of each activity",
+   "It cannot be drawn to a time scale",
+   "It cannot be understood by field crews"
+  ],
+  "e": "A Gantt chart is easy to read and time-scaled, but a basic bar chart does not show which activities depend on which, so the critical path and float are not visible.",
+  "r": "Common practice (scheduling)"
+ },
+ {
+  "id": "NG06",
+  "t": 1,
+  "q": "During construction, the contractor finds that a wall dimension on the architectural plans conflicts with the structural plans. What is the proper document to send to the design team?",
+  "o": [
+   "A request for information (RFI)",
+   "A certificate of substantial completion",
+   "A schedule of values",
+   "A notice of intent to lien"
+  ],
+  "e": "An RFI asks the architect/engineer to clarify a conflict, error or omission in the contract documents; the answer is documented and may lead to a change order if cost or time is affected.",
+  "r": "Common practice (project administration)"
+ },
+ {
+  "id": "NG07",
+  "t": 1,
+  "q": "A steel fabricator prepares shop drawings for a project. What is the usual order of review before fabrication?",
+  "o": [
+   "Contractor reviews first, then the architect/engineer reviews for design intent",
+   "Building official reviews first, then the owner signs and returns them to the fabricator",
+   "Architect/engineer reviews first, then the fabricator stamps them",
+   "The owner reviews, then the surety approves them"
+  ],
+  "e": "Shop drawings are prepared by the subcontractor/supplier, checked and stamped by the general contractor, and then submitted to the architect/engineer, who reviews them for general conformance with the design intent.",
+  "r": "Common practice (submittals)"
+ },
+ {
+  "id": "NG08",
+  "t": 1,
+  "q": "Why should a superintendent keep a detailed daily log (weather, crew counts, equipment, deliveries, visitors, problems)?",
+  "o": [
+   "It is a record made at the time that supports delay and change claims",
+   "It replaces the need for written change orders signed by the owner and architect",
+   "It is required to obtain the building permit",
+   "It sets the contract price for extra work"
+  ],
+  "e": "Daily reports made at the time of the events are strong evidence of job conditions and are commonly used to support or defend claims for delays, disruptions and changes.",
+  "r": "Common practice (jobsite management)"
+ },
+ {
+  "id": "NG10",
+  "t": 1,
+  "q": "Under OSHA construction rules, at what height above a lower level must a worker on a walking/working surface with an unprotected side or edge be protected from falling?",
+  "o": [
+   "6 feet or more",
+   "4 feet or more",
+   "10 feet or more",
+   "15 feet or more"
+  ],
+  "e": "29 CFR 1926.501(b)(1) requires guardrails, safety nets or personal fall arrest for unprotected sides and edges 6 feet or more above a lower level.",
+  "r": "29 CFR 1926.501(b)(1)"
+ },
+ {
+  "id": "NG11",
+  "t": 1,
+  "q": "A crew installs a guardrail system at a floor edge. Which top-rail height measured from the walking surface meets 29 CFR 1926.502?",
+  "o": [
+   "44 inches",
+   "36 inches",
+   "38 inches",
+   "48 inches"
+  ],
+  "e": "The top edge of a guardrail must be 42 inches plus or minus 3 inches (39 to 45 inches) above the walking/working level, so 44 inches is acceptable.",
+  "r": "29 CFR 1926.502(b)(1)"
+ },
+ {
+  "id": "NG12",
+  "t": 1,
+  "q": "At project closeout, what are as-built (record) drawings?",
+  "o": [
+   "Drawings marked to show how the work was actually installed",
+   "Drawings the architect issues to bidders before the contract is awarded to anyone",
+   "Shop drawings prepared before fabrication",
+   "Sketches attached to a request for information"
+  ],
+  "e": "Record drawings show the actual locations, sizes and changes made during construction (for example, field-routed utilities) and are turned over to the owner at closeout for operation and future work.",
+  "r": "Common practice (project closeout)"
+ },
+ {
+  "id": "NG13",
+  "t": 1,
+  "q": "What minimum strength must an anchorage for a personal fall arrest system have per employee attached, if it is not designed by a qualified person as part of a complete system?",
+  "o": [
+   "5,000 pounds",
+   "1,800 pounds",
+   "3,000 pounds",
+   "2,500 pounds"
+  ],
+  "e": "29 CFR 1926.502(d)(15): anchorages must support at least 5,000 pounds per employee attached, or be designed, installed and used under a qualified person with a safety factor of at least two.",
+  "r": "29 CFR 1926.502(d)(15)"
+ },
+ {
+  "id": "NG14",
+  "t": 1,
+  "q": "A personal fall arrest system must be rigged so the worker can free fall no more than what distance, and decelerate no more than what distance?",
+  "o": [
+   "6 feet free fall, 3.5 feet deceleration",
+   "4 feet free fall, 6 feet deceleration",
+   "10 feet free fall, 3.5 feet deceleration",
+   "6 feet free fall, 6 feet deceleration"
+  ],
+  "e": "29 CFR 1926.502(d)(16)(iii) limits free fall to 6 feet (and no contact with a lower level); (d)(16)(iv) limits deceleration distance to 3.5 feet.",
+  "r": "29 CFR 1926.502(d)(16)"
+ },
+ {
+  "id": "NG15",
+  "t": 1,
+  "q": "A portable extension ladder is used to reach a roof. How far must the side rails extend above the upper landing surface?",
+  "o": [
+   "At least 3 feet",
+   "At least 1 foot",
+   "At least 2 feet",
+   "At least 4 feet"
+  ],
+  "e": "29 CFR 1926.1053(b)(1): side rails must extend at least 3 feet above the upper landing; if that is not possible, the ladder must be secured at the top and a grasping device provided.",
+  "r": "29 CFR 1926.1053(b)(1)"
+ },
+ {
+  "id": "NG16",
+  "t": 1,
+  "q": "A non-self-supporting ladder has a working length of 24 feet from the foot to the top support. About how far from the wall should its foot be placed?",
+  "o": [
+   "6 feet",
+   "4 feet",
+   "8 feet",
+   "12 feet"
+  ],
+  "e": "29 CFR 1926.1053(b)(5)(i) calls for a horizontal distance of about one-quarter of the working length: 24 ft ÷ 4 = 6 ft.",
+  "r": "29 CFR 1926.1053(b)(5)(i)"
+ },
+ {
+  "id": "NG17",
+  "t": 1,
+  "q": "Above what height must each employee on a scaffold be protected from falling to a lower level?",
+  "o": [
+   "More than 10 feet",
+   "More than 6 feet",
+   "More than 4 feet",
+   "More than 15 feet"
+  ],
+  "e": "29 CFR 1926.451(g)(1): each employee on a scaffold more than 10 feet above a lower level must be protected by guardrails and/or personal fall arrest, depending on scaffold type.",
+  "r": "29 CFR 1926.451(g)(1)"
+ },
+ {
+  "id": "NG18",
+  "t": 1,
+  "q": "The maximum intended load on a scaffold is 625 pounds. Besides its own weight, at least what load must the scaffold be able to support?",
+  "o": [
+   "2,500 pounds",
+   "1,250 pounds",
+   "1,875 pounds",
+   "3,125 pounds"
+  ],
+  "e": "29 CFR 1926.451(a)(1): each scaffold must support its own weight and at least 4 times the maximum intended load: 4 × 625 = 2,500 lb.",
+  "r": "29 CFR 1926.451(a)(1)"
+ },
+ {
+  "id": "NG19",
+  "t": 1,
+  "q": "A supported scaffold has a minimum base width of 5 feet. Above what height must it be restrained from tipping by guying, tying or bracing?",
+  "o": [
+   "20 feet",
+   "10 feet",
+   "15 feet",
+   "25 feet"
+  ],
+  "e": "29 CFR 1926.451(c)(1): supported scaffolds with a height-to-base-width ratio of more than 4:1 must be restrained. 4 × 5 ft = 20 ft, so a scaffold taller than 20 ft needs restraint.",
+  "r": "29 CFR 1926.451(c)(1)"
+ },
+ {
+  "id": "NG20",
+  "t": 1,
+  "q": "Under OSHA's construction definitions, what distinguishes a 'competent person'?",
+  "o": [
+   "Can identify hazards and is authorized to correct them promptly",
+   "Holds a professional engineering license issued in the state where the project is located",
+   "Has completed a 30-hour OSHA course within three years",
+   "Is the highest-paid supervisor on the site"
+  ],
+  "e": "29 CFR 1926.32(f): a competent person can identify existing and predictable hazards and has authorization to take prompt corrective measures to eliminate them. No specific license or course is required by the definition.",
+  "r": "29 CFR 1926.32(f)"
+ },
+ {
+  "id": "NG21",
+  "t": 1,
+  "q": "Under OSHA's Hazard Communication standard, how must employers keep safety data sheets (SDSs) for hazardous chemicals used on the job?",
+  "o": [
+   "Readily accessible to employees in their work area during each shift",
+   "Filed at the home office and mailed to the employee within 30 days of a written request",
+   "Posted only on the main office bulletin board",
+   "Kept by the supplier and shown at inspections"
+  ],
+  "e": "29 CFR 1910.1200(g)(8) (applied to construction by 1926.59) requires SDSs to be readily accessible during each work shift to employees in their work areas; electronic access is allowed if it creates no barrier.",
+  "r": "29 CFR 1910.1200(g)(8)"
+ },
+ {
+  "id": "NG22",
+  "t": 1,
+  "q": "On a building under construction, what is the maximum travel distance from any point of the protected area to the nearest fire extinguisher?",
+  "o": [
+   "100 feet",
+   "50 feet",
+   "75 feet",
+   "150 feet"
+  ],
+  "e": "29 CFR 1926.150(c)(1)(i): travel distance from any point of the protected area to the nearest fire extinguisher must not exceed 100 feet.",
+  "r": "29 CFR 1926.150(c)(1)(i)"
+ },
+ {
+  "id": "NG23",
+  "t": 1,
+  "q": "A one-story building under construction has a protected area of 20,000 square feet. What is the minimum number of 2A-rated fire extinguishers required by area alone?",
+  "o": [
+   "7",
+   "6",
+   "5",
+   "10"
+  ],
+  "e": "29 CFR 1926.150(c)(1)(i) requires one extinguisher rated at least 2A for each 3,000 sq ft of protected building area or major fraction thereof. 20,000 ÷ 3,000 = 6 full units with 2,000 sq ft left over; 2,000 sq ft is a major fraction of 3,000 (more than 1,500), so 6 + 1 = 7. The 100-ft travel-distance limit must also be met.",
+  "r": "29 CFR 1926.150(c)(1)(i)"
+ },
+ {
+  "id": "NG24",
+  "t": 1,
+  "q": "A jobsite has 65 workers. Under Table D-1 of 29 CFR 1926.51, what is the minimum toilet facility requirement?",
+  "o": [
+   "2 toilet seats and 2 urinals",
+   "1 toilet seat and 1 urinal",
+   "2 toilet seats and 1 urinal",
+   "3 toilet seats and 3 urinals"
+  ],
+  "e": "Table D-1: for 20 or more workers, 1 toilet seat and 1 urinal per 40 workers. 65 ÷ 40 = 1.6, round up to 2 of each.",
+  "r": "29 CFR 1926.51(c)(1) Table D-1"
+ },
+ {
+  "id": "NG25",
+  "t": 1,
+  "q": "A crane will work near an overhead power line of less than 350 kV. Instead of determining the line's voltage and using the Table A distances, the employer chooses the fixed-clearance option. How close may any part of the crane, load line or load come to the line?",
+  "o": [
+   "No closer than 20 feet",
+   "No closer than 10 feet",
+   "No closer than 6 feet",
+   "No closer than 15 feet"
+  ],
+  "e": "29 CFR 1926.1408(a)(2)(ii), Option (2): no part of the equipment, load line or load may come closer than 20 feet to the power line (1926.1408 covers lines up to 350 kV). Shorter Table A distances, such as 10 feet for lines up to 50 kV, can be used only under Option (3), after the voltage is determined.",
+  "r": "29 CFR 1926.1408(a)(2)"
+ },
+ {
+  "id": "NG26",
+  "t": 1,
+  "q": "Under the construction noise standard, what is the permissible daily exposure at a sound level of 95 dBA (slow response)?",
+  "o": [
+   "4 hours",
+   "8 hours",
+   "2 hours",
+   "1 hour"
+  ],
+  "e": "29 CFR 1926.52 Table D-2: 90 dBA for 8 hours, 95 dBA for 4 hours, 100 dBA for 2 hours. Above these, feasible controls and a hearing conservation program are required.",
+  "r": "29 CFR 1926.52 Table D-2"
+ },
+ {
+  "id": "NG27",
+  "t": 1,
+  "q": "Which event most commonly marks substantial completion of a project?",
+  "o": [
+   "The owner can occupy or use the work for its intended purpose",
+   "Every punch list item has been corrected and accepted in writing by the architect",
+   "Final payment and retainage have been released",
+   "The warranty period on all equipment has ended"
+  ],
+  "e": "Substantial completion is when the work is complete enough for the owner to occupy or use it as intended; remaining punch list items are finished afterward. It often starts warranties and stops liquidated damages.",
+  "r": "Common practice (project closeout)"
+ },
+ {
+  "id": "NG28",
+  "t": 1,
+  "q": "In the U.S. Green Building Council's LEED program, what are the certification levels from lowest to highest?",
+  "o": [
+   "Certified, Silver, Gold, Platinum",
+   "Bronze, Silver, Gold, Platinum",
+   "Basic, Silver, Gold, Diamond",
+   "Certified, Gold, Platinum, Diamond"
+  ],
+  "e": "LEED rating systems award points; projects reaching the thresholds earn Certified, Silver, Gold or Platinum, in that order.",
+  "r": "Common practice (Green Building Fundamentals / USGBC LEED)"
+ },
+ {
+  "id": "NS01",
+  "t": 2,
+  "q": "A trench in soil (not stable rock) will be 4.5 feet deep. When may workers enter it without a cave-in protective system?",
+  "o": [
+   "Only if a competent person examines the ground and finds no sign of a cave-in",
+   "Never; every trench of any depth needs shoring, sloping or a trench box before entry",
+   "Whenever the trench is less than 6 feet deep",
+   "Only if the spoil pile is at least 4 feet from the edge"
+  ],
+  "e": "29 CFR 1926.652(a)(1)(ii): a protective system is not required in excavations less than 5 feet deep when a competent person's examination gives no indication of a potential cave-in.",
+  "r": "29 CFR 1926.652(a)(1)"
+ },
+ {
+  "id": "NS02",
+  "t": 2,
+  "q": "A cohesive soil has an unconfined compressive strength of 1.8 tons per square foot, is not fissured, and has never been disturbed. How is it classified under OSHA Subpart P Appendix A?",
+  "o": [
+   "Type A",
+   "Type B",
+   "Type C",
+   "Stable rock"
+  ],
+  "e": "Appendix A: Type A is cohesive soil with unconfined compressive strength of 1.5 tsf or greater (and not fissured, disturbed or subject to vibration). Type B is over 0.5 but under 1.5 tsf; Type C is 0.5 tsf or less.",
+  "r": "29 CFR 1926 Subpart P App. A"
+ },
+ {
+  "id": "NS03",
+  "t": 2,
+  "q": "A clay that tests above 1.5 tsf is next to a highway with heavy truck traffic that causes vibration. How must it be classified?",
+  "o": [
+   "It cannot be Type A; classify it no better than Type B",
+   "It stays Type A because unconfined compressive strength alone governs the classification",
+   "It must be treated as stable rock",
+   "It becomes Type C automatically"
+  ],
+  "e": "Appendix A says no soil is Type A if it is subject to vibration from heavy traffic, pile driving or similar effects. The Type B definition expressly includes soil that meets the Type A strength requirement but is fissured or subject to vibration, so this clay is classified no better than Type B.",
+  "r": "29 CFR 1926 Subpart P App. A"
+ },
+ {
+  "id": "NS04",
+  "t": 2,
+  "q": "An 8-foot-deep excavation in Type C soil will be protected by simple sloping per Appendix B. How far back horizontally must each side slope extend from the bottom edge?",
+  "o": [
+   "12 feet",
+   "8 feet",
+   "6 feet",
+   "16 feet"
+  ],
+  "e": "Appendix B allows a maximum slope of 1½:1 (H:V) in Type C soil for excavations 20 ft deep or less: 1.5 × 8 ft = 12 ft horizontal on each side.",
+  "r": "29 CFR 1926 Subpart P App. B"
+ },
+ {
+  "id": "NS05",
+  "t": 2,
+  "q": "A 10-foot-deep trench in Type B soil has a 4-foot-wide bottom and both sides are sloped at the maximum allowed by Appendix B. What is the minimum top width?",
+  "o": [
+   "24 feet",
+   "14 feet",
+   "19 feet",
+   "34 feet"
+  ],
+  "e": "Type B maximum slope is 1:1 (H:V). Each side sets back 1 × 10 = 10 ft, so top width = 4 + 2 × 10 = 24 ft.",
+  "r": "29 CFR 1926 Subpart P App. B"
+ },
+ {
+  "id": "NS06",
+  "t": 2,
+  "q": "Workers are in a trench 5 feet deep. How must ladders or other means of egress be spaced?",
+  "o": [
+   "No more than 25 feet of lateral travel to reach one",
+   "No more than 50 feet of lateral travel for any employee to reach one",
+   "One at each end of the trench only",
+   "One ladder for every 100 feet of trench"
+  ],
+  "e": "29 CFR 1926.651(c)(2): trenches 4 feet or more deep need a stairway, ladder, ramp or other safe egress located so that no more than 25 feet of lateral travel is required.",
+  "r": "29 CFR 1926.651(c)(2)"
+ },
+ {
+  "id": "NS07",
+  "t": 2,
+  "q": "How close to the edge of an excavation may the excavated spoil pile be placed, if no retaining device is used?",
+  "o": [
+   "No closer than 2 feet",
+   "No closer than 1 foot",
+   "No closer than 4 feet",
+   "No closer than 5 feet"
+  ],
+  "e": "29 CFR 1926.651(j)(2): materials and equipment must be kept at least 2 feet from the edge of excavations, or held back by retaining devices, or both.",
+  "r": "29 CFR 1926.651(j)(2)"
+ },
+ {
+  "id": "NS08",
+  "t": 2,
+  "q": "A trench near a former fuel station may contain an oxygen-deficient or hazardous atmosphere. Before workers enter, when must the atmosphere be tested?",
+  "o": [
+   "When the excavation is greater than 4 feet deep",
+   "Only when the excavation is deeper than 20 feet and longer than 100 feet",
+   "Only after a worker reports an odor",
+   "When the trench is longer than 50 feet"
+  ],
+  "e": "29 CFR 1926.651(g)(1)(i): where oxygen deficiency or a hazardous atmosphere exists or could reasonably be expected, the atmosphere must be tested before employees enter excavations greater than 4 feet deep.",
+  "r": "29 CFR 1926.651(g)(1)(i)"
+ },
+ {
+  "id": "NS09",
+  "t": 2,
+  "q": "An excavation removes 1,000 bank cubic yards of soil with a swell factor of 25%. Trucks haul 12 loose cubic yards per load. How many truck loads are needed?",
+  "o": [
+   "105",
+   "84",
+   "100",
+   "125"
+  ],
+  "e": "Loose volume = 1,000 × 1.25 = 1,250 LCY. Loads = 1,250 ÷ 12 = 104.2, round up to 105 loads.",
+  "r": "Common practice (earthwork estimating)"
+ },
+ {
+  "id": "NS10",
+  "t": 2,
+  "q": "A building pad needs 2,000 compacted cubic yards of fill. The borrow soil shrinks 15% from bank to compacted condition. About how many bank cubic yards must be excavated?",
+  "o": [
+   "2,353 BCY",
+   "2,300 BCY",
+   "1,700 BCY",
+   "2,150 BCY"
+  ],
+  "e": "Compacted = bank × (1 − 0.15), so bank = 2,000 ÷ 0.85 = 2,352.9 ≈ 2,353 BCY.",
+  "r": "Common practice (earthwork estimating)"
+ },
+ {
+  "id": "NS11",
+  "t": 2,
+  "q": "A laboratory Proctor test gives a maximum dry density of 118 pcf. The specification requires 95% of maximum dry density. What is the minimum acceptable field dry density?",
+  "o": [
+   "112.1 pcf",
+   "113.0 pcf",
+   "110.5 pcf",
+   "124.2 pcf"
+  ],
+  "e": "Required density = 0.95 × 118 = 112.1 pcf. Field density tests (for example, nuclear gauge) are compared with this value.",
+  "r": "Common practice (soil compaction / Proctor test)"
+ },
+ {
+  "id": "NS12",
+  "t": 2,
+  "q": "Why do specifications require structural fill to be placed and compacted in thin lifts (often 6 to 12 inches loose) instead of one deep layer?",
+  "o": [
+   "Compaction energy drops with depth, so thick layers stay loose at the bottom",
+   "Thin lifts let the soil dry out faster after rain so less water truck time is needed",
+   "Thin lifts increase the swell factor of the soil",
+   "Thin lifts reduce the number of density tests required"
+  ],
+  "e": "Rollers and compactors are effective only to a limited depth; placing fill in thin lifts lets each layer reach the specified density throughout.",
+  "r": "Common practice (earthwork)"
+ },
+ {
+  "id": "NS13",
+  "t": 2,
+  "q": "Before a contractor begins excavating on a commercial site, what step is required to find buried utilities?",
+  "o": [
+   "Contact 811 a few business days ahead and wait for marks",
+   "Rely on the utility locations shown on the boundary survey and the civil drawings",
+   "Pothole only where the plans show gas lines",
+   "Call 911 to report the planned excavation"
+  ],
+  "e": "29 CFR 1926.651(b) requires the estimated location of utilities to be determined and utility owners contacted before excavation. 811 is the national before-you-dig service; contact it a few business days before digging and confirm all utilities have responded.",
+  "r": "29 CFR 1926.651(b); 811"
+ },
+ {
+  "id": "NS14",
+  "t": 2,
+  "q": "Under federal Clean Water Act rules, which construction project needs NPDES stormwater permit coverage?",
+  "o": [
+   "One disturbing 1 acre or more, or less if part of a larger common plan",
+   "Only projects disturbing 5 acres or more, regardless of any larger plan of development",
+   "Only projects located next to a river or lake",
+   "Any project that removes more than 1,000 cubic yards"
+  ],
+  "e": "EPA: a permit is required for stormwater discharges from construction disturbing 1 or more acres, or less than 1 acre if part of a common plan of development or sale that will ultimately disturb 1 or more acres.",
+  "r": "EPA NPDES construction stormwater"
+ },
+ {
+  "id": "NS15",
+  "t": 2,
+  "q": "Under EPA's Construction General Permit, when must sediment be removed from behind a silt fence used as perimeter control?",
+  "o": [
+   "Before it builds up to one-half of the fence's above-ground height",
+   "Only after the project reaches final stabilization and the Notice of Termination is filed",
+   "When it reaches the top of the fence",
+   "Once each month regardless of buildup"
+  ],
+  "e": "2022 EPA CGP Part 2.2.3b: remove sediment before it has accumulated to one-half of the above-ground height of any perimeter control.",
+  "r": "EPA 2022 CGP Part 2.2.3"
+ },
+ {
+  "id": "NS16",
+  "t": 2,
+  "q": "A site covered by EPA's Construction General Permit (not discharging to impaired or high-quality waters) chooses the less frequent inspection schedule. How often must the site be inspected?",
+  "o": [
+   "Every 14 days and within 24 hours of a 0.25-inch storm",
+   "Every 30 days and within 24 hours after any measurable rainfall on the site",
+   "Every 7 days and within 48 hours of a 1-inch storm",
+   "Every 21 days and after each snowmelt"
+  ],
+  "e": "2022 CGP Part 4.2: inspect at least once every 7 calendar days, or once every 14 calendar days and within 24 hours of a storm producing 0.25 inch or more of rain in 24 hours.",
+  "r": "EPA 2022 CGP Part 4.2"
+ },
+ {
+  "id": "NS17",
+  "t": 2,
+  "q": "A building site has weak soil near the surface and a dense bearing stratum at depth. Which pile type transfers load mainly through its tip into that firm layer?",
+  "o": [
+   "End-bearing pile",
+   "Friction pile",
+   "Batter pile used for lateral load",
+   "Sheet pile"
+  ],
+  "e": "End-bearing piles carry load mainly through the tip seated in a firm stratum; friction piles carry load mainly through skin friction along their length. Sheet piles retain earth rather than support vertical loads.",
+  "r": "Common practice (foundations / piles)"
+ },
+ {
+  "id": "NC01",
+  "t": 3,
+  "q": "A building slab measures 80 ft by 50 ft and is to be placed 5 in. thick. Before adding any allowance for waste, how many cubic yards of concrete are needed?",
+  "o": [
+   "61.7 cubic yards",
+   "74.1 cubic yards",
+   "185.2 cubic yards",
+   "55.6 cubic yards"
+  ],
+  "e": "Volume = 80 ft × 50 ft × (5/12) ft = 1,666.7 cu ft; 1,666.7 ÷ 27 = 61.7 cu yd. A common error is using 6 in. (0.5 ft) instead of 5 in., which gives 74.1 cu yd.",
+  "r": "Common practice (concrete quantity estimating)"
+ },
+ {
+  "id": "NC02",
+  "t": 3,
+  "q": "A finisher wants to add extra water to a truckload of concrete at the site so it will be easier to place. What is the main effect of adding water beyond the approved mix design?",
+  "o": [
+   "It raises the water-cement ratio and lowers strength",
+   "It lowers the slump and makes the mix harder to place and finish",
+   "It speeds up hydration and increases early strength",
+   "It improves bond to reinforcing steel and reduces cracking"
+  ],
+  "e": "Adding water raises the water-cement ratio, which increases slump but reduces compressive strength and durability and increases shrinkage. Workability should instead be adjusted within the approved mix design (for example, with water-reducing admixtures). Common practice.",
+  "r": "Common practice (concrete mix design)"
+ },
+ {
+  "id": "NC03",
+  "t": 3,
+  "q": "The specified compressive strength (f'c) of structural concrete is normally verified by breaking standard test cylinders at what age, unless the specifications state otherwise?",
+  "o": [
+   "28 days",
+   "7 days",
+   "14 days",
+   "56 days"
+  ],
+  "e": "Specified compressive strength is normally based on cylinder tests at 28 days. Earlier breaks (such as 7 days) are often made to track strength gain, but acceptance is usually judged at 28 days unless the project specifies another age. Common practice.",
+  "r": "Common practice (ACI-based concrete testing)"
+ },
+ {
+  "id": "NC04",
+  "t": 3,
+  "q": "Exterior concrete paving in a northern climate will be exposed to repeated freezing and thawing and to deicing salts. Which mix feature most directly improves its resistance to freeze-thaw damage?",
+  "o": [
+   "Using an air-entraining admixture",
+   "Using an accelerating admixture",
+   "Increasing the slump of the mix",
+   "Adding extra water during finishing"
+  ],
+  "e": "Air entrainment creates tiny, evenly spaced air bubbles that relieve the pressure of freezing water in the paste, greatly improving freeze-thaw and scaling resistance. Accelerators only speed setting, and extra water weakens the surface. Common practice.",
+  "r": "Common practice (concrete durability)"
+ },
+ {
+  "id": "NC05",
+  "t": 3,
+  "q": "Under OSHA's concrete construction rules, what must be done with protruding reinforcing steel that workers could fall onto or into?",
+  "o": [
+   "It must be guarded to eliminate the hazard of impalement",
+   "It must be bent over at a right angle before work starts",
+   "It must be painted a high-visibility color and flagged",
+   "It must be cut flush with the concrete before each shift ends"
+  ],
+  "e": "29 CFR 1926.701(b) requires that all protruding reinforcing steel onto and into which employees could fall be guarded to eliminate the hazard of impalement (for example, with rated rebar caps or troughs). Painting or flagging alone does not prevent impalement.",
+  "r": "29 CFR 1926.701(b)"
+ },
+ {
+  "id": "NC06",
+  "t": 3,
+  "q": "A crew is stressing tendons in a post-tensioned slab. According to OSHA, which requirement applies during the tensioning operation?",
+  "o": [
+   "Only employees essential to the operation may be behind the jack",
+   "All employees must stay at least 50 feet from the stressing end",
+   "Tensioning may be done only after the slab reaches 28-day strength",
+   "A registered engineer must stand at the jack during each pull"
+  ],
+  "e": "29 CFR 1926.701(c)(1) prohibits any employee except those essential to the post-tensioning operation from being behind the jack during tensioning, and 1926.701(c)(2) requires signs and barriers to limit access to the post-tensioning area. OSHA does not set a fixed distance.",
+  "r": "29 CFR 1926.701(c)(1)-(2)"
+ },
+ {
+  "id": "NC07",
+  "t": 3,
+  "q": "Under OSHA, when may forms and shores for an elevated concrete slab be removed?",
+  "o": [
+   "When the employer determines the concrete can carry its weight and imposed loads",
+   "When the concrete has cured for at least 7 days, regardless of any cylinder test results",
+   "When the concrete surface is hard enough that it cannot be scratched",
+   "When the finishing crew has completed its work and left the deck area"
+  ],
+  "e": "29 CFR 1926.703(e)(1) says forms and shores (other than for slabs on grade and slip forms) may not be removed until the employer determines the concrete has gained enough strength to support its weight and superimposed loads, based on the plans and specifications or on appropriate ASTM compressive-strength tests.",
+  "r": "29 CFR 1926.703(e)(1)"
+ },
+ {
+  "id": "NM01",
+  "t": 4,
+  "q": "A masonry contractor needs the mortar with the highest compressive strength for a heavily loaded below-grade foundation wall. Which ASTM C270 mortar type has the highest compressive strength?",
+  "o": [
+   "Type M",
+   "Type S",
+   "Type N",
+   "Type O"
+  ],
+  "e": "Of the mortar types M, S, N and O, Type M has the highest compressive strength, followed by S, N and O. Types M and S are both used for foundations and below-grade work; Type N is a general-purpose above-grade mortar and Type O is a low-strength mortar for non-load-bearing interior work. Common practice.",
+  "r": "Common practice (ASTM C270 mortar types)"
+ },
+ {
+  "id": "NM02",
+  "t": 4,
+  "q": "A wall of standard CMU (nominal 8 in. × 8 in. × 16 in.) is 60 ft long and 12 ft high and has one 12 ft wide × 8 ft high opening. Before waste, about how many blocks are needed?",
+  "o": [
+   "702 blocks",
+   "810 blocks",
+   "624 blocks",
+   "737 blocks"
+  ],
+  "e": "Net area = 60 × 12 − 12 × 8 = 720 − 96 = 624 sq ft. Each block's nominal face is 8 in. × 16 in. = 128 sq in. = 0.889 sq ft, so 1.125 blocks per sq ft; 624 × 1.125 = 702 blocks. Using the gross area (no opening deduction) gives 810.",
+  "r": "Common practice (masonry quantity estimating)"
+ },
+ {
+  "id": "NM03",
+  "t": 4,
+  "q": "A masonry crew is building a 14 ft high CMU wall. Under OSHA, how wide must the limited access zone be on the unscaffolded side of the wall?",
+  "o": [
+   "18 ft",
+   "14 ft",
+   "21 ft",
+   "28 ft"
+  ],
+  "e": "29 CFR 1926.706(a)(1)-(2) requires a limited access zone whenever a masonry wall is being built, equal to the height of the wall plus 4 ft and running the entire length of the wall: 14 ft + 4 ft = 18 ft. Only employees actively building the wall may enter it.",
+  "r": "29 CFR 1926.706(a)"
+ },
+ {
+  "id": "NM04",
+  "t": 4,
+  "q": "In a brick veneer wall over a wood-framed backup, what is the main purpose of the corrugated metal ties installed in the mortar joints?",
+  "o": [
+   "To anchor the veneer laterally to the backup wall",
+   "To carry the veneer's weight down to the foundation",
+   "To act as a vapor retarder behind the brick",
+   "To create weep openings at the base of the wall"
+  ],
+  "e": "Veneer ties connect the brick veneer to the structural backup so the veneer can resist wind and other lateral loads; the veneer's own weight is carried by the foundation or by shelf angles and lintels. Weeps and flashing handle drainage. Common practice.",
+  "r": "Common practice (masonry veneer construction)"
+ },
+ {
+  "id": "NM05",
+  "t": 4,
+  "q": "Masonry work will continue during freezing weather. Which practice is generally accepted for cold-weather masonry construction?",
+  "o": [
+   "Keep materials from freezing and protect new work while the mortar cures",
+   "Add antifreeze compounds to the mortar instead of heating the masonry materials",
+   "Lay units on snow-covered courses if the snow is lightly brushed off",
+   "Use extra mixing water so the mortar stays workable in cold weather"
+  ],
+  "e": "Cold-weather masonry practice calls for heating or protecting materials so they are not frozen when used, never laying on frozen or snow-covered surfaces, and covering and protecting new work so the mortar can cure before it freezes. Antifreeze admixtures and extra water are not accepted substitutes. Common practice.",
+  "r": "Common practice (cold-weather masonry)"
+ },
+ {
+  "id": "NL01",
+  "t": 5,
+  "q": "An ironworker is bolting up beams on a walking/working surface with an unprotected edge 20 ft above the floor below; the worker is not a connector and is not in a controlled decking zone. Under OSHA Subpart R, what is required?",
+  "o": [
+   "Fall protection, because the edge is more than 15 ft above a lower level",
+   "No fall protection until the work is more than two stories or 30 ft above the floor",
+   "Fall protection only if the deck below has not yet been installed",
+   "No fall protection, because bolting is part of steel erection work"
+  ],
+  "e": "29 CFR 1926.760(a)(1) requires employees engaged in steel erection on a walking/working surface with an unprotected side or edge more than 15 ft above a lower level to be protected by guardrails, safety nets, personal fall arrest, positioning or fall restraint systems. The two-story/30-ft limit applies only to connectors and CDZ workers.",
+  "r": "29 CFR 1926.760(a)(1)"
+ },
+ {
+  "id": "NL02",
+  "t": 5,
+  "q": "Under OSHA Subpart R, connectors must be protected from falls of more than which height above a lower level?",
+  "o": [
+   "Two stories or 30 ft, whichever is less",
+   "Two stories or 30 ft, whichever is greater",
+   "15 ft, regardless of the number of stories",
+   "Three stories or 40 ft, whichever is less"
+  ],
+  "e": "29 CFR 1926.760(b)(1) requires connectors to be protected from fall hazards of more than two stories or 30 ft above a lower level, whichever is less. Between 15 and 30 ft, connectors must have fall arrest, positioning or restraint equipment and be able to tie off under 1926.760(b)(3).",
+  "r": "29 CFR 1926.760(b)(1)"
+ },
+ {
+  "id": "NL03",
+  "t": 5,
+  "q": "During final placing of a solid web steel beam, when may the load be released from the crane's hoisting line?",
+  "o": [
+   "After it is secured with at least two wrench-tight bolts per connection",
+   "After one bolt is installed at each end and tightened by hand",
+   "After the connector has tack-welded both ends of the member",
+   "After the beam is plumbed and the complete bolt pattern is installed and fully tightened"
+  ],
+  "e": "29 CFR 1926.756(a)(1) says the load may not be released from the hoisting line until the members are secured with at least two bolts per connection, of the size and strength shown on the erection drawings, drawn up wrench-tight or the equivalent specified by the project structural engineer of record.",
+  "r": "29 CFR 1926.756(a)(1)"
+ },
+ {
+  "id": "NL04",
+  "t": 5,
+  "q": "A steel erector sets up a controlled decking zone (CDZ) for leading-edge metal deck installation. Under OSHA, what is the maximum size of the CDZ measured from any leading edge?",
+  "o": [
+   "90 ft wide and 90 ft deep",
+   "60 ft wide and 60 ft deep",
+   "120 ft wide and 90 ft deep",
+   "100 ft wide and 100 ft deep"
+  ],
+  "e": "29 CFR 1926.760(c) limits a CDZ to no more than 90 ft wide and 90 ft deep from any leading edge, marked by control lines or the equivalent. Other limits: it is allowed only over 15 ft and up to 30 ft above a lower level, unsecured decking may not exceed 3,000 sq ft, and final deck attachment is not allowed in the CDZ.",
+  "r": "29 CFR 1926.760(c)"
+ },
+ {
+  "id": "NL05",
+  "t": 5,
+  "q": "Open web steel joists are being erected with a span equal to the span listed in OSHA's Subpart R Table A, so bolted diagonal erection bridging is required. Which rule applies until that bridging is installed and anchored?",
+  "o": [
+   "Hoisting cables stay attached and only one employee may be on the joist",
+   "Hoisting cables may be released once both joist ends are welded",
+   "Up to two employees may walk the joist to install the remaining bridging rows",
+   "Employees may use the joist itself as a fall arrest anchorage point"
+  ],
+  "e": "29 CFR 1926.757(d)(1) requires a row of bolted diagonal erection bridging near midspan for such joists; hoisting cables may not be released until it is installed and anchored, and no more than one employee may be on these spans until all other bridging is installed. Under 1926.757(a)(9), joists may not be used as fall arrest anchorages without a qualified person's written approval.",
+  "r": "29 CFR 1926.757(d)(1), (a)(9)"
+ },
+ {
+  "id": "NL06",
+  "t": 5,
+  "q": "After metal roof deck is placed, a temporary cover is installed over a roof opening. Under OSHA Subpart R, how strong must the cover be?",
+  "o": [
+   "Able to support twice the weight of the workers, equipment and materials",
+   "Able to support the weight of one worker plus 50 pounds of tools",
+   "Able to support the design roof live load shown on the drawings",
+   "Able to support four times the weight of the heaviest worker expected on the job"
+  ],
+  "e": "29 CFR 1926.754(e)(3)(i) requires covers for roof and floor openings to support, without failure, twice the weight of the employees, equipment and materials that may be on them at any one time; they must also be secured against displacement and marked \"HOLE\" or \"COVER\" or painted high-visibility.",
+  "r": "29 CFR 1926.754(e)(3)"
+ },
+ {
+  "id": "NL07",
+  "t": 5,
+  "q": "A floor framing package includes 14 beams designated W16x40, each 28 ft long. What is the total weight of these beams in tons?",
+  "o": [
+   "7.84 tons",
+   "15.68 tons",
+   "5.10 tons",
+   "8.96 tons"
+  ],
+  "e": "In a W16x40, 16 is the nominal depth in inches and 40 is the weight in pounds per linear foot. Weight = 14 × 28 ft × 40 lb/ft = 15,680 lb; 15,680 ÷ 2,000 = 7.84 tons.",
+  "r": "Common practice (AISC shape designations)"
+ },
+ {
+  "id": "NW01",
+  "t": 6,
+  "q": "A framing plan calls for nominal 2x10 floor joists of surfaced dry softwood lumber. What are the actual dimensions of each joist?",
+  "o": [
+   "1-1/2 in. × 9-1/4 in.",
+   "2 in. × 10 in.",
+   "1-3/4 in. × 9-1/2 in.",
+   "1-1/2 in. × 9-1/2 in."
+  ],
+  "e": "Nominal sizes are before surfacing; a surfaced dry 2x10 is 1-1/2 in. × 9-1/4 in. (2-in. nominal thickness surfaces to 1-1/2 in., and widths of 8 in. and over lose 3/4 in.). Common practice under standard softwood lumber sizing.",
+  "r": "Common practice (standard softwood lumber sizes)"
+ },
+ {
+  "id": "NW02",
+  "t": 6,
+  "q": "An order calls for 40 pieces of 2x12 lumber, each 16 ft long. How many board feet are in the order?",
+  "o": [
+   "1,280 board feet",
+   "1,024 board feet",
+   "900 board feet",
+   "15,360 board feet"
+  ],
+  "e": "Board feet = thickness (in.) × width (in.) × length (ft) ÷ 12, using nominal sizes. Each piece = 2 × 12 × 16 ÷ 12 = 32 BF; 40 × 32 = 1,280 BF. Forgetting to divide by 12 gives 15,360.",
+  "r": "Common practice (lumber estimating)"
+ },
+ {
+  "id": "NW03",
+  "t": 6,
+  "q": "A framing crew is setting prefabricated wood roof trusses. Following general BCSI principles, what should be done with the first truss set?",
+  "o": [
+   "Brace it securely, such as with ground bracing, before setting more trusses",
+   "Leave it free so it can be adjusted after all of the remaining trusses are set",
+   "Fasten only its heel connections and rely on sheathing for stability",
+   "Use it as the lifting point for the following trusses in the bundle"
+  ],
+  "e": "BCSI guidance treats the first truss as the anchor for the whole set: it must be securely braced (for example, ground bracing) before other trusses are attached to it, and temporary lateral restraint and diagonal bracing are added as each truss is placed. Unbraced trusses can domino and collapse. Common practice.",
+  "r": "Common practice (BCSI truss installation guidance)"
+ },
+ {
+  "id": "NW04",
+  "t": 6,
+  "q": "A plumber wants to run a drain line through a floor framed with prefabricated wood I-joists. Which action is generally prohibited by I-joist manufacturers?",
+  "o": [
+   "Cutting or notching the top or bottom flange",
+   "Drilling a round hole in the web within the allowed zone",
+   "Using the manufacturer's pre-scored knockouts in the web",
+   "Adding blocking between joists at the bearing points"
+  ],
+  "e": "The flanges of an I-joist resist bending, so manufacturers prohibit cutting, notching or drilling them. Holes are generally allowed only in the web, within the sizes and locations in the manufacturer's hole chart. Common practice for engineered wood products.",
+  "r": "Common practice (engineered wood I-joist installation)"
+ },
+ {
+  "id": "NW05",
+  "t": 6,
+  "q": "A wood sill plate will rest directly on a concrete foundation. What type of lumber is commonly required for the sill plate?",
+  "o": [
+   "Preservative-treated or naturally durable wood",
+   "Fire-retardant-treated lumber of any wood species",
+   "Untreated kiln-dried lumber with a primer coat",
+   "Engineered LVL with a factory-applied sealer"
+  ],
+  "e": "Wood in direct contact with concrete or masonry that is in contact with the ground can absorb moisture and decay, so building codes and common practice require preservative-treated (or naturally durable) wood for sill plates on foundations. Fire-retardant treatment does not provide decay resistance. Fasteners in treated wood should be corrosion-resistant.",
+  "r": "Common practice (wood decay protection)"
+ },
+ {
+  "id": "NW06",
+  "t": 6,
+  "q": "A lumber sample weighs 23.8 oz before drying and 20.0 oz after oven drying. What is its moisture content, using the standard oven-dry basis?",
+  "o": [
+   "19.0%",
+   "16.0%",
+   "23.8%",
+   "3.8%"
+  ],
+  "e": "Moisture content = (wet weight − oven-dry weight) ÷ oven-dry weight × 100 = (23.8 − 20.0) ÷ 20.0 × 100 = 19.0%. Dividing by the wet weight instead gives about 16.0%, which is a common error.",
+  "r": "Common practice (wood moisture content)"
+ },
+ {
+  "id": "NT01",
+  "t": 7,
+  "q": "A gable roof has two rectangular planes, each measuring 64 ft along the eave by 22 ft from eave to ridge (measured along the slope). Allowing 10% for waste, how many squares of shingles should be ordered, rounded up to the next whole square?",
+  "o": [
+   "31 squares",
+   "29 squares",
+   "28 squares",
+   "34 squares"
+  ],
+  "e": "Roof area = 2 × 64 × 22 = 2,816 sq ft = 28.16 squares (1 square = 100 sq ft). With 10% waste: 28.16 × 1.10 = 30.98, so order 31 squares.",
+  "r": "Common practice (roofing estimating)"
+ },
+ {
+  "id": "NT02",
+  "t": 7,
+  "q": "A basement wall will be below the groundwater table and subject to hydrostatic pressure. Which below-grade moisture protection is appropriate?",
+  "o": [
+   "Waterproofing membrane system",
+   "Dampproofing with asphalt spray coat",
+   "Cementitious parge coat only",
+   "Polyethylene vapor retarder on the interior face"
+  ],
+  "e": "Dampproofing only resists moisture/vapor in soil without hydrostatic pressure; where water pressure exists (high water table), a waterproofing system designed to resist hydrostatic pressure is required. This is common practice and the distinction used in building codes.",
+  "r": "Common practice (below-grade waterproofing vs. dampproofing)"
+ },
+ {
+  "id": "NT03",
+  "t": 7,
+  "q": "Where a shingled sloped roof meets a vertical sidewall, which flashing method is normally used along the intersection, with each piece lapped under the overlying shingle course?",
+  "o": [
+   "Step flashing covered by counterflashing",
+   "A single continuous L-shaped valley flashing",
+   "Drip edge installed along the sidewall",
+   "Pitch pan filled with sealant at each course"
+  ],
+  "e": "Individual step flashing pieces are woven with each shingle course so water is shed down the roof, and counterflashing (or the wall's weather barrier/cladding) laps over the vertical legs. A single continuous piece would channel water behind the shingles. Common practice.",
+  "r": "Common practice (roof flashing)"
+ },
+ {
+  "id": "NT04",
+  "t": 7,
+  "q": "In a building in a cold, heating-dominated climate, where should the vapor retarder in an insulated exterior wall generally be placed?",
+  "o": [
+   "On the warm (interior) side of the insulation",
+   "On the cold (exterior) side of the sheathing",
+   "Exactly at the middle of the insulation thickness",
+   "Directly behind the exterior cladding layer"
+  ],
+  "e": "Warm, moist interior air diffuses outward; placing the vapor retarder on the warm (interior) side keeps vapor from reaching cold surfaces within the wall where it would condense. Common practice for heating climates.",
+  "r": "Common practice (building science)"
+ },
+ {
+  "id": "NT05",
+  "t": 7,
+  "q": "A wall assembly has these R-values: inside air film 0.68, gypsum board 0.45, batt insulation 13, sheathing 0.62, continuous insulation 5, and cladding plus outside air film 0.25. For 1,200 sq ft of this wall and a 50°F indoor-outdoor temperature difference, what is the conductive heat loss?",
+  "o": [
+   "3,000 Btu/h",
+   "4,615 Btu/h",
+   "2,500 Btu/h",
+   "60,000 Btu/h"
+  ],
+  "e": "R-values in series add: 0.68 + 0.45 + 13 + 0.62 + 5 + 0.25 = 20.0, so U = 1/20 = 0.05 Btu/h·ft²·°F. Q = U × A × ΔT = 0.05 × 1,200 × 50 = 3,000 Btu/h.",
+  "r": "Common practice (heat transfer, Q = U·A·ΔT)"
+ },
+ {
+  "id": "NT06",
+  "t": 7,
+  "q": "When installing a sealant joint between precast panels, why is a closed-cell backer rod (or bond-breaker tape) placed in the joint before the sealant?",
+  "o": [
+   "To prevent three-sided adhesion and control sealant depth",
+   "To provide the main waterproofing barrier in the joint",
+   "To act as an adhesive primer for both of the concrete joint faces",
+   "To transfer structural loads between adjacent panels"
+  ],
+  "e": "The backer rod sets the sealant depth (typical hourglass profile) and acts as a bond breaker so the sealant adheres only to the two joint faces; three-sided adhesion restrains movement and causes the sealant to tear. Common practice.",
+  "r": "Common practice (joint sealants)"
+ },
+ {
+  "id": "ND01",
+  "t": 8,
+  "q": "Hollow metal door frames in a new masonry wall are usually welded frames rather than knock-down frames. When are they normally installed?",
+  "o": [
+   "Set and braced before the masonry is laid around them",
+   "Installed after the masonry wall is complete and cured",
+   "Installed after finish painting of the wall",
+   "Set after the door leaf and hardware are hung"
+  ],
+  "e": "Welded frames are set plumb and braced (with spreaders) first, then the mason builds the wall around them, anchoring and often grouting the jambs. Knock-down frames are typically slipped over finished drywall partitions. Common practice.",
+  "r": "Common practice (hollow metal frames)"
+ },
+ {
+  "id": "ND02",
+  "t": 8,
+  "q": "A superintendent finds that a painter has painted over the fire-rating label on a hollow metal door frame. What is the main concern?",
+  "o": [
+   "The label must stay legible to show the assembly is rated",
+   "The paint will void the hardware manufacturer's warranty",
+   "The frame must be replaced with a heavier gauge frame",
+   "The door must be rehung with three new ball-bearing hinges"
+  ],
+  "e": "Fire door and frame labels are the inspector's evidence that the assembly is listed; labels must not be removed, painted over, or made illegible (general NFPA 80 principle). An illegible label can cause the opening to fail inspection or require field relabeling.",
+  "r": "Common practice (fire door assemblies, NFPA 80 general principle)"
+ },
+ {
+  "id": "ND03",
+  "t": 8,
+  "q": "Which feature is required for a swinging fire-rated door assembly to perform as intended?",
+  "o": [
+   "It must be self-closing (or automatic-closing) and positive-latching",
+   "It must include a full-height vision panel of polished wired glass lites",
+   "It must swing toward the space with the higher fire hazard",
+   "It must be fitted with a hold-open magnet on every door"
+  ],
+  "e": "A fire door only protects the opening when it is closed and latched, so swinging fire door assemblies must close by themselves (or automatically on alarm) and latch positively. Common practice and general NFPA 80 principle.",
+  "r": "Common practice (fire door assemblies, NFPA 80 general principle)"
+ },
+ {
+  "id": "ND04",
+  "t": 8,
+  "q": "Glass is being installed in the leaf of a side-hinged swinging door. Building codes treat this as a hazardous location. What kind of glazing is required?",
+  "o": [
+   "Safety glazing, such as tempered or laminated glass",
+   "Annealed float glass of at least 1/4-inch nominal thickness",
+   "Low-E insulating glass with a spacer warm edge",
+   "Tinted heat-strengthened glass of any thickness"
+  ],
+  "e": "Glazing in swinging doors is a hazardous location where people may impact the glass, so safety glazing (tempered, laminated, or other glazing passing the impact test and permanently marked) is required. Thickness or annealed glass alone does not qualify.",
+  "r": "Common practice (safety glazing in hazardous locations)"
+ },
+ {
+  "id": "ND05",
+  "t": 8,
+  "q": "Which statement correctly describes an aluminum curtain wall system compared with a storefront system?",
+  "o": [
+   "It hangs from the structure and spans multiple floors",
+   "It is a load-bearing wall that supports the floor framing",
+   "It sits in an opening and spans only one floor height",
+   "It is installed only at ground-floor entrances"
+  ],
+  "e": "A curtain wall is a non-load-bearing exterior wall anchored to the building frame (usually slab edges) and running past several floors, carrying only its own weight and wind loads. Storefront is typically set within an opening between floor and head, often at grade. Common practice.",
+  "r": "Common practice (glazed wall systems)"
+ },
+ {
+  "id": "NF01",
+  "t": 9,
+  "q": "What makes Type X gypsum board suitable for fire-resistance-rated wall and ceiling assemblies?",
+  "o": [
+   "Its core contains glass fibers and additives that resist shrinking and cracking in fire",
+   "Its paper faces are treated to resist mold growth in humid areas",
+   "Its core is made thinner and denser to reduce sound transmission between rooms on each floor",
+   "Its long edges are tapered so that joints can be finished smoothly"
+  ],
+  "e": "Type X board has a specially formulated core reinforced with glass fibers (and other additives) that holds together longer when exposed to fire, which is why tested rated assemblies call for it. Mold resistance, tapered edges and acoustic properties are unrelated. Common practice.",
+  "r": "Common practice (gypsum board types)"
+ },
+ {
+  "id": "NF02",
+  "t": 9,
+  "q": "A lobby wall will receive a semi-gloss paint and strong side lighting from tall windows. Which gypsum board finish level is recommended?",
+  "o": [
+   "Level 5",
+   "Level 4",
+   "Level 3",
+   "Level 2"
+  ],
+  "e": "Under the GA-214 finish levels, Level 5 adds a skim coat over the entire surface and is recommended where gloss/semi-gloss paint or critical (raking) lighting would reveal joint and texture differences. Level 4 suits flat paints and normal lighting.",
+  "r": "GA-214 finish levels (common practice)"
+ },
+ {
+  "id": "NF03",
+  "t": 9,
+  "q": "A room is 30 ft by 20 ft with 10-ft-high walls. Ignoring openings and waste, how many 4 ft × 10 ft gypsum board sheets are needed to cover one face of all four walls?",
+  "o": [
+   "25 sheets",
+   "20 sheets",
+   "15 sheets",
+   "40 sheets"
+  ],
+  "e": "Perimeter = 2 × (30 + 20) = 100 ft; wall area = 100 × 10 = 1,000 sq ft. Each sheet covers 4 × 10 = 40 sq ft, so 1,000 ÷ 40 = 25 sheets.",
+  "r": "Common practice (drywall estimating)"
+ },
+ {
+  "id": "NF04",
+  "t": 9,
+  "q": "Walls in a 40 ft × 25 ft room are 12 ft high and have 180 sq ft of door and window openings. The paint covers 350 sq ft per gallon and two coats are required. How many whole gallons should be purchased?",
+  "o": [
+   "8 gallons",
+   "4 gallons",
+   "7 gallons",
+   "9 gallons"
+  ],
+  "e": "Wall area = 2 × (40 + 25) × 12 = 1,560 sq ft; net = 1,560 − 180 = 1,380 sq ft. Two coats: 2,760 sq ft ÷ 350 = 7.89 gallons, so buy 8 gallons.",
+  "r": "Common practice (paint estimating)"
+ },
+ {
+  "id": "NF05",
+  "t": 9,
+  "q": "An owner wants acoustical ceiling tile that reduces reverberation inside an open office. Which rating should be compared between products?",
+  "o": [
+   "Noise Reduction Coefficient (NRC)",
+   "Ceiling Attenuation Class (CAC) rating",
+   "Sound Transmission Class (STC)",
+   "Light Reflectance (LR) value"
+  ],
+  "e": "NRC is the average fraction of sound a material absorbs and is the rating used to reduce reverberation within a room. CAC and STC describe blocking sound transmission between spaces, and LR concerns light. Common practice.",
+  "r": "Common practice (acoustical ceilings)"
+ },
+ {
+  "id": "NF06",
+  "t": 9,
+  "q": "Before vinyl tile or sheet resilient flooring is glued to a new concrete slab on grade, what test is commonly required to reduce the risk of adhesive failure?",
+  "o": [
+   "Slab moisture testing, such as in-situ relative humidity",
+   "Slump testing of the concrete used for the slab",
+   "Compaction testing of the subgrade soils beneath the slab",
+   "Rebound hammer testing of the slab's top surface"
+  ],
+  "e": "Excess moisture vapor emission from concrete is a leading cause of resilient flooring adhesive failure, so flooring manufacturers commonly require moisture testing (in-situ RH probe or calcium chloride test) to meet their limits before installation. Common practice.",
+  "r": "Common practice (resilient flooring installation)"
+ },
+ {
+  "id": "NP01",
+  "t": 10,
+  "q": "In a variable air volume (VAV) HVAC system, how does a zone's terminal unit respond when the zone needs less cooling?",
+  "o": [
+   "It reduces the volume of supply air delivered to the zone",
+   "It raises the supply air temperature leaving the main air handler",
+   "It cycles the central chiller off until the zone warms",
+   "It increases the outdoor air brought in to that zone"
+  ],
+  "e": "A VAV terminal box modulates a damper to vary the airflow to its zone at a roughly constant supply air temperature; less cooling load means less air. Common practice.",
+  "r": "Common practice (HVAC systems)"
+ },
+ {
+  "id": "NP02",
+  "t": 10,
+  "q": "A rectangular supply duct is 24 in × 12 in and the design air velocity is 900 feet per minute. What airflow does the duct carry?",
+  "o": [
+   "1,800 cfm",
+   "2,160 cfm",
+   "900 cfm",
+   "259,200 cfm"
+  ],
+  "e": "Area = 24 × 12 = 288 sq in ÷ 144 = 2.0 sq ft. Q = V × A = 900 fpm × 2.0 sq ft = 1,800 cfm.",
+  "r": "Common practice (Q = V × A)"
+ },
+ {
+  "id": "NP03",
+  "t": 10,
+  "q": "Why is each plumbing fixture trap connected to a properly sized vent in a drain-waste-vent (DWV) system?",
+  "o": [
+   "To keep the trap seal from being siphoned or blown out",
+   "To let the fixture drain empty faster than the supply fills",
+   "To keep fresh air from entering the building sewer line",
+   "To trap solids before they enter the building drain line"
+  ],
+  "e": "The water seal in the trap blocks sewer gas; the vent equalizes pressure so flowing water downstream cannot siphon the seal out and back-pressure cannot push it out. Common practice.",
+  "r": "Common practice (DWV venting)"
+ },
+ {
+  "id": "NP04",
+  "t": 10,
+  "q": "A water supply line feeds a commercial boiler treated with chemicals, a high-hazard cross-connection subject to back-pressure. Which backflow prevention device is generally appropriate?",
+  "o": [
+   "Reduced-pressure zone (RPZ) assembly",
+   "Atmospheric vacuum breaker on the line",
+   "Single check valve with a test cock",
+   "Hose bibb vacuum breaker on the line"
+  ],
+  "e": "RPZ assemblies protect against both back-pressure and back-siphonage and are used for high-hazard (health hazard) connections. Atmospheric and hose-bibb vacuum breakers protect only against back-siphonage, and a single check valve, even with a test cock, is not accepted for high-hazard protection. Common practice.",
+  "r": "Common practice (backflow prevention)"
+ },
+ {
+  "id": "NP05",
+  "t": 10,
+  "q": "An unheated parking garage subject to freezing needs automatic sprinkler protection. Which system type is normally selected?",
+  "o": [
+   "Dry pipe system",
+   "Wet pipe system",
+   "Standpipe-only system",
+   "Residential wet system"
+  ],
+  "e": "A dry pipe system keeps the piping filled with pressurized air or nitrogen; water enters only when a sprinkler opens, so the piping will not freeze. A wet pipe system holds water at all times. Common practice.",
+  "r": "Common practice (fire sprinkler systems)"
+ },
+ {
+  "id": "NP06",
+  "t": 10,
+  "q": "During MEP coordination, a gravity sanitary drain must run 56 ft at a slope of 1/4 inch per foot. How much lower will the downstream invert be than the upstream invert?",
+  "o": [
+   "14 inches",
+   "11.2 inches",
+   "7 inches",
+   "18.7 inches"
+  ],
+  "e": "Drop = 56 ft × 0.25 in/ft = 14 in (1 ft 2 in). Because gravity piping needs this continuous fall and cannot be offset like pressure piping, it is usually given first priority in coordinating ceiling space. Common practice.",
+  "r": "Common practice (MEP coordination / drainage slope)"
+ },
+ {
+  "id": "NP07",
+  "t": 10,
+  "q": "After the HVAC system is installed and running, which activity measures and adjusts air and water flows at terminals and coils to match design values?",
+  "o": [
+   "Testing, adjusting, and balancing (TAB)",
+   "Duct leakage pressure testing before insulation",
+   "Factory start-up of the rooftop units",
+   "Hydrostatic testing of the hydronic piping"
+  ],
+  "e": "TAB is performed on the completed, operating system to measure and set airflows (diffusers, VAV boxes) and water flows to design values; it typically precedes final commissioning functional tests. Pressure and leakage tests are done earlier on piping and ducts. Common practice.",
+  "r": "Common practice (TAB and commissioning)"
+ },
+ {
+  "id": "NE01",
+  "t": 11,
+  "q": "Under OSHA, which temporary receptacle outlets on a construction site must have GFCI protection when the employer is not using an assured equipment grounding conductor program?",
+  "o": [
+   "120-volt, single-phase, 15- and 20-ampere outlets not part of permanent wiring",
+   "All outlets of any voltage, including all of the permanently wired building circuits",
+   "240-volt, three-phase outlets serving welders and heavy tools only",
+   "Only outlets fed from portable generators of more than 5 kW"
+  ],
+  "e": "29 CFR 1926.404(b)(1)(ii) requires approved GFCIs on all 120-volt, single-phase, 15- and 20-ampere receptacle outlets on construction sites that are not part of the permanent wiring and are used by employees; (b)(1)(i) allows an assured equipment grounding conductor program as the alternative.",
+  "r": "29 CFR 1926.404(b)(1)(i)–(ii)"
+ },
+ {
+  "id": "NE02",
+  "t": 11,
+  "q": "An electrician will work on a circuit that has been deenergized at a panelboard. Under OSHA's construction rules on lockout and tagging of circuits, what must be done at the points where the circuit could be energized?",
+  "o": [
+   "Render it inoperative and attach tags there",
+   "Post a warning sign at the building entrance",
+   "Ground only the neutral conductor at the panel",
+   "Notify the utility company before work begins"
+  ],
+  "e": "29 CFR 1926.417(b) requires deenergized equipment or circuits to be rendered inoperative with tags attached at all points where they could be energized, and 1926.417(c) requires tags that plainly identify the equipment or circuits being worked on.",
+  "r": "29 CFR 1926.417(b)–(c)"
+ },
+ {
+  "id": "NE03",
+  "t": 11,
+  "q": "A resistive heater with 12 ohms of resistance is connected to a 240-volt circuit. What current does it draw and how much power does it use?",
+  "o": [
+   "20 amperes and 4,800 watts",
+   "20 amperes and 2,880 watts",
+   "2,880 amperes and 240 watts",
+   "0.05 amperes and 12 watts"
+  ],
+  "e": "Ohm's law: I = V ÷ R = 240 ÷ 12 = 20 A. Power: P = V × I = 240 × 20 = 4,800 W (also V² ÷ R = 57,600 ÷ 12 = 4,800 W).",
+  "r": "Common practice (Ohm's law, P = V × I)"
+ },
+ {
+  "id": "NE04",
+  "t": 11,
+  "q": "In a building with wood or metal stud partitions, when should the electrical rough-in be inspected?",
+  "o": [
+   "After boxes and wiring are installed but before insulation and drywall cover them",
+   "After drywall is hung so that device boxes can be checked for flush mounting",
+   "After devices and cover plates are installed and the panel is energized",
+   "Before any boxes are installed, so that the device layout can be approved on the studs"
+  ],
+  "e": "Rough-in inspection must occur while boxes, raceways and conductors are still exposed, so it is scheduled before insulation and wall/ceiling cover; covering work before approval can force removal of finishes. Devices and trim are checked later at final inspection. Common practice.",
+  "r": "Common practice (electrical rough-in sequence)"
+ },
+ {
+  "id": "NK01",
+  "t": 12,
+  "q": "Two contractors form a domestic LLC together and file no entity-classification election. By default, how does the IRS classify the LLC for federal income tax purposes?",
+  "o": [
+   "As a partnership",
+   "As a C corporation",
+   "As a disregarded entity",
+   "As an S corporation subject to entity-level tax"
+  ],
+  "e": "IRS rules classify a domestic LLC with at least two members as a partnership unless it files Form 8832 to be treated as a corporation. A single-member LLC is disregarded by default. Either way, the members generally keep limited liability under state law.",
+  "r": "IRS – Limited Liability Company (LLC)"
+ },
+ {
+  "id": "NK02",
+  "t": 12,
+  "q": "A general contractor is organized as a C corporation and pays out part of its after-tax profit to its shareholders as dividends. What tax result does this create?",
+  "o": [
+   "The profit is taxed to the corporation and again to shareholders as dividends",
+   "The profit passes through and is taxed only once on the owners' personal returns",
+   "The dividends are tax-free because the corporation already paid tax on the profit",
+   "Only the corporation pays tax, and the shareholders pay self-employment tax on dividends"
+  ],
+  "e": "IRS guidance says a corporation's profit is taxed to the corporation when earned and taxed again to shareholders when it is paid out as dividends. This is the double tax that pass-through entities such as partnerships and S corporations generally avoid.",
+  "r": "IRS – Forming a Corporation"
+ },
+ {
+  "id": "NK03",
+  "t": 12,
+  "q": "A subcontractor signs a document agreeing to finish a job for a GC, but the GC promises nothing in return. Which basic element of an enforceable contract is missing?",
+  "o": [
+   "Consideration",
+   "Legal capacity",
+   "Lawful purpose",
+   "Mutual assent shown by a written signature"
+  ],
+  "e": "An enforceable contract needs offer and acceptance (mutual assent), consideration (something of value exchanged by each side), parties with capacity, and a lawful purpose. A promise given with nothing in return lacks consideration (general contract law).",
+  "r": "General U.S. contract law"
+ },
+ {
+  "id": "NK04",
+  "t": 12,
+  "q": "An owner signs a cost-plus-fee contract with a guaranteed maximum price (GMP). Actual reimbursable cost plus fee comes in above the GMP, and there are no approved change orders. Who normally pays the overrun?",
+  "o": [
+   "The contractor",
+   "The owner",
+   "The owner and contractor split it equally",
+   "The architect, through its professional liability policy"
+  ],
+  "e": "Under a cost-plus contract with a GMP, the owner reimburses cost plus fee only up to the guaranteed maximum. Costs above the GMP that are not covered by change orders are the contractor's responsibility. Savings below the GMP are often shared if the contract says so (common contract practice).",
+  "r": "Common practice (contract types)"
+ },
+ {
+  "id": "NK05",
+  "t": 12,
+  "q": "Which contract type best fits a road project where the total cubic yards of rock excavation cannot be known until the work is done?",
+  "o": [
+   "Unit price contract",
+   "Lump sum (stipulated sum) contract",
+   "Design-build contract with a fixed price",
+   "Cost-plus contract with a guaranteed maximum price"
+  ],
+  "e": "A unit price contract pays a set price per unit (e.g., per cubic yard). Final payment is based on measured quantities, so it suits work where quantities are uncertain. A lump sum puts all the quantity risk on the contractor (common contract practice).",
+  "r": "Common practice (contract types)"
+ },
+ {
+  "id": "NK06",
+  "t": 12,
+  "q": "An owner wants one firm to be contractually responsible for both the design and the construction of a new warehouse. Which project delivery method is this?",
+  "o": [
+   "Design-build",
+   "Design-bid-build",
+   "Construction manager as agent",
+   "Multiple prime contracting"
+  ],
+  "e": "In design-build, the owner holds one contract with an entity that provides both design and construction, giving single-point responsibility. In design-bid-build, the owner contracts separately with the designer and then the low-bid builder (common practice).",
+  "r": "Common practice (project delivery methods)"
+ },
+ {
+  "id": "NK07",
+  "t": 12,
+  "q": "Under construction manager at risk (CMAR), what role does the construction manager usually take once the design is far enough along?",
+  "o": [
+   "It holds the trade contracts and commits to a guaranteed maximum price",
+   "It advises the owner for a fee and holds no trade contracts",
+   "It prepares the design and stamps the construction drawings",
+   "It inspects the work for the building department in place of the owner's staff"
+  ],
+  "e": "A CM at risk gives preconstruction advice and then takes on the construction risk, normally committing to a GMP and holding the subcontracts. A CM as agent (agency CM) only advises the owner and does not guarantee the cost (common practice).",
+  "r": "Common practice (project delivery methods)"
+ },
+ {
+  "id": "NK08",
+  "t": 12,
+  "q": "A low bidder on a public project refuses to sign the contract after bids are opened. What does the bid bond it submitted protect?",
+  "o": [
+   "The owner, against the cost of the bidder not entering into the contract",
+   "Subcontractors and suppliers, against nonpayment by the bidder",
+   "The owner, against defective work discovered after the project is completed and accepted",
+   "The bidder, against an error in its own estimate"
+  ],
+  "e": "A bid bond guarantees that the bidder will sign the contract and provide the required performance and payment bonds. If it does not, the surety pays the owner up to the bond amount, often the difference to the next bidder. Payment bonds protect subs and suppliers (common practice).",
+  "r": "Common practice (bonding)"
+ },
+ {
+  "id": "NK09",
+  "t": 12,
+  "q": "Under the Miller Act as applied in FAR 28.102-1, performance and payment bonds are required on federal construction contracts above what amount?",
+  "o": [
+   "$150,000",
+   "$35,000",
+   "$100,000",
+   "$25,000"
+  ],
+  "e": "FAR 28.102-1 requires performance and payment bonds for any construction contract exceeding $150,000. For contracts over $35,000 up to $150,000, the contracting officer must choose two or more alternative payment protections, such as a payment bond or an irrevocable letter of credit.",
+  "r": "FAR 28.102-1 (Miller Act)"
+ },
+ {
+  "id": "NK10",
+  "t": 12,
+  "q": "Five days before bid opening, the architect issues a written document that changes the roof insulation specified in the bid documents. What is this document called?",
+  "o": [
+   "An addendum",
+   "A change order",
+   "A construction change directive",
+   "A request for information response issued after award"
+  ],
+  "e": "An addendum is a written change to the bidding documents issued before bids are due, and it becomes part of the contract. Bidders usually must acknowledge it on the bid form. Change orders and change directives change the contract after it is signed (common practice).",
+  "r": "Common practice (bidding procedures)"
+ },
+ {
+  "id": "NK11",
+  "t": 12,
+  "q": "While excavating, a contractor finds a large buried concrete foundation that the contract documents and soil borings did not show. Under a typical differing site conditions clause, what should the contractor do first?",
+  "o": [
+   "Give the owner prompt written notice before disturbing the condition",
+   "Remove the foundation and bill the owner when the job is complete",
+   "Stop all work and wait until the owner issues a deductive change",
+   "Absorb the cost, because subsurface risk always stays with the contractor"
+  ],
+  "e": "A Type I differing site condition is a physical condition that differs materially from what the contract documents show. Standard clauses require prompt written notice before the condition is disturbed, so the owner can investigate. Failure to give notice can defeat a claim for added time and cost (common contract practice).",
+  "r": "Common practice (differing site conditions clause)"
+ },
+ {
+  "id": "NK12",
+  "t": 12,
+  "q": "An owner ends a contract under a termination-for-convenience clause, and the contractor is not in default. What is the contractor normally entitled to recover?",
+  "o": [
+   "Costs of work performed plus reasonable profit on that work and settlement costs",
+   "The full contract price, including anticipated profit on all of the work that was never done",
+   "Nothing, because the owner terminated without any fault by the contractor",
+   "Only the retainage held to date, without the cost of work in place"
+  ],
+  "e": "Termination for convenience lets the owner end the contract without cause. The contractor generally recovers costs incurred for work performed, reasonable profit on that work, and termination expenses, but not anticipated profit on unperformed work. Termination for default, by contrast, is based on the contractor's breach (common contract practice).",
+  "r": "Common practice (termination clauses)"
+ },
+ {
+  "id": "NK13",
+  "t": 12,
+  "q": "A subcontract says the subcontractor will 'defend, indemnify and hold harmless' the general contractor from claims arising out of the subcontractor's work. What does this clause do?",
+  "o": [
+   "It shifts the cost of those third-party claims from the GC to the subcontractor",
+   "It makes the GC responsible for the subcontractor's injured workers and their medical costs",
+   "It waives the subcontractor's right to file a mechanics' lien",
+   "It sets a fixed daily charge for late completion of the work"
+  ],
+  "e": "An indemnification clause transfers the risk of loss from claims (such as third-party injury or property damage) from one party to another. Many states limit how far indemnity can reach, for example for the indemnitee's own sole negligence, so the exact wording matters (general contract principle).",
+  "r": "General U.S. contract law (indemnification)"
+ },
+ {
+  "id": "NK14",
+  "t": 12,
+  "q": "A supplier gives the GC a lien waiver that takes effect only when the supplier's check actually clears the bank. What kind of waiver is this?",
+  "o": [
+   "A conditional waiver",
+   "An unconditional waiver",
+   "A waiver of the payment bond claim",
+   "A final release of all contract rights"
+  ],
+  "e": "A conditional lien waiver is effective only when the stated payment is received. An unconditional waiver is effective on signing, whether or not payment was received, so it should be exchanged only for payment in hand. In most states lien rights protect unpaid contractors and suppliers by allowing a claim against the improved property (general practice).",
+  "r": "General practice (lien waivers; state law varies)"
+ },
+ {
+  "id": "NK15",
+  "t": 12,
+  "q": "Which insurance policy is meant to cover fire or wind damage to a building and stored materials while the building is still under construction?",
+  "o": [
+   "Builder's risk",
+   "Commercial general liability",
+   "Workers' compensation",
+   "Commercial auto liability"
+  ],
+  "e": "Builder's risk is property insurance on the work under construction, often including materials on site and in transit. CGL covers liability to third parties for bodily injury and property damage; it does not insure the project itself (common insurance practice).",
+  "r": "Common practice (construction insurance)"
+ },
+ {
+  "id": "NK16",
+  "t": 12,
+  "q": "A GC wants coverage under its subcontractor's commercial general liability policy for claims arising from the sub's work. What does the GC need to obtain?",
+  "o": [
+   "An additional insured endorsement on the subcontractor's policy",
+   "A certificate of insurance listing the GC as the certificate holder",
+   "An umbrella policy written in the GC's own company name",
+   "A builder's risk policy that names the subcontractor"
+  ],
+  "e": "An additional insured endorsement actually extends the sub's policy to the GC. A certificate of insurance only gives information about coverage at a point in time and does not change or add coverage. An umbrella adds limits above the underlying policies (common insurance practice).",
+  "r": "Common practice (construction insurance)"
+ },
+ {
+  "id": "NK17",
+  "t": 12,
+  "q": "A new carpenter starts work for pay on Monday. Under federal Form I-9 rules, by when must the employer complete Section 2 (review of identity and work-authorization documents)?",
+  "o": [
+   "By the end of the 3rd business day after the first day of work",
+   "Before the employee's first day of work for pay",
+   "Within 30 calendar days after the date of hire",
+   "By the end of the employee's first full payroll period after the date of hire"
+  ],
+  "e": "USCIS states the employee completes Section 1 no later than the first day of work for pay, and the employer completes Section 2 no later than the 3rd business day after the employee starts work for pay. The I-9 is then kept for 3 years after hire or 1 year after employment ends, whichever is later.",
+  "r": "USCIS I-9 Central; M-274"
+ },
+ {
+  "id": "NK18",
+  "t": 12,
+  "q": "A worker sets their own hours, supplies their own tools, and is free to decide how to finish the job. Under IRS common-law rules, what is the main question in deciding employee versus independent contractor status?",
+  "o": [
+   "Whether the business has the right to control what is done and how",
+   "Whether the worker has signed a written independent-contractor agreement",
+   "Whether the worker has been paid more than a set dollar amount in the year",
+   "Whether the worker holds a state trade license in their own name"
+  ],
+  "e": "IRS says all evidence of the degree of control and independence must be considered, grouped as behavioral control, financial control, and type of relationship. A label in a contract does not decide status by itself. Employees get a W-2 (with withholding based on Form W-4); independent contractors are reported on Form 1099-NEC.",
+  "r": "IRS – Independent contractor or employee"
+ },
+ {
+  "id": "NK19",
+  "t": 12,
+  "q": "A contractor wins a federally funded contract to build a public works project. Above what contract amount do the Davis-Bacon and Related Acts require payment of locally prevailing wages and fringe benefits to laborers and mechanics?",
+  "o": [
+   "$2,000",
+   "$35,000",
+   "$150,000",
+   "$100,000"
+  ],
+  "e": "DOL states that the Davis-Bacon and Related Acts apply to contractors and subcontractors on federally funded or assisted contracts in excess of $2,000 for construction, alteration or repair of public buildings or public works.",
+  "r": "DOL WHD – Davis-Bacon and Related Acts"
+ },
+ {
+  "id": "NK20",
+  "t": 12,
+  "q": "An employee dies as a result of a work-related incident on a jobsite. Within how many hours after the death must the employer report it to OSHA?",
+  "o": [
+   "8 hours",
+   "24 hours",
+   "48 hours",
+   "72 hours, or by the next business day if later"
+  ],
+  "e": "29 CFR 1904.39 requires reporting a work-related fatality to OSHA within 8 hours. In-patient hospitalization of one or more employees, an amputation, or loss of an eye must be reported within 24 hours.",
+  "r": "29 CFR 1904.39"
+ },
+ {
+  "id": "NK21",
+  "t": 12,
+  "q": "For the OSHA Form 300A annual summary of last year's injuries and illnesses, what are the posting requirements?",
+  "o": [
+   "Certified by a company executive and posted from February 1 to April 30",
+   "Signed by the safety manager and posted from January 1 to March 31",
+   "Certified by a company executive and posted for the full calendar year that follows",
+   "Signed by any supervisor and posted from February 1 to February 28"
+  ],
+  "e": "29 CFR 1904.32 requires the annual summary to be certified by a company executive (owner of a sole proprietorship or partnership, a corporate officer, the highest-ranking official at the establishment, or that person's supervisor) and posted no later than February 1, staying up until April 30. The 300 Log, summary and 301 forms are kept 5 years after the end of the year they cover (1904.33).",
+  "r": "29 CFR 1904.32; 1904.33"
+ },
+ {
+  "id": "NK22",
+  "t": 12,
+  "q": "A contractor records revenue when it bills the owner and records expenses when a supplier invoice is received, whether or not cash has changed hands. Which accounting method is this?",
+  "o": [
+   "Accrual basis",
+   "Cash basis",
+   "Completed-contract basis",
+   "Modified cash basis that ignores payables"
+  ],
+  "e": "Under the accrual method, revenue is recorded when earned and expenses when incurred, regardless of when cash is received or paid. Under the cash method, they are recorded only when cash moves (common accounting practice).",
+  "r": "Common practice (accounting methods)"
+ },
+ {
+  "id": "NK23",
+  "t": 12,
+  "q": "A construction company organized as a C corporation expects to owe federal income tax for the year. At what expected tax amount or more does the IRS generally require it to make estimated tax payments?",
+  "o": [
+   "$500",
+   "$1,000",
+   "$2,500",
+   "$5,000"
+  ],
+  "e": "IRS says corporations generally must make estimated tax payments if they expect to owe tax of $500 or more. Individuals, including sole proprietors and partners, generally must if they expect to owe $1,000 or more. The year is split into four payment periods.",
+  "r": "IRS – Estimated Taxes"
+ },
+ {
+  "id": "NK24",
+  "t": 12,
+  "q": "An employer's gross payroll for one week is $4,200, and no employee is above the Social Security wage base. How much is the employer's own share of FICA tax (Social Security plus Medicare) for the week?",
+  "o": [
+   "$321.30",
+   "$642.60",
+   "$260.40",
+   "$283.50"
+  ],
+  "e": "Employer share = 6.2% Social Security + 1.45% Medicare = 7.65%. $4,200 × 0.0765 = $321.30 ($260.40 + $60.90). The employee pays a matching 7.65% through withholding, so $642.60 is the combined total.",
+  "r": "IRS Topic No. 751"
+ },
+ {
+  "id": "NK25",
+  "t": 12,
+  "q": "During the year a contractor paid three employees $5,000, $12,000 and $9,000. The company qualifies for the full state unemployment credit. What is its net FUTA tax for the year?",
+  "o": [
+   "$114",
+   "$156",
+   "$1,140",
+   "$1,560"
+  ],
+  "e": "FUTA applies to the first $7,000 of each employee's wages: $5,000 + $7,000 + $7,000 = $19,000. With the full 5.4% credit, the net rate is 6.0% − 5.4% = 0.6%. $19,000 × 0.006 = $114.",
+  "r": "IRS Topic No. 759"
+ },
+ {
+  "id": "NK26",
+  "t": 12,
+  "q": "A non-exempt laborer earning $28.00 per hour works 47 hours in one workweek. Under the FLSA, what are the laborer's gross wages for that week?",
+  "o": [
+   "$1,414",
+   "$1,316",
+   "$1,512",
+   "$1,974 at double time for the extra hours"
+  ],
+  "e": "Overtime is at least 1.5 × the regular rate for hours over 40 in a workweek. Regular: 40 × $28 = $1,120. Overtime: 7 × ($28 × 1.5 = $42) = $294. Total $1,120 + $294 = $1,414. Payroll records must be kept at least 3 years (DOL Fact Sheet #21).",
+  "r": "DOL WHD – Overtime (FLSA); Fact Sheet #21"
+ },
+ {
+  "id": "NK27",
+  "t": 12,
+  "q": "A contractor's estimated total cost for a job is $680,000. It wants a gross margin (profit as a percent of selling price) of 15%. What bid price should it submit?",
+  "o": [
+   "$800,000",
+   "$782,000",
+   "$771,800",
+   "$816,000"
+  ],
+  "e": "Price = cost ÷ (1 − margin) = $680,000 ÷ 0.85 = $800,000. Check: $120,000 profit ÷ $800,000 = 15%. Adding a 15% markup on cost ($680,000 × 1.15 = $782,000) gives only about a 13% margin. A 15% margin equals a 17.6% markup ($120,000 ÷ $680,000).",
+  "r": "Common practice (markup vs. margin)"
+ },
+ {
+  "id": "NK28",
+  "t": 12,
+  "q": "A contractor's balance sheet shows cash $150,000, accounts receivable $330,000, inventory $120,000, prepaid expenses $30,000, and current liabilities $400,000. What is the quick (acid-test) ratio?",
+  "o": [
+   "1.20",
+   "1.58",
+   "1.50",
+   "1.28"
+  ],
+  "e": "Quick ratio = (cash + receivables) ÷ current liabilities = ($150,000 + $330,000) ÷ $400,000 = 1.20. It leaves out inventory and prepaids. The current ratio would be $630,000 ÷ $400,000 ≈ 1.58, and working capital would be $630,000 − $400,000 = $230,000.",
+  "r": "Common practice (financial ratios)"
+ },
+ {
+  "id": "NK29",
+  "t": 12,
+  "q": "A contractor has annual fixed overhead of $360,000. On average, each dollar of revenue leaves 12 cents after direct job costs to cover overhead and profit. What annual revenue is needed to break even?",
+  "o": [
+   "$3,000,000",
+   "$2,592,000",
+   "$4,320,000",
+   "$3,600,000"
+  ],
+  "e": "Break-even revenue = fixed costs ÷ contribution margin ratio = $360,000 ÷ 0.12 = $3,000,000. At that volume, 12% of revenue exactly covers overhead and profit is zero.",
+  "r": "Common practice (break-even analysis)"
+ },
+ {
+  "id": "NK30",
+  "t": 12,
+  "q": "A contractor buys an excavator for $95,000. It expects a 5-year useful life and a $15,000 salvage value and uses straight-line depreciation. What is the book value at the end of year 3?",
+  "o": [
+   "$47,000",
+   "$38,000",
+   "$57,000",
+   "$48,000"
+  ],
+  "e": "Annual depreciation = (cost − salvage) ÷ life = ($95,000 − $15,000) ÷ 5 = $16,000. After 3 years: $95,000 − 3 × $16,000 = $47,000.",
+  "r": "Common practice (straight-line depreciation)"
+ },
+ {
+  "id": "NK31",
+  "t": 12,
+  "q": "A $2,000,000 fixed-price contract has estimated total costs of $1,600,000. Costs to date are $600,000, and the contractor has billed $800,000. Using cost-to-cost percentage of completion, what is the billing position?",
+  "o": [
+   "Overbilled by $50,000",
+   "Underbilled by $50,000",
+   "Overbilled by $200,000",
+   "Underbilled by $150,000"
+  ],
+  "e": "Percent complete = $600,000 ÷ $1,600,000 = 37.5%. Earned revenue = 0.375 × $2,000,000 = $750,000. Billed $800,000 − earned $750,000 = $50,000 overbilled, shown as a current liability (billings in excess of costs and estimated earnings).",
+  "r": "Common practice (percentage-of-completion accounting)"
+ },
+ {
+  "id": "NK32",
+  "t": 12,
+  "q": "A subcontract holds 10% retainage. On pay application No. 4, total work completed to date is $400,000, and payments already made total $270,000. How much is due on this pay application?",
+  "o": [
+   "$90,000",
+   "$130,000",
+   "$117,000",
+   "$100,000"
+  ],
+  "e": "Completed to date $400,000 − 10% retainage ($40,000) = $360,000 earned less retainage. $360,000 − $270,000 previously paid = $90,000 due now.",
+  "r": "Common practice (progress payments and retainage)"
+ },
+ {
+  "id": "NK33",
+  "t": 12,
+  "q": "A contract sets liquidated damages at $1,500 per calendar day. The project reaches substantial completion 25 days after the contract completion date, and the owner granted a 7-day time extension by change order. What liquidated damages can the owner assess?",
+  "o": [
+   "$27,000",
+   "$37,500",
+   "$10,500",
+   "$48,000"
+  ],
+  "e": "Days late = 25 − 7 days of approved extension = 18 days. 18 × $1,500 = $27,000. Liquidated damages are a pre-agreed estimate of the owner's delay damages and generally must be a reasonable forecast, not a penalty (general contract principle).",
+  "r": "Common practice (liquidated damages)"
+ },
+ {
+  "id": "NK34",
+  "t": 12,
+  "q": "A contractor allocates its $240,000 annual indirect overhead to jobs in proportion to direct labor cost. Total direct labor for the year is $1,600,000, and Job 12 has $200,000 of direct labor. How much overhead is allocated to Job 12?",
+  "o": [
+   "$30,000",
+   "$48,000",
+   "$20,000",
+   "$37,500"
+  ],
+  "e": "Overhead rate = $240,000 ÷ $1,600,000 = 15% of direct labor. Job 12: $200,000 × 0.15 = $30,000. Allocating overhead to jobs is part of job costing, so each job's true cost and profit can be measured.",
+  "r": "Common practice (job costing and overhead allocation)"
+ }
+]

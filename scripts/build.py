@@ -395,6 +395,9 @@ def main():
     import build_tx
     tx_day = lastmod(['scripts/tx'])
     sitemap += [({'en': a['en'], 'zh': a['zh'], 'es': a['es']}, tx_day) for a, _ in build_tx.build()]
+    # home-page question card data, sampled from every bank built above
+    import hubcard
+    hubcard.main()
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
