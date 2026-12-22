@@ -1,0 +1,1585 @@
+{
+ "areas": {
+  "1": "Definiciones y reglas generales",
+  "2": "Muebles sanitarios (fixtures)",
+  "3": "Calentadores de agua",
+  "4": "Suministro y distribución de agua",
+  "5": "Drenaje sanitario",
+  "6": "Ventilación (vents)",
+  "7": "Trampas (traps)",
+  "8": "Gas combustible",
+  "9": "Ley de plomería de Texas"
+ },
+ "q": {
+  "UG01": {
+   "q": "Tubería de hierro fundido de campana y espiga (hub-and-spigot) con juntas de plomo y estopa (lead and oakum) corre en horizontal en tramos estándar de 5 ft. ¿Cuál es la separación máxima entre soportes colgantes (hangers)?",
+   "o": [
+    "5 ft",
+    "4 ft",
+    "10 ft",
+    "15 ft"
+   ],
+   "e": "El hierro fundido de campana (hub) se soporta cada 5 ft en horizontal (10 ft solo donde se usan tramos de 10 ft). 15 ft es la separación máxima en vertical."
+  },
+  "UG02": {
+   "q": "¿Cuál es la separación horizontal máxima entre soportes para tubo de cobre (copper tube) de 1 in.?",
+   "o": [
+    "6 ft",
+    "10 ft",
+    "4 ft",
+    "8 ft"
+   ],
+   "e": "El cobre de 1-1/2 in. y menor se soporta cada 6 ft en horizontal; el de 2 in. y mayor, cada 10 ft."
+  },
+  "UG03": {
+   "q": "Un tramo horizontal de cobre de 2 in. mide 60 ft. Se ponen soportes colgantes (hangers) al inicio, al final y a la separación máxima entre ellos. ¿Cuántos soportes se necesitan?",
+   "o": [
+    "7",
+    "6",
+    "11",
+    "5"
+   ],
+   "e": "Cobre de 2 in. y mayor: separación de 10 ft. 60 ft / 10 ft = 6 espacios. 6 espacios + 1 = 7 soportes. (11 saldría de usar la separación de 6 ft del cobre pequeño.)"
+  },
+  "UG04": {
+   "q": "¿Cuál es la separación horizontal máxima entre soportes para tubería DWV de PVC o ABS Cédula 40 (Schedule 40) de cualquier tamaño?",
+   "o": [
+    "4 ft",
+    "3 ft",
+    "6 ft",
+    "10 ft"
+   ],
+   "e": "El DWV de plástico (PVC y ABS) se soporta cada 4 ft en horizontal en todos los tamaños, con provisión para la expansión cada 30 ft."
+  },
+  "UG05": {
+   "q": "Un tramo horizontal de PEX de 3/4 in. mide 16 ft. Se ponen soportes en ambos extremos y a la separación máxima entre ellos. ¿Cuántos soportes se necesitan?",
+   "o": [
+    "7",
+    "5",
+    "6",
+    "9"
+   ],
+   "e": "PEX de 1 in. y menor: separación de 32 in. 16 ft x 12 = 192 in. 192 / 32 = 6 espacios. 6 + 1 = 7 soportes. (5 saldría de la separación de 4 ft del PEX más grande.)"
+  },
+  "UG07": {
+   "q": "¿Cuál es el diámetro mínimo de la varilla del soporte colgante (hanger rod) para un tubo de 4 in.?",
+   "o": [
+    "3/8 in.",
+    "1/2 in.",
+    "5/8 in.",
+    "1/4 in."
+   ],
+   "e": "Tubo de 1/2 in. a 4 in. usa varilla de 3/8 in.; de 5 in. a 8 in. usa 1/2 in.; de 10 in. a 12 in. usa 5/8 in."
+  },
+  "UG08": {
+   "q": "Un tubo de cobre pasa por un agujero en un montante (stud) de madera. Se requiere una placa protectora contra clavos (nail plate) de acero cuando el tubo está a menos de qué distancia del borde del montante?",
+   "o": [
+    "1 in.",
+    "1-1/4 in.",
+    "1-1/2 in.",
+    "2 in."
+   ],
+   "e": "El UPC requiere la placa cuando el tubo de plástico o de cobre está a menos de 1 in. del borde de la estructura. El IPC/IRC usan 1-1/4 in."
+  },
+  "UG09": {
+   "q": "Según el UPC, ¿cuál es el espesor mínimo de una placa protectora contra clavos (nail plate) de acero que protege tubo de plástico o de cobre?",
+   "o": [
+    "Calibre No. 18 (0.0478 in.)",
+    "Calibre No. 16 (0.0575 in.)",
+    "Calibre No. 24",
+    "1/8 in."
+   ],
+   "e": "El mínimo del UPC es calibre No. 18 (0.0478 in.). El calibre No. 16 es el valor del IPC/IRC."
+  },
+  "UG10": {
+   "q": "¿Cuánto debe extenderse una placa protectora contra clavos (nail plate) de acero más allá del diámetro exterior del tubo que protege?",
+   "o": [
+    "1-1/2 in.",
+    "1 in.",
+    "2 in.",
+    "1/2 in."
+   ],
+   "e": "La placa debe extenderse por lo menos 1-1/2 in. más allá del diámetro exterior del tubo. 1 in. es la distancia al borde que hace necesaria la placa."
+  },
+  "UG11": {
+   "q": "Un drenaje principal del edificio (building drain) o una alcantarilla del edificio (building sewer) es de un material no aprobado para uso dentro de un edificio. ¿Qué tan cerca del edificio se puede instalar?",
+   "o": [
+    "A no menos de 2 ft",
+    "A no menos de 1 ft",
+    "A no menos de 5 ft",
+    "A no menos de 10 ft"
+   ],
+   "e": "Esa tubería no puede estar a menos de 2 ft del edificio, ni a menos de 1 ft debajo del nivel del terreno."
+  },
+  "UG12": {
+   "q": "Una zanja (trench) corre paralela a una zapata (footing). La zanja debe quedar fuera de una línea trazada desde el borde inferior de la zapata a qué ángulo?",
+   "o": [
+    "45 grados",
+    "30 grados",
+    "60 grados",
+    "90 grados"
+   ],
+   "e": "Una zanja paralela no debe cortar el suelo que está dentro de una línea de 45 grados desde el borde inferior de la zapata."
+  },
+  "UG13": {
+   "q": "Una zanja tiene 20 ft de profundidad. En parte del recorrido se usa un túnel (tunnel) en lugar de zanja abierta. ¿Cuál es la longitud máxima del túnel?",
+   "o": [
+    "8 ft",
+    "10 ft",
+    "20 ft",
+    "4 ft"
+   ],
+   "e": "La longitud del túnel se limita a la mitad de la profundidad de la zanja, pero nunca más de 8 ft. 20 ft / 2 = 10 ft, que pasa del tope, así que el límite es 8 ft."
+  },
+  "UG14": {
+   "q": "¿Qué altura libre debe tener un túnel (tunnel) arriba del tubo?",
+   "o": [
+    "2 ft",
+    "1 ft",
+    "3 ft",
+    "6 in."
+   ],
+   "e": "Un túnel necesita por lo menos 2 ft de altura libre arriba del tubo."
+  },
+  "UG15": {
+   "q": "Se instala tubería termoplástica de alcantarilla del edificio (building sewer) en una zanja. ¿Cuál es el espesor mínimo de la cama de material granular (bedding) debajo del tubo?",
+   "o": [
+    "4 in.",
+    "2 in.",
+    "6 in.",
+    "12 in."
+   ],
+   "e": "La alcantarilla termoplástica necesita por lo menos 4 in. de cama granular. Luego el relleno (backfill) se compacta en capas de 6 in. hasta 12 in. arriba del tubo."
+  },
+  "UG16": {
+   "q": "Un sistema se probará a 50 psi. ¿Cuál es el rango máximo del manómetro (gauge) de prueba?",
+   "o": [
+    "100 psi",
+    "75 psi",
+    "150 psi",
+    "200 psi"
+   ],
+   "e": "El rango del manómetro no puede pasar del doble de la presión de prueba: 50 psi x 2 = 100 psi."
+  },
+  "UG17": {
+   "q": "Una prueba se hace a 5 psi. ¿Qué divisiones (increments) debe tener el manómetro?",
+   "o": [
+    "0.10 psi o menos",
+    "1 psi o menos",
+    "2 psi o menos",
+    "0.5 psi o menos"
+   ],
+   "e": "Las pruebas de 10 psi o menos necesitan un manómetro marcado en divisiones de 0.10 psi. Las pruebas de más de 10 psi hasta 100 psi usan divisiones de 1 psi."
+  },
+  "UG18": {
+   "q": "Una prueba se hace a 150 psi. ¿Cuál es la división (increment) más grande permitida en el manómetro?",
+   "o": [
+    "3 psi",
+    "5 psi",
+    "6 psi",
+    "10 psi"
+   ],
+   "e": "Arriba de 100 psi, las divisiones deben ser del 2% de la presión de prueba o menos: 150 psi x 0.02 = 3 psi."
+  },
+  "UF01": {
+   "q": "¿Cuál es la distancia mínima desde el centro de un inodoro (water closet) hasta una pared lateral?",
+   "o": [
+    "15 in.",
+    "12 in.",
+    "18 in.",
+    "21 in."
+   ],
+   "e": "Un inodoro o bidé (bidet) necesita por lo menos 15 in. desde su centro hasta cualquier pared lateral u obstrucción."
+  },
+  "UF02": {
+   "q": "Según el UPC, ¿cuál es el espacio libre mínimo frente a un inodoro (water closet)?",
+   "o": [
+    "24 in.",
+    "21 in.",
+    "18 in.",
+    "30 in."
+   ],
+   "e": "El UPC requiere 24 in. de espacio libre al frente. 21 in. es el valor del IPC/IRC."
+  },
+  "UF03": {
+   "q": "Dos inodoros (water closets) se instalan lado a lado entre dos paredes, sin divisiones. ¿Cuál es el ancho mínimo de pared a pared?",
+   "o": [
+    "60 in.",
+    "45 in.",
+    "54 in.",
+    "66 in."
+   ],
+   "e": "15 in. (de la pared al primer centro) + 30 in. (de centro a centro) + 15 in. (del segundo centro a la pared) = 60 in."
+  },
+  "UF04": {
+   "q": "Se instalan tres mingitorios (urinals) en fila entre dos paredes laterales. ¿Cuál es el ancho mínimo de pared a pared?",
+   "o": [
+    "72 in.",
+    "60 in.",
+    "84 in.",
+    "90 in."
+   ],
+   "e": "12 in. (de la pared al primer centro) + 24 in. + 24 in. (entre centros) + 12 in. (del último centro a la pared) = 72 in."
+  },
+  "UF06": {
+   "q": "Según el UPC, ¿cuál es el área interior mínima del piso de un compartimiento de regadera (shower)? No considere excepciones.",
+   "o": [
+    "1,024 sq in. y que quepa un círculo de 30 in.",
+    "900 sq in. y que quepa un círculo de 30 in.",
+    "1,024 sq in. y que quepa un círculo de 36 in.",
+    "900 sq in. sin regla de círculo"
+   ],
+   "e": "El UPC requiere 1,024 sq in. y espacio para un círculo de 30 in., mantenido hasta 70 in. arriba del desagüe. 900 sq in. es el valor del IPC/IRC."
+  },
+  "UF07": {
+   "q": "Una regadera (shower) mide 30 in. x 32 in. por dentro. ¿Cuántas pulgadas cuadradas más de piso necesita para cumplir con el UPC? No considere excepciones.",
+   "o": [
+    "64 sq in.",
+    "Ninguna; ya cumple con el código",
+    "124 sq in.",
+    "36 sq in."
+   ],
+   "e": "30 x 32 = 960 sq in. 1,024 - 960 = faltan 64 sq in. Pasaría la regla de 900 sq in. del IPC/IRC, pero no la del UPC."
+  },
+  "UF08": {
+   "q": "Según el UPC, ¿qué altura debe subir por las paredes la membrana del piso de regadera (shower pan liner)?",
+   "o": [
+    "Por lo menos 3 in. arriba de la parte superior del bordillo (dam) o umbral (threshold)",
+    "Por lo menos 2 in. arriba de la parte superior del bordillo o umbral",
+    "Por lo menos 6 in. arriba del desagüe",
+    "Por lo menos 1 in. arriba del piso terminado"
+   ],
+   "e": "En el UPC la membrana sube por lo menos 3 in. arriba del bordillo o umbral. 2 in. es el valor del IPC/IRC."
+  },
+  "UF09": {
+   "q": "¿Cuál es el rango permitido de altura de un bordillo (dam) o umbral (threshold) de regadera, medido arriba de la parte superior del desagüe?",
+   "o": [
+    "2 in. a 9 in.",
+    "1 in. a 6 in.",
+    "3 in. a 9 in.",
+    "2 in. a 12 in."
+   ],
+   "e": "El bordillo o umbral debe estar de 2 in. a 9 in. arriba de la parte superior del desagüe."
+  },
+  "UF10": {
+   "q": "El piso de un receptor de regadera (shower receptor) tiene pendiente hacia un desagüe a 3 ft de distancia. ¿Cuál es la caída máxima permitida en esa distancia?",
+   "o": [
+    "1-1/2 in.",
+    "3/8 in.",
+    "3/4 in.",
+    "3 in."
+   ],
+   "e": "La pendiente del piso del receptor es de 1/8 in. a 1/2 in. por ft. Máximo: 3 ft x 1/2 in. = 1-1/2 in. (3/8 in. es el mínimo.)"
+  },
+  "UF13": {
+   "q": "¿Cuál es el flujo máximo de una cabeza de regadera (showerhead)?",
+   "o": [
+    "2.5 gpm a 80 psi",
+    "2.2 gpm a 60 psi",
+    "1.6 gpm a 60 psi",
+    "2.5 gpm a 60 psi"
+   ],
+   "e": "Las cabezas de regadera se limitan a 2.5 gpm a 80 psi. 2.2 gpm a 60 psi es el límite de las llaves de fregadero y de lavabo de uso privado."
+  },
+  "UF14": {
+   "q": "Los topes limitadores (limit stops) de una válvula de regadera de presión balanceada (pressure-balance) o termostática deben ajustarse a una temperatura máxima de cuánto?",
+   "o": [
+    "120 F",
+    "110 F",
+    "130 F",
+    "140 F"
+   ],
+   "e": "Los topes limitadores de las válvulas de regadera y de tina-regadera se ajustan a 120 F como máximo."
+  },
+  "UF15": {
+   "q": "¿Cuál es la temperatura máxima del agua caliente que llega a un bidé (bidet)?",
+   "o": [
+    "110 F",
+    "120 F",
+    "100 F",
+    "130 F"
+   ],
+   "e": "El agua caliente del bidé se limita a 110 F, menos que el límite de 120 F para regaderas, tinas y lavabos públicos."
+  },
+  "UF16": {
+   "q": "¿Cuál es el flujo máximo de una llave de lavabo (lavatory) en un baño público?",
+   "o": [
+    "0.5 gpm a 60 psi",
+    "2.2 gpm a 60 psi",
+    "1.0 gpm a 60 psi",
+    "0.25 gpm a 60 psi"
+   ],
+   "e": "Las llaves de lavabo público se limitan a 0.5 gpm a 60 psi. Las llaves de lavabo privado pueden usar 2.2 gpm."
+  },
+  "UF17": {
+   "q": "¿Cuál es el consumo máximo de agua de una llave de medición (metering faucet)?",
+   "o": [
+    "0.25 galón por ciclo",
+    "0.5 galón por ciclo",
+    "1.0 galón por ciclo",
+    "0.1 galón por ciclo"
+   ],
+   "e": "Las llaves de medición no pueden usar más de 0.25 galón por ciclo."
+  },
+  "UF18": {
+   "q": "Una oficina tiene 6 inodoros (water closets) con el volumen de descarga máximo del código. Cada uno se descarga 30 veces al día. ¿Cuál es el consumo diario máximo de agua para las descargas?",
+   "o": [
+    "288 galones",
+    "180 galones",
+    "450 galones",
+    "540 galones"
+   ],
+   "e": "Máximo del inodoro: 1.6 gpf. 6 x 30 = 180 descargas. 180 x 1.6 = 288 galones."
+  },
+  "UF19": {
+   "q": "¿Cuál de estos cuartos debe tener una coladera de piso (floor drain)?",
+   "o": [
+    "Un baño público con un inodoro y un mingitorio",
+    "El baño de una casa unifamiliar con dos inodoros",
+    "Un baño público con un inodoro y un lavabo",
+    "El clóset de una recámara privada con un calentador de agua"
+   ],
+   "e": "Se requiere coladera de piso en los baños con 2 o más inodoros, o con un inodoro más un mingitorio (urinal). Las unidades de vivienda quedan exentas."
+  },
+  "UF20": {
+   "q": "Un edificio requiere 4 bebederos (drinking fountains). ¿Cuál es el número máximo que se puede reemplazar con estaciones para llenar botellas (bottle filling stations)?",
+   "o": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "e": "Las estaciones para llenar botellas pueden reemplazar hasta el 50% de los bebederos requeridos: 4 x 0.50 = 2."
+  },
+  "UF22": {
+   "q": "¿Cuál es el tamaño mínimo de la salida de desagüe de una regadera (shower)?",
+   "o": [
+    "2 in.",
+    "1-1/2 in.",
+    "1-1/4 in.",
+    "3 in."
+   ],
+   "e": "La salida de desagüe o tubo de cola (tailpiece) de una regadera debe ser de por lo menos 2 in. La salida de desagüe de una tina (bathtub) es de 1-1/2 in."
+  },
+  "UF23": {
+   "q": "Se instala un mingitorio sin agua (nonwater urinal). ¿Qué se debe conectar aguas arriba en la misma línea de drenaje?",
+   "o": [
+    "Por lo menos un mueble con un valor de 1 WSFU o más",
+    "Un cebador de trampa (trap primer)",
+    "Una válvula de fluxómetro (flushometer valve)",
+    "Un segundo mingitorio sin agua"
+   ],
+   "e": "Un mingitorio sin agua necesita por lo menos un mueble que use agua, de 1 WSFU o más, aguas arriba para mantener el drenaje enjuagado."
+  },
+  "UW01": {
+   "q": "Se instala un calentador de agua no listado (unlisted). ¿Cuál es el espacio libre mínimo a la construcción combustible en los lados y atrás?",
+   "o": [
+    "12 in.",
+    "6 in.",
+    "18 in.",
+    "1 in."
+   ],
+   "e": "Un calentador de agua no listado necesita 12 in. de espacio libre en los lados y atrás."
+  },
+  "UW02": {
+   "q": "¿Dónde se puede instalar una válvula de cierre (shutoff valve) entre un calentador de agua y su válvula de alivio (relief valve)?",
+   "o": [
+    "En ningún lugar; no se permite ninguna válvula de cierre ahí",
+    "Solo si es una válvula de bola de paso completo (full-port)",
+    "Solo si está asegurada en posición abierta",
+    "Solo en calentadores de más de 200,000 Btu/h"
+   ],
+   "e": "No se puede poner ninguna válvula de cierre entre la válvula de alivio y el calentador de agua."
+  },
+  "UW03": {
+   "q": "Un calentador de agua tiene una entrada (input) de 75,000 Btu/h. ¿Qué capacidad de válvula de alivio por temperatura (temperature relief valve) es aceptable?",
+   "o": [
+    "80,000 Btu/h",
+    "70,000 Btu/h",
+    "60,000 Btu/h",
+    "50,000 Btu/h"
+   ],
+   "e": "La capacidad en Btu/h de la válvula de alivio debe ser por lo menos igual a la entrada del calentador. Solo 80,000 es por lo menos 75,000."
+  },
+  "UW04": {
+   "q": "Un cuarto tiene un calentador de agua de 40,000 Btu/h y un calefactor (furnace) de 80,000 Btu/h. El aire de combustión (combustion air) viene de una sola abertura permanente al exterior. No tome en cuenta la regla del área del conector de ventilación (vent connector). ¿Cuál es el área libre mínima de la abertura?",
+   "o": [
+    "40 sq in.",
+    "30 sq in.",
+    "60 sq in.",
+    "120 sq in."
+   ],
+   "e": "Entrada total: 40,000 + 80,000 = 120,000 Btu/h. Una sola abertura necesita 1 sq in. por cada 3,000 Btu/h: 120,000 / 3,000 = 40 sq in."
+  },
+  "UW05": {
+   "q": "¿Dónde debe ubicarse una sola abertura permanente de aire de combustión (combustion air)?",
+   "o": [
+    "A no más de 12 in. de la parte superior del espacio",
+    "A no más de 12 in. del piso",
+    "A no más de 6 in. del cortatiro (draft hood) del aparato",
+    "A media altura de la pared"
+   ],
+   "e": "La abertura única debe comenzar a no más de 12 in. de la parte superior del recinto."
+  },
+  "UW06": {
+   "q": "Con una sola abertura permanente de aire de combustión (combustion air), un calentador de agua de 22 in. de diámetro se coloca en un clóset. Usando los espacios libres requeridos, y suponiendo que el fabricante no exige espacios libres mayores, ¿cuál es la profundidad mínima del clóset de adelante hacia atrás?",
+   "o": [
+    "29 in.",
+    "24 in.",
+    "34 in.",
+    "28 in."
+   ],
+   "e": "Los espacios libres son 1 in. atrás y 6 in. al frente: 1 + 22 + 6 = 29 in."
+  },
+  "UW07": {
+   "q": "No se conoce el área libre de una rejilla (louver) de madera. ¿Qué porcentaje de su área bruta se puede contar como área libre?",
+   "o": [
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "e": "Cuando no se conoce el área libre, las rejillas de madera cuentan como 25% y las de metal como 75%."
+  },
+  "UW08": {
+   "q": "Una abertura de aire de combustión (combustion air) necesita 40 sq in. de área libre. Está cubierta con una rejilla (louver) de metal de área libre desconocida. ¿Cuál es el área bruta mínima de la rejilla?",
+   "o": [
+    "Aproximadamente 53.4 sq in.",
+    "40 sq in.",
+    "160 sq in.",
+    "30 sq in."
+   ],
+   "e": "Las rejillas de metal cuentan como 75% de área libre: 40 / 0.75 = 53.33, así que se redondea hacia arriba a aproximadamente 53.4 sq in. (160 sq in. sería para una rejilla de madera al 25%.)"
+  },
+  "UW11": {
+   "q": "Un calentador de agua está afuera, apoyado en el suelo. ¿A qué altura arriba del nivel del terreno (grade) debe estar su base nivelada?",
+   "o": [
+    "3 in.",
+    "1 in.",
+    "6 in.",
+    "18 in."
+   ],
+   "e": "Un calentador de agua apoyado en el suelo va sobre una base nivelada de por lo menos 3 in. arriba del nivel del terreno."
+  },
+  "UW12": {
+   "q": "Un calentador de agua se instala en un ático donde una fuga causaría daños. ¿Cuál es la profundidad mínima de la bandeja (pan) y el tamaño mínimo de su desagüe?",
+   "o": [
+    "1-1/2 in. de profundidad, desagüe de 3/4 in.",
+    "1 in. de profundidad, desagüe de 3/4 in.",
+    "2 in. de profundidad, desagüe de 1 in.",
+    "1-1/2 in. de profundidad, desagüe de 1/2 in."
+   ],
+   "e": "La bandeja debe tener por lo menos 1-1/2 in. de profundidad y un desagüe de por lo menos 3/4 in."
+  },
+  "UW13": {
+   "q": "Un calentador de agua de gas en el garaje de una casa no está listado como resistente a la ignición de vapores inflamables (FVIR). ¿A qué altura arriba del piso deben estar sus quemadores y dispositivos de ignición?",
+   "o": [
+    "Por lo menos 18 in.",
+    "Por lo menos 12 in.",
+    "Por lo menos 6 in.",
+    "Por lo menos 24 in."
+   ],
+   "e": "En el garaje de una vivienda, los quemadores y dispositivos de ignición deben estar por lo menos 18 in. arriba del piso, a menos que el calentador esté listado como FVIR."
+  },
+  "UW14": {
+   "q": "¿Cuál es el ajuste máximo de presión de la válvula de alivio por presión (pressure relief valve) de un calentador de agua?",
+   "o": [
+    "150 psi",
+    "80 psi",
+    "100 psi",
+    "125 psi"
+   ],
+   "e": "Las válvulas de alivio por presión se ajustan a no más de 150 psi. 100 psi es el límite para una válvula de alivio usada en lugar de un tanque de expansión (expansion tank)."
+  },
+  "UW15": {
+   "q": "El tubo de descarga de una válvula de alivio T&P (T&P relief valve) termina afuera del edificio. ¿Dónde debe terminar?",
+   "o": [
+    "A no más de 2 ft y no menos de 6 in. arriba del nivel del terreno, apuntando hacia abajo",
+    "A no más de 6 in. arriba del nivel del terreno, apuntando hacia abajo",
+    "Por lo menos 2 ft arriba del nivel del terreno, apuntando hacia un lado",
+    "En una trampa (trap) debajo del nivel del terreno"
+   ],
+   "e": "La descarga termina afuera, entre 6 in. y 2 ft arriba del nivel del terreno, apuntando hacia abajo."
+  },
+  "UW16": {
+   "q": "¿Cuál de estas opciones se permite para el tubo de descarga de una válvula de alivio T&P?",
+   "o": [
+    "Del tamaño completo de la salida de la válvula, drenando por gravedad",
+    "Terminar en la bandeja (pan) de drenaje del calentador de agua",
+    "Una trampa (trap) para impedir el paso del gas de alcantarilla",
+    "Un extremo roscado para una manguera"
+   ],
+   "e": "El tubo es de tamaño completo y drena por gravedad. No puede tener trampa, extremo roscado ni válvula, y no puede terminar en la bandeja del calentador de agua."
+  },
+  "US01": {
+   "q": "No considere excepciones. ¿Cuál es la presión residual (residual pressure) mínima de agua requerida en el punto de descarga de la salida?",
+   "o": [
+    "15 psi",
+    "8 psi",
+    "20 psi",
+    "30 psi"
+   ],
+   "e": "La presión residual mínima es 15 psi."
+  },
+  "US02": {
+   "q": "¿Arriba de qué presión estática (static pressure) de agua se debe instalar un regulador de presión (pressure regulator)?",
+   "o": [
+    "80 psi",
+    "60 psi",
+    "100 psi",
+    "150 psi"
+   ],
+   "e": "Una presión estática de más de 80 psi requiere un regulador (con colador o strainer) que reduzca la presión a 80 psi o menos."
+  },
+  "US03": {
+   "q": "Un regulador de presión (pressure regulator) está ajustado a 70 psi. ¿Qué presión se usa para dimensionar la tubería de agua aguas abajo?",
+   "o": [
+    "56 psi",
+    "70 psi",
+    "63 psi",
+    "80 psi"
+   ],
+   "e": "La tubería se dimensiona con el 80% de la presión reducida: 70 x 0.80 = 56 psi."
+  },
+  "US04": {
+   "q": "Se usa una válvula de alivio (relief valve) en lugar de un tanque de expansión (expansion tank) aguas abajo de un regulador de presión. ¿Cuál es su ajuste máximo?",
+   "o": [
+    "100 psi",
+    "80 psi",
+    "125 psi",
+    "150 psi"
+   ],
+   "e": "Una válvula de alivio usada en lugar de un tanque de expansión puede ajustarse a no más de 100 psi. 150 psi es el límite de la válvula de alivio del calentador de agua."
+  },
+  "US06": {
+   "q": "La presión estática en el medidor es 60 psi. El mueble más alto está 30 ft arriba del medidor. Usando el valor de elevación del UPC, ¿qué presión estática queda en ese mueble?",
+   "o": [
+    "45 psi",
+    "47 psi",
+    "30 psi",
+    "52 psi"
+   ],
+   "e": "El UPC usa 1/2 psi por ft: 30 ft x 0.5 = se pierden 15 psi. 60 - 15 = 45 psi. (47 psi saldría de usar 0.433 psi por ft.)"
+  },
+  "US07": {
+   "q": "Un mueble está 20 ft arriba del medidor y necesita 15 psi. Sin contar la fricción y usando el valor de elevación del UPC, ¿cuál es la presión mínima necesaria en el medidor?",
+   "o": [
+    "25 psi",
+    "35 psi",
+    "23.7 psi",
+    "15 psi"
+   ],
+   "e": "Pérdida por elevación: 20 ft x 1/2 psi = 10 psi. 15 + 10 = 25 psi."
+  },
+  "US08": {
+   "q": "¿Cuál es el tamaño mínimo de la tubería de suministro de agua del edificio (building water supply)?",
+   "o": [
+    "3/4 in.",
+    "1/2 in.",
+    "1 in.",
+    "1-1/4 in."
+   ],
+   "e": "El suministro del edificio debe ser de por lo menos 3/4 in."
+  },
+  "US09": {
+   "q": "¿Cuál es la velocidad máxima del flujo en tubería de cobre para agua caliente?",
+   "o": [
+    "5 ft por segundo",
+    "8 ft por segundo",
+    "4 ft por segundo",
+    "10 ft por segundo"
+   ],
+   "e": "El cobre se limita a 8 ft/s para agua fría y 5 ft/s para agua caliente."
+  },
+  "US10": {
+   "q": "Un baño privado tiene un inodoro (water closet) de tanque por gravedad (gravity-tank) de 1.6 gpf, un lavabo (lavatory) y una tina (bathtub). ¿Cuál es la carga total en unidades de accesorio de suministro de agua (WSFU)?",
+   "o": [
+    "7.5 WSFU",
+    "6.5 WSFU",
+    "8.0 WSFU",
+    "9.0 WSFU"
+   ],
+   "e": "Uso privado: inodoro 2.5 + lavabo 1.0 + tina 4.0 = 7.5 WSFU."
+  },
+  "US11": {
+   "q": "Una casa privada tiene un fregadero de cocina, una lavadora de platos (dishwasher), una lavadora de ropa (clothes washer) y 2 llaves de manguera (hose bibbs). ¿Cuál es la carga total en WSFU?",
+   "o": [
+    "10.5 WSFU",
+    "12.0 WSFU",
+    "9.5 WSFU",
+    "8.0 WSFU"
+   ],
+   "e": "Fregadero de cocina 1.5 + lavadora de platos 1.5 + lavadora de ropa 4.0 + llaves de manguera (2.5 la primera + 1.0 la segunda = 3.5) = 10.5 WSFU. (12.0 saldría de contar cada llave como 2.5.)"
+  },
+  "US12": {
+   "q": "Un baño público tiene 4 inodoros (water closets) de tanque por gravedad (gravity-tank) que usan más de 1.6 gpf. ¿Cuál es su carga total en WSFU?",
+   "o": [
+    "22 WSFU",
+    "12 WSFU",
+    "10 WSFU",
+    "16 WSFU"
+   ],
+   "e": "Uso público, tanque por gravedad de más de 1.6 gpf: 5.5 WSFU cada uno. 4 x 5.5 = 22 WSFU. (12 saldría de usar el valor privado de 3.0.)"
+  },
+  "US13": {
+   "q": "Un grupo de muebles tiene una carga total de 8 WSFU. ¿Qué carga se usa para dimensionar solo la tubería de agua caliente?",
+   "o": [
+    "6 WSFU",
+    "4 WSFU",
+    "8 WSFU",
+    "2 WSFU"
+   ],
+   "e": "Las cargas separadas de agua caliente y de agua fría son cada una 3/4 del total: 8 x 3/4 = 6 WSFU."
+  },
+  "US14": {
+   "q": "Un baño tiene 3 inodoros con válvula de fluxómetro (flushometer valve) y 2 mingitorios (urinals) con válvula de fluxómetro. Usando la tabla de carga para fluxómetros, ¿cuál es la carga combinada?",
+   "o": [
+    "125 unidades de accesorio",
+    "160 unidades de accesorio",
+    "110 unidades de accesorio",
+    "105 unidades de accesorio"
+   ],
+   "e": "3 válvulas de inodoro = 90 FU. 2 válvulas de mingitorio = 35 FU. 90 + 35 = 125. (160 saldría de sumar 40 y 20 por válvula sin las reducciones de la tabla.)"
+  },
+  "US16": {
+   "q": "Se instala un rompevacío atmosférico (atmospheric vacuum breaker, ASSE 1001). ¿A qué altura debe estar arriba de la tubería aguas abajo y del borde de nivel de inundación (flood-level rim)?",
+   "o": [
+    "Por lo menos 6 in.",
+    "Por lo menos 12 in.",
+    "Por lo menos 1 in.",
+    "Por lo menos 18 in."
+   ],
+   "e": "Un rompevacío atmosférico va por lo menos 6 in. arriba de la tubería aguas abajo y del borde de inundación. Los rompevacíos de tipo presión necesitan 12 in."
+  },
+  "US17": {
+   "q": "¿Cuál es cierto de un rompevacío atmosférico (atmospheric vacuum breaker)?",
+   "o": [
+    "No se puede instalar ninguna válvula de cierre aguas abajo de él",
+    "Protege contra la contrapresión (backpressure)",
+    "Puede estar bajo presión las 24 horas del día",
+    "Está aprobado solo para riesgo bajo"
+   ],
+   "e": "Un rompevacío atmosférico protege solo contra el sifonaje inverso (backsiphonage), no puede tener una válvula aguas abajo y no puede estar bajo presión más de 12 horas de cada 24."
+  },
+  "US18": {
+   "q": "Un rompevacío de presión (pressure vacuum breaker, ASSE 1020) protege un sistema de riego de jardín. ¿A qué altura debe estar arriba de la tubería más alta aguas abajo?",
+   "o": [
+    "Por lo menos 12 in.",
+    "Por lo menos 6 in.",
+    "Por lo menos 1 in.",
+    "Por lo menos 24 in."
+   ],
+   "e": "Los rompevacíos de presión y los rompevacíos resistentes a derrames (spill-resistant) van por lo menos 12 in. arriba de la tubería aguas abajo y del borde de inundación."
+  },
+  "US19": {
+   "q": "¿Qué dispositivo contra el contraflujo (backflow) se limita a conexiones de riesgo bajo?",
+   "o": [
+    "Ensamble de doble válvula de retención (double check valve assembly, ASSE 1015)",
+    "Ensamble de principio de presión reducida (reduced pressure principle assembly, ASSE 1013)",
+    "Rompevacío de presión (pressure vacuum breaker, ASSE 1020)",
+    "Rompevacío atmosférico (atmospheric vacuum breaker, ASSE 1001)"
+   ],
+   "e": "El ensamble de doble retención está aprobado solo para riesgo bajo. Los demás de la lista pueden servir para riesgo alto."
+  },
+  "US20": {
+   "q": "Una conexión de riesgo alto está sujeta a contrapresión (backpressure). ¿Qué dispositivo la protege?",
+   "o": [
+    "Ensamble de principio de presión reducida (reduced pressure principle assembly)",
+    "Ensamble de doble válvula de retención (double check valve assembly)",
+    "Rompevacío de presión (pressure vacuum breaker)",
+    "Rompevacío atmosférico (atmospheric vacuum breaker)"
+   ],
+   "e": "El ensamble RP cubre riesgo alto y bajo, y tanto el sifonaje inverso (backsiphonage) como la contrapresión. Los rompevacíos solo detienen el sifonaje inverso; la doble retención es solo para riesgo bajo."
+  },
+  "US22": {
+   "q": "Un sistema de agua de cobre se prueba con aire. ¿Cuáles son la presión y el tiempo mínimos de la prueba?",
+   "o": [
+    "50 psi durante 15 minutos",
+    "5 psi durante 15 minutos",
+    "100 psi durante 30 minutos",
+    "10 psi durante 15 minutos"
+   ],
+   "e": "La prueba de aire de la tubería de agua es de por lo menos 50 psi sostenida por lo menos 15 minutos. 5 psi es la prueba de aire del sistema DWV."
+  },
+  "US23": {
+   "q": "La tubería de agua y la alcantarilla del edificio (building sewer) comparten una zanja. ¿Dónde debe colocarse la tubería de agua?",
+   "o": [
+    "Su fondo por lo menos 12 in. arriba de la parte superior de la alcantarilla, sobre un escalón firme por lo menos 12 in. a un lado",
+    "Directamente encima del tubo de la alcantarilla",
+    "Por lo menos 6 in. arriba de la alcantarilla sobre la misma cama",
+    "A la misma profundidad, por lo menos 6 in. a un lado"
+   ],
+   "e": "El fondo de la tubería de agua debe estar por lo menos 12 in. arriba de la parte superior de la alcantarilla, sobre un escalón firme (solid shelf) por lo menos 12 in. en horizontal de la alcantarilla."
+  },
+  "US26": {
+   "q": "Una bomba de refuerzo (booster pump) toma agua de una red pública. ¿Qué corte por baja presión (low-pressure cutoff) se requiere en la entrada de la bomba?",
+   "o": [
+    "A no más de 5 ft de la entrada, ajustado a 10 psi o más",
+    "A no más de 10 ft de la entrada, ajustado a 20 psi o más",
+    "A no más de 5 ft de la entrada, ajustado a 15 psi o más",
+    "A no más de 2 ft de la entrada, ajustado a 5 psi o más"
+   ],
+   "e": "El corte se instala en la entrada a no más de 5 ft de la bomba y se ajusta a no menos de 10 psi."
+  },
+  "US27": {
+   "q": "Un sistema nuevo de agua potable se desinfecta con cloro a 200 ppm. ¿Cuánto tiempo debe reposar la solución?",
+   "o": [
+    "3 horas",
+    "24 horas",
+    "12 horas",
+    "1 hora"
+   ],
+   "e": "Las opciones son 50 ppm durante 24 horas o 200 ppm durante 3 horas."
+  },
+  "US28": {
+   "q": "Se aísla un tubo de agua caliente de 3 in. ¿Cuál es el espesor mínimo del aislamiento?",
+   "o": [
+    "2 in.",
+    "3 in.",
+    "1 in.",
+    "1-1/2 in."
+   ],
+   "e": "El espesor del aislamiento es igual al diámetro del tubo hasta 2 in.; los tubos de 2 in. y mayores necesitan por lo menos 2 in."
+  },
+  "UD01": {
+   "q": "Según el UPC, ¿cuántas unidades de accesorio de drenaje (DFU) tiene un lavabo (lavatory) de uso privado?",
+   "o": [
+    "1.0 DFU",
+    "2.0 DFU",
+    "0.5 DFU",
+    "1.5 DFU"
+   ],
+   "e": "Un lavabo privado es de 1.0 DFU con trampa (trap) mínima de 1-1/4 in."
+  },
+  "UD02": {
+   "q": "Según el UPC, ¿cuántas DFU tiene el tubo vertical (standpipe) de una lavadora de ropa de uso privado?",
+   "o": [
+    "3.0 DFU",
+    "2.0 DFU",
+    "4.0 DFU",
+    "1.5 DFU"
+   ],
+   "e": "El UPC le da 3.0 DFU al tubo vertical de una lavadora de ropa privada, con trampa de 2 in. El IPC usa 2 DFU, así que no mezcle los códigos."
+  },
+  "UD03": {
+   "q": "Un inodoro (water closet) de tanque por gravedad (gravity-tank) de 1.6 gpf es de uso público. ¿Cuántas DFU tiene según el UPC?",
+   "o": [
+    "4.0 DFU",
+    "3.0 DFU",
+    "6.0 DFU",
+    "5.0 DFU"
+   ],
+   "e": "El mismo inodoro es de 3.0 DFU en uso privado, 4.0 en uso público y 6.0 en uso de reunión (assembly)."
+  },
+  "UD04": {
+   "q": "Se instalan tres o más lavadoras de ropa en batería (grupo). ¿Cuántas DFU cuenta cada lavadora?",
+   "o": [
+    "6 DFU cada una",
+    "3 DFU cada una",
+    "4 DFU cada una",
+    "2 DFU cada una"
+   ],
+   "e": "Una nota de la tabla sube a 6 DFU cada una las lavadoras de ropa en batería de 3 o más, porque muchas veces desaguan al mismo tiempo."
+  },
+  "UD05": {
+   "q": "Un baño privado tiene un inodoro (water closet) de tanque por gravedad de 1.6 gpf, un lavabo (lavatory) y una tina (bathtub). ¿Cuál es la carga total en DFU?",
+   "o": [
+    "6 DFU",
+    "5 DFU",
+    "7 DFU",
+    "4 DFU"
+   ],
+   "e": "Inodoro 3.0 + lavabo 1.0 + tina 2.0 = 6 DFU (valores de uso privado)."
+  },
+  "UD06": {
+   "q": "Una casa (uso privado) tiene 2 baños, cada uno con un inodoro de tanque por gravedad de 1.6 gpf, un lavabo y una tina. También tiene un fregadero de cocina, una lavadora de platos y un tubo vertical (standpipe) para lavadora de ropa. ¿Cuál es la carga total en DFU?",
+   "o": [
+    "19 DFU",
+    "17 DFU",
+    "18 DFU",
+    "21 DFU"
+   ],
+   "e": "Cada baño: 3.0 + 1.0 + 2.0 = 6, así que 2 x 6 = 12. Fregadero de cocina 2.0 + lavadora de platos 2.0 + lavadora de ropa 3.0 = 7. Total 12 + 7 = 19 DFU."
+  },
+  "UD07": {
+   "q": "Un ramal horizontal de drenaje lleva 19 DFU. ¿Cuál es el tamaño de tubo más pequeño que permite la Tabla 703.2? No considere las notas de la tabla.",
+   "o": [
+    "3 in.",
+    "2 in.",
+    "4 in.",
+    "1-1/2 in."
+   ],
+   "e": "Un tubo horizontal de 2 in. lleva solo 8 DFU, así que es muy pequeño. Un tubo horizontal de 3 in. lleva hasta 35 DFU, así que 3 in. es el mínimo."
+  },
+  "UD08": {
+   "q": "Un bajante (stack) vertical de drenaje lleva 50 DFU. ¿Cuál es el tamaño de bajante más pequeño que permite la Tabla 703.2? No considere las notas de la tabla.",
+   "o": [
+    "4 in.",
+    "3 in.",
+    "5 in.",
+    "2 in."
+   ],
+   "e": "Un tubo vertical de 3 in. lleva hasta 48 DFU, y 50 es más que 48. El siguiente tamaño, 4 in., lleva hasta 256 DFU."
+  },
+  "UD09": {
+   "q": "Según la Tabla 703.2, ¿cuál es la longitud desarrollada (developed length) máxima de un tubo vertical de drenaje de 3 in.?",
+   "o": [
+    "212 ft",
+    "85 ft",
+    "300 ft",
+    "120 ft"
+   ],
+   "e": "La tabla limita el tubo vertical de drenaje de 3 in. a 212 ft. 85 ft es el valor de 2 in. y 300 ft es el valor de 4 in."
+  },
+  "UD10": {
+   "q": "¿Cuál es la carga máxima en DFU de un tubo horizontal de drenaje de 2 in. según la Tabla 703.2?",
+   "o": [
+    "8 DFU",
+    "16 DFU",
+    "6 DFU",
+    "24 DFU"
+   ],
+   "e": "Un tubo de 2 in. lleva 8 DFU en horizontal y 16 DFU en vertical."
+  },
+  "UD11": {
+   "q": "¿Cuál es la carga máxima en unidades de accesorio de drenaje (DFU) de un tubo horizontal de drenaje de 1-1/2 in. según la Tabla 703.2? No considere las notas de la tabla.",
+   "o": [
+    "1 DFU",
+    "2 DFU",
+    "3 DFU",
+    "8 DFU"
+   ],
+   "e": "Un tubo horizontal de 1-1/2 in. lleva solo 1 DFU; el mismo tamaño en vertical lleva 2 DFU."
+  },
+  "UD12": {
+   "q": "Un aparato descarga en forma intermitente a 10 gpm al sistema de drenaje. ¿Cuántas DFU son?",
+   "o": [
+    "2 DFU",
+    "1 DFU",
+    "4 DFU",
+    "20 DFU"
+   ],
+   "e": "Un flujo intermitente de más de 7.5 gpm hasta 15 gpm cuenta como 2 DFU. 20 DFU sería un error, porque 2 DFU por gpm se aplica al flujo continuo, no al intermitente."
+  },
+  "UD13": {
+   "q": "Una unidad de enfriamiento descarga en forma continua a 4 gpm al sistema de drenaje. ¿Cuántas DFU se deben contar?",
+   "o": [
+    "8 DFU",
+    "4 DFU",
+    "2 DFU",
+    "16 DFU"
+   ],
+   "e": "El flujo continuo cuenta 2 DFU por cada gpm: 4 gpm x 2 = 8 DFU."
+  },
+  "UD14": {
+   "q": "Una bomba eyectora de aguas negras (sewage ejector) descarga 25 gpm a un drenaje principal del edificio (building drain). ¿Cuántas DFU agrega el eyector?",
+   "o": [
+    "50 DFU",
+    "25 DFU",
+    "12.5 DFU",
+    "100 DFU"
+   ],
+   "e": "La descarga del eyector cuenta 2 DFU por gpm: 25 gpm x 2 = 50 DFU."
+  },
+  "UD15": {
+   "q": "¿Cuál es la capacidad mínima de una bomba eyectora de aguas negras (sewage ejector)?",
+   "o": [
+    "20 gpm",
+    "10 gpm",
+    "15 gpm",
+    "30 gpm"
+   ],
+   "e": "Los eyectores de aguas negras deben dar por lo menos 20 gpm."
+  },
+  "UD16": {
+   "q": "Una bomba eyectora de aguas negras (sewage ejector) sirve a una sola unidad de vivienda. ¿Cuál es el tamaño mínimo de su tubo de descarga?",
+   "o": [
+    "2 in.",
+    "1-1/2 in.",
+    "3 in.",
+    "1-1/4 in."
+   ],
+   "e": "En una sola vivienda la bomba debe pasar un sólido de 1-1/2 in. y descargar por un tubo de por lo menos 2 in. Las demás ocupaciones necesitan un sólido de 2 in. y una descarga de 3 in."
+  },
+  "UD17": {
+   "q": "¿Cuál es la pendiente mínima estándar de un tubo horizontal de drenaje de 3 in.?",
+   "o": [
+    "1/4 in. por ft (2%)",
+    "1/8 in. por ft (1%)",
+    "1/16 in. por ft",
+    "1/2 in. por ft"
+   ],
+   "e": "Los drenajes horizontales tienen una pendiente de por lo menos 1/4 in. por ft. Solo el tubo de 4 in. y mayor puede usar 1/8 in. por ft, y solo con la aprobación de la AHJ."
+  },
+  "UD18": {
+   "q": "Un drenaje horizontal de 3 in. mide 40 ft con la pendiente mínima. ¿Cuánto debe bajar de un extremo al otro?",
+   "o": [
+    "10 in.",
+    "5 in.",
+    "20 in.",
+    "40 in."
+   ],
+   "e": "La pendiente mínima es 1/4 in. por ft. 40 ft x 1/4 in. = 10 in."
+  },
+  "UD19": {
+   "q": "Una alcantarilla del edificio (building sewer) de 4 in. mide 80 ft y la AHJ aprobó la pendiente reducida de 1/8 in. por ft. ¿Cuál es la caída total?",
+   "o": [
+    "10 in.",
+    "20 in.",
+    "5 in.",
+    "8 in."
+   ],
+   "e": "80 ft x 1/8 in. = 10 in. Con la pendiente normal de 1/4 in. por ft serían 20 in."
+  },
+  "UD20": {
+   "q": "¿Cuál es el tamaño mínimo del registro de limpieza (cleanout) para un tubo de drenaje de 3 in.?",
+   "o": [
+    "2-1/2 in.",
+    "3-1/2 in.",
+    "1-1/2 in.",
+    "3 in."
+   ],
+   "e": "La Tabla 707.1 fija un registro de limpieza de 2-1/2 in. para tubo de 3 in. El tubo de 4 in. y mayor necesita un registro de 3-1/2 in."
+  },
+  "UD21": {
+   "q": "Un drenaje horizontal tiene tres codos: 45 grados, 45 grados y 60 grados. ¿Se necesita un registro de limpieza (cleanout) adicional por los cambios de dirección?",
+   "o": [
+    "Sí, el total es 150 grados, que es más de 135 grados",
+    "No, ningún codo pasa de 90 grados",
+    "No, el total debe pasar de 180 grados",
+    "Sí, todo tramo con tres codos necesita uno"
+   ],
+   "e": "Sume los codos: 45 + 45 + 60 = 150 grados. Un cambio de dirección acumulado de más de 135 grados requiere un registro de limpieza adicional."
+  },
+  "UD24": {
+   "q": "Un sistema DWV se prueba con agua. ¿Cuál es la columna de agua (head) mínima y cuánto tiempo debe sostenerse?",
+   "o": [
+    "10 ft de columna de agua durante 15 minutos",
+    "5 ft de columna de agua durante 15 minutos",
+    "10 ft de columna de agua durante 30 minutos",
+    "20 ft de columna de agua durante 15 minutos"
+   ],
+   "e": "Llene el sistema hasta por lo menos 10 ft de columna de agua y sosténgalo por lo menos 15 minutos sin fugas."
+  },
+  "UD25": {
+   "q": "Un sistema DWV de metal se prueba con aire. ¿Qué presión debe sostener y por cuánto tiempo?",
+   "o": [
+    "5 psi (o 10 in. de mercurio) durante 15 minutos",
+    "10 psi durante 15 minutos",
+    "5 psi durante 30 minutos",
+    "50 psi durante 15 minutos"
+   ],
+   "e": "La prueba de aire del sistema DWV es de 5 psi o 10 in. de mercurio durante 15 minutos. No haga la prueba de aire en tubería DWV de plástico."
+  },
+  "UD26": {
+   "q": "Durante una prueba con agua de un sistema DWV, la superficie del agua está 10 ft arriba de un manómetro de prueba en la base. Usando 0.433 psi por ft, ¿qué marca el manómetro?",
+   "o": [
+    "4.33 psi",
+    "5 psi",
+    "10 psi",
+    "0.43 psi"
+   ],
+   "e": "10 ft x 0.433 psi por ft = 4.33 psi. La columna de 10 ft es la prueba mínima con agua; 5 psi es el valor de la prueba de aire."
+  },
+  "UD27": {
+   "q": "En un edificio de varios pisos (que no es una vivienda unifamiliar), no se pueden hacer conexiones de drenaje a menos de qué distancia del cambio de dirección en la base de un bajante de aguas negras (soil stack), por la presión de espuma (suds pressure)?",
+   "o": [
+    "8 ft",
+    "4 ft",
+    "10 ft",
+    "2 ft"
+   ],
+   "e": "Las reglas de alivio de espuma mantienen las conexiones de ramales fuera de los primeros 8 ft desde el cambio de dirección en la base del bajante."
+  },
+  "UD28": {
+   "q": "Se considera que un alcantarillado público está disponible para un edificio cuando está a menos de qué distancia?",
+   "o": [
+    "200 ft",
+    "100 ft",
+    "300 ft",
+    "500 ft"
+   ],
+   "e": "Cuando un alcantarillado público está a menos de 200 ft, normalmente el edificio debe conectarse a él."
+  },
+  "UV01": {
+   "q": "El sistema de ventilación (vent) debe mantener los cambios de presión en las trampas (traps) de los muebles dentro de qué límite?",
+   "o": [
+    "1 in. de columna de agua",
+    "2 in. de columna de agua",
+    "4 in. de columna de agua",
+    "1 psi"
+   ],
+   "e": "Las ventilaciones protegen los sellos de las trampas manteniendo la diferencia de presión dentro de 1 in. de columna de agua."
+  },
+  "UV02": {
+   "q": "¿Cuál es el diámetro mínimo de cualquier tubo de ventilación (vent) según el UPC?",
+   "o": [
+    "1-1/4 in., y por lo menos la mitad del drenaje al que sirve",
+    "1-1/2 in., y por lo menos el tamaño completo del drenaje",
+    "1 in., y por lo menos un tercio del drenaje",
+    "2 in. en todos los casos"
+   ],
+   "e": "Una ventilación debe ser de por lo menos 1-1/4 in. y de por lo menos la mitad del diámetro del drenaje al que sirve."
+  },
+  "UV03": {
+   "q": "Usando solo la regla de la mitad del diámetro, ¿cuál es el tamaño mínimo de la ventilación (vent) para un drenaje de 4 in.?",
+   "o": [
+    "2 in.",
+    "1-1/4 in.",
+    "1-1/2 in.",
+    "4 in."
+   ],
+   "e": "La mitad de 4 in. es 2 in., que además es más que el mínimo de 1-1/4 in."
+  },
+  "UV04": {
+   "q": "Una ventilación (vent) de 1-1/2 in. es el tamaño más pequeño que el código permite para el drenaje al que sirve. La Tabla 703.2 permite 60 ft de longitud para esta ventilación. ¿Cuál es la longitud horizontal máxima?",
+   "o": [
+    "20 ft",
+    "30 ft",
+    "60 ft",
+    "15 ft"
+   ],
+   "e": "Cuando una ventilación es del tamaño mínimo, su parte horizontal puede ser como máximo un tercio de la longitud permitida: 60 ft / 3 = 20 ft."
+  },
+  "UV05": {
+   "q": "Según las columnas de ventilación de la Tabla 703.2, ¿a cuántas unidades de accesorio puede servir una ventilación (vent) de 2 in.?",
+   "o": [
+    "24",
+    "8",
+    "84",
+    "16"
+   ],
+   "e": "Una ventilación de 2 in. sirve hasta 24 unidades; la de 1-1/2 in. sirve 8 y la de 3 in. sirve 84."
+  },
+  "UV06": {
+   "q": "Una ventilación (vent) sirve a 30 unidades de accesorio y está dentro de los límites de longitud. Usando solo las columnas de ventilación de la Tabla 703.2, ¿cuál es el tamaño de ventilación más pequeño?",
+   "o": [
+    "3 in.",
+    "2 in.",
+    "1-1/2 in.",
+    "4 in."
+   ],
+   "e": "Una ventilación de 2 in. lleva solo 24 unidades, y 30 es más que 24. Una ventilación de 3 in. lleva hasta 84 unidades."
+  },
+  "UV07": {
+   "q": "Antes de que una ventilación (vent) se vuelva horizontal, ¿cuánto debe subir arriba del borde de nivel de inundación (flood level rim) del mueble al que sirve?",
+   "o": [
+    "Por lo menos 6 in.",
+    "Por lo menos 3 in.",
+    "Por lo menos 12 in.",
+    "Por lo menos 42 in."
+   ],
+   "e": "Las ventilaciones deben subir por lo menos 6 in. arriba del borde de inundación del mueble antes de desviarse en horizontal."
+  },
+  "UV08": {
+   "q": "¿Cuánto debe sobresalir un tubo de ventilación (vent) arriba del techo?",
+   "o": [
+    "Por lo menos 6 in.",
+    "Por lo menos 12 in.",
+    "Por lo menos 3 in.",
+    "Por lo menos 7 ft"
+   ],
+   "e": "Las terminales de ventilación sobresalen por lo menos 6 in. arriba del techo y por lo menos 1 ft de una superficie vertical. 7 ft se aplica solo a techos usados para reuniones o estacionamiento."
+  },
+  "UV09": {
+   "q": "Una terminal de ventilación (vent terminal) está cerca de una ventana que se puede abrir. Según el UPC, ¿dónde puede terminar?",
+   "o": [
+    "Por lo menos a 10 ft de distancia, o por lo menos 3 ft arriba de la ventana",
+    "Por lo menos a 4 ft de distancia, o por lo menos 2 ft arriba de la ventana",
+    "Por lo menos a 6 ft de distancia, o por lo menos 1 ft arriba de la ventana",
+    "Por lo menos a 3 ft de distancia, o por lo menos 10 ft arriba de la ventana"
+   ],
+   "e": "El UPC requiere 10 ft de distancia horizontal o 3 ft arriba de cualquier ventana que se pueda abrir, puerta o toma de aire."
+  },
+  "UV10": {
+   "q": "¿Cuál es la distancia mínima de una terminal de ventilación (vent terminal) al lindero del terreno (lot line)?",
+   "o": [
+    "3 ft",
+    "10 ft",
+    "1 ft",
+    "6 ft"
+   ],
+   "e": "Las terminales de ventilación deben estar por lo menos a 3 ft del lindero del terreno."
+  },
+  "UV11": {
+   "q": "Un techo se usa como terraza para reuniones. Las ventilaciones (vents) a menos de 10 ft del área en uso deben sobresalir qué altura arriba del techo?",
+   "o": [
+    "Por lo menos 7 ft",
+    "Por lo menos 6 in.",
+    "Por lo menos 3 ft",
+    "Por lo menos 10 ft"
+   ],
+   "e": "En techos usados para reuniones, estacionamiento o usos similares, las ventilaciones a menos de 10 ft deben sobresalir por lo menos 7 ft arriba del techo."
+  },
+  "UV12": {
+   "q": "Para protegerla de la congelación, una ventilación (vent) de 1-1/2 in. se aumenta a 2 in. El aumento se hace a la distancia mínima debajo del techo, y la ventilación termina a la altura mínima arriba del techo. Sin contar el espesor del techo, ¿qué largo tiene la sección de 2 in.?",
+   "o": [
+    "22 in.",
+    "10 in.",
+    "12 in.",
+    "18 in."
+   ],
+   "e": "El aumento se hace por lo menos 1 ft (12 in.) debajo del techo y la terminal queda por lo menos 10 in. arriba de él: 12 + 10 = 22 in."
+  },
+  "UV13": {
+   "q": "En un edificio de 10 pisos o más, los bajantes (stacks) de drenaje necesitan conexiones de ventilación de alivio (relief vent) a qué intervalo?",
+   "o": [
+    "Cada quinto piso",
+    "Cada piso",
+    "Cada tercer piso",
+    "Cada décimo piso"
+   ],
+   "e": "Los bajantes en edificios de 10 pisos o más necesitan una conexión de ventilación de alivio cada quinto piso."
+  },
+  "UV14": {
+   "q": "Una ventilación de yugo (yoke vent) se conecta al bajante de ventilación (vent stack) a por lo menos qué altura arriba del piso?",
+   "o": [
+    "42 in.",
+    "6 in.",
+    "24 in.",
+    "60 in."
+   ],
+   "e": "La conexión de la ventilación de yugo debe estar por lo menos 42 in. arriba del nivel del piso."
+  },
+  "UV15": {
+   "q": "Una ventilación húmeda (wet vent) vertical puede servir como máximo a cuántos muebles, todos en el mismo piso?",
+   "o": [
+    "4",
+    "2",
+    "6",
+    "8"
+   ],
+   "e": "Una ventilación húmeda vertical puede servir hasta 4 muebles en el mismo piso, con una longitud desarrollada de la ventilación húmeda de no más de 6 ft."
+  },
+  "UT01": {
+   "q": "¿Cuáles son las profundidades mínima y máxima del sello de agua de una trampa (trap)?",
+   "o": [
+    "2 in. mínimo, 4 in. máximo",
+    "1 in. mínimo, 3 in. máximo",
+    "2 in. mínimo, 6 in. máximo",
+    "3 in. mínimo, 4 in. máximo"
+   ],
+   "e": "Cada trampa debe tener un sello de agua de por lo menos 2 in. y no más de 4 in."
+  },
+  "UT02": {
+   "q": "Un brazo de trampa (trap arm) de 1-1/2 in. mide 4 ft desde el vertedero de la trampa (trap weir) hasta la ventilación. ¿Por cuánto pasa del límite del UPC?",
+   "o": [
+    "6 in. de más",
+    "Cumple; el límite es 6 ft",
+    "12 in. de más",
+    "18 in. de más"
+   ],
+   "e": "El límite del UPC para un brazo de trampa de 1-1/2 in. es 42 in. 4 ft = 48 in., y 48 - 42 = 6 in. de más. La cifra de 6 ft es el valor del IPC, no del UPC."
+  },
+  "UT03": {
+   "q": "¿Cuál es la longitud máxima de un brazo de trampa (trap arm) de 2 in. según el UPC?",
+   "o": [
+    "60 in. (5 ft)",
+    "42 in.",
+    "72 in. (6 ft)",
+    "8 ft"
+   ],
+   "e": "La Tabla 1002.2 limita el brazo de trampa de 2 in. a 60 in. La distancia mínima a la ventilación es 4 in."
+  },
+  "UT04": {
+   "q": "Se instala un brazo de trampa (trap arm) de 6 in. ¿Cuál es la distancia mínima desde el vertedero de la trampa (trap weir) hasta la ventilación?",
+   "o": [
+    "12 in.",
+    "6 in.",
+    "8 in.",
+    "120 in."
+   ],
+   "e": "Para brazos de trampa de más de 4 in., la distancia mínima es 2 x el diámetro: 2 x 6 in. = 12 in. 120 in. es la longitud máxima, no la mínima."
+  },
+  "UT05": {
+   "q": "¿Cuál es la longitud máxima de un brazo de trampa (trap arm) de 4 in.?",
+   "o": [
+    "120 in. (10 ft)",
+    "72 in. (6 ft)",
+    "60 in. (5 ft)",
+    "96 in. (8 ft)"
+   ],
+   "e": "Un brazo de trampa de 4 in. puede medir hasta 120 in.; uno de 3 in. se limita a 72 in."
+  },
+  "UT06": {
+   "q": "La trampa (trap) de un inodoro (water closet) está a 80 in. de longitud desarrollada de su ventilación. ¿Cómo se compara con el límite del UPC?",
+   "o": [
+    "8 in. de más",
+    "Cumple; el límite es 10 ft",
+    "20 in. de más",
+    "Cumple; el límite es 8 ft"
+   ],
+   "e": "La distancia máxima de la trampa de un inodoro a su ventilación es 6 ft = 72 in. 80 - 72 = 8 in. de más."
+  },
+  "UT07": {
+   "q": "¿Cuál es la longitud vertical máxima del tubo de cola (tailpiece) de un mueble entre la salida del mueble y la trampa?",
+   "o": [
+    "24 in.",
+    "12 in.",
+    "30 in.",
+    "36 in."
+   ],
+   "e": "El tubo de cola de un mueble no puede medir más de 24 in. en vertical."
+  },
+  "UT08": {
+   "q": "Según el UPC, una sola trampa (trap) puede servir hasta a cuántos lavabos (lavatories), si sus salidas no están a más de 30 in. una de otra?",
+   "o": [
+    "3",
+    "2",
+    "4",
+    "6"
+   ],
+   "e": "Una trampa puede servir hasta 3 lavabos (o 3 compartimientos de fregadero o de tina de lavandería) cuando las salidas están a no más de 30 in. una de otra."
+  },
+  "UT09": {
+   "q": "¿Qué trampa (trap) prohíbe el UPC?",
+   "o": [
+    "Trampa en S (S-trap)",
+    "Trampa en P (P-trap)",
+    "Trampa con un sello de agua de 2 in.",
+    "Trampa con una junta deslizante (slip joint) en el lado de salida"
+   ],
+   "e": "Se prohíben las trampas en S, las trampas de campana (bell traps) y las trampas con ventilación en la corona (crown-vented). Tampoco se permite la doble trampa (double trapping)."
+  },
+  "UT10": {
+   "q": "¿Cuántas juntas deslizantes (slip joints) puede tener la trampa de un mueble, y dónde?",
+   "o": [
+    "Una, en el lado de salida de la trampa",
+    "Dos, una en cada lado de la trampa",
+    "Una, en el lado de entrada de la trampa",
+    "No se permite ninguna"
+   ],
+   "e": "Una trampa puede tener solo una junta deslizante, y debe estar en el lado de salida."
+  },
+  "UT11": {
+   "q": "La Tabla 702.1 da una trampa (trap) mínima de 1-1/2 in. para un fregadero de cocina. ¿Cuál es la trampa más grande permitida para ese fregadero?",
+   "o": [
+    "2 in.",
+    "1-1/2 in.",
+    "3 in.",
+    "2-1/2 in."
+   ],
+   "e": "Una trampa no puede ser más de un tamaño de tubo mayor que el tamaño de la Tabla 702.1. Un tamaño arriba de 1-1/2 in. es 2 in."
+  },
+  "UT12": {
+   "q": "Un cebador de trampa (trap primer) se alimenta del sistema de agua potable. ¿Con qué norma debe cumplir?",
+   "o": [
+    "ASSE 1018",
+    "ASSE 1044",
+    "ASSE 1013",
+    "ASSE 1001"
+   ],
+   "e": "Los cebadores de trampa alimentados con agua potable cumplen con ASSE 1018. Los cebadores de tipo drenaje y los electrónicos cumplen con ASSE 1044."
+  },
+  "UT13": {
+   "q": "Se instala una trampa del edificio (building trap) en un drenaje principal del edificio (building drain) de 6 in. ¿Cuál es el tamaño mínimo de su ventilación de alivio (relief vent)?",
+   "o": [
+    "3 in.",
+    "2 in.",
+    "1-1/2 in.",
+    "6 in."
+   ],
+   "e": "La ventilación de alivio debe ser de por lo menos la mitad del diámetro del drenaje: 6 in. / 2 = 3 in."
+  },
+  "UT14": {
+   "q": "¿Cuál es el sello de agua mínimo de un interceptor de arena (sand interceptor) (sólidos pesados)?",
+   "o": [
+    "6 in.",
+    "2 in.",
+    "4 in.",
+    "3 in."
+   ],
+   "e": "Los interceptores de arena y similares necesitan un sello de agua de por lo menos 6 in., más profundo que el sello de 2 a 4 in. de una trampa normal."
+  },
+  "UT15": {
+   "q": "¿Cuál es la carga máxima en DFU de una trampa (trap) y brazo de trampa (trap arm) de 1-1/2 in.?",
+   "o": [
+    "3 DFU",
+    "1 DFU",
+    "4 DFU",
+    "6 DFU"
+   ],
+   "e": "Cargas de trampa y brazo de trampa: 1-1/4 in. = 1, 1-1/2 in. = 3, 2 in. = 4, 3 in. = 6, 4 in. = 8 DFU."
+  },
+  "UT16": {
+   "q": "¿Cuál es el tamaño mínimo de la trampa (trap) para una coladera de piso (floor drain) según el UPC?",
+   "o": [
+    "2 in.",
+    "1-1/2 in.",
+    "3 in.",
+    "1-1/4 in."
+   ],
+   "e": "Una coladera de piso es de 2.0 DFU con trampa mínima de 2 in."
+  },
+  "UFG01": {
+   "q": "¿Cuál es la cubierta de tierra mínima sobre la tubería de gas subterránea en condiciones normales?",
+   "o": [
+    "12 in.",
+    "6 in.",
+    "18 in.",
+    "24 in."
+   ],
+   "e": "La tubería de gas subterránea necesita por lo menos 12 in. de cubierta. Donde es probable el daño externo, se requieren 18 in."
+  },
+  "UFG02": {
+   "q": "Una tubería de gas subterránea pasa donde es probable el daño externo (por ejemplo, debajo de una entrada de autos). ¿Cuál es la cubierta mínima si no se usa conducto (conduit) ni puenteo (bridging)?",
+   "o": [
+    "18 in.",
+    "12 in.",
+    "24 in.",
+    "36 in."
+   ],
+   "e": "Donde es probable el daño, la cubierta aumenta a 18 in.; de lo contrario, el tubo debe protegerse con conducto o puenteo."
+  },
+  "UFG03": {
+   "q": "Según el UPC, ¿cuál es la prueba mínima para tubería de gas nueva (no soldada, con presión de gas de 14 in. w.c. o menos)?",
+   "o": [
+    "10 psi durante 15 minutos",
+    "3 psig durante 10 minutos",
+    "1.5 veces la presión de trabajo, 3 psig como mínimo",
+    "60 psi durante 30 minutos"
+   ],
+   "e": "La prueba del UPC es de por lo menos 10 psi sostenida por lo menos 15 minutos. La regla de 1.5 veces / 3 psig es del IFGC y del IRC, no del UPC."
+  },
+  "UFG04": {
+   "q": "La tubería de acero para gas soldada (welded) debe probarse a qué presión y tiempo mínimos?",
+   "o": [
+    "60 psi durante 30 minutos",
+    "10 psi durante 15 minutos",
+    "30 psi durante 30 minutos",
+    "60 psi durante 15 minutos"
+   ],
+   "e": "La tubería soldada necesita por lo menos 60 psi durante por lo menos 30 minutos. (La tubería CSST para gas de más de 14 in. w.c. se prueba a 30 psi durante 30 minutos.)"
+  },
+  "UFG05": {
+   "q": "Un sistema de gas se prueba a 60 psi. ¿Cuál es la división (increment) más grande permitida en el manómetro (gauge) de prueba?",
+   "o": [
+    "1 psi",
+    "0.10 psi",
+    "1.2 psi",
+    "2 psi"
+   ],
+   "e": "Las pruebas de más de 10 psi hasta 100 psi usan un manómetro con divisiones de 1 psi o menos. La regla del 2% (1.2 psi en este caso) se aplica solo a pruebas de más de 100 psi."
+  },
+  "UFG06": {
+   "q": "¿Qué medio de prueba nunca debe usarse para probar tubería de gas?",
+   "o": [
+    "Oxígeno",
+    "Aire",
+    "Nitrógeno",
+    "Dióxido de carbono"
+   ],
+   "e": "Se puede usar aire, nitrógeno, dióxido de carbono o un gas inerte. El oxígeno nunca se permite."
+  },
+  "UFG07": {
+   "q": "Una tubería de gas que lleva gas húmedo (no seco) corre 60 ft en horizontal. ¿Cuál es la caída total mínima?",
+   "o": [
+    "1 in.",
+    "15 in.",
+    "4 in.",
+    "1/2 in."
+   ],
+   "e": "La pendiente mínima es 1/4 in. en 15 ft. 60 ft / 15 ft = 4 secciones, y 4 x 1/4 in. = 1 in."
+  },
+  "UFG08": {
+   "q": "Un tramo horizontal de 30 ft de tubo de acero para gas de 1/2 in. se soporta en ambos extremos y a la separación máxima entre ellos. ¿Cuántos soportes se necesitan en total?",
+   "o": [
+    "6",
+    "5",
+    "4",
+    "8"
+   ],
+   "e": "La separación máxima para tubo de acero para gas de 1/2 in. es 6 ft. 30 ft / 6 ft = 5 espacios, y 5 espacios necesitan 6 soportes contando ambos extremos."
+  },
+  "UFG09": {
+   "q": "¿Cuál es la separación máxima entre soportes para tubing de gas (gas tubing) de 1/2 in. (como el tubing de cobre)?",
+   "o": [
+    "4 ft",
+    "6 ft",
+    "8 ft",
+    "32 in."
+   ],
+   "e": "El tubing de gas de 1/2 in. se soporta cada 4 ft; el de 5/8 a 3/4 in., cada 6 ft."
+  },
+  "UFG10": {
+   "q": "Un tubing de gas corre dentro de una pared hueca. ¿Cuánto debe extenderse la barrera protectora de acero (striker barrier) más allá del punto donde el tubing pasa por la estructura?",
+   "o": [
+    "Por lo menos 4 in.",
+    "Por lo menos 1 in.",
+    "Por lo menos 1-1/2 in.",
+    "Por lo menos 2 in."
+   ],
+   "e": "Las barreras protectoras son de acero de por lo menos 0.0508 in. de espesor y se extienden por lo menos 4 in. más allá de la perforación."
+  },
+  "UFG11": {
+   "q": "Un tubo de acero para gas de 3/4 in. (diámetro exterior de 1.05 in.) se dobla en la obra. ¿Cuál es el radio interior mínimo del doblez?",
+   "o": [
+    "6.3 in.",
+    "4.5 in.",
+    "26.25 in.",
+    "1.05 in."
+   ],
+   "e": "El radio de doblez de un tubo metálico para gas es de por lo menos 6 x el diámetro exterior: 6 x 1.05 in. = 6.3 in. Use el diámetro exterior (OD), no el tamaño nominal de 3/4 in."
+  },
+  "UFG12": {
+   "q": "Se dobla un tubo de plástico para gas con un diámetro interior de 1.2 in. ¿Cuál es el radio mínimo del doblez?",
+   "o": [
+    "30 in.",
+    "7.2 in.",
+    "25 in.",
+    "12 in."
+   ],
+   "e": "El radio de doblez de un tubo de plástico para gas es de por lo menos 25 x el diámetro interior: 25 x 1.2 in. = 30 in. 7.2 in. usaría la regla de los metálicos (6 x)."
+  },
+  "UFG13": {
+   "q": "Una salida de gas sube a través de un piso. ¿Cuánto debe sobresalir arriba del piso la parte del tubo sin rosca?",
+   "o": [
+    "Por lo menos 2 in.",
+    "Por lo menos 1 in.",
+    "Por lo menos 3 in.",
+    "Por lo menos 6 in."
+   ],
+   "e": "Las salidas necesitan por lo menos 2 in. de tubo sin rosca arriba de los pisos y por lo menos 1 in. a través de paredes y techos."
+  },
+  "UFG14": {
+   "q": "¿Cuál es la longitud máxima de un conector de manguera de gas (gas hose connector) para interiores?",
+   "o": [
+    "6 ft",
+    "3 ft",
+    "10 ft",
+    "15 ft"
+   ],
+   "e": "Los conectores de manguera de gas para interiores se limitan a 6 ft; los de exteriores pueden medir hasta 15 ft."
+  },
+  "UFG15": {
+   "q": "La válvula de cierre (shutoff valve) de un aparato debe estar a no más de qué distancia del aparato al que sirve?",
+   "o": [
+    "6 ft",
+    "3 ft",
+    "10 ft",
+    "15 ft"
+   ],
+   "e": "Cada aparato necesita su propia válvula de cierre a no más de 6 ft del aparato."
+  },
+  "UFG16": {
+   "q": "Se instala una trampa de sedimentos (sediment trap) en un calefactor (furnace) de gas. ¿Cuál es la longitud mínima del niple tapado (capped nipple) en la te?",
+   "o": [
+    "3 in.",
+    "1 in.",
+    "2 in.",
+    "6 in."
+   ],
+   "e": "La trampa de sedimentos es una te con un niple tapado de por lo menos 3 in. de largo, aguas abajo de la válvula de cierre. Las estufas y las secadoras de ropa no la necesitan."
+  },
+  "UFG17": {
+   "q": "¿Se puede usar la tubería de gas como conductor de un circuito eléctrico?",
+   "o": [
+    "No, excepto para circuitos de bajo voltaje de 50 V o menos",
+    "Sí, si el tubo está unido (bonded)",
+    "Sí, para cualquier circuito de 120 V",
+    "No, sin excepciones"
+   ],
+   "e": "La tubería de gas no puede llevar corriente eléctrica. La única excepción son los circuitos de bajo voltaje de 50 V o menos."
+  },
+  "UFG18": {
+   "q": "Se instala tubería de plástico para gas afuera, bajo tierra. ¿Cuál es el calibre mínimo del alambre rastreador (tracer wire)?",
+   "o": [
+    "14 AWG",
+    "18 AWG",
+    "12 AWG",
+    "10 AWG"
+   ],
+   "e": "La tubería de plástico para gas solo se permite afuera y bajo tierra, y necesita un alambre rastreador de por lo menos 14 AWG."
+  },
+  "UL01": {
+   "q": "Según la ley de Texas, ¿quién puede hacer trabajos de plomería sin licencia de plomería?",
+   "o": [
+    "El dueño de una propiedad que trabaja en su propia vivienda principal (homestead)",
+    "Cualquier ayudante que trabaja solo en una obra comercial",
+    "Un trabajador de mantenimiento (handyman) en trabajos de menos de $1,000",
+    "Un estudiante de plomería antes de presentar el examen"
+   ],
+   "e": "El dueño de una vivienda principal (homestead) no necesita licencia para hacer plomería en esa vivienda."
+  },
+  "UL02": {
+   "q": "Además de tener la licencia o el registro correcto, ¿qué más exige la ley de Texas para el trabajo de plomería?",
+   "o": [
+    "El trabajo debe ser supervisado y controlado por una persona con licencia según el capítulo 1301",
+    "El trabajo debe ser inspeccionado por la TSBPE antes de cubrirse",
+    "El cliente debe firmar un contrato por escrito",
+    "El plomero debe tener un permiso de negocio de la ciudad"
+   ],
+   "e": "La persona debe tener la licencia, el registro o el endoso (endorsement) correcto, y el trabajo debe ser supervisado y controlado por una persona con licencia."
+  },
+  "UL03": {
+   "q": "Una compañía anuncia y ofrece servicios de plomería. ¿De quién debe contratar los servicios?",
+   "o": [
+    "De un plomero maestro responsable (responsible master plumber)",
+    "De un plomero oficial (journeyman plumber)",
+    "De un inspector de plomería con licencia",
+    "De un ingeniero registrado"
+   ],
+   "e": "Toda persona que anuncia u ofrece plomería debe contratar los servicios de un plomero maestro responsable."
+  },
+  "UL04": {
+   "q": "Una licencia venció hace 60 días. Si la cuota normal de renovación fuera de $100 (solo como ejemplo), ¿cuánto costaría la renovación?",
+   "o": [
+    "$150",
+    "$100",
+    "$200",
+    "$250"
+   ],
+   "e": "Vencida 90 días o menos: 1-1/2 x la cuota de renovación. 1.5 x $100 = $150."
+  },
+  "UL05": {
+   "q": "Una licencia venció hace 1 año. Si la cuota normal de renovación fuera de $100 (solo como ejemplo), ¿cuánto costaría la renovación?",
+   "o": [
+    "$200",
+    "$150",
+    "$100",
+    "$300"
+   ],
+   "e": "Vencida más de 90 días pero menos de 2 años: 2 x la cuota de renovación. 2 x $100 = $200. Mientras no se renueve, la licencia no se puede usar para trabajar."
+  },
+  "UL06": {
+   "q": "¿Cuántas horas de educación profesional continua (CPE) se necesitan cada año para renovar una licencia de plomería de Texas?",
+   "o": [
+    "6 horas",
+    "4 horas",
+    "8 horas",
+    "12 horas"
+   ],
+   "e": "Se requieren por lo menos 6 horas de CPE cada año para renovar una licencia o endoso."
+  },
+  "UL07": {
+   "q": "De las horas de CPE requeridas cada año, ¿cuántas deben cubrir protección de la salud, conservación de energía y conservación de agua?",
+   "o": [
+    "3 horas",
+    "1 hora",
+    "2 horas",
+    "6 horas"
+   ],
+   "e": "3 de las 6 horas requeridas deben cubrir protección de la salud, conservación de energía y conservación de agua."
+  },
+  "UL08": {
+   "q": "Emplear a una persona sin licencia para hacer trabajo de plomería que requiere licencia es qué tipo de delito?",
+   "o": [
+    "Delito menor Clase C (Class C misdemeanor)",
+    "Delito menor Clase A (Class A misdemeanor)",
+    "Delito grave de cárcel estatal (state jail felony)",
+    "Solo un asunto civil, no un delito"
+   ],
+   "e": "Violar el capítulo 1301 o sus reglas, trabajar sin la licencia requerida, o emplear a una persona sin licencia para un trabajo que la requiere es un delito menor Clase C."
+  },
+  "UL09": {
+   "q": "Un plomero continúa la misma infracción durante 3 días. ¿Cuál es la multa administrativa (administrative penalty) total más alta que la junta (board) podría imponer?",
+   "o": [
+    "$15,000",
+    "$5,000",
+    "$10,000",
+    "$3,000"
+   ],
+   "e": "La multa puede ser de hasta $5,000 por infracción, y cada día es una infracción separada: 3 x $5,000 = $15,000."
+  }
+ }
+}

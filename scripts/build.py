@@ -251,6 +251,11 @@ def llms(chs):
             '', '## License guide', '',
             f'- [California B license application guide]({url("en", "guide")}): Application steps, documents, '
             'official fees, qualifier rules, exam waivers and exams',
+            '', '## Texas trade licenses and EPA 608', '',
+            f'- [Texas practice tests]({SITE}/tx/): TDLR electrician (journeyman, master, residential wireman), TSBPE plumber '
+            '(journeyman IPC and UPC, tradesman) and TDLR HVAC (ACR) exams, each with practice questions, a page of all questions '
+            'with answers and timed mock exams',
+            f'- [EPA 608 certification practice]({SITE}/us/epa-608-certification.html): Core, Type I, II and III',
             '', '## About', '',
             f'- [Site home]({SITE}/): All exam sections on this site',
             f'- [California home]({url("en", "index")}): What the {law} and {b} exams cover, with section weights from the '
@@ -282,9 +287,9 @@ DEPS = {'index': ['src/index.html', 'content/questions.js'], 'practice': ['src/p
 HUB_TITLE = {'en': 'Free Contractor & Trade License Exam Practice Tests',
              'zh': '美国承包商和工种执照考试免费题库（中英西三语）',
              'es': 'Práctica gratis: exámenes de licencia de contratista y oficios'}
-HUB_DESC = {'en': 'Free practice questions, timed mock exams and study notes for U.S. contractor and trade license exams, in English, Chinese and Spanish. No sign-up.',
-            'zh': '免费的美国承包商和工种执照考试备考网站：中英西三语题库、限时模拟考试和知识点讲义，不用注册。现有加州 CSLB 法律与商务、B 类总包。',
-            'es': 'Preguntas de práctica, exámenes cronometrados y apuntes gratis para exámenes de licencia de contratista y oficios en EE. UU., en español, inglés y chino.'}
+HUB_DESC = {'en': 'Free practice tests for U.S. license exams: California CSLB contractor, Texas electrician, plumber and HVAC, and EPA 608. English, Chinese and Spanish.',
+            'zh': '免费的美国承包商和工种执照考试备考网站：加州 CSLB 总包，德州电工、水管工、暖通执照，EPA 608 冷媒证。中英西三语题库和限时模考，不用注册。',
+            'es': 'Exámenes de práctica gratis: contratista CSLB de California, electricista, plomero y HVAC de Texas, y EPA 608. En español, inglés y chino.'}
 
 
 def build_hub(sitemap, n_questions):
@@ -385,6 +390,11 @@ def main():
     import pages_extra
     pages_extra.build_extra(sys.modules[__name__], shell, sitemap)
     build_hub(sitemap, len(pages_extra.load_bank(ROOT)['Q']))
+    # Texas trade and EPA 608 practice tests (moved from americafirsttrades.com): scripts/tx/
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tx'))
+    import build_tx
+    tx_day = lastmod(['scripts/tx'])
+    sitemap += [({'en': a['en'], 'zh': a['zh'], 'es': a['es']}, tx_day) for a, _ in build_tx.build()]
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']

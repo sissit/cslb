@@ -1,0 +1,746 @@
+{
+ "areas": {
+  "1": "Definiciones, teoría y planos",
+  "2": "Acometidas, equipo de acometida y sistemas derivados separadamente",
+  "3": "Alimentadores",
+  "4": "Circuitos ramales y conductores",
+  "5": "Métodos y materiales de alambrado",
+  "6": "Equipos y dispositivos",
+  "7": "Motores y generadores",
+  "8": "Dispositivos de control y medios de desconexión",
+  "9": "Ocupaciones, equipos y condiciones especiales",
+  "10": "Energía renovable"
+ },
+ "q": {
+  "RK01": {
+   "q": "Según el NEC 2026, ¿qué carga de alumbrado general por pie cuadrado de una vivienda se usa para el cálculo del ALIMENTADOR y de la ACOMETIDA?",
+   "o": [
+    "2 VA por sq ft",
+    "3 VA por sq ft",
+    "1.5 VA por sq ft",
+    "3.5 VA por sq ft"
+   ],
+   "e": "La sección 120.41 (2026) usa 2 VA por sq ft para los cálculos del alimentador y de la acometida de una vivienda. Los 3 VA por sq ft de antes todavía se usan para contar los circuitos ramales de alumbrado general (120.13)."
+  },
+  "RK02": {
+   "q": "Dos circuitos de 120 V comparten un neutro en un circuito ramal multiconductor de 120/240 V. Una línea lleva 10 A y la otra lleva 6 A. ¿Cuál es la corriente del neutro?",
+   "o": [
+    "4 A",
+    "16 A",
+    "8 A",
+    "0 A"
+   ],
+   "e": "En un circuito multiconductor monofásico de 120/240 V, el neutro lleva solo la diferencia entre las dos líneas: 10 − 6 = 4 A."
+  },
+  "RK03": {
+   "q": "En una vivienda, ¿cuál de estos tomacorrientes se puede contar entre los tomacorrientes que exige 210.52?",
+   "o": [
+    "Un tomacorriente a 18 in. del piso en la pared de una recámara",
+    "Un tomacorriente dentro de un gabinete de cocina",
+    "Un tomacorriente que es parte de una lámpara",
+    "Un tomacorriente instalado a 6 ft del piso"
+   ],
+   "e": "La sección 210.52 no cuenta los tomacorrientes que son parte de una luminaria o de un artefacto, los que están dentro de gabinetes o alacenas, los controlados por interruptor (según la excepción), ni los que están a más de 5½ ft del piso."
+  },
+  "RK04": {
+   "q": "Los conductores de la acometida aérea (no más de 300 V a tierra) pasan sobre la entrada de vehículos de una casa. ¿Cuál es el espacio libre mínimo sobre la entrada de vehículos?",
+   "o": [
+    "12 ft",
+    "10 ft",
+    "15 ft",
+    "18 ft"
+   ],
+   "e": "230.24(B)(2): 12 ft sobre propiedades residenciales y entradas de vehículos donde el voltaje no pasa de 300 V a tierra. Sobre calles, callejones y carreteras públicas se exigen 18 ft."
+  },
+  "RK05": {
+   "q": "Los conductores de la acometida aérea cruzan una calle pública. El espacio libre mínimo sobre la calle es:",
+   "o": [
+    "18 ft",
+    "12 ft",
+    "15 ft",
+    "24½ ft"
+   ],
+   "e": "230.24(B)(4): 18 ft sobre calles, callejones y carreteras públicas, estacionamientos con tráfico de camiones y entradas de vehículos que no son residenciales. Los 24½ ft son para vías de ferrocarril."
+  },
+  "RK06": {
+   "q": "El punto de fijación de los conductores de la acometida aérea a una casa no puede estar a menos de qué altura sobre el nivel del suelo terminado?",
+   "o": [
+    "10 ft",
+    "12 ft",
+    "8 ft",
+    "15 ft"
+   ],
+   "e": "230.26: el punto de fijación debe dar los espacios libres de 230.9 y 230.24, y en ningún caso puede estar a menos de 10 ft sobre el nivel del suelo terminado."
+  },
+  "RK07": {
+   "q": "Usando 230.24(A) Excepción No. 2: los conductores de la acometida aérea (no más de 300 V entre conductores) pasan sobre el techo de una casa con una pendiente de 4 in. en 12 in. o más. El espacio libre vertical sobre el techo se puede reducir a:",
+   "o": [
+    "3 ft",
+    "18 in.",
+    "8 ft 6 in.",
+    "6 ft"
+   ],
+   "e": "230.24(A) exige 8 ft 6 in. sobre los techos. La Excepción No. 2 permite 3 ft cuando el voltaje entre conductores no pasa de 300 V y la pendiente del techo es de por lo menos 4 en 12. (La regla de 18 in. es solo para la parte del alero, Excepción No. 3.)"
+  },
+  "RK08": {
+   "q": "El calibre mínimo de los conductores de la acometida aérea (que no alimentan un solo circuito ramal) es:",
+   "o": [
+    "8 AWG de cobre o 6 AWG de aluminio",
+    "6 AWG de cobre o 4 AWG de aluminio",
+    "10 AWG de cobre",
+    "4 AWG de cobre"
+   ],
+   "e": "230.23(B): no menor de 8 AWG de cobre o 6 AWG de aluminio o de aluminio revestido de cobre. Una acometida que alimenta un solo circuito ramal puede usar cobre estirado en frío (hard-drawn) de 12 AWG."
+  },
+  "RK09": {
+   "q": "Los conductores de la bajada de acometida o de la acometida aérea se pueden fijar a un mástil de acometida solo si el mástil:",
+   "o": [
+    "Sostiene solo los conductores de energía de la bajada de acometida o de la acometida aérea (sin líneas de cable TV ni de teléfono)",
+    "También lleva las líneas de teléfono y de cable",
+    "Tiene un cople arriba del techo",
+    "Es de PVC"
+   ],
+   "e": "230.28: al mástil de acometida solo se pueden fijar los conductores de energía de la bajada de acometida o de la acometida aérea. El mástil debe ser lo bastante fuerte o estar sostenido con retenidas, y no puede tener un cople arriba del último punto de sujeción."
+  },
+  "RK10": {
+   "q": "La Tabla 310.12(A) se puede usar para dimensionar los conductores de la acometida monofásica de una vivienda solo cuando:",
+   "o": [
+    "No se requieren factores de ajuste ni de corrección",
+    "Los conductores son solo de aluminio",
+    "La acometida es trifásico",
+    "La casa tiene calefacción de gas"
+   ],
+   "e": "La nota de la Tabla 310.12(A): la tabla se puede aplicar si no se requieren factores de ajuste ni de corrección. Si no, dimensione con la regla del 83% de 310.12(A) para acometidas o de 310.12(B) para alimentadores, aplicando los factores."
+  },
+  "RK11": {
+   "q": "Un alimentador que alimenta toda la carga de una unidad de vivienda (100–400 A) puede tener una ampacidad no menor de qué porcentaje de la capacidad del alimentador?",
+   "o": [
+    "83%",
+    "80%",
+    "100%",
+    "125%"
+   ],
+   "e": "310.12(B): el 83% de la capacidad del alimentador (o de la acometida), de 100 A a 400 A, cuando alimenta toda la carga de una vivienda unifamiliar o de una unidad de vivienda individual."
+  },
+  "RK12": {
+   "q": "Un solo electrodo de varilla en una casa mide más de 25 ohms. ¿Qué exige el NEC?",
+   "o": [
+    "Agregar un electrodo suplementario, separado por lo menos 6 ft del primero",
+    "Nada, una varilla siempre es suficiente",
+    "Clavar la misma varilla más profundo hasta que mida 25 ohms",
+    "Unir la varilla a la tubería de gas"
+   ],
+   "e": "250.53(A)(2): una sola varilla debe complementarse con un electrodo adicional, a menos que tenga una resistencia a tierra de 25 ohms o menos. 250.53(A)(3): las varillas deben estar separadas por lo menos 6 ft."
+  },
+  "RK13": {
+   "q": "Un garaje separado de una casa se alimenta con un alimentador. ¿Dónde debe estar su medio de desconexión?",
+   "o": [
+    "Afuera, o adentro lo más cerca del punto de entrada de los conductores del alimentador",
+    "Solo en el panel principal de la casa",
+    "En cualquier parte del garaje",
+    "En el poste de la compañía eléctrica"
+   ],
+   "e": "225.31(B): el medio de desconexión de un edificio alimentado por un alimentador debe estar en un lugar fácilmente accesible, afuera o adentro lo más cerca del punto de entrada de los conductores."
+  },
+  "RK14": {
+   "q": "Según el NEC 2026, el conductor neutro (puesto a tierra) de la acometida o del alimentador de una vivienda puede ser de menor calibre que los conductores no puestos a tierra cuando:",
+   "o": [
+    "Cuando la carga calculada del neutro lo permite",
+    "Nunca",
+    "Solo para conductores de aluminio",
+    "Solo si la casa no tiene estufa eléctrica"
+   ],
+   "e": "310.12(D): el conductor puesto a tierra puede ser más pequeño que los conductores no puestos a tierra si se cumplen los requisitos de 120.61 y 230.42 (acometidas) o de 215.4 y 120.61 (alimentadores)."
+  },
+  "RK15": {
+   "q": "¿A qué acometidas y alimentadores de vivienda aplica la Tabla 310.12(A)?",
+   "o": [
+    "Monofásicos, de 100 A a 400 A, que alimentan una unidad de vivienda",
+    "Solo trifásico",
+    "Cualquier alimentador, en cualquier edificio",
+    "Solo acometidas de 200 A"
+   ],
+   "e": "La Tabla 310.12(A) cubre las acometidas y los alimentadores monofásicos de vivienda de 100 A a 400 A que alimentan toda la carga de una vivienda unifamiliar o de una unidad de vivienda individual."
+  },
+  "RK16": {
+   "q": "En una vivienda, se exige protección AFCI para los circuitos ramales de 120 V, 10 A, 15 A y 20 A que alimentan salidas en todos estos lugares EXCEPTO:",
+   "o": [
+    "Baños",
+    "Cocinas",
+    "Áreas de lavandería",
+    "Pasillos"
+   ],
+   "e": "210.12(B) enumera cocinas, salas familiares, comedores, salas, salones, bibliotecas, estudios, recámaras, solarios, cuartos de recreo, clósets, pasillos, áreas de lavandería y áreas similares. Los baños de vivienda no están en la lista (los baños de dormitorios estudiantiles sí, 210.12(C))."
+  },
+  "RK17": {
+   "q": "Cuando se usa un AFCI de circuito ramal tipo salida en la primera salida junto con un breaker de protección suplementaria contra arcos, el tramo principal (home run) de cable 12 AWG desde el panel hasta la primera salida no puede medir más de:",
+   "o": [
+    "70 ft",
+    "50 ft",
+    "100 ft",
+    "25 ft"
+   ],
+   "e": "210.12(A)(3) y (A)(4): máximo 50 ft para 14 AWG y 70 ft para 12 AWG; el alambrado debe ser continuo y la primera caja de salida debe estar marcada."
+  },
+  "RK18": {
+   "q": "Se extiende un circuito ramal existente de una recámara. NO se exige protección AFCI si la extensión:",
+   "o": [
+    "No pasa de 6 ft y no agrega salidas ni dispositivos",
+    "Mide menos de 25 ft",
+    "Se hace con cable NM",
+    "Está en un circuito de 20 A"
+   ],
+   "e": "210.12(E) Excepción: no se exige AFCI cuando la extensión no pasa de 6 ft y no incluye salidas ni dispositivos adicionales, aparte de los dispositivos de empalme."
+  },
+  "RK19": {
+   "q": "Los tomacorrientes de la encimera deben instalarse de modo que ningún punto a lo largo de la línea de la pared esté a más de ___, medido horizontalmente, de un tomacorriente.",
+   "o": [
+    "24 in.",
+    "6 ft",
+    "12 in.",
+    "4 ft"
+   ],
+   "e": "210.52(C)(1): ningún punto a lo largo de la línea de la pared de la encimera puede estar a más de 24 in. de un tomacorriente, así que los tomacorrientes quedan a no más de 4 ft entre sí."
+  },
+  "RK20": {
+   "q": "Los tomacorrientes de la encimera instalados en la pared arriba de la encimera no pueden estar a más de qué altura sobre la encimera?",
+   "o": [
+    "20 in.",
+    "18 in.",
+    "24 in.",
+    "12 in."
+   ],
+   "e": "210.52(C)(3)(1): sobre la encimera o superficie de trabajo, o arriba de ella, pero a no más de 20 in. arriba."
+  },
+  "RK21": {
+   "q": "No se pone tomacorriente en una isla de cocina. ¿Qué exige el NEC 2026?",
+   "o": [
+    "Previsiones eléctricas en la isla para agregar un tomacorriente en el futuro",
+    "Nada",
+    "Un tomacorriente de piso a menos de 18 in.",
+    "Un tomacorriente emergente (pop-up)"
+   ],
+   "e": "210.52(C)(2): si no se pone un tomacorriente para la encimera de una isla o península, se deben dejar previsiones en la isla o península para una salida de tomacorriente en el futuro."
+  },
+  "RK22": {
+   "q": "Aplicando 210.52(C)(1) Excepción No. 1 y la Figura 210.52(C)(1): un fregadero en una encimera recta está a 10 in. de la pared de atrás. ¿Se exige un tomacorriente en el espacio de pared detrás del fregadero?",
+   "o": [
+    "No, el espacio de atrás está exento cuando tiene menos de 12 in. de fondo",
+    "Sí, siempre",
+    "Solo si la encimera mide más de 24 in. de largo",
+    "Sí, un tomacorriente GFCI"
+   ],
+   "e": "Figura 210.52(C)(1): detrás de un fregadero, estufa o parrilla (cooktop) en una encimera recta, el espacio de pared está exento cuando la distancia X es menor de 12 in. (18 in. en instalaciones de esquina)."
+  },
+  "RK23": {
+   "q": "Los circuitos ramales para pequeños artefactos no pueden alimentar más de cuántas cocinas?",
+   "o": [
+    "Una",
+    "Dos",
+    "Tres",
+    "Sin límite"
+   ],
+   "e": "210.52(B)(3): por lo menos dos circuitos para pequeños artefactos sirven la encimera, y ningún circuito para pequeños artefactos puede servir más de una cocina."
+  },
+  "RK24": {
+   "q": "En el pasillo de una vivienda, se exige una salida de tomacorriente cuando el pasillo mide por lo menos:",
+   "o": [
+    "10 ft de largo",
+    "6 ft de largo",
+    "12 ft de largo",
+    "20 ft de largo"
+   ],
+   "e": "210.52(H): los pasillos de 10 ft de largo o más (medidos por la línea central sin pasar por una puerta) necesitan por lo menos una salida de tomacorriente."
+  },
+  "RK25": {
+   "q": "En el garaje adjunto de una vivienda unifamiliar con dos espacios para vehículos, ¿cuántas salidas de tomacorriente se exigen como mínimo?",
+   "o": [
+    "Por lo menos una en cada espacio para vehículo",
+    "Una para todo el garaje",
+    "Ninguna",
+    "Una por pared"
+   ],
+   "e": "210.52(G)(1): en cada garaje adjunto y en cada garaje separado que tenga electricidad, por lo menos un tomacorriente en cada espacio para vehículo, a no más de 5½ ft del piso."
+  },
+  "RK26": {
+   "q": "Los tomacorrientes exteriores de una vivienda unifamiliar deben instalarse:",
+   "o": [
+    "Al frente y atrás, fácilmente accesibles desde el nivel del suelo y a no más de 6½ ft sobre el suelo",
+    "Solo al frente",
+    "En cualquier lugar",
+    "En cada lado de la casa"
+   ],
+   "e": "210.52(E)(1): por lo menos uno al frente y uno atrás, fácilmente accesibles desde el nivel del suelo y a no más de 6½ ft sobre el suelo."
+  },
+  "RK27": {
+   "q": "Un tomacorriente del baño debe estar a no más de ___ del borde exterior de cada lavabo.",
+   "o": [
+    "3 ft",
+    "6 ft",
+    "2 ft",
+    "4 ft"
+   ],
+   "e": "210.52(D)(1): por lo menos un tomacorriente a no más de 3 ft del borde exterior de cada lavabo; no puede estar a más de 12 in. abajo de la parte de arriba del lavabo o de la encimera (210.52(D)(2))."
+  },
+  "RK28": {
+   "q": "El tomacorriente para el equipo de lavandería de una vivienda debe instalarse a no más de ___ del lugar previsto para el artefacto.",
+   "o": [
+    "6 ft",
+    "3 ft",
+    "10 ft",
+    "12 ft"
+   ],
+   "e": "210.50(C): las salidas de tomacorriente para artefactos específicos, como el equipo de lavandería, deben estar a no más de 6 ft del lugar previsto para el artefacto."
+  },
+  "RK29": {
+   "q": "Cuando una escalera interior tiene ___ o más escalones (contrahuellas) entre niveles de piso, se exige un interruptor de pared en cada nivel de piso y en cada descanso que tenga una entrada.",
+   "o": [
+    "Seis",
+    "Cuatro",
+    "Ocho",
+    "Diez"
+   ],
+   "e": "210.70(A)(2)(3): las escaleras interiores con seis o más escalones entre niveles de piso necesitan un interruptor en cada nivel de piso y en cada descanso que tenga una entrada a la escalera."
+  },
+  "RK30": {
+   "q": "Según 210.70(A)(1) Excepción No. 1, ¿en qué área de la vivienda se puede usar un tomacorriente controlado por interruptor en lugar de una salida de iluminación controlada por interruptor?",
+   "o": [
+    "Una recámara",
+    "Una cocina",
+    "Un baño",
+    "Un área de lavandería"
+   ],
+   "e": "210.70(A)(1) Excepción No. 1: en cuartos que no sean cocinas, áreas de lavandería ni baños, uno o más tomacorrientes controlados por interruptor pueden reemplazar la salida de iluminación."
+  },
+  "RK31": {
+   "q": "¿La puerta para vehículos de un garaje se considera una entrada exterior que necesita una salida de iluminación exterior?",
+   "o": [
+    "No",
+    "Sí",
+    "Solo en garajes separados",
+    "Solo si la puerta mide más de 8 ft de ancho"
+   ],
+   "e": "210.70(A)(2)(2): se exigen salidas de iluminación exterior en las entradas o salidas exteriores con acceso a nivel del suelo; la puerta para vehículos de un garaje no se considera una entrada o salida exterior."
+  },
+  "RK32": {
+   "q": "El cable tipo NM debe asegurarse a no más de ___ de cada entrada del cable a una caja, y el largo del cable entre la entrada y el soporte más cercano no puede pasar de ___ (NEC 2026).",
+   "o": [
+    "12 in.; 18 in.",
+    "8 in.; 12 in.",
+    "12 in.; 24 in.",
+    "18 in.; 4½ ft"
+   ],
+   "e": "334.30: soporte cada 4½ ft y a no más de 12 in. de cada entrada del cable; nuevo en 2026, el largo del cable entre la entrada y el soporte más cercano no puede pasar de 18 in."
+  },
+  "RK33": {
+   "q": "La ampacidad final del cable tipo NM no puede pasar de la ampacidad de un conductor con temperatura nominal de:",
+   "o": [
+    "60°C",
+    "75°C",
+    "90°C",
+    "105°C"
+   ],
+   "e": "334.80(A): la temperatura nominal de 90°C se puede usar para el ajuste y la corrección, pero la ampacidad final no puede pasar del valor de 60°C."
+  },
+  "RK34": {
+   "q": "El cable tipo NM que pasa a través de un piso debe protegerse con una canalización que sobresalga por lo menos ___ arriba del piso.",
+   "o": [
+    "6 in.",
+    "12 in.",
+    "18 in.",
+    "3 in."
+   ],
+   "e": "334.15(B)(1)(b): dentro de RMC, IMC, EMT, PVC cédula 80, RTRC-XW u otro medio aprobado que sobresalga por lo menos 6 in. arriba del piso."
+  },
+  "RK35": {
+   "q": "En un sótano sin terminar, el cable NM se puede sujetar directamente a los bordes de abajo de las vigas (joists) si es por lo menos de:",
+   "o": [
+    "Dos conductores 6 AWG o tres conductores 8 AWG",
+    "Dos conductores 10 AWG",
+    "Tres conductores 12 AWG",
+    "Cualquier calibre"
+   ],
+   "e": "334.15(C): los cables no menores de dos 6 AWG o tres 8 AWG se pueden sujetar a los bordes de abajo de las vigas; los cables más pequeños van por agujeros perforados o sobre tablas de apoyo (running boards)."
+  },
+  "RK36": {
+   "q": "El radio de curvatura del cable NM no puede ser menor de ___ veces el diámetro del cable.",
+   "o": [
+    "5",
+    "3",
+    "8",
+    "10"
+   ],
+   "e": "334.24: el radio del borde interior de cualquier curva no puede ser menor de cinco veces el diámetro del cable."
+  },
+  "RK37": {
+   "q": "El cable tipo NM NO se permite:",
+   "o": [
+    "En lugares mojados o húmedos",
+    "En áticos",
+    "En viviendas unifamiliares",
+    "En agujeros perforados en los montantes (studs)"
+   ],
+   "e": "334.12(A)(4): el cable tipo NM no se puede usar en lugares mojados o húmedos, empotrado en concreto o mampostería, ni donde esté expuesto a vapores corrosivos."
+  },
+  "RK38": {
+   "q": "Más de dos cables NM, cada uno con dos o más conductores que llevan corriente, pasan por el mismo agujero en la estructura de madera, que está sellado con sellador contra fuego. ¿Qué se debe hacer?",
+   "o": [
+    "Aplicar los factores de ajuste de la Tabla 310.15(C)(1)",
+    "Nada",
+    "Usar la ampacidad de 90°C sin reducción",
+    "Usar cable MC en su lugar"
+   ],
+   "e": "334.80(B): cuando más de dos de esos cables NM pasan por la misma abertura sellada con aislamiento térmico, sellador o espuma, la ampacidad debe ajustarse según la Tabla 310.15(C)(1)."
+  },
+  "RK39": {
+   "q": "Según el NEC 2026, el conductor de potencia de cobre más pequeño permitido en el cable tipo NM es:",
+   "o": [
+    "16 AWG",
+    "14 AWG",
+    "18 AWG",
+    "12 AWG"
+   ],
+   "e": "334.104 (2026): los conductores de potencia son de 16 AWG a 2 AWG de cobre (14–2 AWG de aluminio revestido de cobre, 12–2 AWG de aluminio)."
+  },
+  "RK40": {
+   "q": "El forro del cable NM debe entrar por lo menos ___ dentro de la caja, más allá de la abrazadera del cable.",
+   "o": [
+    "¼ in.",
+    "½ in.",
+    "1 in.",
+    "6 in."
+   ],
+   "e": "334.19: el forro debe sobresalir no menos de ¼ in. más allá de cualquier abrazadera o entrada del cable dentro de la envolvente."
+  },
+  "RK41": {
+   "q": "En una vivienda, ¿qué tomacorrientes de 15 A o 20 A, 125 V deben estar listados como resistentes a la manipulación (tamper-resistant)?",
+   "o": [
+    "Todos los tomacorrientes sin seguro (nonlocking) de la vivienda, incluidos los garajes adjuntos y separados y los edificios accesorios",
+    "Solo los tomacorrientes de las recámaras",
+    "Solo los tomacorrientes a menos de 5½ ft",
+    "Solo los tomacorrientes exteriores"
+   ],
+   "e": "406.26(1): todos los tomacorrientes sin seguro de 15 A y 20 A, de 125 V y 250 V, en todas las unidades de vivienda, casas para botes y casas móviles, incluidos los garajes adjuntos y separados, los edificios accesorios y las áreas comunes."
+  },
+  "RK42": {
+   "q": "Los tomacorrientes NO se pueden instalar boca arriba:",
+   "o": [
+    "En el área debajo de un fregadero",
+    "En una pared",
+    "En una caja de piso listada",
+    "En un techo"
+   ],
+   "e": "406.14(G): no boca arriba en encimeras o superficies de trabajo a menos que estén listados para eso, en el área debajo de un fregadero, ni en un área de lavandería (con una excepción limitada)."
+  },
+  "RK43": {
+   "q": "Las tapas metálicas de tomacorriente de metal ferroso deben tener un espesor de por lo menos:",
+   "o": [
+    "0.030 in.",
+    "0.040 in.",
+    "0.010 in.",
+    "0.10 in."
+   ],
+   "e": "Tapas metálicas: metal ferroso de por lo menos 0.030 in.; metal no ferroso de por lo menos 0.040 in. Las tapas aislantes deben ser incombustibles y de por lo menos 0.10 in."
+  },
+  "RK44": {
+   "q": "Un tomacorriente de 20 A con ranura en T (T-slot) puede aceptar:",
+   "o": [
+    "Clavijas de 15 A del mismo voltaje nominal",
+    "Clavijas de 30 A",
+    "Clavijas de cualquier voltaje",
+    "Solo clavijas de 20 A"
+   ],
+   "e": "406.20: los dispositivos no deben aceptar clavijas de distinta capacidad, pero los tomacorrientes de 20 A con ranura en T pueden aceptar clavijas de 15 A del mismo voltaje nominal."
+  },
+  "RK45": {
+   "q": "La terminal para el conductor de puesta a tierra de equipos en un tomacorriente se puede identificar con:",
+   "o": [
+    "Un tornillo de terminal verde de cabeza hexagonal",
+    "Un tornillo de latón",
+    "Un tornillo plateado",
+    "Un capuchón (wire nut) rojo"
+   ],
+   "e": "406.19(B): un tornillo o tuerca de terminal verde hexagonal, un conector de alambre a presión verde, o una marca como \"green\", \"ground\", \"G\" o \"GR\"."
+  },
+  "RK46": {
+   "q": "Un tomacorriente para dar servicio al equipo de calefacción y aire acondicionado de una vivienda debe estar a no más de ___ del equipo, en el mismo nivel.",
+   "o": [
+    "25 ft",
+    "50 ft",
+    "10 ft",
+    "6 ft"
+   ],
+   "e": "210.63(A): un tomacorriente de 125 V, 15 A o 20 A a no más de 25 ft del equipo, en el mismo nivel, y no en el lado de carga del medio de desconexión del equipo."
+  },
+  "RK47": {
+   "q": "Un balcón que está a no más de 4 in. horizontalmente de una unidad de vivienda debe tener:",
+   "o": [
+    "Por lo menos un tomacorriente accesible desde el balcón, a no más de 6½ ft sobre la superficie donde se camina",
+    "Ningún tomacorriente",
+    "Un tomacorriente solo si mide más de 20 sq ft",
+    "Un tomacorriente GFCI solo dentro de la unidad"
+   ],
+   "e": "210.52(E)(3): los balcones, terrazas (decks) y porches que están a no más de 4 in. horizontalmente de la unidad de vivienda necesitan por lo menos un tomacorriente accesible desde ellos, a no más de 6½ ft sobre la superficie donde se camina."
+  },
+  "RC01": {
+   "q": "¿Cuántos circuitos ramales de alumbrado general de 15 A, 120 V se exigen para una casa de 2,000 sq ft?",
+   "o": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "e": "120.13: 2,000 × 3 VA = 6,000 VA ÷ 1,800 VA por circuito de 15 A = 3.33 → se redondea hacia arriba a 4 circuitos."
+  },
+  "RC02": {
+   "q": "¿Cuántos circuitos de alumbrado general de 20 A, 120 V se exigen para la misma casa de 2,000 sq ft?",
+   "o": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "e": "6,000 VA ÷ 2,400 VA por circuito de 20 A = 2.50 → se redondea hacia arriba a 3 circuitos."
+  },
+  "RC03": {
+   "q": "Un calentador de zócalo (baseboard) de 2,400 W a 240 V se alimenta con cobre 12 AWG (resistencia dada de 1.98 ohms por 1,000 ft). El largo de ida es de 50 ft. ¿Cuál es la caída de voltaje?",
+   "o": [
+    "1.98 V",
+    "0.99 V",
+    "3.96 V",
+    "0.20 V"
+   ],
+   "e": "I = 2,400 ÷ 240 = 10 A. Largo del cable de ida y vuelta = 2 × 50 = 100 ft. R = 100 × 1.98 ÷ 1,000 = 0.198 Ω. CV = 10 × 0.198 = 1.98 V."
+  },
+  "RC04": {
+   "q": "Método estándar: una casa de 2,500 sq ft con 2 circuitos para pequeños artefactos y 1 circuito de lavandería. ¿Cuál es la carga de demanda para alumbrado, pequeños artefactos y lavandería (Tabla 120.45)?",
+   "o": [
+    "5,275 VA",
+    "6,150 VA",
+    "9,500 VA",
+    "3,325 VA"
+   ],
+   "e": "120.41: 2,500 × 2 VA = 5,000 VA; pequeños artefactos 2 × 1,500 = 3,000; lavandería 1,500. Total 9,500 VA. Tabla 120.45: primeros 3,000 al 100% + 6,500 × 35% = 5,275 VA."
+  },
+  "RC05": {
+   "q": "Una casa tiene estos artefactos fijos en su lugar en la acometida: lavaplatos de 1,200 W, triturador de desperdicios de 900 W, calentador de agua de 4,500 W y ventilador de ático de 1,000 W. ¿Qué carga se usa (120.53)?",
+   "o": [
+    "5,700 VA",
+    "7,600 VA",
+    "3,800 VA",
+    "9,500 VA"
+   ],
+   "e": "Cuatro o más artefactos fijos en su lugar → 75% (120.53). 7,600 × 0.75 = 5,700 VA. (El equipo de cocina, las secadoras, la calefacción de ambiente, el A/C y el EVSE no se cuentan en este grupo.)"
+  },
+  "RC06": {
+   "q": "Una casa tiene tres artefactos fijos en su lugar: calentador de agua de 4,500 W, lavaplatos de 1,200 W y triturador de desperdicios de 900 W. ¿Qué carga se usa para ellos?",
+   "o": [
+    "6,600 VA",
+    "4,950 VA",
+    "4,500 VA",
+    "8,250 VA"
+   ],
+   "e": "120.53 permite el 75% solo para CUATRO o más artefactos. Con tres, use el 100%: 4,500 + 1,200 + 900 = 6,600 VA."
+  },
+  "RC07": {
+   "q": "¿Qué carga se usa para una estufa (range) doméstica de 14 kW en el cálculo de la acometida de una vivienda (Tabla 120.55)?",
+   "o": [
+    "8.8 kW",
+    "8 kW",
+    "11.2 kW",
+    "14 kW"
+   ],
+   "e": "Columna C: una estufa = 8 kW. Nota 1: arriba de 12 kW, aumente la Columna C un 5% por cada kW arriba de 12. 14 − 12 = 2 kW → 10%. 8 × 1.10 = 8.8 kW."
+  },
+  "RC08": {
+   "q": "Una casa tiene una parrilla (cooktop) empotrada en la encimera de 6 kW y un horno de pared de 4 kW, en circuitos separados. Usando la Columna B de la Tabla 120.55 (Nota 3) para 2 artefactos, ¿cuál es la carga de demanda?",
+   "o": [
+    "6.5 kW",
+    "10 kW",
+    "8 kW",
+    "11 kW"
+   ],
+   "e": "La Nota 3 permite usar la Columna B para artefactos de 3½ kW a 8¾ kW: 2 artefactos = 65%. (6 + 4) × 0.65 = 6.5 kW."
+  },
+  "RC09": {
+   "q": "¿Cuál es la carga mínima para una secadora de ropa doméstica de 4,000 W en el cálculo de la acometida de una vivienda?",
+   "o": [
+    "5,000 VA",
+    "4,000 VA",
+    "3,200 VA",
+    "5,600 VA"
+   ],
+   "e": "120.54: la carga de la secadora es la de la placa de datos o 5,000 W, la que sea mayor → 5,000 VA."
+  },
+  "RC10": {
+   "q": "Método estándar, casa de 1,800 sq ft: 2 circuitos para pequeños artefactos, 1 circuito de lavandería, estufa de 12 kW, secadora de 5 kW, calentador de agua de 4.5 kW, lavaplatos de 1.2 kW, triturador de 0.9 kW, ventilador de ático de 1 kW y un A/C de 4 kVA (sin calefacción eléctrica; use el A/C con el valor de su placa, sin el 25% adicional por motor). ¿Cuál es la carga de la acometida en amperes a 240 V?",
+   "o": [
+    "114.5 A",
+    "97.9 A",
+    "122.4 A",
+    "229.0 A"
+   ],
+   "e": "Alumbrado 1,800 × 2 = 3,600 + 3,000 + 1,500 = 8,100 VA → Tabla 120.45: 3,000 + 35% × 5,100 = 4,785 VA. Estufa 8,000 (Col. C). Secadora 5,000. Cuatro artefactos 7,600 × 75% = 5,700 (120.53). A/C 4,000. Total 27,485 VA ÷ 240 = 114.5 A."
+  },
+  "RC11": {
+   "q": "¿Qué calibre de conductores de cobre se puede usar para una acometida monofásica de 200 A, 120/240 V a una casa usando la Tabla 310.12(A) (sin factores de ajuste ni de corrección)?",
+   "o": [
+    "2/0 AWG",
+    "4/0 AWG",
+    "3/0 AWG",
+    "1/0 AWG"
+   ],
+   "e": "Tabla 310.12(A): 200 A → 2/0 AWG de cobre o 4/0 AWG de aluminio. (Eso equivale al 83% de 200 A = 166 A; el cobre 2/0 a 75°C es de 175 A.)"
+  },
+  "RC12": {
+   "q": "Una acometida de vivienda de 150 A usa conductores de aluminio. ¿Qué calibre exige la Tabla 310.12(A)?",
+   "o": [
+    "2/0 AWG",
+    "1 AWG",
+    "1/0 AWG",
+    "3/0 AWG"
+   ],
+   "e": "Tabla 310.12(A): 150 A → 1 AWG de cobre o 2/0 AWG de aluminio."
+  },
+  "RC13": {
+   "q": "Un alimentador de 125 A alimenta toda una unidad de vivienda y se aplica un factor de corrección por temperatura ambiente, así que no se puede usar la Tabla 310.12(A). ¿Qué ampacidad mínima deben tener los conductores después de la corrección (310.12(B))?",
+   "o": [
+    "103.8 A",
+    "125 A",
+    "100.0 A",
+    "156.2 A"
+   ],
+   "e": "310.12(B): no menos del 83% de la capacidad del alimentador: 125 × 0.83 = 103.8 A (después de aplicar el factor de corrección a la ampacidad del conductor)."
+  },
+  "RC14": {
+   "q": "Método opcional (120.82): una casa de 2,200 sq ft con 2 circuitos para pequeños artefactos, 1 circuito de lavandería, estufa de 11 kW, secadora de 5 kW, calentador de agua de 4.5 kW, lavaplatos de 1.2 kW, triturador de 0.8 kW y un A/C de 3.5 kVA (sin calefacción eléctrica). ¿Cuál es la carga calculada en amperes a 240 V?",
+   "o": [
+    "86.9 A",
+    "72.3 A",
+    "95.6 A",
+    "145.4 A"
+   ],
+   "e": "Carga general: 2,200 × 2 = 4,400 + 3,000 + 1,500 + 11,000 + 5,000 + 4,500 + 1,200 + 800 = 31,400 VA. 120.82(B): primeros 8,000 al 100% + 40% × 23,400 = 17,360 VA. 120.82(C): A/C al 100% = 3,500. Total 20,860 VA ÷ 240 = 86.9 A."
+  },
+  "RC15": {
+   "q": "La estufa de una casa tiene una demanda de 8,000 W. Usando 120.61(B), ¿qué carga del neutro se usa para la estufa?",
+   "o": [
+    "5,600 W",
+    "8,000 W",
+    "4,000 W",
+    "2,800 W"
+   ],
+   "e": "120.61(B)(1): el 70% de la demanda para estufas eléctricas y secadoras domésticas: 8,000 × 0.70 = 5,600 W."
+  },
+  "RC16": {
+   "q": "Se agrega un cuarto de 600 sq ft a una casa. ¿Qué carga de alumbrado general agrega al cálculo del alimentador/acometida de la vivienda?",
+   "o": [
+    "1,200 VA",
+    "1,800 VA",
+    "900 VA",
+    "1,500 VA"
+   ],
+   "e": "120.41 (2026): 600 × 2 VA = 1,200 VA para los cálculos del alimentador y de la acometida."
+  },
+  "RC17": {
+   "q": "Un alimentador de 100 A alimenta toda una unidad de vivienda. ¿Cuál es el conductor de cobre más pequeño que permite la Tabla 310.12(A)?",
+   "o": [
+    "4 AWG",
+    "3 AWG",
+    "2 AWG",
+    "6 AWG"
+   ],
+   "e": "Tabla 310.12(A): 100 A → 4 AWG de cobre o 2 AWG de aluminio."
+  },
+  "RC18": {
+   "q": "Una encimera de cocina recta mide 18 ft de largo, sin fregadero ni estufa que la interrumpa. ¿Cuál es el número mínimo de tomacorrientes de encimera?",
+   "o": [
+    "5",
+    "4",
+    "3",
+    "9"
+   ],
+   "e": "210.52(C)(1): ningún punto a más de 24 in. de un tomacorriente, así que cada tomacorriente cubre 4 ft (2 ft de cada lado). 18 ÷ 4 = 4.5 → se redondea hacia arriba a 5."
+  },
+  "RC19": {
+   "q": "Una sala tiene 36 ft de espacio de pared continuo a lo largo de la línea del piso (sin puertas). ¿Cuál es el número mínimo de tomacorrientes?",
+   "o": [
+    "3",
+    "6",
+    "2",
+    "9"
+   ],
+   "e": "210.52(A)(1): ningún punto a más de 6 ft de un tomacorriente, así que cada tomacorriente cubre 12 ft de pared (6 ft de cada lado). 36 ÷ 12 = 3 tomacorrientes."
+  },
+  "RC20": {
+   "q": "Un calentador de agua de 4,500 W, 240 V y 50 galones. ¿Cuál es el breaker mínimo del circuito ramal?",
+   "o": [
+    "25 A",
+    "20 A",
+    "50 A",
+    "30 A"
+   ],
+   "e": "422.13: un calentador de agua de almacenamiento de 120 galones o menos es una carga continua. 4,500 ÷ 240 = 18.8 A × 125% = 23.4 A → siguiente tamaño estándar: 25 A."
+  },
+  "RC21": {
+   "q": "Tres cables NM (cada uno 12/2 con tierra) pasan por el mismo agujero perforado, que está sellado con sellador contra fuego. Partiendo de la ampacidad de 90°C del 12 AWG (30 A) y de la Tabla 310.15(C)(1) (6 conductores que llevan corriente = 80%), ¿qué ampacidad se puede usar para cada conductor?",
+   "o": [
+    "20 A",
+    "24 A",
+    "25 A",
+    "30 A"
+   ],
+   "e": "334.80(B) exige el ajuste: 30 A × 0.80 = 24 A. Pero 334.80(A) dice que la ampacidad final no puede pasar del valor de 60°C, y el cobre 12 AWG a 60°C es de 20 A (Tabla 310.16). Así que la respuesta es 20 A."
+  },
+  "RC22": {
+   "q": "Una caja de dispositivo tiene dos cables NM 14/2 con tierra y un interruptor. ¿Qué volumen de llenado de caja se necesita? (14 AWG = 2.00 cu in.)",
+   "o": [
+    "14.00 cu in.",
+    "12.00 cu in.",
+    "16.00 cu in.",
+    "10.00 cu in."
+   ],
+   "e": "4 conductores aislados de 14 AWG = 4 × 2.00 = 8.00; todas las tierras (hasta cuatro) cuentan como una = 2.00; yugo del interruptor = 2 × 2.00 = 4.00. Total 14.00 cu in."
+  },
+  "RC23": {
+   "q": "Una caja tiene tres cables NM 12/2 con tierra, un tomacorriente y una abrazadera interna para cables. ¿Cuál es el volumen requerido? (12 AWG = 2.25 cu in.)",
+   "o": [
+    "22.50 cu in.",
+    "20.25 cu in.",
+    "18.00 cu in.",
+    "24.75 cu in."
+   ],
+   "e": "6 conductores aislados = 6 × 2.25 = 13.50; tres tierras cuentan como una = 2.25; tomacorriente = 2 × 2.25 = 4.50; las abrazaderas internas para cables cuentan como una = 2.25. Total 22.50 cu in."
+  },
+  "RC24": {
+   "q": "La placa de datos del condensador de A/C de una casa indica una corriente de carga nominal de 18 A. ¿Qué ampacidad mínima se exige para los conductores del circuito ramal (440.32)?",
+   "o": [
+    "22.5 A",
+    "18 A",
+    "31.5 A",
+    "20.7 A"
+   ],
+   "e": "440.32: el 125% de la corriente de carga nominal: 18 × 1.25 = 22.5 A."
+  },
+  "RC25": {
+   "q": "Para el mismo compresor de 18 A, ¿cuál es el breaker estándar máximo (440.22(A)), sin usar excepciones?",
+   "o": [
+    "30 A",
+    "35 A",
+    "45 A",
+    "25 A"
+   ],
+   "e": "175% × 18 = 31.5 A. \"Sin pasar de\" → siguiente tamaño estándar más bajo: 30 A. (El máximo de la placa de datos del equipo, si es menor, también manda.)"
+  },
+  "RC26": {
+   "q": "El cargador de vehículo eléctrico de una casa es de 40 A. ¿Cuál es el breaker mínimo del circuito ramal?",
+   "o": [
+    "50 A",
+    "40 A",
+    "60 A",
+    "45 A"
+   ],
+   "e": "625.41: el EVSE es una carga continua. 40 × 1.25 = 50 A → un breaker de 50 A."
+  }
+ }
+}

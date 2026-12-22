@@ -1,0 +1,1470 @@
+{
+ "areas": {
+  "1": "Núcleo (Core)",
+  "2": "Tipo I: aparatos pequeños",
+  "3": "Tipo II: alta y media presión",
+  "4": "Tipo III: baja presión"
+ },
+ "q": {
+  "EC01": {
+   "q": "¿En qué capa de la atmósfera está la capa de ozono que protege a la Tierra de la radiación ultravioleta (UV)?",
+   "o": [
+    "Estratosfera",
+    "Troposfera",
+    "Mesosfera",
+    "Ionosfera"
+   ],
+   "e": "La capa de ozono protectora está en la estratosfera, aproximadamente de 6 a 30 millas de altura. El ozono cerca del suelo (troposfera) es smog, no protección."
+  },
+  "EC02": {
+   "q": "¿Qué elemento de los refrigerantes CFC y HCFC destruye el ozono de la estratosfera?",
+   "o": [
+    "Cloro",
+    "Flúor",
+    "Hidrógeno",
+    "Carbono"
+   ],
+   "e": "La luz del sol rompe la molécula del refrigerante y libera un átomo de cloro. Un solo átomo de cloro puede destruir muchos miles de moléculas de ozono."
+  },
+  "EC03": {
+   "q": "¿Qué tipo de refrigerante contiene cloro pero también contiene hidrógeno, por lo que se descompone antes y tiene un potencial de agotamiento del ozono MENOR que un CFC?",
+   "o": [
+    "HCFC",
+    "CFC",
+    "HFC",
+    "Hidrocarburo (HC)"
+   ],
+   "e": "Los HCFC (como el R-22) contienen hidrógeno, cloro, flúor y carbono. Su ODP es de aproximadamente 0.01 a 0.1, comparado con aproximadamente 1 para el CFC-11 y el CFC-12. Los HFC no contienen cloro, así que su ODP es 0."
+  },
+  "EC04": {
+   "q": "El R-22 es un ejemplo de ¿qué tipo de refrigerante?",
+   "o": [
+    "HCFC",
+    "CFC",
+    "HFC",
+    "HFO"
+   ],
+   "e": "El R-22 (HCFC-22) es un HCFC. El R-12 y el R-11 son CFC; el R-134a y el R-410A son HFC."
+  },
+  "EC05": {
+   "q": "¿Cuál es el potencial de agotamiento del ozono (ODP) de un refrigerante HFC como el R-134a o el R-410A?",
+   "o": [
+    "0",
+    "0.05",
+    "1",
+    "10"
+   ],
+   "e": "Los HFC no contienen cloro ni bromo, así que su ODP es 0. Aun así están regulados: liberarlos a la atmósfera es ilegal y tienen un alto potencial de calentamiento global."
+  },
+  "EC06": {
+   "q": "¿Cuál de estos tiene el potencial de agotamiento del ozono MÁS ALTO?",
+   "o": [
+    "CFC-12",
+    "HCFC-22",
+    "HFC-134a",
+    "HFC-32"
+   ],
+   "e": "El CFC-12 tiene un ODP de 1. El HCFC-22 es de aproximadamente 0.05, y los HFC son 0."
+  },
+  "EC07": {
+   "q": "El Protocolo de Montreal es:",
+   "o": [
+    "Un acuerdo internacional para eliminar gradualmente las sustancias que agotan el ozono",
+    "La ley federal que creó la certificación de técnicos de la EPA",
+    "Una norma de seguridad de ASHRAE para cuartos de máquinas",
+    "Una regla del DOT para transportar cilindros de refrigerante"
+   ],
+   "e": "El Protocolo de Montreal es el tratado internacional que elimina gradualmente la producción de sustancias que agotan el ozono. En EE. UU., el Título VI de la Ley de Aire Limpio (Clean Air Act) lo pone en práctica; la Sección 608 de esa ley es la base de la certificación de técnicos."
+  },
+  "EC08": {
+   "q": "Según la Sección 608 de la Ley de Aire Limpio (Clean Air Act), es ilegal:",
+   "o": [
+    "Ventear refrigerante a sabiendas al dar mantenimiento, reparar o desechar un equipo",
+    "Recuperar refrigerante en un cilindro aprobado por el DOT",
+    "Devolver el refrigerante recuperado al equipo del mismo cliente",
+    "Usar una máquina de recuperación certificada fabricada después de 1993"
+   ],
+   "e": "La Sección 608 y 40 CFR 82.154(a) prohíben ventear o liberar a sabiendas refrigerantes CFC, HCFC, HFC y otros refrigerantes no exentos durante el mantenimiento, servicio, reparación o desecho."
+  },
+  "EC09": {
+   "q": "Una liberación “de minimis” es:",
+   "o": [
+    "Una liberación pequeña que ocurre al recuperar refrigerante correctamente con equipo certificado",
+    "Cualquier liberación de menos de 1 libra",
+    "Una liberación hecha por un aprendiz",
+    "Una liberación de un aparato pequeño"
+   ],
+   "e": "Las liberaciones pequeñas que ocurren durante una recuperación de buena fe, siguiendo las prácticas requeridas y usando equipo y técnicos certificados, no son violaciones (82.154(a)(2)). No existe un límite de libras que haga legal ventear."
+  },
+  "EC10": {
+   "q": "¿Cuál de estos puede liberarse al aire sin violar la prohibición de ventear?",
+   "o": [
+    "Nitrógeno usado para hacer la prueba de presión a un sistema",
+    "R-410A que quedó en una manguera",
+    "R-22 usado como gas trazador para la prueba de fugas",
+    "R-134a del residuo (heel) de un cilindro"
+   ],
+   "e": "El nitrógeno, el dióxido de carbono y el agua están exentos de la prohibición de ventear. Un HCFC o HFC usado como gas trazador, o que quedó en mangueras o cilindros, no se debe ventear."
+  },
+  "EC11": {
+   "q": "¿Quién puede comprar un cilindro de refrigerante R-410A para dar servicio a equipos?",
+   "o": [
+    "Un técnico certificado, o un empleador que demuestre que emplea a uno",
+    "Cualquier persona mayor de 18 años",
+    "Cualquier contratista con licencia, esté certificado o no",
+    "Solo un regenerador (reclaimer) certificado por la EPA"
+   ],
+   "e": "El refrigerante (incluidos los HFC desde 2018) solo se puede vender a técnicos certificados o a compradores que los emplean y lo demuestran, con algunas excepciones como las ventas para reventa. Las latas pequeñas para MVAC de 2 lb o menos son una excepción aparte."
+  },
+  "EC12": {
+   "q": "“Recuperar (recover)” refrigerante significa:",
+   "o": [
+    "Sacarlo de un equipo en cualquier condición y almacenarlo en un recipiente externo",
+    "Limpiarlo con separadores de aceite y filtros deshidratadores para volver a usarlo",
+    "Procesarlo hasta la pureza de producto nuevo y confirmarlo con un análisis químico",
+    "Liberarlo despacio a través de un filtro"
+   ],
+   "e": "Recuperar = sacar y almacenar, sin necesariamente probarlo ni procesarlo. Reciclar (recycle) = limpiarlo para volver a usarlo (separación de aceite, filtros deshidratadores). Regenerar (reclaim) = procesarlo hasta la pureza de AHRI 700 y verificarlo con un análisis."
+  },
+  "EC13": {
+   "q": "“Regenerar (reclaim)” refrigerante significa:",
+   "o": [
+    "Reprocesarlo hasta la norma de pureza basada en AHRI 700 y verificarlo con un análisis químico",
+    "Pasarlo por filtros deshidratadores en el lugar de trabajo",
+    "Guardarlo en un cilindro gris y amarillo",
+    "Bombearlo al recibidor del sistema"
+   ],
+   "e": "Regenerar lleva el refrigerante a las especificaciones del Apéndice A (basadas en la norma AHRI 700-2016) y verifica cada lote con el análisis requerido. Solo los regeneradores (reclaimers) certificados por la EPA pueden hacerlo."
+  },
+  "EC14": {
+   "q": "Un técnico recupera R-22 de la unidad de techo de un cliente. Sin enviarlo a un regenerador (reclaimer), el técnico puede poner este refrigerante en:",
+   "o": [
+    "Otro equipo que sea del mismo cliente",
+    "El equipo de cualquier cliente",
+    "Un cilindro para venderlo a otro contratista",
+    "Cualquier equipo, si el refrigerante se ve limpio"
+   ],
+   "e": "El refrigerante recuperado puede volver al mismo equipo o a otro equipo del mismo dueño sin regenerarlo. Si cambia de dueño, primero lo debe regenerar un regenerador (reclaimer) certificado por la EPA."
+  },
+  "EC15": {
+   "q": "El equipo de recuperación y reciclaje fabricado a partir del 15 de noviembre de 1993 debe estar:",
+   "o": [
+    "Certificado por una organización de pruebas de equipo aprobada por la EPA",
+    "Pintado de gris y amarillo",
+    "Registrado ante el estado",
+    "Probado cada 5 años como un cilindro"
+   ],
+   "e": "El equipo fabricado o importado a partir del 15 de noviembre de 1993 debe estar certificado según 82.158 por una organización de pruebas aprobada por la EPA y tener etiqueta. El equipo fabricado antes de esa fecha queda exento por derechos adquiridos (grandfathered)."
+  },
+  "EC16": {
+   "q": "Un cilindro rellenable de recuperación de refrigerante se puede llenar hasta no más de ¿qué porcentaje de su capacidad por peso?",
+   "o": [
+    "80%",
+    "60%",
+    "90%",
+    "100%"
+   ],
+   "e": "Llénelo hasta no más del 80%, dejando espacio para que el líquido se expanda al calentarse. Los cilindros sobrellenados pueden reventar. El nivel de llenado se puede controlar por peso, con un dispositivo de flotador o con un corte electrónico."
+  },
+  "EC17": {
+   "q": "¿Qué colores identifican un cilindro rellenable de RECUPERACIÓN de refrigerante?",
+   "o": [
+    "Cuerpo gris con la parte de arriba amarilla",
+    "Cuerpo verde con la parte de arriba blanca",
+    "Cuerpo azul claro",
+    "Cuerpo rojo con la parte de arriba gris"
+   ],
+   "e": "Los cilindros de recuperación tienen el cuerpo gris y la parte de arriba (hombro) amarilla. Los cilindros de refrigerante virgen fabricados desde 2020 son de un solo color verde grisáceo claro, así que lea la etiqueta para identificar el refrigerante."
+  },
+  "EC18": {
+   "q": "¿Cada cuánto se debe hacer la prueba hidrostática a un cilindro rellenable de recuperación y marcarle la fecha?",
+   "o": [
+    "Cada 5 años",
+    "Cada año",
+    "Cada 2 años",
+    "Cada 10 años"
+   ],
+   "e": "Los cilindros rellenables que se usan para transportar refrigerante recuperado deben estar aprobados por el DOT; se les hace la prueba hidrostática y se marcan con la fecha cada 5 años."
+  },
+  "EC19": {
+   "q": "Un cilindro de refrigerante desechable (de un solo uso):",
+   "o": [
+    "Nunca se debe usar para guardar refrigerante recuperado",
+    "Se puede usar para recuperar si se llena al 80%",
+    "Se puede rellenar una vez",
+    "Se puede usar solo para recuperar de aparatos pequeños"
+   ],
+   "e": "Los cilindros desechables son solo para refrigerante virgen. Nunca los rellene ni los use para recuperar."
+  },
+  "EC20": {
+   "q": "Un manómetro marca 50 psig. ¿Cuál es la presión absoluta?",
+   "o": [
+    "64.7 psia",
+    "35.3 psia",
+    "50 psia",
+    "79.4 psia"
+   ],
+   "e": "psia = psig + 14.7 (presión atmosférica al nivel del mar). 50 + 14.7 = 64.7 psia."
+  },
+  "EC21": {
+   "q": "En el ciclo de refrigeración, ¿dónde ABSORBE el refrigerante el calor del espacio o del producto?",
+   "o": [
+    "Evaporador",
+    "Condensador",
+    "Línea de descarga del compresor",
+    "Recibidor"
+   ],
+   "e": "En el evaporador, el líquido a baja presión hierve y se convierte en vapor, absorbiendo calor. El condensador expulsa ese calor al exterior."
+  },
+  "EC22": {
+   "q": "El refrigerante que sale del compresor es:",
+   "o": [
+    "Vapor a alta presión y alta temperatura",
+    "Vapor a baja presión y baja temperatura",
+    "Líquido a alta presión",
+    "Mezcla de líquido y vapor a baja presión"
+   ],
+   "e": "El compresor sube la presión y la temperatura del vapor para que pueda expulsar calor en el condensador."
+  },
+  "EC23": {
+   "q": "En operación normal, el refrigerante que sale del condensador es:",
+   "o": [
+    "Líquido a alta presión",
+    "Vapor a baja presión",
+    "Vapor sobrecalentado a alta presión",
+    "Líquido a baja presión"
+   ],
+   "e": "En el condensador, el vapor caliente cede calor y se condensa. Sale como líquido a alta presión (normalmente con unos grados de subenfriamiento) hacia el dispositivo de expansión."
+  },
+  "EC24": {
+   "q": "¿Qué componente crea la caída de presión entre el lado de alta y el lado de baja del sistema?",
+   "o": [
+    "El dispositivo de expansión (TXV, tubo capilar u orificio fijo)",
+    "El compresor",
+    "El ventilador del condensador",
+    "El filtro deshidratador"
+   ],
+   "e": "El dispositivo de expansión restringe el flujo y baja el líquido a la presión del evaporador."
+  },
+  "EC25": {
+   "q": "El sobrecalentamiento (superheat) es:",
+   "o": [
+    "La temperatura de un vapor por encima de su temperatura de saturación (ebullición) a esa presión",
+    "La temperatura de un líquido por debajo de su temperatura de saturación",
+    "La diferencia entre la presión de descarga y la presión de succión",
+    "El aumento de temperatura a través del condensador"
+   ],
+   "e": "Sobrecalentamiento = temperatura real del vapor menos la temperatura de saturación a la misma presión. El subenfriamiento (subcooling) es la misma idea para un líquido por debajo de su temperatura de saturación."
+  },
+  "EC26": {
+   "q": "¿Por qué se evacúa (deshidrata) un sistema con una bomba de vacío antes de cargarlo?",
+   "o": [
+    "Para sacar el aire y la humedad, que causan presiones altas, ácidos y lodo",
+    "Para subir el punto de ebullición del refrigerante",
+    "Para probar las válvulas del compresor",
+    "Para recuperar el refrigerante más rápido"
+   ],
+   "e": "El aire (gases no condensables) sube la presión de descarga, y la humedad se mezcla con el refrigerante y el aceite y forma ácidos y lodo. Un vacío profundo hace hervir y saca la humedad."
+  },
+  "EC27": {
+   "q": "¿Qué medidor se usa para medir con precisión un vacío profundo durante la evacuación?",
+   "o": [
+    "Un vacuómetro de micrones (micron gauge)",
+    "El manómetro compuesto del juego de manómetros (manifold)",
+    "Un manómetro del lado de alta",
+    "Un manómetro para presión de gas"
+   ],
+   "e": "El manómetro compuesto del manifold no puede leer con precisión un vacío profundo. Un vacuómetro de micrones mide el vacío en micrones de mercurio. Esta es práctica de campo; la tabla de evacuación de la EPA está escrita en pulgadas de Hg."
+  },
+  "EC28": {
+   "q": "¿Qué gas se debe usar, con un regulador de presión, para presurizar un sistema para la prueba de fugas?",
+   "o": [
+    "Nitrógeno seco",
+    "Oxígeno",
+    "Aire comprimido del taller",
+    "Acetileno"
+   ],
+   "e": "Use nitrógeno seco con regulador y válvula de alivio. El oxígeno o el aire con aceite del compresor pueden explotar. El IMC 2024 (1110.3.1) también prohíbe usar oxígeno y aire como gas de prueba."
+  },
+  "EC29": {
+   "q": "Se puede agregar una cantidad mínima de refrigerante al nitrógeno para una prueba de fugas electrónica. Ese gas trazador, al liberarse:",
+   "o": [
+    "Es una violación si es CFC, HCFC o HFC",
+    "Es legal porque estaba mezclado con nitrógeno",
+    "Es legal si es menos de 1 libra",
+    "Es legal en aparatos pequeños"
+   ],
+   "e": "Solo el nitrógeno está exento. Un refrigerante regulado usado como gas trazador no se puede ventear."
+  },
+  "EC30": {
+   "q": "El vapor de refrigerante que se fuga en un cuarto cerrado es peligroso principalmente porque:",
+   "o": [
+    "Es más pesado que el aire y puede desplazar el oxígeno, causando asfixia",
+    "Es más ligero que el aire y se acumula en el techo",
+    "Siempre se enciende a temperatura ambiente",
+    "Se convierte en ozono"
+   ],
+   "e": "La mayoría de los refrigerantes son más pesados que el aire y se acumulan en las partes bajas, desplazando el oxígeno. En fugas grandes, salga del área y ventile."
+  },
+  "EC31": {
+   "q": "El refrigerante expuesto a una flama abierta o a una superficie muy caliente se puede descomponer en:",
+   "o": [
+    "Gases tóxicos como el fosgeno y el ácido fluorhídrico",
+    "Vapor de agua inofensivo",
+    "Nitrógeno puro",
+    "Ozono"
+   ],
+   "e": "El calor descompone los CFC y HCFC en productos tóxicos y corrosivos. No suelde (braze) en un sistema que todavía tiene refrigerante."
+  },
+  "EC32": {
+   "q": "¿Por qué debe usar lentes de seguridad y guantes al manejar refrigerante líquido?",
+   "o": [
+    "El refrigerante líquido se evapora rápido y puede congelar la piel y los ojos",
+    "El refrigerante es radiactivo",
+    "El refrigerante conduce electricidad",
+    "Los guantes evitan que el refrigerante contamine el aceite"
+   ],
+   "e": "El líquido que se escapa se convierte en vapor de golpe a una temperatura muy baja y puede causar quemaduras por congelación y lesiones en los ojos."
+  },
+  "EC33": {
+   "q": "Para un equipo de aire acondicionado de confort que contiene 50 lb o más de un refrigerante HCFC como el R-22, se requiere reparar la fuga cuando la tasa de fuga es mayor de:",
+   "o": [
+    "10%",
+    "20%",
+    "30%",
+    "35%"
+   ],
+   "e": "Límites según 82.157 (desde 2019): 10% para enfriamiento de confort, 20% para refrigeración comercial, 30% para refrigeración de procesos industriales."
+  },
+  "EC34": {
+   "q": "Después de agregar refrigerante a un equipo que fuga por encima del límite, ¿cuánto tiempo tiene normalmente el dueño para reparar la fuga?",
+   "o": [
+    "30 días",
+    "10 días",
+    "90 días",
+    "1 año"
+   ],
+   "e": "Las reparaciones vencen en 30 días (120 días si se necesita parar un proceso industrial). La prueba de verificación de seguimiento vence dentro de los 10 días después de una prueba inicial exitosa."
+  },
+  "EC35": {
+   "q": "¿Cuánto tiempo se deben guardar las facturas de venta de refrigerante y los registros de reparación de fugas?",
+   "o": [
+    "3 años",
+    "1 año",
+    "5 años",
+    "Hasta que el equipo se deseche"
+   ],
+   "e": "Los registros de la Sección 608 (facturas de venta, registros de reparación de fugas, declaraciones de desecho) generalmente se guardan por 3 años."
+  },
+  "EC36": {
+   "q": "¿Por cuánto tiempo es válida la certificación de técnico de la Sección 608?",
+   "o": [
+    "No se vence",
+    "3 años",
+    "5 años",
+    "Hasta que se elimine el refrigerante del examen que usted tomó"
+   ],
+   "e": "La EPA indica que las credenciales de certificación de técnico de la Sección 608 no se vencen. Guarde una copia del certificado en su lugar de trabajo."
+  },
+  "EC37": {
+   "q": "¿Cuál de estos NO se considera “abrir” un equipo?",
+   "o": [
+    "Conectar un juego de manómetros (manifold) para leer presiones",
+    "Quitar el compresor",
+    "Cortar una línea de refrigerante",
+    "Reemplazar un serpentín de evaporador con fuga"
+   ],
+   "e": "Abrir significa cualquier trabajo que liberaría refrigerante. Conectar y desconectar mangueras y manómetros para medir la presión, agregar o recuperar refrigerante no es abrir."
+  },
+  "EC38": {
+   "q": "Según la Sección 608, una “reparación mayor” incluye:",
+   "o": [
+    "Quitar el compresor, el condensador, el evaporador o un serpentín auxiliar de intercambio de calor",
+    "Reemplazar un motor de ventilador",
+    "Agregar refrigerante",
+    "Cambiar un filtro de aire"
+   ],
+   "e": "El mantenimiento, servicio o reparación mayor significa quitar uno de esos componentes, o abrir más de 4 pulgadas cuadradas (sq in) de área de flujo por más de 15 minutos."
+  },
+  "EC39": {
+   "q": "Un aprendiz sin certificación puede abrir circuitos de refrigerante solo si:",
+   "o": [
+    "Está bajo la supervisión cercana y continua de un técnico certificado",
+    "El aprendiz ya aprobó la sección Núcleo (Core)",
+    "El sistema contiene menos de 5 lb",
+    "El empleador es un contratista con licencia"
+   ],
+   "e": "La excepción para aprendices requiere supervisión cercana y continua de un técnico certificado, hasta por dos años desde que se registró por primera vez como aprendiz."
+  },
+  "EC40": {
+   "q": "¿Qué aceite se usa normalmente con refrigerantes HFC como el R-410A y el R-134a?",
+   "o": [
+    "Poliolester (POE)",
+    "Aceite mineral",
+    "Solo alquilbenceno",
+    "Aceite de motor"
+   ],
+   "e": "Los HFC no se mezclan bien con el aceite mineral, por eso se usan aceites POE (o PVE). El POE absorbe humedad fácilmente, así que mantenga los envases cerrados."
+  },
+  "EC41": {
+   "q": "¿Por qué nunca se deben mezclar diferentes refrigerantes en el mismo cilindro de recuperación?",
+   "o": [
+    "Puede ser imposible regenerar la mezcla y tal vez haya que destruirla",
+    "La mezcla baja la presión de prueba del cilindro",
+    "El refrigerante mezclado está exento de la prohibición de ventear",
+    "Se requiere mezclar antes de enviarlo"
+   ],
+   "e": "Normalmente un regenerador (reclaimer) no puede separar refrigerantes mezclados y hay que destruirlos a un costo alto. Use un cilindro separado para cada refrigerante."
+  },
+  "EC42": {
+   "q": "¿Qué práctica acelera la evacuación de un sistema?",
+   "o": [
+    "Usar mangueras cortas de diámetro grande y quitar los núcleos (cores) de las válvulas Schrader",
+    "Usar mangueras largas de diámetro pequeño",
+    "Evacuar solo por el lado de baja con los núcleos puestos",
+    "Calentar el cilindro de recuperación"
+   ],
+   "e": "El flujo se restringe con mangueras largas y angostas y con los núcleos de las válvulas. Las mangueras cortas y anchas y las herramientas para quitar núcleos aceleran la evacuación. Esta es práctica de campo."
+  },
+  "EC43": {
+   "q": "A partir del 1 de enero de 2026, la regla federal de reparación de fugas para refrigerantes HFC (AIM Act, 40 CFR 84.106) aplica a equipos que contienen por lo menos:",
+   "o": [
+    "15 lb",
+    "5 lb",
+    "50 lb",
+    "200 lb"
+   ],
+   "e": "La regla de la AIM Act cubre equipos con 15 lb o más de HFC (o de un sustituto con GWP mayor de 53), con los mismos límites de 20/30/10%. Los aires acondicionados y bombas de calor residenciales y comerciales ligeros están exentos."
+  },
+  "EC44": {
+   "q": "¿Quién es responsable de asegurar que se saque el refrigerante de un refrigerador antes de aplastarlo como chatarra?",
+   "o": [
+    "El procesador final (por ejemplo, el reciclador de chatarra), recuperándolo u obteniendo una declaración firmada",
+    "Solo la persona que vendió el refrigerador",
+    "Los inspectores de la EPA",
+    "Nadie; los aparatos pequeños están exentos"
+   ],
+   "e": "La última persona en la cadena de desecho debe recuperar el refrigerante o verificar con una declaración firmada o un contrato que ya se recuperó, y guardar esa declaración 3 años."
+  },
+  "E101": {
+   "q": "Según las reglas de la EPA, un “aparato pequeño (small appliance)” es un producto completamente fabricado, cargado y sellado herméticamente en fábrica con:",
+   "o": [
+    "5 lb o menos de refrigerante",
+    "15 lb o menos de refrigerante",
+    "50 lb o menos de refrigerante",
+    "Menos de 1 tonelada de capacidad"
+   ],
+   "e": "Un aparato pequeño viene sellado de fábrica con 5 lb o menos de refrigerante. Ejemplos: refrigeradores, congeladores, aires acondicionados de cuarto, deshumidificadores y enfriadores de agua (bebederos)."
+  },
+  "E102": {
+   "q": "¿Cuál es un aparato pequeño de Tipo I?",
+   "o": [
+    "Un aire acondicionado de ventana",
+    "Un sistema dividido (split) de 5 toneladas",
+    "Un enfriador (chiller) centrífugo de 300 toneladas",
+    "Un sistema de racks de supermercado"
+   ],
+   "e": "Los aires acondicionados de ventana y de cuarto, los refrigeradores y congeladores de casa, los deshumidificadores y los enfriadores de agua (bebederos) son aparatos pequeños típicos."
+  },
+  "E103": {
+   "q": "Usando equipo de recuperación fabricado a partir del 15 de noviembre de 1993, ¿cuánto refrigerante se debe recuperar de un aparato pequeño cuyo compresor SÍ FUNCIONA?",
+   "o": [
+    "90%",
+    "80%",
+    "70%",
+    "100%"
+   ],
+   "e": "Con compresor que funciona: 90%. Con compresor que no funciona: 80%. O evacuar a un vacío de 4 in. Hg."
+  },
+  "E104": {
+   "q": "Usando equipo de recuperación fabricado a partir del 15 de noviembre de 1993, ¿cuánto refrigerante se debe recuperar de un aparato pequeño cuyo compresor NO funciona?",
+   "o": [
+    "80%",
+    "90%",
+    "50%",
+    "70%"
+   ],
+   "e": "Con compresor que no funciona el requisito es 80%; con compresor que funciona, 90%."
+  },
+  "E105": {
+   "q": "En lugar de recuperar un porcentaje, un técnico puede cumplir la regla de aparatos pequeños evacuando el aparato a:",
+   "o": [
+    "Un vacío de 4 in. Hg",
+    "0 psig",
+    "Un vacío de 10 in. Hg",
+    "25 mm Hg absolutos"
+   ],
+   "e": "82.156(b)(3) permite evacuar un aparato pequeño a un vacío de 4 pulgadas de mercurio."
+  },
+  "E106": {
+   "q": "El equipo de recuperación fabricado ANTES del 15 de noviembre de 1993 debe recuperar ¿qué porcentaje de la carga de un aparato pequeño?",
+   "o": [
+    "80%",
+    "90%",
+    "70%",
+    "95%"
+   ],
+   "e": "Equipo anterior a 1993: 80%, funcione o no el compresor."
+  },
+  "E107": {
+   "q": "El equipo de recuperación “dependiente del sistema (system-dependent)” (pasivo):",
+   "o": [
+    "Usa el propio compresor del equipo o la presión del sistema para mover el refrigerante",
+    "Tiene su propio compresor",
+    "No está permitido en aparatos pequeños",
+    "Se debe usar solo en enfriadores (chillers)"
+   ],
+   "e": "El equipo dependiente del sistema depende del aparato. El equipo autónomo (self-contained, activo) tiene su propio compresor y funciona sin ayuda del aparato."
+  },
+  "E108": {
+   "q": "Al usar recuperación dependiente del sistema en un aparato pequeño cuyo compresor NO arranca, ¿qué ayuda a liberar el refrigerante atrapado en el aceite del compresor?",
+   "o": [
+    "Calentar el compresor y golpearlo con un mazo, y tener acceso a los lados de alta y de baja",
+    "Agregar nitrógeno al lado de baja",
+    "Enfriar el compresor con hielo",
+    "Abrir la línea con un cortatubos"
+   ],
+   "e": "El refrigerante se disuelve en el aceite. Calentar y golpear el compresor lo hace salir, y abrir ambos lados acelera la recuperación. Esta es práctica de campo."
+  },
+  "E109": {
+   "q": "Si el compresor de un aparato pequeño funciona, el técnico que usa recuperación dependiente del sistema debe:",
+   "o": [
+    "Hacer funcionar el compresor del aparato para ayudar a empujar el refrigerante al recipiente de recuperación",
+    "Nunca hacer funcionar el compresor",
+    "Perforar solo el lado de baja",
+    "Desconectar el ventilador del condensador de forma permanente"
+   ],
+   "e": "Un compresor que funciona ayuda a mover el refrigerante a una bolsa o recipiente de recuperación no presurizado. Esta es práctica de campo para la recuperación pasiva."
+  },
+  "E110": {
+   "q": "El equipo de recuperación autónomo (self-contained, activo):",
+   "o": [
+    "Tiene su propio compresor y almacena el refrigerante en un recipiente presurizado",
+    "Solo puede recuperar de compresores que funcionan",
+    "Usa el compresor del aparato",
+    "Está prohibido para aparatos pequeños"
+   ],
+   "e": "Las máquinas de recuperación activas funcionan aunque el compresor del aparato funcione o no."
+  },
+  "E111": {
+   "q": "Las válvulas de acceso perforadoras (piercing / de abrazadera) que se usan en aparatos pequeños:",
+   "o": [
+    "Se deben revisar por fugas y no dejarse como conexión permanente",
+    "Nunca fugan y se pueden dejar para siempre",
+    "Solo se pueden usar en el lado de alta",
+    "Se deben soldar (braze)"
+   ],
+   "e": "Las válvulas perforadoras sin soldadura pueden fugar con el tiempo. Instálelas con cuidado, revíselas por fugas, y reemplácelas con conexiones adecuadas o quítelas al terminar el trabajo. Esta es práctica de campo."
+  },
+  "E112": {
+   "q": "Antes de recuperar el refrigerante de un aparato pequeño, el técnico primero debe:",
+   "o": [
+    "Identificar el refrigerante por la placa de datos",
+    "Cortar la línea de succión",
+    "Bajar la presión a 0 psig",
+    "Agregar nitrógeno"
+   ],
+   "e": "Sepa qué hay en el sistema para usar el cilindro correcto y no mezclar refrigerantes. Algunos aparatos viejos usan refrigerantes como dióxido de azufre o amoníaco que requieren un manejo especial."
+  },
+  "E113": {
+   "q": "¿Se requiere la certificación de técnico de la Sección 608 para DESECHAR un refrigerador de casa?",
+   "o": [
+    "No, pero aun así se debe recuperar el refrigerante antes del desecho final",
+    "Sí, la certificación Tipo I",
+    "Sí, la certificación Universal",
+    "No, y el refrigerante se puede ventear"
+   ],
+   "e": "No se requiere certificación para desechar aparatos pequeños, MVAC o equipos similares a MVAC. Aun así se debe recuperar el refrigerante (82.155), lo cual normalmente verifica el procesador final."
+  },
+  "E114": {
+   "q": "Un yonque (scrap yard) recibe un refrigerador al que ya le sacaron el refrigerante. ¿Qué debe guardar el yonque?",
+   "o": [
+    "Una declaración firmada que diga quién recuperó el refrigerante y cuándo, guardada 3 años",
+    "Nada",
+    "Una foto del aparato",
+    "Una copia de la licencia de manejo del técnico"
+   ],
+   "e": "El procesador final debe recuperar el refrigerante o verificarlo con una declaración firmada o un contrato (nombre, dirección, fecha de la recuperación) y guardarla 3 años."
+  },
+  "E115": {
+   "q": "El examen Tipo I por correo (a libro abierto):",
+   "o": [
+    "Requiere 84% para aprobar y no puede contar para la certificación Universal",
+    "Requiere 70% y cuenta para la Universal",
+    "No está permitido por la EPA",
+    "Es solo para aprendices"
+   ],
+   "e": "Apéndice D: los exámenes a libro cerrado se aprueban con 70%; el examen Tipo I por correo se aprueba con 84% y no se puede usar para la Universal."
+  },
+  "E116": {
+   "q": "La reparación de fugas según 40 CFR 82.157 aplica a equipos con 50 lb o más. Para un refrigerador de casa típico, la reparación de fugas:",
+   "o": [
+    "No es requerida por la regla federal de reparación de fugas",
+    "Es requerida cuando la tasa de fuga es mayor de 10%",
+    "Es requerida dentro de 10 días",
+    "Es requerida solo para unidades de R-12"
+   ],
+   "e": "Los aparatos pequeños contienen 5 lb o menos, muy por debajo del límite de 50 lb, así que la regla federal de reparación de fugas no aplica. Ventear sigue estando prohibido."
+  },
+  "E117": {
+   "q": "¿Qué refrigerante que se usa en los refrigeradores de casa más nuevos es un hidrocarburo (inflamable, A3)?",
+   "o": [
+    "R-600a (isobutano)",
+    "R-134a",
+    "R-12",
+    "R-22"
+   ],
+   "e": "El R-600a y el R-290 son hidrocarburos. Use herramientas que no hagan chispa y nunca suelde (braze) hasta que se haya sacado todo el refrigerante de forma segura."
+  },
+  "E118": {
+   "q": "Liberar R-600a (isobutano) de un refrigerador de casa:",
+   "o": [
+    "Está exento de la prohibición federal de ventear, pero es inflamable y se debe manejar con seguridad",
+    "Siempre es una violación",
+    "Solo se permite afuera y de noche",
+    "Requiere un regenerador (reclaimer)"
+   ],
+   "e": "82.154(a)(1) menciona el isobutano en unidades de casa y en unidades autónomas de venta al menudeo como exento de la prohibición de ventear. Es inflamable, así que evite fuentes de ignición y ventile."
+  },
+  "E119": {
+   "q": "Un refrigerador de absorción de RV (casa rodante) usa ¿qué refrigerante, exento de la prohibición de ventear en las unidades de absorción?",
+   "o": [
+    "Amoníaco",
+    "R-12",
+    "R-134a",
+    "R-22"
+   ],
+   "e": "El amoníaco en las unidades de absorción está exento de la prohibición de ventear, pero es tóxico. Estas unidades también contienen agua e hidrógeno; el servicio en campo es limitado."
+  },
+  "E120": {
+   "q": "Una bolsa de recuperación o un recipiente no presurizado se puede usar con:",
+   "o": [
+    "La recuperación dependiente del sistema de aparatos pequeños",
+    "La recuperación autónoma de enfriadores (chillers)",
+    "La recuperación de equipos de alta presión de más de 15 lb",
+    "Cualquier equipo"
+   ],
+   "e": "La recuperación pasiva (dependiente del sistema) de aparatos pequeños puede ir a un recipiente no presurizado. Los equipos grandes necesitan equipo autónomo certificado."
+  },
+  "E121": {
+   "q": "El R-134a en un refrigerador de casa es:",
+   "o": [
+    "Un HFC de presión media con un ODP de 0",
+    "Un HCFC de alta presión",
+    "Un CFC de baja presión",
+    "Un hidrocarburo"
+   ],
+   "e": "El R-134a es un HFC (ODP 0) y un refrigerante de presión media. Aun así no se puede ventear."
+  },
+  "E122": {
+   "q": "Los refrigeradores de casa viejos, fabricados antes de mediados de los años 90, casi siempre usan:",
+   "o": [
+    "R-12, un CFC",
+    "R-410A",
+    "R-123",
+    "R-32"
+   ],
+   "e": "El R-12 (CFC) era el refrigerante común en los refrigeradores y congeladores viejos. La producción de CFC terminó bajo el Protocolo de Montreal."
+  },
+  "E123": {
+   "q": "Para buscar fugas en un aparato pequeño que usa R-134a, el detector electrónico de fugas debe ser:",
+   "o": [
+    "Uno diseñado para detectar refrigerantes HFC",
+    "Cualquier detector viejo hecho solo para CFC",
+    "Una lámpara de haluro (halide torch)",
+    "Un detector de gases combustibles"
+   ],
+   "e": "Muchos detectores viejos y lámparas de haluro solo reaccionan al cloro. Los HFC no tienen cloro, así que use un detector clasificado para HFC."
+  },
+  "E124": {
+   "q": "Un compresor quemado (burnout) en un aparato pequeño a menudo se nota por:",
+   "o": [
+    "Un olor fuerte a quemado y ácido en el aceite",
+    "Escarcha en el evaporador",
+    "Solo presión de descarga baja",
+    "Una muestra de aceite limpia y clara"
+   ],
+   "e": "Una quemadura descompone el aceite y el refrigerante en ácidos. Haga la recuperación adecuada y reemplace el filtro deshidratador; pruebe el aceite para ver si tiene ácido. Esta es práctica de campo."
+  },
+  "E125": {
+   "q": "¿Qué debe hacer un distribuidor antes de venderle a un técnico un cilindro de 30 lb de R-134a?",
+   "o": [
+    "Revisar el comprobante de la certificación 608 del comprador (o de que el comprador emplea a un técnico certificado) y guardar la factura 3 años",
+    "Nada; el R-134a es un HFC y no tiene restricciones",
+    "Revisar solo la licencia de negocio del comprador",
+    "Reportar la venta a la EPA dentro de 30 días"
+   ],
+   "e": "Los vendedores deben verificar que el comprador es un técnico certificado (o que emplea a uno) y guardar las facturas por 3 años."
+  },
+  "E126": {
+   "q": "Un técnico que usa equipo de recuperación fabricado a partir del 15 de noviembre de 1993 no puede llegar al 90% en un aparato pequeño cuyo compresor funciona. Una alternativa permitida por la EPA es:",
+   "o": [
+    "Evacuar el aparato a un vacío de 4 in. Hg",
+    "Ventear el resto",
+    "Recuperar 70% y parar",
+    "Agregar nitrógeno y ventear"
+   ],
+   "e": "La regla le permite cumplir ya sea con el porcentaje o con un vacío de 4 in. Hg."
+  },
+  "E127": {
+   "q": "¿Qué herramienta se usa para instalar un puerto de acceso temporal en un aparato pequeño que no tiene válvula de servicio?",
+   "o": [
+    "Una válvula perforadora (piercing / tap valve)",
+    "Un disco de ruptura",
+    "Una unidad de purga",
+    "Una mirilla (sight glass)"
+   ],
+   "e": "Las válvulas perforadoras o de abrazadera dan acceso a los tubos de proceso que no tienen válvulas de servicio."
+  },
+  "E128": {
+   "q": "Antes de aplicar calor a la tubería de un aparato pequeño para quitar un componente, el técnico debe:",
+   "o": [
+    "Recuperar primero el refrigerante",
+    "Agregar más refrigerante",
+    "Liberar la presión por el tubo de proceso",
+    "Encender la unidad"
+   ],
+   "e": "Una flama abierta en un sistema cargado puede liberar refrigerante y crear productos tóxicos de descomposición. Recupere primero."
+  },
+  "E129": {
+   "q": "El equipo de recuperación para aparatos pequeños fabricado a partir del 15 de noviembre de 1993 debe estar:",
+   "o": [
+    "Certificado por una organización de pruebas aprobada por la EPA",
+    "Clasificado para 1,000 psig",
+    "Pintado de gris y amarillo",
+    "Hecho en EE. UU."
+   ],
+   "e": "El equipo de recuperación para aparatos pequeños fabricado o importado a partir del 15 de noviembre de 1993 debe estar certificado según 82.158."
+  },
+  "E130": {
+   "q": "La certificación Tipo I cubre:",
+   "o": [
+    "El servicio a aparatos pequeños",
+    "El servicio a sistemas divididos (split) de alta presión",
+    "El servicio a enfriadores (chillers) de baja presión",
+    "El servicio a aire acondicionado de vehículos de motor"
+   ],
+   "e": "Tipo I = aparatos pequeños. Tipo II = equipos de presión media, alta y muy alta. Tipo III = equipos de baja presión. El MVAC lo cubre la Sección 609, no la 608."
+  },
+  "E131": {
+   "q": "Un técnico Tipo I quiere dar servicio a un aire acondicionado residencial dividido (split) de 3 toneladas. ¿Es suficiente la certificación Tipo I?",
+   "o": [
+    "No; un sistema dividido no es un aparato pequeño y necesita Tipo II",
+    "Sí; es de menos de 5 toneladas",
+    "Sí, si contiene menos de 15 lb",
+    "Sí, con supervisión"
+   ],
+   "e": "Los sistemas divididos se arman en campo; no son aparatos pequeños sellados de fábrica. Los equipos de alta presión como los split de R-410A necesitan Tipo II (o Universal)."
+  },
+  "E132": {
+   "q": "¿Por qué no se debe calentar un cilindro de recuperación con un soplete para acelerar la recuperación?",
+   "o": [
+    "El calor sube la presión y puede hacer que el cilindro reviente",
+    "El calor baja la presión del cilindro",
+    "El calor solo daña la pintura",
+    "Está permitido si el cilindro está a menos del 80%"
+   ],
+   "e": "Nunca caliente un cilindro con flama abierta. Enfriar el cilindro de recuperación, no calentarlo, acelera la recuperación."
+  },
+  "E133": {
+   "q": "El compresor de un refrigerador funciona pero la unidad perdió la mayor parte de su carga. Al recuperar, el técnico debe esperar:",
+   "o": [
+    "Algo de refrigerante mezclado en el aceite del compresor que necesita más tiempo para recuperarse",
+    "Nada de refrigerante para recuperar, así que se pueden cortar las líneas",
+    "Solo nitrógeno en el sistema",
+    "Que la regla del 90% ya no aplique"
+   ],
+   "e": "Aun un sistema bajo de carga contiene refrigerante, mucho de él disuelto en el aceite. Recupérelo hasta el nivel requerido antes de abrir."
+  },
+  "E134": {
+   "q": "Se da servicio a un aparato pequeño que usa R-290 (propano). ¿Cuál es una práctica de seguridad correcta?",
+   "o": [
+    "Trabajar en un área ventilada y lejos de fuentes de ignición",
+    "Soldar (braze) mientras el sistema está cargado",
+    "Usar una lámpara de haluro para buscar fugas",
+    "Guardar el propano recuperado en un cilindro desechable"
+   ],
+   "e": "El R-290 es altamente inflamable (A3). Mantenga lejos las fuentes de ignición, ventile y use herramientas clasificadas para refrigerantes inflamables."
+  },
+  "E201": {
+   "q": "Un equipo de alta presión usa un refrigerante cuya presión de saturación del líquido a 104 °F está:",
+   "o": [
+    "Entre 170 y 355 psia",
+    "Por debajo de 45 psia",
+    "Entre 45 y 170 psia",
+    "Por encima de 355 psia"
+   ],
+   "e": "Definiciones a 104 °F: baja, menos de 45 psia; media, 45-170 psia; alta, 170-355 psia; muy alta, más de 355 psia (o temperatura crítica menor de 104 °F)."
+  },
+  "E202": {
+   "q": "El R-410A y el R-22 se clasifican como:",
+   "o": [
+    "Refrigerantes de alta presión",
+    "Refrigerantes de baja presión",
+    "Refrigerantes de presión media",
+    "Refrigerantes de muy alta presión"
+   ],
+   "e": "El R-22, el R-410A y el R-502 son de alta presión; el R-12 y el R-134a son de presión media; el R-11 y el R-123 son de baja presión; el R-13 y el R-23 son de muy alta presión."
+  },
+  "E203": {
+   "q": "¿Qué certificación cubre el servicio a un cuarto frío (walk-in cooler) de R-134a de presión media?",
+   "o": [
+    "Tipo II",
+    "Tipo I",
+    "Tipo III",
+    "No se necesita certificación"
+   ],
+   "e": "El Tipo II cubre equipos de presión media, alta y muy alta, excepto los aparatos pequeños, MVAC y equipos similares a MVAC."
+  },
+  "E204": {
+   "q": "Usando equipo de recuperación fabricado a partir del 15 de noviembre de 1993, un equipo de alta presión que contiene MENOS de 200 lb se debe evacuar a:",
+   "o": [
+    "Un vacío de 0 in. Hg",
+    "Un vacío de 4 in. Hg",
+    "Un vacío de 10 in. Hg",
+    "Un vacío de 15 in. Hg"
+   ],
+   "e": "Tabla 1: alta presión con menos de 200 lb = 0 in. Hg; alta presión con 200 lb o más = 10 in. Hg (4 con equipo anterior a 1993)."
+  },
+  "E205": {
+   "q": "Usando equipo de recuperación fabricado a partir del 15 de noviembre de 1993, un equipo de alta presión que contiene 200 lb O MÁS se debe evacuar a:",
+   "o": [
+    "Un vacío de 10 in. Hg",
+    "Un vacío de 0 in. Hg",
+    "Un vacío de 4 in. Hg",
+    "Un vacío de 15 in. Hg"
+   ],
+   "e": "Tabla 1: 10 in. Hg con equipo posterior a 1993; 4 in. Hg con equipo anterior a 1993."
+  },
+  "E206": {
+   "q": "Usando equipo de recuperación fabricado a partir del 15 de noviembre de 1993, un equipo de presión media que contiene 200 lb o más se debe evacuar a:",
+   "o": [
+    "Un vacío de 15 in. Hg",
+    "Un vacío de 10 in. Hg",
+    "Un vacío de 4 in. Hg",
+    "25 mm Hg absolutos"
+   ],
+   "e": "Presión media: menos de 200 lb = 10 in. Hg; 200 lb o más = 15 in. Hg (ambos 4 in. Hg con equipo anterior a 1993)."
+  },
+  "E207": {
+   "q": "Usando equipo de recuperación fabricado ANTES del 15 de noviembre de 1993, un equipo de alta presión que contiene 200 lb o más se debe evacuar a:",
+   "o": [
+    "Un vacío de 4 in. Hg",
+    "Un vacío de 10 in. Hg",
+    "Un vacío de 0 in. Hg",
+    "Un vacío de 15 in. Hg"
+   ],
+   "e": "Equipo anterior a 1993: 4 in. Hg para alta presión de 200 lb o más y para todos los equipos de presión media."
+  },
+  "E208": {
+   "q": "Un equipo de muy alta presión (como uno que usa R-23) se debe evacuar a:",
+   "o": [
+    "Un vacío de 0 in. Hg",
+    "Un vacío de 10 in. Hg",
+    "Un vacío de 15 in. Hg",
+    "25 mm Hg absolutos"
+   ],
+   "e": "Tabla 1: equipos de muy alta presión = 0 in. Hg con cualquier equipo de recuperación."
+  },
+  "E209": {
+   "q": "Para una reparación que NO es mayor y que no va seguida de evacuar el sistema al aire, un equipo de alta presión se puede abrir después de evacuarlo a:",
+   "o": [
+    "0 psig",
+    "Un vacío de 10 in. Hg",
+    "25 mm Hg absolutos",
+    "500 micrones"
+   ],
+   "e": "82.156(a)(1): para reparaciones no mayores que no van seguidas de evacuación al ambiente, los equipos de presión media, alta y muy alta solo necesitan llegar a 0 psig antes de abrirlos."
+  },
+  "E210": {
+   "q": "Las fugas hacen imposible llegar al nivel de evacuación requerido. El técnico debe:",
+   "o": [
+    "Aislar los componentes con fuga y evacuarlos al nivel más bajo que se pueda alcanzar, no por encima de 0 psig",
+    "Ventear el resto de la carga",
+    "Parar y dejar el sistema como está",
+    "Agregar nitrógeno y ventear la mezcla"
+   ],
+   "e": "Las partes sin fuga se evacúan al nivel de la Tabla 1; las partes con fuga se llevan lo más bajo posible sin contaminar el refrigerante, no más alto de 0 psig."
+  },
+  "E211": {
+   "q": "El equipo de recuperación dependiente del sistema NO se puede usar en equipos con una carga completa de más de:",
+   "o": [
+    "15 lb",
+    "5 lb",
+    "50 lb",
+    "200 lb"
+   ],
+   "e": "82.156(e): el equipo dependiente del sistema no está permitido en equipos que contienen más de 15 lb, excepto una unidad de bombeo (pump-out) instalada de forma permanente."
+  },
+  "E212": {
+   "q": "La manera más rápida de recuperar una carga grande de un sistema de alta presión normalmente es:",
+   "o": [
+    "Recuperar primero el líquido y luego el vapor",
+    "Recuperar solo vapor de la línea de succión",
+    "Calentar el cilindro de recuperación",
+    "Agregar aceite al sistema"
+   ],
+   "e": "El líquido se mueve mucho más rápido que el vapor. Muchos técnicos usan el método push-pull (empujar-jalar) para cargas grandes de líquido y luego terminan con recuperación de vapor."
+  },
+  "E213": {
+   "q": "En el método de recuperación push-pull (empujar-jalar), el líquido se empuja fuera del sistema usando:",
+   "o": [
+    "Vapor que la máquina de recuperación saca del cilindro de recuperación y empuja de regreso al sistema",
+    "Nitrógeno de un cilindro",
+    "Solo el propio compresor del equipo",
+    "Calor de un soplete"
+   ],
+   "e": "La máquina de recuperación jala vapor del cilindro y lo empuja al sistema, forzando el líquido hacia el cilindro. Solo funciona cuando se puede llegar a una cantidad grande de líquido en un punto, como un recibidor. El push-pull es práctica de campo."
+  },
+  "E214": {
+   "q": "Enfriar el cilindro de recuperación durante la recuperación:",
+   "o": [
+    "Baja la presión del cilindro y acelera la recuperación",
+    "Sube la presión del cilindro",
+    "Está prohibido por la EPA",
+    "Hace imposible regenerar el refrigerante"
+   ],
+   "e": "Un cilindro más frío tiene menos presión, así que el refrigerante entra más rápido. Esta es práctica de campo."
+  },
+  "E215": {
+   "q": "Un técnico puede evacuar solo la parte que se va a reparar, en lugar de todo el equipo, si:",
+   "o": [
+    "El refrigerante de esa parte se puede aislar en un recibidor del sistema",
+    "La reparación toma menos de una hora",
+    "El sistema contiene menos de 15 lb",
+    "Primero se agrega nitrógeno"
+   ],
+   "e": "82.156(a) permite evacuar todo el equipo o solo la parte a la que se dará servicio, si su refrigerante se puede aislar en un recibidor del sistema."
+  },
+  "E216": {
+   "q": "Un sistema de refrigeración comercial con 80 lb de R-22 (un HCFC) se debe reparar cuando su tasa de fuga pasa de:",
+   "o": [
+    "20%",
+    "10%",
+    "30%",
+    "35%"
+   ],
+   "e": "Refrigeración comercial 20%; refrigeración de procesos industriales 30%; enfriamiento de confort 10% (82.157(c), 50 lb o más de refrigerante ODS)."
+  },
+  "E217": {
+   "q": "Un sistema de refrigeración de procesos industriales con 600 lb de R-22 se debe reparar cuando su tasa de fuga pasa de:",
+   "o": [
+    "30%",
+    "20%",
+    "10%",
+    "15%"
+   ],
+   "e": "La refrigeración de procesos industriales tiene un límite de 30%."
+  },
+  "E218": {
+   "q": "Después de reparar una fuga, la prueba de verificación de seguimiento se debe hacer dentro de:",
+   "o": [
+    "10 días después de una prueba de verificación inicial exitosa",
+    "30 días",
+    "1 año",
+    "24 horas"
+   ],
+   "e": "La prueba de verificación inicial se hace dentro del plazo de reparación de 30 días (o 120 días); la prueba de seguimiento, dentro de los 10 días después de una prueba inicial exitosa."
+  },
+  "E219": {
+   "q": "Un equipo con 50 lb o más de refrigerante ODS que fuga 125% o más de su carga completa en un año calendario debe:",
+   "o": [
+    "Reportarse a la EPA a más tardar el 1 de marzo del año siguiente",
+    "Destruirse de inmediato",
+    "Convertirse (retrofit) dentro de 10 días",
+    "Moverse a un cuarto de máquinas"
+   ],
+   "e": "Los equipos con fugas crónicas se deben reportar a la EPA a más tardar el 1 de marzo del año siguiente."
+  },
+  "E220": {
+   "q": "El sistema de refrigeración de un supermercado contiene 60 lb de R-404A (un HFC). Según la regla de reparación de fugas de la AIM Act, vigente desde el 1 de enero de 2026, se debe reparar cuando su tasa de fuga pasa de:",
+   "o": [
+    "20%",
+    "10%",
+    "30%",
+    "No hay límite; los HFC no están cubiertos"
+   ],
+   "e": "40 CFR 84.106 cubre equipos de HFC de 15 lb o más, con 20% para refrigeración comercial, 30% para refrigeración de procesos industriales y 10% para enfriamiento de confort y otros."
+  },
+  "E221": {
+   "q": "Según la regla de la AIM Act, ¿qué equipos de HFC deben tener detección automática de fugas?",
+   "o": [
+    "Sistemas de refrigeración comercial o de procesos industriales con 1,500 lb o más",
+    "Todos los equipos de más de 15 lb",
+    "Los sistemas divididos (split) residenciales",
+    "Solo los aparatos pequeños"
+   ],
+   "e": "84.108 requiere detección automática de fugas en equipos de refrigeración comercial y de refrigeración de procesos industriales con 1,500 lb o más de refrigerante HFC, para sistemas instalados a partir del 1 de enero de 2017 (los instalados de 2017 a 2025, a más tardar el 1 de enero de 2027)."
+  },
+  "E222": {
+   "q": "Usando el método anualizado, un sistema de 100 lb necesitó 5 lb de refrigerante 30 días después de su última carga. Su tasa de fuga es aproximadamente:",
+   "o": [
+    "61% por año",
+    "5% por año",
+    "15% por año",
+    "30% por año"
+   ],
+   "e": "Tasa de fuga = (lb agregadas ÷ carga completa) × (365 ÷ días desde la última carga) × 100 = (5 ÷ 100) × (365 ÷ 30) × 100 ≈ 60.8%."
+  },
+  "E223": {
+   "q": "Las señales comunes de una fuga de refrigerante en un sistema de alta presión incluyen:",
+   "o": [
+    "Rastros de aceite en las uniones y presión de succión baja con sobrecalentamiento alto",
+    "Presión de descarga alta y sobrecalentamiento bajo",
+    "Escarcha en la línea de descarga",
+    "Demasiado líquido en la mirilla"
+   ],
+   "e": "El aceite viaja con el refrigerante que se escapa y deja manchas en la fuga. Un sistema con poca carga normalmente muestra presión de succión baja y sobrecalentamiento alto."
+  },
+  "E224": {
+   "q": "Antes de cargar, ¿cómo se debe sacar del cilindro una mezcla zeotrópica como el R-404A o el R-407C?",
+   "o": [
+    "Como líquido, para mantener correcta la composición de la mezcla",
+    "Solo como vapor",
+    "De cualquier forma; las mezclas nunca se separan",
+    "Por una manguera calentada"
+   ],
+   "e": "Las mezclas zeotrópicas se fraccionan: sus componentes hierven a diferentes temperaturas. Cargar líquido mantiene correcta la mezcla. Dosifique el líquido con cuidado por el lado de succión."
+  },
+  "E225": {
+   "q": "El “deslizamiento de temperatura (temperature glide)” en una mezcla zeotrópica de refrigerante significa:",
+   "o": [
+    "La mezcla hierve y se condensa en un rango de temperaturas a una misma presión",
+    "La mezcla nunca cambia de temperatura",
+    "La mezcla es un solo compuesto puro",
+    "La mezcla no tiene aceite"
+   ],
+   "e": "Las mezclas zeotrópicas (serie 400, como el R-407C) tienen deslizamiento. Las azeotrópicas (serie 500, como el R-502) se comportan como un solo refrigerante."
+  },
+  "E226": {
+   "q": "Según la norma ASHRAE 15 y el IMC 2024, un cuarto de máquinas de refrigeración debe tener:",
+   "o": [
+    "Un detector de refrigerante que suene una alarma y arranque la ventilación mecánica",
+    "Una unidad de purga",
+    "Un disco de ruptura en la puerta",
+    "Un sistema de rociadores de agua"
+   ],
+   "e": "Los cuartos de máquinas necesitan detectores de refrigerante que den alarma y activen la ventilación (IMC 1105.3 y ASHRAE 15). La ventilación normal es la mayor de 0.5 cfm por pie cuadrado o 20 cfm por persona (IMC 1105.6.3.1)."
+  },
+  "E227": {
+   "q": "Al hacer la prueba de presión de un sistema con nitrógeno, el técnico debe:",
+   "o": [
+    "Usar un regulador de presión y una válvula de alivio en el arreglo del cilindro de nitrógeno",
+    "Conectar el cilindro de nitrógeno directamente sin regulador",
+    "Usar oxígeno si no hay nitrógeno",
+    "Pasar la presión de diseño del sistema en un 50%"
+   ],
+   "e": "Los cilindros de nitrógeno contienen más de 2,000 psig. Siempre use regulador y válvula de alivio y manténgase por debajo de la presión de diseño del equipo."
+  },
+  "E228": {
+   "q": "¿Qué certificación se necesita para dar servicio a una unidad paquete de techo (rooftop) de 5 toneladas con R-410A?",
+   "o": [
+    "Tipo II o Universal",
+    "Tipo I",
+    "Tipo III",
+    "Ninguna si tiene menos de 15 lb"
+   ],
+   "e": "Una unidad de techo es un equipo de alta presión (no un aparato pequeño), así que se requiere Tipo II o Universal."
+  },
+  "E229": {
+   "q": "La división de 200 lb en la tabla de evacuación se refiere a:",
+   "o": [
+    "La carga completa de refrigerante del equipo",
+    "El peso de la máquina de recuperación",
+    "El peso del cilindro de recuperación",
+    "El tonelaje del sistema"
+   ],
+   "e": "Los niveles de evacuación para equipos de alta y media presión dependen de si la carga completa es de menos de 200 lb o de 200 lb o más."
+  },
+  "E230": {
+   "q": "Un técnico termina la recuperación y la presión del sistema sube después de unos minutos. Esto significa:",
+   "o": [
+    "Todavía hay refrigerante en el sistema (a menudo en el aceite), así que se debe seguir recuperando",
+    "El sistema está completamente evacuado",
+    "Entró nitrógeno por una fuga",
+    "La máquina de recuperación está descompuesta"
+   ],
+   "e": "Si la presión sube después de apagar, el refrigerante está saliendo del aceite o de lugares donde quedó atrapado. Siga recuperando hasta que el nivel se mantenga."
+  },
+  "E231": {
+   "q": "Inspecciones de fugas después de una reparación: un sistema de refrigeración comercial con 500 lb o más de refrigerante ODS se debe inspeccionar:",
+   "o": [
+    "Cada trimestre hasta que muestre cuatro trimestres seguidos por debajo del límite",
+    "Solo una vez al año",
+    "Cada mes para siempre",
+    "Nunca después de una reparación exitosa"
+   ],
+   "e": "82.157(g): refrigeración comercial o IPR de 500 lb o más = cada trimestre hasta que cumpla cuatro trimestres consecutivos; de 50-500 lb = cada año hasta que cumpla un año."
+  },
+  "E232": {
+   "q": "Un sistema tiene una carga de 210 lb de R-134a (presión media). Con equipo de recuperación fabricado en 2020, el nivel de evacuación requerido es:",
+   "o": [
+    "Un vacío de 15 in. Hg",
+    "Un vacío de 10 in. Hg",
+    "Un vacío de 4 in. Hg",
+    "Un vacío de 0 in. Hg"
+   ],
+   "e": "Presión media, 200 lb o más, equipo posterior a 1993: 15 in. Hg."
+  },
+  "E233": {
+   "q": "Los manómetros y mangueras que se usan en sistemas de R-410A deben estar:",
+   "o": [
+    "Clasificados para las presiones más altas del R-410A",
+    "Clasificados solo para R-22",
+    "Hechos de cobre",
+    "Pintados de rosa"
+   ],
+   "e": "El R-410A trabaja a presiones mucho más altas que el R-22. Use manifolds, mangueras y equipo de recuperación clasificados para él. Esta es práctica de campo."
+  },
+  "E234": {
+   "q": "El exceso de aceite en un cilindro de refrigerante recuperado es un problema porque:",
+   "o": [
+    "Reduce el espacio del cilindro y puede llevar ácidos y contaminantes",
+    "El aceite baja la fecha de prueba del cilindro",
+    "El aceite hace que el refrigerante quede exento de regeneración",
+    "El aceite aumenta el ODP"
+   ],
+   "e": "Las máquinas de recuperación normalmente tienen un separador de aceite. Drene y mida el aceite que se sacó y repóngalo en el sistema con el tipo y la cantidad correctos. Esta es práctica de campo."
+  },
+  "E235": {
+   "q": "Se requiere un plan de conversión (retrofit) o retiro cuando un equipo con ODS no se puede reparar. El plan se debe escribir dentro de:",
+   "o": [
+    "30 días, y el trabajo terminarse dentro de 1 año",
+    "10 días, y el trabajo terminarse dentro de 30 días",
+    "1 año, y el trabajo terminarse dentro de 5 años",
+    "No hay fecha límite"
+   ],
+   "e": "82.157(h): haga el plan dentro de 30 días; termine la conversión o el retiro dentro de 1 año a partir de la fecha del plan."
+  },
+  "E236": {
+   "q": "¿Quién certifica el equipo de recuperación y a los regeneradores (reclaimers), y quién aplica el examen de técnico?",
+   "o": [
+    "Las organizaciones certificadoras aprobadas por la EPA aplican los exámenes de técnico; las organizaciones de pruebas de equipo aprobadas por la EPA certifican el equipo de recuperación; la EPA certifica a los regeneradores",
+    "La junta estatal de licencias hace las tres cosas",
+    "El fabricante del refrigerante",
+    "El departamento de construcción local"
+   ],
+   "e": "Los exámenes de técnico los deben aplicar organizaciones certificadoras aprobadas por la EPA. El equipo de recuperación lo certifican organizaciones de pruebas de equipo aprobadas por la EPA, y a los regeneradores los certifica la EPA. La EPA no emite directamente las tarjetas de técnico."
+  },
+  "E237": {
+   "q": "Cuando la presión de descarga de una unidad condensadora enfriada por aire está mucho más alta de lo normal y el sistema se abrió hace poco, una causa probable es:",
+   "o": [
+    "Aire u otros gases no condensables en el sistema",
+    "Muy poco refrigerante",
+    "Un filtro interior sucio",
+    "Una TXV pegada en posición abierta"
+   ],
+   "e": "Los gases no condensables se juntan en el condensador y suben la presión de descarga. Evacuar correctamente antes de cargar lo evita."
+  },
+  "E238": {
+   "q": "¿Qué afirmación sobre recuperar refrigerante de un sistema con un compresor quemado es correcta?",
+   "o": [
+    "El refrigerante y el aceite pueden estar ácidos; use filtros deshidratadores y evite el contacto con la piel",
+    "El refrigerante de una quemadura se puede ventear",
+    "No se necesita recuperar después de una quemadura",
+    "El refrigerante se puede vender a un nuevo dueño sin regenerarlo"
+   ],
+   "e": "Una quemadura produce ácidos. Recupere el refrigerante de forma normal, protéjase y limpie el sistema con los filtros deshidratadores adecuados."
+  },
+  "E301": {
+   "q": "Un equipo de baja presión usa un refrigerante cuya presión de saturación del líquido a 104 °F está:",
+   "o": [
+    "Por debajo de 45 psia",
+    "Entre 45 y 170 psia",
+    "Entre 170 y 355 psia",
+    "Por encima de 355 psia"
+   ],
+   "e": "Los refrigerantes de baja presión (como el R-11 y el R-123) están por debajo de 45 psia a 104 °F."
+  },
+  "E302": {
+   "q": "¿Qué refrigerantes se usan en los enfriadores (chillers) centrífugos de baja presión?",
+   "o": [
+    "R-11 y R-123",
+    "R-22 y R-410A",
+    "R-134a y R-12",
+    "R-23 y R-13"
+   ],
+   "e": "El R-11 (CFC) y el R-123 (HCFC) son los refrigerantes clásicos de los enfriadores (chillers) de baja presión."
+  },
+  "E303": {
+   "q": "Como el evaporador de un enfriador (chiller) de baja presión trabaja POR DEBAJO de la presión atmosférica, una fuga va a:",
+   "o": [
+    "Dejar entrar aire y humedad al sistema",
+    "Sacar el refrigerante rápidamente",
+    "Subir la presión del evaporador a 15 psig",
+    "No tener ningún efecto"
+   ],
+   "e": "En vacío, las fugas jalan aire y vapor de agua hacia adentro. Por eso los enfriadores (chillers) de baja presión tienen unidades de purga."
+  },
+  "E304": {
+   "q": "El propósito de una unidad de purga en un enfriador (chiller) de baja presión es:",
+   "o": [
+    "Sacar el aire y otros gases no condensables del sistema",
+    "Agregar refrigerante automáticamente",
+    "Drenar el agua de los tubos",
+    "Subir la presión para la prueba de fugas"
+   ],
+   "e": "La unidad de purga saca los gases no condensables que entran por fugas. Una purga que funciona seguido es señal de una fuga."
+  },
+  "E305": {
+   "q": "La unidad de purga de un enfriador (chiller) de baja presión funciona mucho más seguido de lo normal. Esto normalmente significa:",
+   "o": [
+    "El enfriador tiene una fuga que deja entrar aire",
+    "El enfriador tiene sobrecarga",
+    "El flujo de agua es demasiado alto",
+    "El disco de ruptura está ajustado demasiado bajo"
+   ],
+   "e": "Una purga frecuente significa que sigue entrando aire, así que busque una fuga."
+  },
+  "E306": {
+   "q": "El disco de ruptura en el evaporador de un enfriador (chiller) de baja presión normalmente está ajustado para reventar a:",
+   "o": [
+    "15 psig",
+    "5 psig",
+    "50 psig",
+    "150 psig"
+   ],
+   "e": "El disco de ruptura del evaporador comúnmente revienta a unos 15 psig. Por eso la presión de la prueba de fugas se debe mantener más baja."
+  },
+  "E307": {
+   "q": "Al presurizar un enfriador (chiller) de baja presión para una prueba de fugas, la presión NO debe pasar de:",
+   "o": [
+    "10 psig",
+    "15 psig",
+    "50 psig",
+    "0 psig"
+   ],
+   "e": "Manténgase en 10 psig o menos para que no reviente el disco de ruptura de 15 psig."
+  },
+  "E308": {
+   "q": "¿Qué método se usa para subir la presión dentro de un enfriador (chiller) de baja presión para buscar fugas?",
+   "o": [
+    "Agua caliente controlada circulando por los tubos, o mantas térmicas",
+    "Hacer funcionar el compresor en reversa",
+    "Agregar R-22 como gas trazador y ventearlo",
+    "Una flama abierta en la coraza"
+   ],
+   "e": "El calor sube la presión del refrigerante. El agua caliente o las mantas térmicas son los métodos comunes; nunca use flama abierta."
+  },
+  "E309": {
+   "q": "Usando equipo de recuperación fabricado a partir del 15 de noviembre de 1993, un equipo de baja presión se debe evacuar a:",
+   "o": [
+    "25 mm Hg absolutos",
+    "Un vacío de 0 in. Hg",
+    "Un vacío de 10 in. Hg",
+    "Un vacío de 15 in. Hg"
+   ],
+   "e": "La Tabla 1 del 82.156 actual indica 25 mm Hg absolutos para equipos de baja presión. (25 mm son aproximadamente 1 in. Hg absoluta, o sea, aproximadamente un vacío de 29 in. Hg.)"
+  },
+  "E310": {
+   "q": "¿Aproximadamente a cuántas pulgadas de mercurio de VACÍO equivalen 25 mm Hg absolutos (tomando 29.9 in. Hg como presión atmosférica)?",
+   "o": [
+    "Aproximadamente un vacío de 29 in. Hg",
+    "Aproximadamente un vacío de 25 in. Hg",
+    "Aproximadamente un vacío de 10 in. Hg",
+    "Aproximadamente un vacío de 1 in. Hg"
+   ],
+   "e": "25 mm ÷ 25.4 mm por pulgada ≈ 1 in. Hg absoluta. 29.9 − 1 ≈ un vacío de 29 in. Hg."
+  },
+  "E311": {
+   "q": "Al recuperar refrigerante de un enfriador (chiller) de baja presión, el técnico debe empezar por:",
+   "o": [
+    "Sacar el refrigerante líquido y luego recuperar el vapor",
+    "Recuperar solo vapor",
+    "Presurizar con nitrógeno a 50 psig",
+    "Drenar el agua"
+   ],
+   "e": "La mayor parte de la carga es líquido. Saque primero el líquido y luego recupere el vapor que queda, que en un enfriador grande es un volumen grande."
+  },
+  "E312": {
+   "q": "Durante la recuperación de refrigerante de un enfriador (chiller) de baja presión, se debe hacer circular agua por los tubos (o drenar los tubos) porque:",
+   "o": [
+    "Al bajar la temperatura del refrigerante, el agua se podría congelar y reventar los tubos",
+    "El agua acelera la unidad de purga",
+    "La EPA exige 30 minutos de flujo",
+    "Evita que se abra el disco de ruptura"
+   ],
+   "e": "Al bajar la presión, el refrigerante se pone muy frío. El agua que queda quieta en los tubos se puede congelar y dañarlos."
+  },
+  "E313": {
+   "q": "Después de llegar al nivel de evacuación requerido en un enfriador (chiller) de baja presión, el técnico espera unos minutos y ve que la presión sube. Esto significa:",
+   "o": [
+    "Todavía queda refrigerante, así que se debe repetir la recuperación",
+    "El enfriador está limpio y se puede abrir",
+    "Se agregó nitrógeno",
+    "El lado del agua tiene una fuga"
+   ],
+   "e": "Vigile la presión después de apagar. Si sube, todavía está saliendo refrigerante en ebullición; repita la recuperación hasta que la presión se mantenga."
+  },
+  "E314": {
+   "q": "Al cargar un enfriador (chiller) de baja presión que tiene agua, ¿cómo debe entrar PRIMERO el refrigerante?",
+   "o": [
+    "Como vapor, hasta que la presión sea lo bastante alta para que el agua no se congele",
+    "Como líquido, lo más rápido posible",
+    "Nitrógeno",
+    "Aceite"
+   ],
+   "e": "Cargar líquido en un vacío profundo hace que se evapore de golpe y puede congelar el agua en los tubos. Empiece con vapor hasta que la temperatura de saturación esté por encima del punto de congelación (para el R-11, aproximadamente un vacío de 16.9 in. Hg, cerca de 36 °F) y luego cargue líquido."
+  },
+  "E315": {
+   "q": "Para un enfriador (chiller) de R-11, se puede empezar a cargar líquido una vez que el evaporador llega aproximadamente a:",
+   "o": [
+    "Un vacío de 16.9 in. Hg (unos 36 °F de saturación)",
+    "Un vacío de 29 in. Hg",
+    "0 psig",
+    "15 psig"
+   ],
+   "e": "A un vacío de aproximadamente 16.9 in. Hg, el R-11 se satura cerca de 36 °F, con margen por encima del punto de congelación del agua."
+  },
+  "E316": {
+   "q": "Antes de drenar el aceite de un enfriador (chiller) de baja presión, el aceite se debe calentar a unos 130 °F porque:",
+   "o": [
+    "El aceite tibio retiene menos refrigerante, así que se pierde menos refrigerante con el aceite",
+    "El aceite caliente es más fácil de vender",
+    "Mata las bacterias",
+    "La EPA exige esterilizar todo el aceite"
+   ],
+   "e": "El refrigerante se disuelve en el aceite frío. Calentarlo (los temas del examen de la EPA mencionan 130 °F) saca el refrigerante antes de quitar el aceite."
+  },
+  "E317": {
+   "q": "Para una reparación que no es mayor y que no va seguida de evacuación al aire, un equipo de baja presión debe:",
+   "o": [
+    "Presurizarse a no más de 0 psig antes de abrirlo",
+    "Evacuarse a 25 mm Hg absolutos",
+    "Presurizarse a 10 psig",
+    "Abrirse sin ninguna preparación"
+   ],
+   "e": "82.156(a)(1)(ii): los equipos de baja presión se presurizan a no más de 0 psig antes de abrirlos para una reparación no mayor."
+  },
+  "E318": {
+   "q": "El refrigerante de un equipo de baja presión hierve a 85 °F o menos a presión atmosférica. Al subirlo a 0 psig para una reparación no mayor, el técnico NO debe:",
+   "o": [
+    "Usar métodos como el nitrógeno que requieran purgar después",
+    "Usar calor",
+    "Tapar las aberturas",
+    "Usar una máquina de recuperación certificada"
+   ],
+   "e": "82.156(a)(1)(ii) prohíbe los métodos con nitrógeno que requieren purga posterior para refrigerantes que hierven a 85 °F o menos; para puntos de ebullición más altos, primero se aplica calor y luego se puede terminar con nitrógeno."
+  },
+  "E319": {
+   "q": "¿Qué certificación cubre el servicio a un enfriador (chiller) centrífugo de baja presión?",
+   "o": [
+    "Tipo III o Universal",
+    "Tipo I",
+    "Tipo II",
+    "Sección 609"
+   ],
+   "e": "El Tipo III cubre los equipos de baja presión."
+  },
+  "E320": {
+   "q": "El R-123 está en el grupo de seguridad B1 de ASHRAE. La “B” significa:",
+   "o": [
+    "Mayor toxicidad",
+    "Mayor inflamabilidad",
+    "Menor presión",
+    "Mezcla (blend)"
+   ],
+   "e": "En ASHRAE 34, la letra es la toxicidad (A menor, B mayor) y el número es la inflamabilidad (1 = no propaga la flama). El R-11 y el R-134a son A1; el R-123 es B1."
+  },
+  "E321": {
+   "q": "Como el R-123 tiene mayor toxicidad, un cuarto de máquinas con un enfriador (chiller) de R-123 necesita:",
+   "o": [
+    "Un monitor de refrigerante que dé alarma y arranque la ventilación antes de llegar a los límites de exposición",
+    "Ningún equipo especial",
+    "Solo un extintor",
+    "Una unidad de purga fuera del cuarto"
+   ],
+   "e": "ASHRAE 15 y el IMC exigen detectores de refrigerante que den alarma y arranquen la ventilación en los cuartos de máquinas."
+  },
+  "E322": {
+   "q": "Un enfriador (chiller) de enfriamiento de confort contiene 800 lb de R-123. Se requiere reparar la fuga cuando su tasa de fuga pasa de:",
+   "o": [
+    "10%",
+    "20%",
+    "30%",
+    "35%"
+   ],
+   "e": "Los enfriadores (chillers) para enfriamiento de confort caen bajo el límite de 10% en 82.157(c)."
+  },
+  "E323": {
+   "q": "Una presión alta en el condensador (de descarga) en un enfriador (chiller) de baja presión a menudo indica:",
+   "o": [
+    "Aire (gases no condensables) en el sistema",
+    "Falta de carga",
+    "Demasiado flujo de agua",
+    "Un disco de ruptura nuevo"
+   ],
+   "e": "Los gases no condensables se juntan en el condensador y suben la presión de descarga. La unidad de purga los debe sacar."
+  },
+  "E324": {
+   "q": "El refrigerante recuperado de un enfriador (chiller) grande de baja presión a menudo se guarda en:",
+   "o": [
+    "Tambores o recipientes clasificados para refrigerante de baja presión, o en el tanque de almacenamiento del propio enfriador",
+    "Cilindros desechables",
+    "Cubetas abiertas",
+    "Cilindros de nitrógeno"
+   ],
+   "e": "Los refrigerantes de baja presión se pueden guardar en tambores aprobados o recibidores de almacenamiento; nunca en cilindros desechables."
+  },
+  "E325": {
+   "q": "Después de recuperar el refrigerante, un enfriador (chiller) que se está evacuando (deshidratando) todavía contiene una gran cantidad de humedad que se podría congelar. ¿Qué se puede hacer para ayudar?",
+   "o": [
+    "Introducir nitrógeno para subir la presión",
+    "Hacer la evacuación más rápido",
+    "Bajar la temperatura del agua",
+    "Abrir el disco de ruptura"
+   ],
+   "e": "Agregar nitrógeno sube la presión para que el agua no se congele mientras se está sacando."
+  },
+  "E326": {
+   "q": "Las fugas en un enfriador (chiller) de baja presión a menudo se encuentran en:",
+   "o": [
+    "Empaques, conexiones y extremos de los tubos donde la coraza está en vacío",
+    "Solo en la bomba de agua del condensador",
+    "Solo en el tablero de control",
+    "En ningún lado; no pueden fugar"
+   ],
+   "e": "Los empaques, bridas, conexiones y los tubos expandidos (tube rolls) son puntos comunes de fuga. Una prueba de fugas después de subir la presión ayuda a encontrarlos."
+  },
+  "E327": {
+   "q": "Un técnico revisa los tubos de agua del condensador de un enfriador (chiller) para ver si hay una fuga de refrigerante:",
+   "o": [
+    "Drenando el agua y revisando el lado de los tubos con un detector electrónico o una prueba hidrostática",
+    "Agregando tinte solo a la torre de enfriamiento",
+    "Leyendo solo las horas de la purga",
+    "Oliendo el agua"
+   ],
+   "e": "Las fugas en los tubos dejan pasar refrigerante al agua (o agua al refrigerante). Drene el lado del agua y pruebe los tubos."
+  },
+  "E328": {
+   "q": "¿Qué le ayuda a hacer al técnico la mirilla o el indicador de nivel de un enfriador (chiller) durante la carga?",
+   "o": [
+    "Ver el nivel de refrigerante para que el enfriador no quede sobrecargado ni con falta de carga",
+    "Medir la presión del agua",
+    "Ajustar el disco de ruptura",
+    "Leer el nivel de ácido del aceite"
+   ],
+   "e": "Los enfriadores (chillers) de baja presión se cargan por nivel y con los datos del fabricante. Esta es práctica de campo."
+  },
+  "E329": {
+   "q": "Todavía se puede usar equipo de recuperación anterior a 1993 en un enfriador (chiller) de baja presión. Según la tabla actual, el nivel de evacuación requerido con ese equipo es:",
+   "o": [
+    "25 mm Hg absolutos",
+    "Un vacío de 4 in. Hg",
+    "Un vacío de 0 in. Hg",
+    "Un vacío de 15 in. Hg"
+   ],
+   "e": "La Tabla 1 actual del 82.156 indica 25 mm Hg absolutos para equipos de baja presión en ambas columnas de equipo. (Las guías de estudio viejas dicen 25 in. Hg para equipo anterior a 1993; la regla actual es la que manda.)"
+  },
+  "E330": {
+   "q": "¿Por qué nunca se usa una flama abierta para calentar un enfriador (chiller) de baja presión para una prueba de fugas?",
+   "o": [
+    "Puede sobrecalentar la coraza, reventar el disco de ruptura y descomponer el refrigerante en gases tóxicos",
+    "Enfría el refrigerante",
+    "Lo exige el IMC",
+    "Saca la humedad"
+   ],
+   "e": "Use solo calor controlado. La flama abierta pone en riesgo de sobrepresión y de productos tóxicos de descomposición."
+  }
+ }
+}

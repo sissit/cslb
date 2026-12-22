@@ -1,0 +1,1900 @@
+{
+ "areas": {
+  "1": "Distribución de aire",
+  "2": "Componentes básicos de refrigeración",
+  "3": "Aire de combustión",
+  "4": "Controles",
+  "5": "Requisitos y diseño de equipos",
+  "6": "Sistemas HVACR",
+  "7": "Tuberías",
+  "8": "Principios de refrigeración",
+  "9": "Seguridad",
+  "10": "Servicio",
+  "11": "Pruebas",
+  "12": "Leyes y reglas de Texas",
+  "13": "Ventilación",
+  "14": "Ventilación de gases (venting)"
+ },
+ "q": {
+  "AD01": {
+   "q": "Según el IMC, ¿cuál es la longitud máxima de un conector flexible de aire (flexible air connector)?",
+   "o": [
+    "14 ft",
+    "5 ft",
+    "10 ft",
+    "25 ft"
+   ],
+   "e": "Los conectores flexibles de aire están limitados a 14 ft. No los confunda con los ductos flexibles de aire (flexible air ducts), que no tienen límite de longitud en el IMC."
+  },
+  "AD02": {
+   "q": "¿Puede un conector flexible de aire pasar a través de una pared, piso o techo?",
+   "o": [
+    "No, los conectores no pueden pasar a través de paredes, pisos ni techos",
+    "Sí, si la abertura se sella con mastique (mastic)",
+    "Sí, pero solo a través de paredes interiores sin clasificación de resistencia al fuego",
+    "Sí, si el conector mide 6 ft o menos"
+   ],
+   "e": "El IMC no permite que los conectores flexibles de aire pasen a través de ninguna pared, piso o techo. Para esos tramos use un ducto."
+  },
+  "AD03": {
+   "q": "Se instala un DUCTO flexible de aire listado (UL 181 Clase 0 o Clase 1). ¿Qué límite de longitud le impone el IMC?",
+   "o": [
+    "El IMC no limita su longitud",
+    "14 ft como máximo",
+    "8 ft como máximo",
+    "25 ft como máximo"
+   ],
+   "e": "El IMC no limita la longitud de los ductos flexibles de aire. El límite de 14 ft aplica solo a los conectores flexibles de aire."
+  },
+  "AD04": {
+   "q": "Se usa la cavidad entre los montantes de una pared (stud cavity) como parte del sistema de distribución de aire. ¿Para qué se puede usar?",
+   "o": [
+    "Solo para aire de retorno",
+    "Solo para aire de suministro",
+    "Para aire de suministro o de retorno",
+    "Para aire de suministro si la cavidad está forrada con papel de aluminio"
+   ],
+   "e": "Los plenums formados por cavidades entre montantes o espacios entre vigas (joists) nunca se pueden usar para aire de suministro. Solo pueden servir como retorno de aire, dentro de los demás límites de la sección."
+  },
+  "AD05": {
+   "q": "¿Cuál cavidad entre montantes NO se puede usar como plenum de aire de retorno?",
+   "o": [
+    "Una cavidad en una pared exterior",
+    "Una cavidad en una pared interior sin clasificación contra fuego en un solo piso",
+    "Una cavidad con bloqueo contra fuego (fireblocking) en cada piso",
+    "Una cavidad que da servicio a un solo piso"
+   ],
+   "e": "Los plenums en cavidades entre montantes no pueden estar en paredes exteriores ni en ensambles con clasificación contra fuego, deben dar servicio a un solo piso y deben tener bloqueo contra fuego (fireblocking)."
+  },
+  "AD06": {
+   "q": "¿A partir de qué flujo de aire de retorno exige el IMC un detector de humo en el sistema de aire de retorno de un sistema de distribución de aire?",
+   "o": [
+    "Más de 2,000 cfm",
+    "Más de 1,200 cfm",
+    "Más de 5,000 cfm",
+    "Más de 15,000 cfm"
+   ],
+   "e": "Los sistemas de aire de retorno con una capacidad de diseño mayor de 2,000 cfm necesitan un detector de humo en el ducto (no considere excepciones)."
+  },
+  "AD07": {
+   "q": "¿Dónde se debe instalar el detector de humo requerido en el ducto de retorno?",
+   "o": [
+    "En el sistema de aire de retorno, antes (upstream) de los filtros y de las conexiones de aire exterior",
+    "En el ducto de suministro, después (downstream) del serpentín de enfriamiento",
+    "En el sistema de aire de retorno, después de los filtros",
+    "En la rejilla (louver) de toma de aire exterior"
+   ],
+   "e": "El detector va en el sistema de aire de retorno, antes (upstream) de los filtros y de cualquier conexión de aire exterior, para que tome muestra del aire de retorno antes de que se mezcle o se filtre."
+  },
+  "AD08": {
+   "q": "¿Qué cinta se usa para sellar las juntas en ductos de fibra de vidrio (duct board)?",
+   "o": [
+    "Cinta listada bajo UL 181A",
+    "Cinta común de tela para ductos (duct tape)",
+    "Cinta eléctrica de vinilo",
+    "Cinta de enmascarar de pintor (masking tape)"
+   ],
+   "e": "Las juntas de ductos de fibra de vidrio se sellan con materiales listados bajo UL 181A (la cinta sensible a la presión lleva la marca “181A-P”). La cinta común de tela para ductos no es un sellador listado."
+  },
+  "AD09": {
+   "q": "La temperatura del aire dentro de un ducto flexible de aire o de un conector flexible de aire debe ser:",
+   "o": [
+    "Menor de 250°F",
+    "Menor de 180°F",
+    "Menor de 350°F",
+    "Menor de 120°F"
+   ],
+   "e": "El IMC limita la temperatura del aire en ductos y conectores flexibles a menos de 250°F."
+  },
+  "AD10": {
+   "q": "Un ducto de suministro frío pasa por un ático caliente y húmedo. ¿Qué debe hacer el instalador para cumplir con el IMC?",
+   "o": [
+    "Evitar la condensación en el exterior del ducto, normalmente con aislamiento que tenga barrera de vapor (vapor retarder)",
+    "Nada; se permite la condensación en el exterior de los ductos",
+    "Instalar una charola de drenaje (drain pan) debajo de todo el largo del ducto",
+    "Usar conectores flexibles de aire en todo el tramo"
+   ],
+   "e": "El IMC exige que los ductos se construyan de modo que no se forme condensación en su exterior. En la práctica esto significa aislamiento con barrera de vapor en los ductos fríos."
+  },
+  "AD11": {
+   "q": "¿Cuál de estos es un método reconocido por el IMC para sellar juntas y costuras de ductos?",
+   "o": [
+    "Soldaduras, empaques (gaskets), mastiques o cintas listadas",
+    "Solo tornillos para lámina",
+    "Solo espuma en aerosol",
+    "Cinta común de tela para ductos"
+   ],
+   "e": "Las juntas de ductos deben quedar prácticamente herméticas mediante soldaduras, empaques, mastiques (adhesivos), sistemas de mastique con tela embebida o cintas. Los tornillos sostienen la junta, pero no la sellan."
+  },
+  "AD12": {
+   "q": "Un ducto rectangular de 12 in x 8 in lleva 800 CFM. ¿Cuál es la velocidad del aire?",
+   "o": [
+    "1,200 fpm",
+    "8.3 fpm",
+    "533 fpm",
+    "1,600 fpm"
+   ],
+   "e": "Velocidad = CFM / área en sq ft. Área = 12 x 8 = 96 sq in; 96 / 144 = 0.667 sq ft. Velocidad = 800 / 0.667 = 1,200 fpm. La trampa es dividir entre pulgadas cuadradas (800 / 96 = 8.3)."
+  },
+  "AD13": {
+   "q": "Un ducto redondo de 10 in lleva 500 CFM. ¿Cuál es la velocidad del aire, redondeada al número entero más cercano?",
+   "o": [
+    "Unos 917 fpm",
+    "Unos 720 fpm",
+    "Unos 229 fpm",
+    "Unos 1,834 fpm"
+   ],
+   "e": "Área = 3.1416 x (10/2)^2 = 78.5 sq in; 78.5 / 144 = 0.545 sq ft. Velocidad = 500 / 0.545 = unos 917 fpm. Usar 10 x 10 = 100 sq in (olvidando pi/4) da la respuesta incorrecta de 720 fpm."
+  },
+  "AD14": {
+   "q": "Un serpentín debe quitar 36,000 Btu/h de calor sensible con una diferencia de temperatura de 20°F a través de él. ¿Aproximadamente cuánto flujo de aire se necesita?",
+   "o": [
+    "Unos 1,667 CFM",
+    "1,800 CFM",
+    "Unos 2,647 CFM",
+    "400 CFM"
+   ],
+   "e": "Calor sensible = 1.08 x CFM x dT, así que CFM = 36,000 / (1.08 x 20) = 36,000 / 21.6 = unos 1,667 CFM. Usar 0.68 (el factor latente) da 2,647 por error."
+  },
+  "AD15": {
+   "q": "Usando la regla práctica común de 400 CFM por tonelada, ¿qué flujo de aire necesita un sistema de enfriamiento de 3 toneladas?",
+   "o": [
+    "1,200 CFM",
+    "1,000 CFM",
+    "1,600 CFM",
+    "36,000 CFM"
+   ],
+   "e": "3 toneladas x 400 CFM por tonelada = 1,200 CFM. 400 CFM/tonelada es un valor típico de diseño; el valor real depende del equipo, el clima y los datos del fabricante."
+  },
+  "AD16": {
+   "q": "Un manómetro marca +0.30 in. w.c. en el plenum de suministro y -0.20 in. w.c. en el retorno, justo antes de la manejadora de aire (air handler). ¿Cuál es la presión estática externa total?",
+   "o": [
+    "0.50 in. w.c.",
+    "0.10 in. w.c.",
+    "0.30 in. w.c.",
+    "0.20 in. w.c."
+   ],
+   "e": "Presión estática externa total = lectura del suministro + la magnitud de la lectura del retorno = 0.30 + 0.20 = 0.50 in. w.c. Restar los números (0.10) es el error común."
+  },
+  "AD17": {
+   "q": "En un diseño con ACCA Manual D, la presión estática disponible es 0.20 in. w.c. y la longitud efectiva total es 250 ft. ¿Cuál es la tasa de fricción de diseño?",
+   "o": [
+    "0.08 in. w.c. por 100 ft",
+    "0.80 in. w.c. por 100 ft",
+    "0.50 in. w.c. por 100 ft",
+    "0.05 in. w.c. por 100 ft"
+   ],
+   "e": "Tasa de fricción = presión estática disponible x 100 / longitud efectiva total = 0.20 x 100 / 250 = 0.08 in. w.c. por 100 ft."
+  },
+  "AD18": {
+   "q": "A medida que un filtro de aire se llena de suciedad, ¿qué pasa con la caída de presión a través de él y con el flujo de aire del sistema?",
+   "o": [
+    "La caída de presión sube y el flujo de aire baja",
+    "La caída de presión baja y el flujo de aire sube",
+    "Suben tanto la caída de presión como el flujo de aire",
+    "Ninguno cambia hasta que el filtro se tapa por completo"
+   ],
+   "e": "Un filtro sucio agrega resistencia, así que la caída de presión a través de él aumenta y el soplador (blower) mueve menos aire. El flujo de aire bajo puede congelar el evaporador o sobrecalentar el intercambiador de calor."
+  },
+  "AD19": {
+   "q": "¿Cuál es la diferencia entre un registro (register) de suministro y una rejilla (grille) de suministro?",
+   "o": [
+    "El registro tiene una compuerta (damper) para ajustar el flujo de aire; la rejilla no",
+    "La rejilla tiene una compuerta para ajustar el flujo de aire; el registro no",
+    "El registro se usa solo para aire de retorno",
+    "La rejilla se usa solo en techos"
+   ],
+   "e": "Un registro es una rejilla con compuerta (damper) para poder ajustar el flujo de aire en la salida. Una rejilla sencilla no tiene compuerta."
+  },
+  "AD20": {
+   "q": "¿Para qué tarea se usa el ACCA Manual D?",
+   "o": [
+    "Diseñar y dimensionar el sistema de ductos",
+    "Calcular las cargas de calefacción y enfriamiento del edificio",
+    "Seleccionar el equipo de calefacción y enfriamiento",
+    "Dimensionar la tubería de gas"
+   ],
+   "e": "El Manual D es el método de diseño de ductos residenciales. El Manual J calcula las cargas, y el Manual S se usa para seleccionar el equipo."
+  },
+  "ED01": {
+   "q": "Se enfrían 1,000 CFM de aire de 75°F a 55°F. ¿Cuánto calor sensible se quita?",
+   "o": [
+    "21,600 Btu/h",
+    "13,600 Btu/h",
+    "90,000 Btu/h",
+    "20,000 Btu/h"
+   ],
+   "e": "Calor sensible = 1.08 x CFM x dT = 1.08 x 1,000 x (75 - 55) = 1.08 x 1,000 x 20 = 21,600 Btu/h."
+  },
+  "ED02": {
+   "q": "1,000 CFM de aire pasan por un serpentín y su contenido de humedad baja 30 granos por libra de aire seco. ¿Cuánto calor latente se quita?",
+   "o": [
+    "20,400 Btu/h",
+    "32,400 Btu/h",
+    "135,000 Btu/h",
+    "2,040 Btu/h"
+   ],
+   "e": "Calor latente = 0.68 x CFM x d(granos) = 0.68 x 1,000 x 30 = 20,400 Btu/h. Usar 1.08 en lugar de 0.68 da 32,400 por error."
+  },
+  "ED03": {
+   "q": "1,200 CFM pasan por un serpentín de enfriamiento. La entalpía del aire baja 6 Btu por libra. ¿Cuál es el calor total que se quita?",
+   "o": [
+    "32,400 Btu/h",
+    "7,776 Btu/h",
+    "4,896 Btu/h",
+    "43,200 Btu/h"
+   ],
+   "e": "Calor total = 4.5 x CFM x dh = 4.5 x 1,200 x 6 = 32,400 Btu/h. El factor 4.5 ya incluye la densidad del aire (0.075 lb/cu ft) y los 60 minutos por hora."
+  },
+  "ED04": {
+   "q": "La carga de enfriamiento de un edificio es de 54,000 Btu/h. ¿Cuántas toneladas de enfriamiento son?",
+   "o": [
+    "4.5 toneladas",
+    "5.4 toneladas",
+    "4.0 toneladas",
+    "3.6 toneladas"
+   ],
+   "e": "1 tonelada = 12,000 Btu/h. 54,000 / 12,000 = 4.5 toneladas."
+  },
+  "ED05": {
+   "q": "Una carga de enfriamiento tiene 27,000 Btu/h sensibles y 9,000 Btu/h latentes. ¿Cuál es la relación de calor sensible (SHR)?",
+   "o": [
+    "0.75",
+    "0.25",
+    "1.33",
+    "0.67"
+   ],
+   "e": "Total = 27,000 + 9,000 = 36,000 Btu/h. SHR = sensible / total = 27,000 / 36,000 = 0.75. El valor 0.25 es la parte latente, no la SHR."
+  },
+  "ED06": {
+   "q": "El calor latente en una carga de aire acondicionado es el calor que:",
+   "o": [
+    "Cambia el contenido de humedad del aire sin cambiar su temperatura de bulbo seco",
+    "Cambia la temperatura de bulbo seco del aire",
+    "Viene solo de las luces y los motores",
+    "Se mide con un termómetro de bulbo seco"
+   ],
+   "e": "El calor latente es el calor ligado a la humedad (vapor de agua). Al quitarlo, el aire se seca sin bajar la temperatura de bulbo seco. El calor sensible cambia la temperatura de bulbo seco."
+  },
+  "ED07": {
+   "q": "¿Qué manual de ACCA se usa para calcular las cargas residenciales de calefacción y enfriamiento?",
+   "o": [
+    "Manual J",
+    "Manual D",
+    "Manual S",
+    "Manual T"
+   ],
+   "e": "El Manual J es el cálculo de cargas residencial. Sus resultados alimentan el Manual S (selección de equipo) y el Manual D (diseño de ductos)."
+  },
+  "ED08": {
+   "q": "¿Para qué se usa el ACCA Manual S?",
+   "o": [
+    "Seleccionar equipo cuya capacidad corresponda a las cargas calculadas",
+    "Calcular la ganancia de calor a través de paredes y ventanas",
+    "Dimensionar los ductos de suministro y retorno",
+    "Probar y balancear el flujo de aire"
+   ],
+   "e": "El Manual S usa las cargas del Manual J y los datos de rendimiento del fabricante para seleccionar equipo con la capacidad sensible y latente correcta."
+  },
+  "ED09": {
+   "q": "En la placa de datos (nameplate) de un equipo, ¿para qué se usa la ampacidad mínima del circuito (MCA)?",
+   "o": [
+    "Dimensionar los conductores (cable) del circuito ramal",
+    "Dimensionar el fusible o el breaker",
+    "Ajustar el anticipador del termostato",
+    "Dimensionar el secundario del transformador"
+   ],
+   "e": "La MCA le indica al instalador la ampacidad mínima del cable de alimentación. El fusible o breaker se dimensiona con el valor de protección máxima contra sobrecorriente (MOCP)."
+  },
+  "ED10": {
+   "q": "La placa de datos de una unidad condensadora dice “MOCP 30 A”. ¿Qué significa?",
+   "o": [
+    "El fusible o breaker más grande permitido para proteger la unidad es de 30 A",
+    "El cable debe tener una capacidad de por lo menos 30 A",
+    "El compresor consume 30 A mientras está funcionando",
+    "La unidad debe estar en un circuito GFCI de 30 A"
+   ],
+   "e": "MOCP es la protección máxima contra sobrecorriente: el fusible o breaker más grande que permite el fabricante. Un breaker más grande podría no proteger el equipo."
+  },
+  "ED11": {
+   "q": "¿Cuál es la altura y el ancho mínimos de un pasillo hacia un aparato en un ático?",
+   "o": [
+    "30 in de alto y 22 in de ancho",
+    "22 in de alto y 30 in de ancho",
+    "24 in de alto y 24 in de ancho",
+    "36 in de alto y 30 in de ancho"
+   ],
+   "e": "El pasillo del ático debe tener por lo menos 30 in de alto y 22 in de ancho, con un piso sólido de por lo menos 24 in de ancho."
+  },
+  "ED12": {
+   "q": "¿Cuál es la longitud máxima del pasillo desde la abertura del ático hasta un aparato?",
+   "o": [
+    "20 ft",
+    "10 ft",
+    "30 ft",
+    "50 ft"
+   ],
+   "e": "El pasillo del ático no puede medir más de 20 ft, medido a lo largo de su línea central desde la abertura hasta el aparato (no considere excepciones)."
+  },
+  "ED13": {
+   "q": "¿Qué espacio de trabajo nivelado mínimo se requiere enfrente del lado de controles de un aparato para darle servicio?",
+   "o": [
+    "30 in por 30 in",
+    "24 in por 24 in",
+    "36 in por 36 in",
+    "30 in por 22 in"
+   ],
+   "e": "Se requiere un espacio de trabajo nivelado de por lo menos 30 in de fondo y 30 in de ancho en el lado de controles del aparato."
+  },
+  "ED14": {
+   "q": "En un garaje privado, ¿a qué altura sobre el piso debe estar la fuente de ignición de un aparato que quema combustible?",
+   "o": [
+    "Por lo menos 18 in",
+    "Por lo menos 6 in",
+    "Por lo menos 12 in",
+    "Por lo menos 8 ft"
+   ],
+   "e": "Las fuentes de ignición en garajes deben estar por lo menos a 18 in sobre el piso para mantenerlas arriba de los vapores inflamables (no considere excepciones)."
+  },
+  "ED15": {
+   "q": "Se requiere acceso permanente al equipo montado en el techo (azotea) cuando el techo está a más de qué altura sobre el nivel del terreno?",
+   "o": [
+    "16 ft",
+    "8 ft",
+    "12 ft",
+    "20 ft"
+   ],
+   "e": "Cuando el equipo está en un techo a más de 16 ft sobre el nivel del terreno, se requiere un medio de acceso permanente. Las escaleras portátiles no cuentan."
+  },
+  "ED16": {
+   "q": "¿Dónde NO se permite instalar un horno (furnace) que quema combustible? (No considere excepciones.)",
+   "o": [
+    "En un clóset de almacenamiento",
+    "En un garaje, con el quemador a 18 in sobre el piso",
+    "En un ático con el acceso adecuado",
+    "En un cuarto mecánico del sótano"
+   ],
+   "e": "Los aparatos que queman combustible no se pueden ubicar en dormitorios, baños, cuartos de inodoro, clósets de almacenamiento ni salas de cirugía. Aquí no se consideran las excepciones (como las unidades de ventilación directa, direct-vent)."
+  },
+  "HS01": {
+   "q": "¿Cuál es la pendiente mínima de una línea horizontal de drenaje de condensado?",
+   "o": [
+    "1/8 in por ft (1%)",
+    "1/16 in por ft",
+    "1/4 in por ft (2%)",
+    "1/2 in por ft"
+   ],
+   "e": "Los drenajes horizontales de condensado deben tener una pendiente de por lo menos 1/8 in por ft (1%) en la dirección del flujo."
+  },
+  "HS02": {
+   "q": "¿Cuál es el tamaño mínimo de una línea de drenaje de condensado?",
+   "o": [
+    "3/4 in",
+    "1/2 in",
+    "5/8 in",
+    "1 in"
+   ],
+   "e": "Los drenajes de condensado no pueden ser menores de 3/4 in nominal y no pueden reducir su tamaño desde la charola de drenaje hasta el punto de descarga."
+  },
+  "HS03": {
+   "q": "¿Cuál es el tamaño mínimo del drenaje de condensado para una unidad de aire acondicionado de 30 toneladas?",
+   "o": [
+    "1 in",
+    "3/4 in",
+    "1-1/4 in",
+    "1-1/2 in"
+   ],
+   "e": "La Tabla 307.2.2 exige 3/4 in hasta 20 toneladas y 1 in para más de 20 hasta 40 toneladas. 30 toneladas cae en el rango de 1 in."
+  },
+  "HS04": {
+   "q": "Un drenaje de condensado se puede conectar directamente al sistema de drenaje del edificio (DWV):",
+   "o": [
+    "Nunca; no se permite la conexión directa",
+    "Solo con una trampa (trap)",
+    "Solo si el drenaje es de 1 in o más",
+    "Solo en el primer piso"
+   ],
+   "e": "Los drenajes de condensado no se pueden conectar directamente al sistema de drenaje, desechos y ventilación (DWV). Donde se permite, se usa una conexión indirecta (espacio de aire, air gap, o ruptura de aire, air break)."
+  },
+  "HS05": {
+   "q": "Se instala una charola de drenaje auxiliar (auxiliary drain pan) con su propio drenaje debajo de un serpentín en el ático. ¿Cuál es la profundidad mínima de la charola?",
+   "o": [
+    "1-1/2 in",
+    "1 in",
+    "2 in",
+    "3 in"
+   ],
+   "e": "La charola auxiliar debe tener por lo menos 1-1/2 in de profundidad."
+  },
+  "HS06": {
+   "q": "¿Cuánto más grande que la unidad o el serpentín al que sirve debe ser una charola de drenaje auxiliar?",
+   "o": [
+    "Por lo menos 3 in más grande",
+    "Por lo menos 1 in más grande",
+    "Por lo menos 6 in más grande",
+    "Basta con que sea del mismo tamaño"
+   ],
+   "e": "La charola auxiliar debe ser por lo menos 3 in más grande que las dimensiones de la unidad o del serpentín (en ancho y largo) para que atrape el goteo."
+  },
+  "HS07": {
+   "q": "Una charola de drenaje auxiliar de acero galvanizado debe ser por lo menos de:",
+   "o": [
+    "Calibre 24 (0.0236 in)",
+    "Calibre 28",
+    "Calibre 30",
+    "Calibre 26"
+   ],
+   "e": "Las charolas auxiliares de lámina de acero galvanizado deben tener por lo menos 0.0236 in de espesor (calibre 24). Las charolas no metálicas deben tener por lo menos 0.0625 in de espesor."
+  },
+  "HS08": {
+   "q": "¿A dónde debe descargar el drenaje separado de una charola de drenaje auxiliar?",
+   "o": [
+    "A un punto visible (conspicuous point) donde los ocupantes lo noten",
+    "A la línea primaria de condensado, debajo de la trampa",
+    "Al tubo de ventilación de plomería más cercano",
+    "Al aislamiento del ático, lejos de la unidad"
+   ],
+   "e": "El drenaje auxiliar debe terminar en un punto visible para que los ocupantes vean el agua y sepan que el drenaje primario está tapado."
+  },
+  "HS09": {
+   "q": "Se conecta una línea separada de drenaje de rebose (overflow) a la propia charola de drenaje del equipo como protección de respaldo. ¿Dónde se debe conectar?",
+   "o": [
+    "A un nivel más alto que la conexión del drenaje primario",
+    "A un nivel más bajo que la conexión del drenaje primario",
+    "Al mismo nivel, mediante una T en la línea primaria",
+    "En cualquier lugar de la charola"
+   ],
+   "e": "El drenaje de rebose se conecta a la charola por encima de la conexión del drenaje primario, para que lleve agua solo cuando el drenaje primario está tapado."
+  },
+  "HS10": {
+   "q": "Una bomba de condensado da servicio a un horno y a un serpentín en un ático. ¿Qué debe pasar si la bomba falla?",
+   "o": [
+    "El equipo al que sirve debe apagarse automáticamente",
+    "Debe sonar una alarma, pero la unidad sigue funcionando",
+    "El condensado debe derramarse solo en la charola auxiliar",
+    "Nada; las bombas no necesitan control por falla"
+   ],
+   "e": "Las bombas de condensado en espacios no habitables, como áticos y espacios de poca altura bajo el piso (crawl spaces), deben conectarse de modo que el aparato se apague si la bomba falla."
+  },
+  "HS11": {
+   "q": "¿Qué exige el IMC en el drenaje de condensado de la unidad interior de un mini-split sin ductos?",
+   "o": [
+    "Una válvula check en línea o una trampa",
+    "Un tamaño mínimo de drenaje de 1 in",
+    "Una bomba de condensado en todos los casos",
+    "Ningún tipo de trampa"
+   ],
+   "e": "Los drenajes de condensado de mini-splits sin ductos necesitan una válvula check en línea o una trampa."
+  },
+  "HS12": {
+   "q": "Una unidad condensadora se coloca sobre una losa de concreto en el suelo. ¿A qué altura debe estar la losa sobre el terreno adyacente?",
+   "o": [
+    "Por lo menos 3 in",
+    "Por lo menos 1 in",
+    "Por lo menos 6 in",
+    "Por lo menos 12 in"
+   ],
+   "e": "El equipo en el suelo debe estar sobre una losa nivelada de por lo menos 3 in sobre el terreno (o suspendido por lo menos 6 in sobre el terreno)."
+  },
+  "HS13": {
+   "q": "En una bomba de calor, ¿qué componente cambia la dirección del flujo de refrigerante para cambiar entre calefacción y enfriamiento?",
+   "o": [
+    "La válvula de inversión (reversing valve) de cuatro vías",
+    "La válvula de expansión termostática",
+    "El acumulador",
+    "El filtro deshidratador (filter drier)"
+   ],
+   "e": "La válvula de inversión manda el gas caliente de descarga al serpentín interior en calefacción y al serpentín exterior en enfriamiento."
+  },
+  "HS14": {
+   "q": "En el modo de calefacción de una bomba de calor de fuente de aire, el serpentín interior funciona como:",
+   "o": [
+    "Condensador",
+    "Evaporador",
+    "Acumulador",
+    "Recibidor (receiver)"
+   ],
+   "e": "En calefacción, el gas caliente se condensa en el serpentín interior y suelta calor a la casa. El serpentín exterior se convierte en el evaporador."
+  },
+  "HS15": {
+   "q": "Cuando una bomba de calor de fuente de aire entra en descongelamiento (defrost), normalmente:",
+   "o": [
+    "Cambia al modo de enfriamiento para que el gas caliente derrita la escarcha del serpentín exterior",
+    "Apaga el compresor y deja funcionando solo el ventilador exterior",
+    "Abre el calentador del cárter para calentar el serpentín exterior",
+    "Invierte la dirección del soplador interior"
+   ],
+   "e": "En descongelamiento, la válvula de inversión cambia a enfriamiento y manda gas caliente al serpentín exterior; el ventilador exterior normalmente se detiene y puede encenderse la calefacción de respaldo para templar el aire de suministro."
+  },
+  "HS16": {
+   "q": "En el termostato de una bomba de calor, ¿qué hace la posición de “calefacción de emergencia” (emergency heat)?",
+   "o": [
+    "Bloquea el compresor y hace funcionar solo la calefacción de respaldo",
+    "Hace funcionar el compresor y la calefacción de respaldo juntos a plena capacidad",
+    "Apaga toda la calefacción por seguridad",
+    "Hace funcionar solo el ventilador exterior"
+   ],
+   "e": "La calefacción de emergencia se usa cuando la propia bomba de calor ha fallado. Detiene el compresor y calienta solo con la calefacción de respaldo (a menudo resistencias eléctricas, electric strip heat)."
+  },
+  "HS17": {
+   "q": "¿Cuál es la principal diferencia entre una unidad paquete (packaged unit) y un sistema dividido (split system)?",
+   "o": [
+    "La unidad paquete tiene todos los componentes principales en un solo gabinete; el sistema dividido tiene secciones interior y exterior",
+    "La unidad paquete no tiene compresor",
+    "El sistema dividido no puede dar calefacción",
+    "La unidad paquete siempre es enfriada por agua"
+   ],
+   "e": "En una unidad paquete, el compresor, el condensador, el evaporador y el soplador están en un solo gabinete, a menudo en un techo o sobre una losa. Un sistema dividido separa el serpentín interior/manejadora de aire de la unidad condensadora exterior con un juego de líneas (line set)."
+  },
+  "HS18": {
+   "q": "En el juego de líneas (line set) típico de un sistema dividido, ¿qué línea es más grande y va aislada?",
+   "o": [
+    "La línea de succión",
+    "La línea de líquido",
+    "La línea de descarga",
+    "La línea de condensado"
+   ],
+   "e": "La línea de succión (de vapor) lleva vapor frío a baja presión. Es más grande y va aislada para evitar que gane calor y que sude."
+  },
+  "HS19": {
+   "q": "En un sistema de agua helada (chilled water), ¿cómo se enfría el aire del edificio?",
+   "o": [
+    "El agua enfriada por un chiller se bombea a los serpentines de las manejadoras de aire",
+    "El refrigerante se lleva por tubería directamente a cada cuarto",
+    "El aire exterior pasa por almohadillas mojadas",
+    "El agua de la torre de enfriamiento se lleva por tubería directamente a los serpentines de los cuartos"
+   ],
+   "e": "Un chiller enfría el agua, y las bombas mandan el agua helada a los serpentines de las manejadoras de aire o de los fan coils. La torre de enfriamiento rechaza el calor del condensador del chiller."
+  },
+  "HS20": {
+   "q": "Según el IMC 1102.2.1, un técnico quiere completar la carga de un sistema con un refrigerante de designación diferente al que tiene. ¿Qué se requiere?",
+   "o": [
+    "Que el fabricante del equipo lo permita, siguiendo las instrucciones escritas del fabricante",
+    "Nada, si ambos refrigerantes son HFC",
+    "Solo que el sistema contenga menos de 6.6 lb",
+    "Solo una aprobación firmada del dueño del edificio"
+   ],
+   "e": "El IMC 1102.2.1 permite mezclar refrigerantes diferentes solo cuando se cumplen ciertas condiciones, empezando por que el fabricante del equipo lo permita en sus instrucciones escritas. Mezclar sin aprobación puede dañar el equipo y hace mucho más difícil la recuperación y la recuperación/reprocesamiento (reclaim)."
+  },
+  "HS21": {
+   "q": "La tubería de refrigerante expuesta en un área de paso debe estar por lo menos a qué altura sobre el piso?",
+   "o": [
+    "7 ft 3 in",
+    "6 ft 8 in",
+    "8 ft",
+    "10 ft"
+   ],
+   "e": "La tubería de refrigerante expuesta instalada en espacios abiertos por donde camina la gente debe estar por lo menos a 7 ft 3 in sobre el piso."
+  },
+  "HS22": {
+   "q": "¿Qué exige el IMC en los puertos de acceso de refrigerante ubicados en exteriores?",
+   "o": [
+    "Tapones con candado, a prueba de manipulación (locking, tamper-resistant caps)",
+    "Solo tapones de plástico contra el polvo",
+    "Tapones de latón pintados de rojo",
+    "No se requieren tapones"
+   ],
+   "e": "Los puertos de acceso del circuito de refrigerante en exteriores deben tener tapones con candado a prueba de manipulación (no considere excepciones), para evitar que se inhale el refrigerante (huffing) y que se manipule el sistema."
+  },
+  "VE01": {
+   "q": "¿Cuál es la distancia mínima de una abertura de toma de aire exterior mecánica a un lindero del terreno (lot line)?",
+   "o": [
+    "10 ft",
+    "3 ft",
+    "6 ft",
+    "25 ft"
+   ],
+   "e": "Las tomas de aire exterior deben estar por lo menos a 10 ft de los linderos del terreno y de los edificios en el mismo terreno."
+  },
+  "VE02": {
+   "q": "Una toma de aire exterior no se puede colocar a 10 ft horizontales de un estacionamiento. ¿A qué altura sobre el estacionamiento debe estar en su lugar?",
+   "o": [
+    "Por lo menos 25 ft verticales arriba",
+    "Por lo menos 10 ft verticales arriba",
+    "Por lo menos 15 ft verticales arriba",
+    "Por lo menos 6 ft verticales arriba"
+   ],
+   "e": "Las tomas deben estar a 10 ft horizontales de calles, callejones, estacionamientos y muelles de carga, o por lo menos 25 ft verticales arriba de ellos."
+  },
+  "VE03": {
+   "q": "Cuando un espacio usa ventilación natural, ¿cuál es el área mínima que se puede abrir hacia el exterior?",
+   "o": [
+    "4% del área de piso",
+    "2% del área de piso",
+    "8% del área de piso",
+    "10% del área de piso"
+   ],
+   "e": "Los espacios con ventilación natural necesitan un área que se pueda abrir hacia el exterior de por lo menos 4% del área de piso que se ventila."
+  },
+  "VE04": {
+   "q": "Un cuarto de 1,500 sq ft tiene ventilación natural. ¿Qué área mínima que se pueda abrir hacia el exterior se requiere?",
+   "o": [
+    "60 sq ft",
+    "30 sq ft",
+    "120 sq ft",
+    "150 sq ft"
+   ],
+   "e": "Área mínima que se puede abrir = 4% del área de piso = 0.04 x 1,500 = 60 sq ft."
+  },
+  "VE05": {
+   "q": "Un cuarto de maquinaria de refrigeración mide 600 sq ft y normalmente lo ocupan 4 personas. Usando las tasas por área y por ocupante, ¿qué ventilación continua mínima se requiere?",
+   "o": [
+    "300 cfm",
+    "80 cfm",
+    "380 cfm",
+    "120 cfm"
+   ],
+   "e": "Use el mayor de 0.5 cfm por sq ft o 20 cfm por persona. Área: 0.5 x 600 = 300 cfm. Personas: 20 x 4 = 80 cfm. Rige el valor mayor, 300 cfm. Sumarlos (380) es la trampa."
+  },
+  "VE06": {
+   "q": "Un calentador de agua a gas de flama abierta toma su aire de combustión del interior de un cuarto de maquinaria de refrigerante de un sistema con R-410A. ¿Se permite? (No considere excepciones.)",
+   "o": [
+    "No, no se permite en el cuarto de maquinaria",
+    "Sí, si el cuarto tiene un detector de refrigerante",
+    "Sí, si el calentador está por lo menos a 18 in sobre el piso",
+    "Sí, si el cuarto se ventila a 0.5 cfm por sq ft"
+   ],
+   "e": "Los aparatos de flama abierta que queman combustible y usan aire de combustión del cuarto de maquinaria no se pueden instalar en él. El refrigerante que se fuga puede descomponerse en una flama y formar productos tóxicos."
+  },
+  "VE07": {
+   "q": "Una salida de extracción de aire ambiental (como el extractor de un baño) debe estar por lo menos a qué distancia de un lindero de la propiedad?",
+   "o": [
+    "3 ft",
+    "10 ft",
+    "6 ft",
+    "30 ft"
+   ],
+   "e": "La extracción de aire ambiental debe terminar por lo menos a 3 ft de los linderos de la propiedad y de las aberturas que se pueden abrir, y a 10 ft de las tomas de aire mecánicas (no considere excepciones)."
+  },
+  "VE08": {
+   "q": "Una salida de extracción que lleva vapores inflamables debe estar por lo menos a qué distancia de un lindero de la propiedad?",
+   "o": [
+    "30 ft",
+    "10 ft",
+    "3 ft",
+    "15 ft"
+   ],
+   "e": "Las salidas de extracción de vapores inflamables deben terminar por lo menos a 30 ft de los linderos de la propiedad, a 10 ft de las aberturas que se pueden abrir y a 10 ft sobre el nivel del terreno."
+  },
+  "VT01": {
+   "q": "Según el IMC, ¿cuál es la longitud desarrollada máxima de un ducto de extracción de una secadora de ropa doméstica, antes de las reducciones por conexiones (fittings)?",
+   "o": [
+    "35 ft",
+    "25 ft",
+    "14 ft",
+    "50 ft"
+   ],
+   "e": "El ducto no puede pasar de 35 ft desde la conexión del ducto de transición hasta el terminal de salida, reduciéndose por cada conexión (a menos que las instrucciones del fabricante de la secadora permitan una longitud mayor)."
+  },
+  "VT02": {
+   "q": "Un ducto de extracción de secadora doméstica usa dos codos de 90 grados en inglete (mitered) con radio de 4 in. Usando la tabla del IMC, ¿cuál es la longitud máxima de ducto recto que queda?",
+   "o": [
+    "25 ft",
+    "30 ft",
+    "35 ft",
+    "20 ft"
+   ],
+   "e": "Cada codo de 90 en inglete con radio de 4 in cuenta como 5 ft. Conexiones: 2 x 5 = 10 ft. Ducto recto máximo = 35 - 10 = 25 ft."
+  },
+  "VT03": {
+   "q": "¿Cuál es la longitud máxima de un ducto de transición listado para extracción de secadora?",
+   "o": [
+    "8 ft",
+    "4 ft",
+    "14 ft",
+    "35 ft"
+   ],
+   "e": "El ducto de transición debe ser de un solo tramo, listado bajo UL 2158A, de no más de 8 ft, y no debe quedar oculto dentro de la construcción."
+  },
+  "VT04": {
+   "q": "¿Qué NO se permite en la terminación de la extracción de una secadora de ropa?",
+   "o": [
+    "Una malla (screen) sobre la salida",
+    "Una compuerta antirretorno (backdraft damper)",
+    "Terminar en el exterior del edificio",
+    "Una campana (hood) listada para extracción de secadora"
+   ],
+   "e": "La extracción de la secadora debe terminar en el exterior con una compuerta antirretorno, y las mallas están prohibidas porque la pelusa las tapa."
+  },
+  "VT05": {
+   "q": "¿Cuál es la pendiente mínima hacia arriba de un conector de ventila (vent connector) de un aparato de gas hacia la ventila o la chimenea?",
+   "o": [
+    "1/4 in por ft",
+    "1/8 in por ft",
+    "1/2 in por ft",
+    "1 in por ft"
+   ],
+   "e": "Los conectores de ventila deben subir por lo menos 1/4 in por ft, sin bajadas ni columpios, para que los gases de combustión fluyan hacia arriba hasta la ventila."
+  },
+  "VT06": {
+   "q": "Un aparato con campana de tiro (draft hood) usa un conector de ventila metálico de pared sencilla hacia una ventila de 20 ft de alto. ¿Cuál es la longitud horizontal máxima del conector?",
+   "o": [
+    "15 ft",
+    "20 ft",
+    "10 ft",
+    "7.5 ft"
+   ],
+   "e": "Un conector horizontal de pared sencilla no puede medir más del 75% de la altura de la ventila: 0.75 x 20 = 15 ft. Un conector de doble pared Tipo B puede llegar al 100% (20 ft)."
+  },
+  "VT07": {
+   "q": "Una ventila de gas Tipo B debe extenderse verticalmente por lo menos qué distancia sobre la campana de tiro o el collar de humos (flue collar) más alto al que sirve?",
+   "o": [
+    "5 ft",
+    "2 ft",
+    "3 ft",
+    "10 ft"
+   ],
+   "e": "Las ventilas de gas Tipo B y L deben tener por lo menos 5 ft de altura vertical sobre la campana de tiro o el collar de humos conectado más alto para generar tiro."
+  },
+  "VT08": {
+   "q": "Una ventila de gas de 14 in pasa a través de un techo. ¿Dónde debe terminar?",
+   "o": [
+    "Por lo menos 2 ft sobre la penetración del techo y 2 ft sobre cualquier parte del edificio dentro de 10 ft horizontales",
+    "Por lo menos 3 ft sobre la penetración del techo y 2 ft sobre cualquier parte del edificio dentro de 10 ft horizontales",
+    "Por lo menos 2 ft sobre la penetración del techo solamente, sin importar las paredes cercanas",
+    "A la altura de la tabla según la pendiente del techo, igual que una ventila de 8 in"
+   ],
+   "e": "Las ventilas de más de 12 in (o a menos de 8 ft de una pared vertical) deben terminar por lo menos 2 ft arriba de donde pasan por el techo y por lo menos 2 ft más alto que cualquier parte del edificio dentro de 10 ft horizontales. La tabla según la pendiente del techo aplica solo a ventilas de 12 in o menos que estén por lo menos a 8 ft de una pared."
+  },
+  "BC01": {
+   "q": "Un compresor scroll comprime el vapor de refrigerante usando:",
+   "o": [
+    "Un scroll (espiral) fijo y un scroll orbitante",
+    "Un pistón que sube y baja en un cilindro",
+    "Dos rotores helicoidales engranados",
+    "Un impulsor de alta velocidad que lanza el gas hacia afuera"
+   ],
+   "e": "En un compresor scroll, el scroll orbitante se mueve contra un scroll fijo y atrapa el gas en bolsas que se hacen más pequeñas hacia el centro. Un pistón es un compresor reciprocante, los rotores engranados son un compresor de tornillo y un impulsor es un compresor centrífugo."
+  },
+  "BC02": {
+   "q": "¿Qué tipo de compresor usa dos rotores helicoidales engranados (macho y hembra) para comprimir el refrigerante?",
+   "o": [
+    "Compresor de tornillo",
+    "Compresor scroll",
+    "Compresor reciprocante",
+    "Compresor centrífugo"
+   ],
+   "e": "Un compresor de tornillo (rotary screw) atrapa el gas entre dos rotores helicoidales engranados y lo aprieta a medida que giran los rotores. Es común en sistemas comerciales e industriales más grandes."
+  },
+  "BC03": {
+   "q": "Un compresor centrífugo sube la presión del refrigerante:",
+   "o": [
+    "Acelerando el gas con un impulsor que gira y luego frenándolo",
+    "Atrapando el gas entre un scroll fijo y uno orbitante",
+    "Apretando el gas en un cilindro con un pistón",
+    "Atrapando el gas entre dos rotores engranados"
+   ],
+   "e": "Un compresor centrífugo es un compresor dinámico (cinético): el impulsor le da al gas una velocidad alta, y el difusor convierte esa velocidad en presión. Se usa principalmente en chillers de agua grandes."
+  },
+  "BC04": {
+   "q": "¿Cuál es la principal diferencia entre un compresor hermético y uno semihermético?",
+   "o": [
+    "La carcasa del semihermético está atornillada y se puede abrir para repararlo",
+    "El compresor hermético tiene un motor externo y un sello de flecha",
+    "El compresor semihermético está soldado y no se puede reparar",
+    "El compresor hermético solo puede ser un compresor scroll"
+   ],
+   "e": "Ambos tienen el motor dentro del circuito de refrigerante. La carcasa del hermético está soldada y se reemplaza, no se repara; el semihermético (hermético accesible) tiene tapas atornilladas para dar servicio a válvulas, pistones o al motor. Un motor externo con sello de flecha es un compresor abierto (open-drive)."
+  },
+  "BC05": {
+   "q": "¿Qué tipo de condensador rechaza calor rociando agua sobre el serpentín mientras un ventilador jala aire a través de él?",
+   "o": [
+    "Condensador evaporativo",
+    "Condensador enfriado por aire",
+    "Condensador enfriado por agua de casco y tubos (shell-and-tube)",
+    "Condensador enfriado por agua de tubo en tubo (tube-in-tube)"
+   ],
+   "e": "Un condensador evaporativo enfría el serpentín de refrigerante evaporando agua de su superficie en el aire en movimiento. Un condensador enfriado por agua pasa el agua por tubos, pero no la rocía; un condensador enfriado por aire usa solo aire."
+  },
+  "BC06": {
+   "q": "En un sistema de refrigeración con TXV, ¿dónde se instala el recibidor (receiver) y qué hace?",
+   "o": [
+    "En la línea de líquido después del condensador; almacena refrigerante líquido",
+    "En la línea de succión antes del compresor; atrapa refrigerante líquido",
+    "En la línea de descarga después del compresor; separa el aceite",
+    "En la salida del evaporador; mide el sobrecalentamiento"
+   ],
+   "e": "El recibidor está entre el condensador y el dispositivo de medición y guarda refrigerante líquido para que el sistema pueda manejar cargas cambiantes y el pump-down. La pieza de la línea de succión que atrapa líquido es el acumulador."
+  },
+  "BC07": {
+   "q": "¿Qué le pasa al refrigerante dentro de un evaporador que está funcionando?",
+   "o": [
+    "El refrigerante líquido hierve y absorbe calor",
+    "El refrigerante en vapor se condensa y suelta calor",
+    "El refrigerante líquido se subenfría por debajo de la saturación",
+    "El refrigerante en vapor se comprime a una presión más alta"
+   ],
+   "e": "El evaporador es donde el líquido a baja presión hierve (se evapora) y absorbe calor del aire o del producto que se enfría. La condensación y la liberación de calor ocurren en el condensador."
+  },
+  "BC08": {
+   "q": "Una válvula de expansión termostática (TXV) está diseñada para mantener casi constante ¿qué valor?",
+   "o": [
+    "El sobrecalentamiento del evaporador",
+    "El subenfriamiento del condensador",
+    "La presión de descarga",
+    "El amperaje del compresor"
+   ],
+   "e": "Una TXV abre o cierra para mantener un sobrecalentamiento fijo en la salida del evaporador, usando su bulbo sensor en la línea de succión cerca de la salida del evaporador. Alimenta más refrigerante cuando el sobrecalentamiento sube y menos cuando baja."
+  },
+  "BC09": {
+   "q": "¿Qué afirmación sobre un dispositivo de medición de orificio fijo (pistón) o de tubo capilar es correcta?",
+   "o": [
+    "No tiene partes móviles y no modula para mantener el sobrecalentamiento cuando cambia la carga",
+    "Mantiene constante el sobrecalentamiento del evaporador cuando cambia la carga",
+    "Necesita un bulbo sensor sujeto a la línea de succión",
+    "Lo abre y lo cierra un motor de pasos (stepper motor) y un controlador"
+   ],
+   "e": "Un dispositivo de medición fijo es solo una restricción fija, así que el flujo depende de la diferencia de presión y de la carga de refrigerante, no de la carga térmica. Por eso la carga de refrigerante debe ser exacta. Mantener el sobrecalentamiento con un bulbo es una TXV; un motor de pasos es una EEV."
+  },
+  "BC10": {
+   "q": "Una válvula de expansión electrónica (EEV) normalmente se posiciona con:",
+   "o": [
+    "Un motor de pasos controlado por un controlador electrónico",
+    "Un bulbo sensor lleno con carga de refrigerante",
+    "Un orificio fijo dimensionado para carga completa",
+    "Presión de resorte ajustada solo en fábrica"
+   ],
+   "e": "Una EEV la mueve un motor de pasos. Un controlador lee sensores de temperatura y/o presión y mueve la válvula para mantener el valor objetivo (normalmente el sobrecalentamiento). El bulbo sensor se usa en una TXV."
+  },
+  "BC11": {
+   "q": "Un acumulador en la línea de succión se instala para:",
+   "o": [
+    "Evitar que el refrigerante líquido llegue al compresor",
+    "Almacenar refrigerante líquido extra antes de la TXV",
+    "Quitar la humedad y el ácido del refrigerante",
+    "Aumentar el subenfriamiento de la línea de líquido"
+   ],
+   "e": "El acumulador está en la línea de succión antes del compresor y atrapa el retorno de líquido (floodback), por ejemplo durante el descongelamiento de una bomba de calor, para que no se dañe el compresor. Almacenar líquido antes de la TXV es trabajo del recibidor; quitar la humedad es trabajo del filtro deshidratador."
+  },
+  "BC12": {
+   "q": "¿Cuál es la función principal de un filtro deshidratador (filter-drier) de la línea de líquido?",
+   "o": [
+    "Quitar la humedad, el ácido y la suciedad del refrigerante",
+    "Separar el aceite del gas de descarga",
+    "Almacenar refrigerante líquido durante el pump-down",
+    "Medir el flujo de refrigerante hacia el evaporador"
+   ],
+   "e": "El filtro deshidratador usa un desecante para absorber la humedad y el ácido y un filtro para atrapar partículas, y así protege el dispositivo de medición y el compresor. Normalmente se instala en la línea de líquido y normalmente se debe reemplazar cada vez que se abre el sistema (buena práctica de servicio)."
+  },
+  "BC13": {
+   "q": "El indicador de humedad en la mirilla (sight glass) de la línea de líquido muestra:",
+   "o": [
+    "Si hay demasiada humedad en el refrigerante",
+    "La cantidad exacta de refrigerante en el sistema",
+    "El nivel de aceite del compresor",
+    "El sobrecalentamiento del evaporador"
+   ],
+   "e": "El elemento indicador cambia de color cuando el refrigerante está húmedo, lo que le indica al técnico que cambie el filtro deshidratador y haga vacío según sea necesario. Las burbujas en la mirilla pueden indicar carga baja o una restricción, pero la mirilla nunca mide la carga con exactitud."
+  },
+  "BC14": {
+   "q": "Refrigerantes como el R-32 y el R-454B están en qué grupo de seguridad de ASHRAE 34, usado por la Tabla 1103.1 del IMC?",
+   "o": [
+    "A2L: menor toxicidad, menor inflamabilidad",
+    "A1: menor toxicidad, sin propagación de flama",
+    "B1: mayor toxicidad, sin propagación de flama",
+    "A3: menor toxicidad, mayor inflamabilidad"
+   ],
+   "e": "El IMC 1103.1 clasifica los refrigerantes según ASHRAE 34. La letra es la toxicidad (A menor, B mayor) y el número es la inflamabilidad; A2L significa ligeramente inflamable. El R-410A, en comparación, es A1."
+  },
+  "CT01": {
+   "q": "En un termostato de calefacción electromecánico antiguo, ¿cuál es el propósito del anticipador de calor (heat anticipator)?",
+   "o": [
+    "Apagar el quemador un poco antes para evitar que se pase de la temperatura (overshoot)",
+    "Retrasar el ventilador interior hasta que se caliente el intercambiador de calor",
+    "Bloquear el quemador después de tres encendidos fallidos",
+    "Cambiar el sistema de calefacción a enfriamiento automáticamente"
+   ],
+   "e": "El anticipador de calor es una pequeña resistencia en el termostato que calienta el bimetal para que el quemador se apague justo antes de que el cuarto llegue al punto de ajuste; el calor que queda en el horno termina el trabajo. Se ajusta según la corriente que consume el circuito de control de calefacción (válvula de gas)."
+  },
+  "CT02": {
+   "q": "En un termostato estándar de 24 V, ¿qué terminal energiza el relevador (relay) del soplador (ventilador) interior?",
+   "o": [
+    "G",
+    "Y",
+    "W",
+    "C"
+   ],
+   "e": "G pide el ventilador interior, Y pide enfriamiento (contactor del compresor), W pide calefacción, R es el vivo de 24 V y C es el común de 24 V."
+  },
+  "CT03": {
+   "q": "El interruptor de baja presión (low-pressure switch) de un aire acondicionado abre sus contactos cuando:",
+   "o": [
+    "La presión de succión baja de su ajuste",
+    "La presión de descarga sube por encima de su ajuste",
+    "La temperatura del aire de suministro sube demasiado",
+    "La charola de condensado se llena de agua"
+   ],
+   "e": "El interruptor de baja presión detecta la presión de succión y detiene el compresor por pérdida de carga, una restricción o un flujo de aire muy bajo sobre el evaporador. La presión de descarga alta es trabajo del interruptor de alta presión."
+  },
+  "CT04": {
+   "q": "El interruptor de alta presión de un sistema de enfriamiento se dispara una y otra vez. ¿Cuál de estas es una causa probable?",
+   "o": [
+    "Un serpentín del condensador sucio o un ventilador del condensador que falló",
+    "Un filtro de aire interior sucio",
+    "Una carga de refrigerante baja",
+    "Un filtro deshidratador de la línea de líquido restringido"
+   ],
+   "e": "Un condensador sucio o un ventilador del condensador parado no pueden rechazar el calor, así que la presión de alta (head pressure) sube hasta que abre el interruptor de alta presión. Un filtro sucio, la carga baja y una restricción tienden a BAJAR las presiones."
+  },
+  "CT05": {
+   "q": "Un interruptor de seguridad de presión de aceite en un compresor semihermético responde a:",
+   "o": [
+    "La presión neta de aceite: presión de salida de la bomba de aceite menos la presión del cárter",
+    "Solo la presión de salida de la bomba de aceite",
+    "Solo la presión del cárter",
+    "La presión de descarga menos la presión de succión"
+   ],
+   "e": "El interruptor de seguridad de aceite compara la presión de la bomba de aceite con la presión del cárter (de succión), porque solo la diferencia empuja el aceite a través de los cojinetes. Leer solo la presión de la bomba se vería bien aunque no hubiera lubricación real."
+  },
+  "CT06": {
+   "q": "¿Por qué el interruptor de seguridad de presión de aceite tiene un retardo de tiempo integrado?",
+   "o": [
+    "Para dejar que la presión de aceite suba después de que arranca el compresor",
+    "Para mantener el compresor apagado 5 minutos después de un paro",
+    "Para dejar que el calentador del cárter caliente primero el aceite",
+    "Para darle tiempo de arrancar al ventilador del condensador"
+   ],
+   "e": "Al arrancar, la presión neta de aceite está baja por un momento. El retardo deja que suba la presión antes de que el interruptor pueda dispararse; si la presión no sube dentro del retardo, el interruptor detiene el compresor. La duración del retardo depende del interruptor, así que revise los datos del fabricante."
+  },
+  "CT07": {
+   "q": "En un horno de gas, el interruptor de límite alto (high-limit switch) abre cuando:",
+   "o": [
+    "La temperatura en la zona del intercambiador de calor sube demasiado",
+    "La flama no se comprueba dentro del tiempo de prueba",
+    "El inductor de tiro (draft inducer) no arranca",
+    "Se quita el filtro de aire de retorno"
+   ],
+   "e": "El interruptor de límite es una seguridad por temperatura. Apaga el quemador si el horno se sobrecalienta, a menudo por un filtro sucio, registros cerrados o un soplador que falló. La comprobación de flama y de tiro la hacen el sensor de flama y el interruptor de presión."
+  },
+  "CT08": {
+   "q": "Un interruptor de rebote de flama (flame rollout switch) de un horno se monta cerca de los quemadores para detectar:",
+   "o": [
+    "Flamas que salen por la abertura de la cámara de combustión",
+    "Muy poca presión de gas en el múltiple (manifold)",
+    "Demasiado aumento de temperatura a través del intercambiador de calor",
+    "La pérdida de la alimentación de 24 V a la válvula de gas"
+   ],
+   "e": "Un interruptor de rollout abre cuando la flama se sale del área del quemador, normalmente por un intercambiador de calor o una ventila tapados. Es una seguridad que no se debe puentear; encuentre la obstrucción antes de restablecerlo."
+  },
+  "CT09": {
+   "q": "El sensor de flama de un horno que usa rectificación de flama produce una señal que se mide en:",
+   "o": [
+    "Microamperes de corriente DC",
+    "Milivolts de voltaje DC",
+    "Amperes de corriente AC",
+    "Ohms de resistencia"
+   ],
+   "e": "La flama conduce una corriente muy pequeña y actúa como rectificador, así que el control ve una pequeña corriente DC que se mide en microamperes. Un termopar produce milivolts. La señal mínima varía según el control, así que revise los datos del fabricante."
+  },
+  "CT10": {
+   "q": "Durante el descongelamiento de una bomba de calor típica de fuente de aire, ¿qué hace el ventilador exterior?",
+   "o": [
+    "Se detiene, mientras la válvula de inversión cambia al modo de enfriamiento",
+    "Funciona a alta velocidad para soplar la escarcha",
+    "Invierte su dirección para jalar aire caliente a través del serpentín",
+    "Sigue funcionando mientras el compresor se detiene"
+   ],
+   "e": "En descongelamiento, la válvula de inversión cambia para que el gas caliente vaya al serpentín exterior, y el ventilador exterior se detiene para que el calor se quede en el serpentín y derrita la escarcha. El descongelamiento termina por la temperatura del serpentín o por un límite de tiempo."
+  },
+  "CT11": {
+   "q": "Un economizador del lado de aire ahorra energía:",
+   "o": [
+    "Usando aire exterior fresco para enfriar en lugar de hacer funcionar el compresor",
+    "Recuperando el calor del aire de extracción hacia el aire de suministro",
+    "Reduciendo la velocidad del ventilador cuando el edificio está vacío",
+    "Subiendo el punto de ajuste del termostato en la noche"
+   ],
+   "e": "Cuando el aire exterior está lo bastante fresco y seco, el economizador abre la compuerta de aire exterior para que el aire de afuera haga el enfriamiento (“enfriamiento gratis”, free cooling). La recuperación de calor y el ajuste nocturno (night setback) son otras medidas de ahorro de energía."
+  },
+  "CT12": {
+   "q": "Según el IMC 307.2.3, si se usa un interruptor de nivel de agua (de flotador) como protección auxiliar en lugar de un drenaje separado, ¿qué debe hacer el interruptor cuando se dispara?",
+   "o": [
+    "Apagar el equipo al que sirve",
+    "Solo hacer sonar una alarma",
+    "Arrancar una bomba de condensado",
+    "Apagar solo el ventilador de la unidad exterior"
+   ],
+   "e": "El IMC 307.2.3 permite usar un interruptor de nivel de agua listado (UL 508) en una charola auxiliar o en la línea de drenaje primario/rebose o en la charola del equipo, pero debe apagar el equipo cuando sube el nivel del agua. Una alarma sola no cumple con el código."
+  },
+  "CT13": {
+   "q": "En un sistema de control con pump-down, el termostato queda satisfecho. ¿Qué pasa después?",
+   "o": [
+    "La solenoide de la línea de líquido cierra y el compresor funciona hasta que abre el control de baja presión",
+    "El compresor se para de inmediato y la solenoide se queda abierta",
+    "El control de baja presión abre la solenoide de la línea de líquido",
+    "El control de alta presión detiene el compresor"
+   ],
+   "e": "En pump-down, el termostato controla la solenoide de la línea de líquido, no el compresor. Cuando la solenoide cierra, el compresor bombea el refrigerante al condensador/recibidor hasta que baja la presión de succión y el control de baja presión lo detiene."
+  },
+  "CT14": {
+   "q": "¿Cuál es el propósito de un relevador de retardo anti ciclos cortos (anti-short-cycle) en el circuito de un compresor?",
+   "o": [
+    "Evitar que el compresor vuelva a arrancar antes de que se igualen las presiones",
+    "Mantener el compresor funcionando un tiempo mínimo en cada llamada",
+    "Retrasar el ventilador interior después de que se para el compresor",
+    "Volver a arrancar el compresor justo después de un apagón"
+   ],
+   "e": "Después de que se para el compresor, el retardo lo mantiene apagado unos minutos para que se igualen las presiones de alta y de baja. Arrancar contra una presión de alta elevada puede trabar el motor y disparar las protecciones de sobrecarga. Los tiempos de retardo varían según el control."
+  },
+  "CT15": {
+   "q": "Sobre el contactor de una unidad condensadora residencial, ¿qué afirmación es correcta?",
+   "o": [
+    "La bobina funciona con voltaje de control de 24 V y los contactos conmutan el voltaje de línea",
+    "La bobina funciona con voltaje de línea y los contactos conmutan 24 V",
+    "La bobina y los contactos funcionan con 24 V",
+    "Los contactos están conectados en serie con el termostato"
+   ],
+   "e": "El circuito Y del termostato manda 24 V a la bobina del contactor. Cuando la bobina se energiza (pull in), los contactos conectan el voltaje de línea (lado de línea L1/L2) al compresor y al ventilador (lado de carga T1/T2)."
+  },
+  "CT16": {
+   "q": "El termostato de un cuarto frío (walk-in cooler) conecta (empieza a enfriar) a 38°F y desconecta (se para) a 34°F. ¿Cuál es el diferencial?",
+   "o": [
+    "4°F",
+    "2°F",
+    "36°F",
+    "72°F"
+   ],
+   "e": "Diferencial = temperatura de conexión menos temperatura de desconexión = 38°F - 34°F = 4°F. La respuesta de 36°F es el promedio, no el diferencial."
+  },
+  "PI01": {
+   "q": "Según la Tabla 307.2.2 del IMC, ¿cuál es el tamaño mínimo del drenaje de condensado para una unidad de enfriamiento de 100 toneladas?",
+   "o": [
+    "1-1/2 in",
+    "1-1/4 in",
+    "2 in",
+    "1 in"
+   ],
+   "e": "Tabla 307.2.2: más de 40 hasta 90 toneladas = 1-1/4 in; más de 90 hasta 125 toneladas = 1-1/2 in; más de 125 hasta 250 toneladas = 2 in. 100 toneladas cae en la fila de más de 90 hasta 125 toneladas."
+  },
+  "PI02": {
+   "q": "Un drenaje horizontal de condensado mide 48 ft. Usando la pendiente mínima del IMC, ¿cuánto más bajo que el inicio debe quedar el final?",
+   "o": [
+    "6 in",
+    "4 in",
+    "12 in",
+    "1-1/2 in"
+   ],
+   "e": "Pendiente mínima según el IMC 307.2.1 = 1/8 in por ft. 48 ft x 1/8 in/ft = 6 in. Usar 1/4 in por ft da la respuesta trampa de 12 in."
+  },
+  "PI03": {
+   "q": "¿Qué afirmación sobre el tamaño de la tubería de drenaje de condensado cumple con el IMC 307.2.2?",
+   "o": [
+    "No menor de 3/4 in, y sin reducir su tamaño a lo largo del tramo",
+    "No menor de 1/2 in, y se puede reducir al final",
+    "Del mismo tamaño que la conexión de drenaje de la unidad, sea cual sea ese tamaño",
+    "No menor de 1 in para cualquier unidad"
+   ],
+   "e": "El IMC 307.2.2 fija un mínimo de 3/4 in y no permite que el drenaje reduzca su tamaño desde la conexión de la charola de drenaje hasta el punto de descarga. Las unidades más grandes necesitan tubería más grande según la Tabla 307.2.2."
+  },
+  "PI04": {
+   "q": "Según la Tabla 415.1 del IFGC, ¿cuál es la separación máxima entre soportes para tubería de gas de acero de 3/4 in?",
+   "o": [
+    "8 ft",
+    "6 ft",
+    "10 ft",
+    "4 ft"
+   ],
+   "e": "Tabla 415.1: tubería de acero de 1/2 in = 6 ft; 3/4 in o 1 in = 8 ft; 1-1/4 in y mayores en horizontal = 10 ft. 4 ft es para tubing de 1/2 in de diámetro exterior (OD)."
+  },
+  "PI05": {
+   "q": "Un sistema de tubería de gas va a operar a una presión de trabajo máxima de 5 psig. Según el IFGC 406.4.1, ¿cuál es la presión de prueba mínima?",
+   "o": [
+    "7.5 psig",
+    "3 psig",
+    "5 psig",
+    "10 psig"
+   ],
+   "e": "IFGC 406.4.1: pruebe a no menos de 1.5 x la presión de trabajo máxima, y nunca a menos de 3 psig. 1.5 x 5 psig = 7.5 psig, que es mayor de 3 psig, así que rige 7.5 psig."
+  },
+  "PI06": {
+   "q": "Según el IFGC 409.5.1, la válvula de cierre (shutoff valve) de un aparato de gas debe estar en el mismo cuarto que el aparato y ¿a qué distancia máxima de él?",
+   "o": [
+    "6 ft",
+    "3 ft",
+    "10 ft",
+    "25 ft"
+   ],
+   "e": "El IFGC 409.5.1 exige una válvula de cierre accesible en el mismo cuarto, a no más de 6 ft del aparato, instalada antes (upstream) de la unión, el conector o la desconexión rápida."
+  },
+  "PI07": {
+   "q": "La tubería plástica de gas enterrada necesita un alambre trazador (tracer wire). Según el IFGC 404.17.1, ¿cuál es el alambre trazador mínimo?",
+   "o": [
+    "Cobre con aislamiento amarillo, 18 AWG o mayor",
+    "Cobre desnudo, 14 AWG o mayor",
+    "Aluminio con aislamiento rojo, 12 AWG o mayor",
+    "Alambre de acero de cualquier color, 10 AWG o mayor"
+   ],
+   "e": "El IFGC 404.17.1 exige un alambre trazador de cobre aislado, no menor de 18 AWG, con aislamiento amarillo, para poder localizar después la tubería plástica. La tubería plástica de gas se permite solo en exteriores y enterrada."
+  },
+  "PI08": {
+   "q": "Según el IMC 1109.2.3, ¿dónde NO se puede instalar tubería de refrigerante?",
+   "o": [
+    "Dentro del cubo (shaft) de un elevador",
+    "Oculta arriba de un plafón (techo falso) en una oficina",
+    "Expuesta en un cuarto mecánico",
+    "Dentro de una pared de un cuarto de almacenamiento"
+   ],
+   "e": "El IMC 1109.2.3 no permite tubería de refrigerante en un elevador, montacargas pequeño (dumbwaiter) u otro cubo con objetos en movimiento, expuesta en corredores de acceso a salidas con clasificación contra fuego o en escaleras interiores de salida, ni en rampas de salida y pasajes de salida."
+  },
+  "PI09": {
+   "q": "Según el IMC 1109.2.7, la tubería de refrigerante fuera del cuarto de equipos debe identificarse a intervalos de no más de:",
+   "o": [
+    "20 ft",
+    "10 ft",
+    "25 ft",
+    "50 ft"
+   ],
+   "e": "El IMC 1109.2.7 exige identificar la tubería de refrigerante a intervalos de no más de 20 ft en la tubería que está fuera del cuarto de maquinaria o de equipos."
+  },
+  "PI10": {
+   "q": "Según el IMC 1109.6.1, se requieren válvulas de paso (stop valves) en la entrada de succión y en la salida de descarga del compresor cuando un sistema contiene más de cuánto refrigerante?",
+   "o": [
+    "6.6 lb",
+    "3 lb",
+    "20 lb",
+    "100 lb"
+   ],
+   "e": "El IMC 1109.6.1 exige válvulas de paso en los puntos indicados (incluidas la succión y la descarga del compresor) en sistemas con más de 6.6 lb de refrigerante. Los sistemas de más de 100 lb necesitan válvulas adicionales según el 1109.6.2."
+  },
+  "PI11": {
+   "q": "Según el IMC 1110.3.1, ¿qué gas NO se debe usar para hacer la prueba de presión de la tubería de refrigerante?",
+   "o": [
+    "Oxígeno",
+    "Nitrógeno seco",
+    "Argón",
+    "Helio"
+   ],
+   "e": "El IMC 1110.3.1 prohíbe usar como gases de prueba el oxígeno, el aire, los gases combustibles y sus mezclas. El oxígeno puede explotar al entrar en contacto con el aceite del compresor. El nitrógeno seco es la opción normal."
+  },
+  "PI12": {
+   "q": "Según el IMC 1110.6, una prueba de resistencia (strength test) de la tubería de refrigerante debe mantener la presión de prueba por lo menos:",
+   "o": [
+    "10 minutos",
+    "1 minuto",
+    "30 minutos",
+    "24 horas"
+   ],
+   "e": "El IMC 1110.6 exige mantener la presión de prueba no menos de 10 minutos, a no menos del valor más bajo entre la presión de diseño más baja y el ajuste más bajo de los dispositivos de alivio."
+  },
+  "PI13": {
+   "q": "¿Por qué un técnico debe pasar nitrógeno seco a baja presión por la tubería de cobre de refrigerante mientras suelda con soldadura fuerte (brazing)?",
+   "o": [
+    "Para evitar que se forme costra de óxido de cobre dentro del tubo",
+    "Para enfriar la junta y que el metal de aporte fragüe más rápido",
+    "Para hacer la prueba de presión de la junta mientras se hace",
+    "Para soplar el fundente (flux) dentro de la junta"
+   ],
+   "e": "El cobre caliente reacciona con el oxígeno y forma una costra negra de óxido dentro del tubo. La costra se desprende y puede tapar dispositivos de medición, mallas y filtros deshidratadores. Una purga lenta de nitrógeno saca el aire para que no se forme óxido."
+  },
+  "RP01": {
+   "q": "El calor que cambia la temperatura de una sustancia, y que se puede medir con un termómetro, se llama:",
+   "o": [
+    "Calor sensible",
+    "Calor latente",
+    "Calor específico",
+    "Calor de compresión"
+   ],
+   "e": "El calor sensible cambia la temperatura sin cambiar el estado. El calor latente cambia el estado (por ejemplo, de líquido a vapor) sin cambiar la temperatura."
+  },
+  "RP02": {
+   "q": "El refrigerante que hierve en un evaporador absorbe una gran cantidad de calor mientras su temperatura se mantiene igual. Este calor se llama:",
+   "o": [
+    "Calor latente de vaporización",
+    "Calor sensible",
+    "Calor latente de fusión",
+    "Sobrecalentamiento"
+   ],
+   "e": "Cambiar de líquido a vapor a temperatura constante absorbe calor latente de vaporización. El calor latente de fusión es para derretir o congelar. El sobrecalentamiento es calor sensible que se agrega después de que todo el líquido ha hervido."
+  },
+  "RP03": {
+   "q": "Una unidad térmica británica (Btu) es el calor que se necesita para:",
+   "o": [
+    "Subir 1 lb de agua 1°F",
+    "Subir 1 gal de agua 1°F",
+    "Subir 1 lb de agua 1°C",
+    "Derretir 1 lb de hielo a 32°F"
+   ],
+   "e": "Por definición, 1 Btu sube 1 libra de agua 1°F. Por eso el calor específico del agua es 1 Btu/lb°F. Derretir 1 lb de hielo requiere 144 Btu."
+  },
+  "RP04": {
+   "q": "El calor que pasa a través de la pared de un tubo de cobre del evaporador, desde la superficie exterior hasta el refrigerante de adentro, es principalmente un ejemplo de:",
+   "o": [
+    "Conducción",
+    "Convección",
+    "Radiación",
+    "Evaporación"
+   ],
+   "e": "La conducción es el calor que pasa a través de un sólido de molécula a molécula. La convección es el calor que lleva un fluido en movimiento (aire o agua), y la radiación es el calor que llevan las ondas infrarrojas a través del espacio."
+  },
+  "RP05": {
+   "q": "En un refrigerante saturado (líquido y vapor juntos), ¿qué pasa con su temperatura de ebullición cuando se sube la presión?",
+   "o": [
+    "Sube",
+    "Baja",
+    "Se queda igual",
+    "Baja hasta la temperatura exterior"
+   ],
+   "e": "En saturación, la presión y la temperatura están ligadas: a mayor presión, mayor temperatura de ebullición (saturación). Por eso funciona una tabla P-T, y por eso el lado de alta condensa a una temperatura más alta que la temperatura a la que hierve el evaporador."
+  },
+  "RP06": {
+   "q": "La presión de succión equivale a una temperatura de saturación de 45°F en la tabla P-T. La temperatura de la línea de succión en la salida del evaporador es de 55°F. ¿Cuál es el sobrecalentamiento?",
+   "o": [
+    "10°F",
+    "45°F",
+    "55°F",
+    "100°F"
+   ],
+   "e": "Sobrecalentamiento = temperatura real del vapor - temperatura de saturación = 55°F - 45°F = 10°F. El sobrecalentamiento es el calor que se agrega al vapor después de que todo el líquido ha hervido."
+  },
+  "RP07": {
+   "q": "La presión de alta (head pressure) equivale a una temperatura de condensación (saturación) de 120°F. La temperatura de la línea de líquido en la salida del condensador es de 105°F. ¿Cuál es el subenfriamiento?",
+   "o": [
+    "15°F",
+    "105°F",
+    "120°F",
+    "225°F"
+   ],
+   "e": "Subenfriamiento = temperatura de saturación - temperatura real del líquido = 120°F - 105°F = 15°F. El subenfriamiento es el calor que se le quita al líquido después de que se condensó por completo."
+  },
+  "RP08": {
+   "q": "Un manómetro marca 120 psig. ¿Cuál es la presión absoluta? (Use 14.7 psi de presión atmosférica.)",
+   "o": [
+    "134.7 psia",
+    "105.3 psia",
+    "120 psia",
+    "8.2 psia"
+   ],
+   "e": "Presión absoluta = presión manométrica + presión atmosférica = 120 + 14.7 = 134.7 psia. Restar da la trampa de 105.3."
+  },
+  "RP09": {
+   "q": "Un compresor tiene una presión de succión de 65 psig y una presión de descarga de 260 psig. ¿Cuál es la relación de compresión? (Use 14.7 psi de presión atmosférica.)",
+   "o": [
+    "Unos 3.4 a 1",
+    "4.0 a 1",
+    "Unos 2.5 a 1",
+    "Unos 5.4 a 1"
+   ],
+   "e": "La relación de compresión usa presiones absolutas. Descarga: 260 + 14.7 = 274.7 psia. Succión: 65 + 14.7 = 79.7 psia. Relación = 274.7 / 79.7 = 3.447, unos 3.4 a 1. Usar presiones manométricas da el valor incorrecto de 4.0 a 1."
+  },
+  "RP10": {
+   "q": "¿Cuántos Btu se necesitan para calentar 50 galones de agua de 60°F a 120°F? (El agua pesa 8.33 lb/gal.)",
+   "o": [
+    "Unos 25,000 Btu",
+    "Unos 3,000 Btu",
+    "Unos 6,000 Btu",
+    "Unos 50,000 Btu"
+   ],
+   "e": "Peso = 50 gal x 8.33 lb/gal = 416.5 lb. Aumento de temperatura = 120 - 60 = 60°F. Calor = 416.5 lb x 1 Btu/lb°F x 60°F = 24,990 Btu, unos 25,000 Btu. Olvidar el peso por galón da 3,000 Btu."
+  },
+  "RP11": {
+   "q": "Agua helada pasa por un serpentín a 20 gpm y su temperatura sube 10°F. ¿Aproximadamente cuánto calor recoge el agua?",
+   "o": [
+    "100,000 Btu/h",
+    "10,000 Btu/h",
+    "200 Btu/h",
+    "1,000,000 Btu/h"
+   ],
+   "e": "Q = gpm x 500 x dT = 20 x 500 x 10 = 100,000 Btu/h. El 500 sale de 8.33 lb/gal x 60 min/h x 1 Btu/lb°F."
+  },
+  "RP12": {
+   "q": "La carga de un cuarto frío (walk-in cooler) es de 42,000 Btu/h. ¿Cuántas toneladas de refrigeración son?",
+   "o": [
+    "3.5 toneladas",
+    "4.2 toneladas",
+    "3.0 toneladas",
+    "2.8 toneladas"
+   ],
+   "e": "1 tonelada = 12,000 Btu/h. 42,000 / 12,000 = 3.5 toneladas."
+  },
+  "RP13": {
+   "q": "Una tonelada de refrigeración se basa en derretir 1 tonelada (2,000 lb) de hielo a 32°F en 24 horas. Con un calor latente de fusión de 144 Btu/lb, ¿cuántos Btu son por día?",
+   "o": [
+    "288,000 Btu",
+    "12,000 Btu",
+    "144,000 Btu",
+    "2,000 Btu"
+   ],
+   "e": "2,000 lb x 144 Btu/lb = 288,000 Btu por 24 horas. Dividido entre 24 h = 12,000 Btu/h, la definición de una tonelada."
+  },
+  "CA01": {
+   "q": "Un cuarto tiene un horno de 100,000 Btu/h y un calentador de agua de 40,000 Btu/h. Usando el método estándar, ¿cuál es el volumen mínimo del cuarto para suministrar todo el aire de combustión desde el interior?",
+   "o": [
+    "7,000 cu ft",
+    "5,000 cu ft",
+    "2,800 cu ft",
+    "14,000 cu ft"
+   ],
+   "e": "Método estándar: 50 cu ft por cada 1,000 Btu/h de entrada (input) total. Entrada total = 100,000 + 40,000 = 140,000 Btu/h. 140,000 / 1,000 = 140; 140 x 50 = 7,000 cu ft. Trampa: calcular solo para el horno da 5,000 cu ft."
+  },
+  "CA02": {
+   "q": "Se unen dos cuartos en el mismo piso (nivel) para obtener suficiente aire de combustión interior para aparatos con una entrada total de 120,000 Btu/h. ¿Cuál es el área libre mínima de CADA una de las dos aberturas?",
+   "o": [
+    "120 sq in",
+    "100 sq in",
+    "60 sq in",
+    "240 sq in"
+   ],
+   "e": "Mismo piso: 1 sq in por cada 1,000 Btu/h para cada abertura, con un mínimo de 100 sq in. 120,000 / 1,000 = 120 sq in, que es más de 100, así que 120 sq in cada una."
+  },
+  "CA03": {
+   "q": "Se unen dos cuartos en el mismo piso para aire de combustión interior. La entrada total de los aparatos es de 60,000 Btu/h. ¿Cuál es el área libre mínima de CADA abertura?",
+   "o": [
+    "100 sq in",
+    "60 sq in",
+    "120 sq in",
+    "15 sq in"
+   ],
+   "e": "1 sq in por cada 1,000 Btu/h da 60,000 / 1,000 = 60 sq in, pero cada abertura debe tener por lo menos 100 sq in. Así que rige 100 sq in. Trampa: quedarse en 60 sq in."
+  },
+  "CA04": {
+   "q": "El aire de combustión interior se toma de un cuarto en un piso diferente. La entrada total de los aparatos es de 90,000 Btu/h. ¿Cuál es el área libre total mínima de las aberturas?",
+   "o": [
+    "180 sq in",
+    "90 sq in",
+    "100 sq in",
+    "45 sq in"
+   ],
+   "e": "Entre pisos diferentes la regla es 2 sq in por cada 1,000 Btu/h. 90,000 / 1,000 = 90; 90 x 2 = 180 sq in. Trampa: usar la tasa del mismo piso de 1 sq in por cada 1,000 Btu/h."
+  },
+  "CA05": {
+   "q": "El aire de combustión exterior entra por dos ductos verticales para aparatos que suman 120,000 Btu/h. Las aberturas tienen persianas (louvers) metálicas y no se conoce su área libre. ¿Cuál es el área BRUTA mínima de la persiana de CADA abertura?",
+   "o": [
+    "40 sq in",
+    "30 sq in",
+    "120 sq in",
+    "60 sq in"
+   ],
+   "e": "Directo o por ducto vertical: 1 sq in por cada 4,000 Btu/h, así que el área libre = 120,000 / 4,000 = 30 sq in cada una. Las persianas metálicas de diseño desconocido cuentan como 75% de área libre, así que el área bruta = 30 / 0.75 = 40 sq in. Trampa: dar el área libre (30) en lugar del tamaño bruto de la persiana."
+  },
+  "CA06": {
+   "q": "El aire de combustión exterior entra por dos ductos HORIZONTALES para aparatos que suman 100,000 Btu/h. ¿Cuál es el área libre mínima de la abertura de CADA ducto?",
+   "o": [
+    "50 sq in",
+    "25 sq in",
+    "34 sq in",
+    "100 sq in"
+   ],
+   "e": "Los ductos horizontales necesitan 1 sq in por cada 2,000 Btu/h. 100,000 / 2,000 = 50 sq in cada uno. Trampa: 25 sq in usa la tasa de ducto vertical de 1 por cada 4,000."
+  },
+  "CA07": {
+   "q": "Se usa una sola abertura de aire de combustión exterior para aparatos que suman 150,000 Btu/h. Los conectores de ventila tienen un área de sección transversal total de 28 sq in. ¿Cuál es el área libre mínima de la abertura?",
+   "o": [
+    "50 sq in",
+    "38 sq in",
+    "75 sq in",
+    "150 sq in"
+   ],
+   "e": "Una sola abertura permanente necesita 1 sq in por cada 3,000 Btu/h: 150,000 / 3,000 = 50 sq in. Además, no puede ser menor que el área total de los conectores de ventila: 28 sq in es menos de 50 sq in, así que rige 50 sq in."
+  },
+  "CA08": {
+   "q": "Cuando se usan dos aberturas de aire de combustión, ¿dónde se deben colocar?",
+   "o": [
+    "Una dentro de 12 in de la parte superior del cuarto y otra dentro de 12 in de la parte inferior",
+    "Las dos dentro de 12 in del piso",
+    "Las dos dentro de 18 in del techo",
+    "Una dentro de 3 ft de la parte superior y otra dentro de 3 ft de la parte inferior"
+   ],
+   "e": "Los métodos de dos aberturas colocan una abertura dentro de 12 in de la parte superior y otra dentro de 12 in de la parte inferior del espacio, para que el aire caliente salga por arriba y el aire fresco entre por abajo. En las aberturas interiores (al combinar espacios), cada abertura también debe tener una dimensión mínima de 3 in (304.5.3.1)."
+  },
+  "SF01": {
+   "q": "A un trabajador le amputan un dedo en el trabajo. Según OSHA, el empleador debe reportarlo a OSHA dentro de:",
+   "o": [
+    "24 horas",
+    "8 horas",
+    "7 días",
+    "30 días"
+   ],
+   "e": "Una amputación, una hospitalización como paciente internado o la pérdida de un ojo se deben reportar dentro de 24 horas. Una muerte relacionada con el trabajo se debe reportar dentro de 8 horas."
+  },
+  "SF02": {
+   "q": "Después de enterarse de una lesión registrable, ¿cuánto tiempo tiene el empleador para anotarla en el Registro OSHA 300 (300 Log) y en el formulario 301?",
+   "o": [
+    "7 días calendario",
+    "24 horas",
+    "30 días calendario",
+    "Hasta el fin del año"
+   ],
+   "e": "Un caso registrable se debe anotar en el Registro 300 y en el informe de incidente 301 dentro de 7 días calendario después de enterarse. Trampa: 24 horas es el plazo para reportar eventos graves, no el plazo para registrar."
+  },
+  "SF03": {
+   "q": "¿Durante qué periodo se debe exhibir en el lugar de trabajo el resumen anual OSHA 300A?",
+   "o": [
+    "Del 1 de febrero al 30 de abril",
+    "Del 1 de enero al 31 de marzo",
+    "Todo el año",
+    "Del 1 de marzo al 31 de mayo"
+   ],
+   "e": "El resumen 300A del año anterior se exhibe del 1 de febrero al 30 de abril donde los empleados lo puedan ver."
+  },
+  "SF04": {
+   "q": "¿Cuánto tiempo se deben guardar los registros de lesiones y enfermedades de OSHA?",
+   "o": [
+    "5 años después del fin del año calendario que cubren",
+    "3 años después del fin del año calendario que cubren",
+    "1 año después de la lesión",
+    "Hasta que el empleado deje la empresa"
+   ],
+   "e": "Los Registros OSHA 300, los resúmenes 300A y los formularios 301 se guardan 5 años después del fin del año que cubren. No lo confunda con la regla de 3 años de TDLR para los registros de trabajos."
+  },
+  "SF05": {
+   "q": "Una empresa de HVAC no tuvo más de 10 empleados en ningún momento durante todo el año pasado. ¿Qué afirmación es correcta?",
+   "o": [
+    "No tiene que llevar los registros de lesiones de OSHA a menos que se lo pidan, pero aun así debe reportar las muertes y las lesiones graves",
+    "Está totalmente exenta de todas las partes de la Parte 1904 de OSHA",
+    "Debe llevar los Registros OSHA 300, pero no tiene que reportar nada",
+    "Debe exhibir el resumen 300A, pero no tiene que reportar las muertes"
+   ],
+   "e": "Los empleadores pequeños con 10 empleados o menos no tienen que llevar los registros 300 a menos que OSHA o la BLS se lo pidan. Aun así deben reportar las muertes y las lesiones graves según la 1904.39."
+  },
+  "SF06": {
+   "q": "Usted apagó y bloqueó (lockout) el desconectador de una unidad condensadora. ¿Qué debe hacer ANTES de tocar cualquier cableado?",
+   "o": [
+    "Verificar que no haya voltaje con un medidor que usted probó en una fuente energizada conocida",
+    "Apagar el termostato y empezar a trabajar",
+    "Quitar su candado para que otros puedan probar la unidad",
+    "Tocar el cable rápidamente con el dorso de la mano"
+   ],
+   "e": "El bloqueo no termina hasta que usted comprueba que el circuito está desenergizado. Pruebe el medidor en una fuente energizada conocida, pruebe el circuito y luego vuelva a probar el medidor (vivo-muerto-vivo, live-dead-live). Los capacitores también pueden guardar carga y se deben descargar de forma segura."
+  },
+  "SF07": {
+   "q": "Al soldar con soldadura fuerte (brazing) la tubería de refrigerante, se pasa un flujo lento de gas por el tubo para evitar que se forme costra (óxidos) por dentro. ¿Qué gas se debe usar?",
+   "o": [
+    "Nitrógeno seco",
+    "Oxígeno",
+    "Aire comprimido del taller",
+    "Acetileno"
+   ],
+   "e": "El nitrógeno seco es inerte y mantiene el oxígeno lejos del cobre caliente. Nunca use oxígeno en un sistema de refrigerante: el aceite y el oxígeno a presión pueden explotar. El IMC también prohíbe el oxígeno como gas de prueba."
+  },
+  "SF08": {
+   "q": "Una unidad de azotea (rooftop unit) está a 6 ft del borde de un techo donde la caída al siguiente nivel es de 12 ft. ¿Qué exige el IMC?",
+   "o": [
+    "Una barandilla de protección (guard) que se extienda por lo menos 30 in más allá de cada extremo de la unidad",
+    "Nada, porque la unidad está a más de 30 in del borde",
+    "Una barandilla solo si la pendiente del techo es mayor de 4:12",
+    "Un letrero de advertencia a 10 ft del borde"
+   ],
+   "e": "Cuando un equipo que necesita servicio está dentro de 10 ft del borde de un techo y la caída es de más de 30 in, se requiere una barandilla de protección. Debe extenderse por lo menos 30 in más allá de cada extremo del equipo."
+  },
+  "SF09": {
+   "q": "Ocurre una fuga grande de refrigerante en un cuarto de equipos en el sótano. ¿Cuál es el principal peligro para un técnico que entra?",
+   "o": [
+    "La asfixia, porque el vapor de refrigerante es más pesado que el aire y desplaza el oxígeno de las áreas bajas",
+    "Congelación de los pulmones por respirar vapor frío",
+    "Radiación del refrigerante",
+    "Que el refrigerante suba el nivel de oxígeno"
+   ],
+   "e": "La mayoría de los vapores de refrigerante son más pesados que el aire y se juntan en lugares bajos, lo que baja el nivel de oxígeno. Puede que no lo huela ni lo vea. Ventile y revise el aire antes de entrar. También mantenga lejos las flamas abiertas: algunos refrigerantes se descomponen en gases tóxicos en una flama."
+  },
+  "SV01": {
+   "q": "La línea de succión en la unidad exterior mide 52°F. La presión de succión equivale en la tabla P-T a una temperatura de saturación de 40°F. ¿Cuál es el sobrecalentamiento?",
+   "o": [
+    "12°F",
+    "92°F",
+    "40°F",
+    "52°F"
+   ],
+   "e": "Sobrecalentamiento = temperatura real de la línea de succión - temperatura de saturación (evaporación) = 52 - 40 = 12°F. Trampa: sumar los dos números."
+  },
+  "SV02": {
+   "q": "La presión de alta equivale en la tabla P-T a una temperatura de condensación de 110°F. La línea de líquido mide 98°F. ¿Cuál es el subenfriamiento?",
+   "o": [
+    "12°F",
+    "208°F",
+    "98°F",
+    "22°F"
+   ],
+   "e": "Subenfriamiento = temperatura de condensación (saturación) - temperatura de la línea de líquido = 110 - 98 = 12°F."
+  },
+  "SV03": {
+   "q": "En la mayoría de los sistemas de AC divididos (split), ¿qué método se usa normalmente para revisar la carga de refrigerante?",
+   "o": [
+    "Sobrecalentamiento para un orificio fijo (pistón); subenfriamiento para una TXV",
+    "Subenfriamiento para un orificio fijo; sobrecalentamiento para una TXV",
+    "Sobrecalentamiento para ambos tipos",
+    "Solo la presión de succión para ambos tipos"
+   ],
+   "e": "Una TXV mantiene el sobrecalentamiento casi constante, así que el sobrecalentamiento no puede mostrar su carga; se usa el subenfriamiento. Un orificio fijo deja que el sobrecalentamiento cambie con la carga, así que se usa el sobrecalentamiento. Siempre siga la tabla o etiqueta de carga del fabricante (práctica de campo)."
+  },
+  "SV04": {
+   "q": "Un sistema de orificio fijo tiene sobrecalentamiento ALTO, subenfriamiento BAJO y presión de succión baja. El flujo de aire interior es correcto. ¿Cuál es el problema más probable?",
+   "o": [
+    "Carga de refrigerante baja (falta de carga, undercharge)",
+    "Exceso de carga (overcharge)",
+    "Serpentín del condensador sucio",
+    "Gases no condensables en el sistema"
+   ],
+   "e": "Muy poco refrigerante deja al evaporador con falta de alimentación (sobrecalentamiento alto) y deja poco líquido para subenfriar en el condensador (subenfriamiento bajo). Busque una fuga antes de agregar refrigerante."
+  },
+  "SV05": {
+   "q": "Un sistema de orificio fijo tiene sobrecalentamiento BAJO, subenfriamiento ALTO y presión de alta elevada. El flujo de aire y el serpentín del condensador están bien. ¿Cuál es el problema más probable?",
+   "o": [
+    "Exceso de carga",
+    "Falta de carga",
+    "Deshidratador de la línea de líquido restringido",
+    "Solo flujo de aire interior bajo"
+   ],
+   "e": "El refrigerante de más se acumula en el condensador (subenfriamiento alto y presión de alta elevada) e inunda el evaporador (sobrecalentamiento bajo). Esto puede mandar líquido de regreso al compresor."
+  },
+  "SV06": {
+   "q": "Un sistema con TXV muestra presión de succión BAJA, sobrecalentamiento ALTO y subenfriamiento ALTO. ¿Cuál es la causa más probable?",
+   "o": [
+    "Una restricción en la línea de líquido o en el dispositivo de medición",
+    "Falta de carga",
+    "Exceso de carga",
+    "Un serpentín del condensador sucio"
+   ],
+   "e": "El líquido se acumula detrás de la restricción (subenfriamiento alto) mientras el evaporador se queda sin alimentación (sobrecalentamiento alto, succión baja). Una falta de carga daría subenfriamiento BAJO. Revise si hay una caída de temperatura a través del filtro deshidratador o una TXV pegada."
+  },
+  "SV07": {
+   "q": "Un compresor monofásico marca 3.0 ohms de Común a Arranque (Start) y 0.8 ohms de Común a Marcha (Run). ¿Cuánto debería marcar de Arranque a Marcha?",
+   "o": [
+    "3.8 ohms",
+    "2.2 ohms",
+    "0.8 ohms",
+    "3.0 ohms"
+   ],
+   "e": "Los devanados de arranque y de marcha están en serie entre S y R, así que S-R = C-S + C-R = 3.0 + 0.8 = 3.8 ohms. S-R siempre es la lectura más alta de las tres."
+  },
+  "SV08": {
+   "q": "Un compresor sin marcas marca: T1-T2 = 4.6 ohms, T1-T3 = 3.4 ohms, T2-T3 = 1.2 ohms. ¿Qué terminal es el Común?",
+   "o": [
+    "T3",
+    "T1",
+    "T2",
+    "No se puede encontrar por resistencia"
+   ],
+   "e": "La lectura más alta (T1-T2 = 4.6) es de Arranque a Marcha, así que el terminal que NO está en ese par, T3, es el Común. Comprobación: 3.4 + 1.2 = 4.6. T1 es Arranque (la lectura más alta hacia Común) y T2 es Marcha."
+  },
+  "SV09": {
+   "q": "Un capacitor de marcha (run capacitor) está marcado 45 uF +/- 6%. ¿Cuál es la lectura MÁS BAJA que todavía está dentro de su especificación?",
+   "o": [
+    "42.3 uF",
+    "39.0 uF",
+    "44.4 uF",
+    "47.7 uF"
+   ],
+   "e": "Tolerancia = 45 x 0.06 = 2.7 uF. Mínimo aceptable = 45 - 2.7 = 42.3 uF (máximo = 47.7 uF). Trampa: restar 6 uF en lugar de 6%."
+  },
+  "SV10": {
+   "q": "Con el contactor energizado y el compresor funcionando, usted mide 18 V a través de un par de contactos cerrados del contactor. ¿Qué significa?",
+   "o": [
+    "Los contactos están picados o quemados y se deben reemplazar",
+    "El contactor funciona normalmente",
+    "La bobina del contactor está abierta",
+    "Los devanados del compresor están en corto"
+   ],
+   "e": "Los contactos cerrados en buen estado casi no tienen resistencia, así que el voltaje a través de ellos debe estar cerca de 0 V. Una lectura de varios volts muestra resistencia (picaduras), que calienta los contactos y deja al motor con falta de voltaje."
+  },
+  "SV11": {
+   "q": "La placa de datos de un compresor indica RLA 16 A y LRA 82 A. Mientras funciona, consume 22 A. ¿Qué debe concluir el técnico?",
+   "o": [
+    "Está funcionando por encima de su carga nominal; busque la causa (presión de alta elevada, voltaje bajo, desgaste mecánico)",
+    "Es normal, porque 22 A está muy por debajo de la LRA",
+    "La pinza amperimétrica debe estar mal, porque el amperaje no puede pasar de la RLA",
+    "Le falta carga, porque debería consumir la LRA mientras funciona"
+   ],
+   "e": "La RLA (amperaje de carga nominal) es la corriente de carga en marcha especificada por el fabricante; el amperaje normal en marcha debe ser igual o menor que ella. La LRA es la corriente breve en el arranque con el rotor bloqueado. Funcionar muy por encima de la RLA significa sobrecarga: revise la presión de alta, el flujo de aire del condensador, el voltaje y el propio compresor."
+  },
+  "SV12": {
+   "q": "Un sistema de AC de orificio fijo tiene un flujo de aire interior muy bajo por un filtro sucio. ¿Qué lecturas esperaría?",
+   "o": [
+    "Presión de succión baja y sobrecalentamiento bajo, con posible escarcha en el serpentín",
+    "Presión de succión alta y sobrecalentamiento alto",
+    "Presión de alta elevada y sobrecalentamiento alto",
+    "Presión de succión normal y subenfriamiento muy alto"
+   ],
+   "e": "Poco aire a través del serpentín significa que se recoge poco calor, así que el evaporador trabaja frío (succión baja, se puede congelar) y el refrigerante no hierve por completo (sobrecalentamiento bajo). Corrija el flujo de aire antes de juzgar la carga."
+  },
+  "SV13": {
+   "q": "Un sistema ha estado apagado por horas y está a 80°F en todas partes. La presión en reposo es claramente MÁS ALTA que la presión de la tabla P-T para este refrigerante a 80°F. ¿Cuál es la causa más probable?",
+   "o": [
+    "Gases no condensables (aire) en el sistema",
+    "Carga de refrigerante baja",
+    "Una TXV mala",
+    "Un compresor débil"
+   ],
+   "e": "Cuando el sistema está parado y con temperatura pareja, un refrigerante puro debe coincidir con su presión P-T. La presión de más significa gases que no se condensan, como aire o nitrógeno. Suben la presión de alta cuando el sistema funciona; recupere, haga vacío y vuelva a cargar."
+  },
+  "SV14": {
+   "q": "¿Qué conjunto de síntomas indica un serpentín del condensador sucio en un sistema enfriado por aire?",
+   "o": [
+    "Presión de alta elevada, temperatura de condensación alta y más amperaje en el compresor",
+    "Presión de alta baja y amperaje bajo en el compresor",
+    "Presión de succión baja y escarcha en el evaporador",
+    "Sobrecalentamiento alto y subenfriamiento bajo con presión de alta baja"
+   ],
+   "e": "Un serpentín sucio no puede rechazar el calor, así que la temperatura y la presión de condensación suben y el compresor trabaja más (más amperes). Limpie el serpentín y revise el ventilador antes de tocar la carga."
+  },
+  "SV15": {
+   "q": "Al recuperar refrigerante en un cilindro de recuperación, ¿cuál es el nivel máximo de llenado seguro?",
+   "o": [
+    "80% de la capacidad del cilindro",
+    "100% de la capacidad del cilindro",
+    "95% de la capacidad del cilindro",
+    "50% de la capacidad del cilindro"
+   ],
+   "e": "Deje espacio para que el líquido se expanda cuando se caliente. No llene a más de 80% (por peso, usando una báscula o un interruptor de flotador) y use solo cilindros de recuperación aprobados por el DOT."
+  },
+  "SV16": {
+   "q": "Un compresor PSC monofásico zumba pero no arranca, y su capacitor de marcha marca 0 uF en un probador de capacitores. ¿Cuál es la causa más probable?",
+   "o": [
+    "Un capacitor de marcha dañado (abierto)",
+    "Un sistema con exceso de carga",
+    "Un filtro interior sucio",
+    "Una solenoide de la línea de líquido pegada en abierto"
+   ],
+   "e": "Sin capacitancia, el devanado de arranque no recibe desfase, así que el motor zumba y se dispara por sobrecarga. Descargue el capacitor de forma segura, confirme la lectura y reemplácelo por uno de los mismos uF y el mismo voltaje nominal."
+  },
+  "TS01": {
+   "q": "Un horno marca +0.45 in. w.c. en el plenum de suministro y -0.35 in. w.c. en el retorno. ¿Cuál es la presión estática externa total?",
+   "o": [
+    "0.80 in. w.c.",
+    "0.10 in. w.c.",
+    "0.45 in. w.c.",
+    "0.35 in. w.c."
+   ],
+   "e": "Presión estática externa total = lectura del suministro + lectura del retorno, usando valores absolutos (ignore el signo menos): 0.45 + 0.35 = 0.80 in. w.c. Trampa: restar da 0.10. Compare el resultado con el máximo nominal del soplador."
+  },
+  "TS02": {
+   "q": "La etiqueta de un horno indica un rango de aumento de temperatura de 40°F a 70°F. El aire de retorno está a 68°F y el aire de suministro a 128°F. ¿Cuál es el aumento y está bien?",
+   "o": [
+    "60°F, dentro del rango",
+    "60°F, demasiado alto",
+    "128°F, demasiado alto",
+    "196°F, demasiado alto"
+   ],
+   "e": "Aumento = suministro - retorno = 128 - 68 = 60°F. 60°F está entre 40°F y 70°F, así que está dentro del rango de la etiqueta."
+  },
+  "TS03": {
+   "q": "Un horno tiene una SALIDA (output) de 81,000 Btu/h y un aumento de temperatura medido de 50°F. ¿Aproximadamente cuánto aire se está moviendo?",
+   "o": [
+    "1,500 CFM",
+    "1,620 CFM",
+    "4,374 CFM",
+    "810 CFM"
+   ],
+   "e": "CFM = salida en Btu/h / (1.08 x aumento de temperatura) = 81,000 / (1.08 x 50) = 81,000 / 54 = 1,500 CFM."
+  },
+  "TS04": {
+   "q": "¿Cuál es una presión de gas TÍPICA en el múltiple (manifold) de un horno de gas natural?",
+   "o": [
+    "Unos 3.5 in. w.c.",
+    "Unos 10 in. w.c.",
+    "Unos 7 psig",
+    "Unos 0.5 in. w.c."
+   ],
+   "e": "La presión de gas natural en el múltiple es típicamente de unos 3.5 in. w.c. en hornos estándar. Esto es práctica típica de campo; siempre ajústela según la placa de especificaciones y las instrucciones del fabricante."
+  },
+  "TS05": {
+   "q": "¿Cuál es una presión de gas TÍPICA en el múltiple de un horno que quema gas LP (propano)?",
+   "o": [
+    "Unos 10 in. w.c.",
+    "Unos 3.5 in. w.c.",
+    "Unos 2 psig",
+    "Unos 1 in. w.c."
+   ],
+   "e": "Los aparatos de LP típicamente trabajan a unos 10 in. w.c. en el múltiple, mucho más que el gas natural. Esto es práctica típica de campo; use la placa de especificaciones y las instrucciones del kit de conversión."
+  },
+  "TS06": {
+   "q": "Solo un horno está funcionando. La carátula de 1 cu ft del medidor de gas da una vuelta en 40 segundos. El gas tiene 1,000 Btu por cu ft. ¿Cuál es la entrada (input) del horno?",
+   "o": [
+    "90,000 Btu/h",
+    "40,000 Btu/h",
+    "25,000 Btu/h",
+    "144,000 Btu/h"
+   ],
+   "e": "Cu ft por hora = 3,600 s / 40 s x 1 cu ft = 90 cu ft/h. Entrada = 90 x 1,000 = 90,000 Btu/h."
+  },
+  "TS07": {
+   "q": "Una resistencia de calefacción eléctrica (heat strip) de 240 V consume 20 A. ¿Cuál es su resistencia?",
+   "o": [
+    "12 ohms",
+    "4,800 ohms",
+    "220 ohms",
+    "0.083 ohms"
+   ],
+   "e": "Ley de Ohm: R = E / I = 240 / 20 = 12 ohms. Trampa: 4,800 es la potencia en watts (240 x 20), no la resistencia."
+  },
+  "TS08": {
+   "q": "Un calentador eléctrico de 5 kW funciona a 240 V. ¿Aproximadamente cuántos amperes consume?",
+   "o": [
+    "20.8 A",
+    "48 A",
+    "1.2 A",
+    "2.08 A"
+   ],
+   "e": "Para una carga resistiva, I = P / E = 5,000 W / 240 V = 20.8 A. Recuerde convertir primero los kW a watts."
+  },
+  "TS09": {
+   "q": "El voltaje es de 240 V en el desconectador con la unidad apagada. Con el compresor funcionando, es de 226 V en el lado de carga del contactor. ¿Cuál es la caída de voltaje en porcentaje?",
+   "o": [
+    "Unos 5.8%",
+    "Unos 14%",
+    "Unos 1.4%",
+    "Unos 94%"
+   ],
+   "e": "Caída = 240 - 226 = 14 V. Porcentaje = 14 / 240 x 100 = 5.8%. Una caída grande bajo carga indica conexiones flojas, contactos malos o cable de calibre insuficiente."
+  },
+  "TS10": {
+   "q": "¿Qué revisa un megóhmetro (probador de aislamiento, megohmmeter) en el motor de un compresor?",
+   "o": [
+    "La resistencia del aislamiento de los devanados a tierra (la carcasa)",
+    "La resistencia entre Arranque y Marcha",
+    "El valor en microfaradios del capacitor de marcha",
+    "El amperaje en marcha del compresor"
+   ],
+   "e": "Un megóhmetro aplica un voltaje de prueba DC alto entre los devanados y tierra. Una lectura baja en megohms muestra que el aislamiento se está deteriorando (humedad, ácido, daño) antes de que ocurra un corto franco."
+  },
+  "TS11": {
+   "q": "Un analizador de combustión muestra un nivel alto de monóxido de carbono (CO) en los gases de combustión de un horno de gas. ¿Qué indica esto?",
+   "o": [
+    "Combustión incompleta, como muy poco aire, sobrecarga de fuego (over-firing) o choque de la flama (flame impingement)",
+    "Combustión completa y limpia",
+    "Solo demasiado exceso de aire",
+    "Una lectura normal en todos los hornos de gas"
+   ],
+   "e": "El CO se forma cuando el combustible no se quema por completo. Las causas comunes son la falta de aire de combustión, la sobrecarga de fuego, los quemadores sucios o las flamas que chocan con una superficie fría. El CO no tiene color ni olor y es mortal."
+  },
+  "TS12": {
+   "q": "Si se aumenta la cantidad de exceso de aire en un quemador de gas, ¿qué pasa con las lecturas de O2 y CO2 en los gases de combustión?",
+   "o": [
+    "El O2 sube y el CO2 baja",
+    "El O2 baja y el CO2 sube",
+    "Los dos suben",
+    "Los dos bajan"
+   ],
+   "e": "El aire de más que no participa en la combustión aparece como más oxígeno en los gases de combustión y diluye el CO2. Demasiado exceso de aire baja la eficiencia; muy poco causa CO."
+  },
+  "TS13": {
+   "q": "En un calentador de agua a gas de tiro natural, después de que el calentador ha funcionado unos 5 minutos, una prueba con espejo o con humo en la campana de tiro todavía muestra gases de combustión derramándose (spillage) hacia el cuarto. ¿Qué significa?",
+   "o": [
+    "La ventila no está tirando bien, lo que puede meter CO al espacio habitable",
+    "El aparato está tirando correctamente",
+    "La presión del gas es demasiado baja",
+    "Las aberturas de aire de combustión son demasiado grandes"
+   ],
+   "e": "Un buen tiro natural jala aire HACIA DENTRO de la campana de tiro. El derrame significa una ventila tapada o de tamaño insuficiente, o presión negativa en el cuarto. Un derrame breve en el primer minuto más o menos después del encendido puede ser normal (práctica de campo), pero el derrame continuo es un peligro de monóxido de carbono; apague el equipo y corrija la ventilación."
+  },
+  "TS14": {
+   "q": "Una tubería de gas nueva va a operar a un máximo de 0.5 psig. ¿Cuál es la presión de prueba mínima?",
+   "o": [
+    "3 psig",
+    "0.75 psig",
+    "1.5 psig",
+    "0.5 psig"
+   ],
+   "e": "Pruebe a 1.5 x la presión de trabajo máxima, pero nunca a menos de 3 psig. 1.5 x 0.5 = 0.75 psig, que está por debajo de 3 psig, así que la prueba mínima es de 3 psig."
+  },
+  "TS15": {
+   "q": "Se hace la prueba de presión de una tubería de gas nueva en una casa unifamiliar. ¿Cuál es la duración mínima de la prueba?",
+   "o": [
+    "10 minutos",
+    "30 minutos",
+    "1 hora",
+    "24 horas"
+   ],
+   "e": "Normalmente la prueba dura por lo menos 1/2 hora por cada 500 cu ft de volumen de tubería, pero en una vivienda unifamiliar (o tubería de menos de 10 cu ft) el mínimo es de 10 minutos. La prueba nunca necesita pasar de 24 horas."
+  },
+  "TX01": {
+   "q": "¿Cuál es el tamaño máximo de sistema en el que puede trabajar un contratista ACR Clase B?",
+   "o": [
+    "25 toneladas de enfriamiento o 1.5 millones de Btu/h de salida de calefacción",
+    "15 toneladas de enfriamiento o 1 millón de Btu/h de salida de calefacción",
+    "25 toneladas de enfriamiento o 2.5 millones de Btu/h de salida de calefacción",
+    "Cualquier tamaño, si el trabajo es residencial"
+   ],
+   "e": "Una licencia Clase B cubre sistemas de hasta 25 toneladas de enfriamiento o 1.5 millones de Btu/h de salida de calefacción. Una licencia Clase A cubre cualquier tamaño."
+  },
+  "TX02": {
+   "q": "Según la ley de Texas, ¿qué trabajo NO requiere una licencia ACR?",
+   "o": [
+    "Instalar una unidad portátil o autocontenida sin ductos de 3 toneladas o menos",
+    "Reemplazar un sistema dividido de 3 toneladas en una casa de renta",
+    "Instalar una bomba de calor con ductos de 2 toneladas en una oficina nueva",
+    "Reparar un cuarto frío (walk-in cooler) en un restaurante"
+   ],
+   "e": "La ley exenta los aires acondicionados portátiles o autocontenidos sin ductos de 3 toneladas o menos. Los sistemas divididos, los sistemas con ductos y la refrigeración comercial siguen necesitando a un titular de licencia."
+  },
+  "TX03": {
+   "q": "¿Qué necesita una persona para ser técnico ACR REGISTRADO (registered) en Texas?",
+   "o": [
+    "Tener por lo menos 16 años; no se requiere experiencia ni examen",
+    "Tener por lo menos 18 años y aprobar el examen de Técnico Certificado",
+    "Tener por lo menos 18 años con 24 meses de experiencia",
+    "Tener por lo menos 21 años con 48 meses de experiencia"
+   ],
+   "e": "Un técnico registrado debe tener por lo menos 16 años; no se necesita experiencia ni examen. Un técnico CERTIFICADO (certified) debe tener 18 años y 24 meses de experiencia o un programa de capacitación aprobado, y presenta el examen de Técnico Certificado que aplica PSI."
+  },
+  "TX04": {
+   "q": "Sin haber sido antes técnico certificado, ¿cuánta experiencia necesita un solicitante de la licencia de contratista ACR?",
+   "o": [
+    "48 meses bajo un contratista con licencia en los últimos 72 meses",
+    "36 meses bajo un contratista con licencia en los últimos 48 meses",
+    "24 meses bajo un contratista con licencia en los últimos 36 meses",
+    "60 meses bajo un contratista con licencia en los últimos 84 meses"
+   ],
+   "e": "La vía estándar es de 48 meses de experiencia práctica bajo un contratista con licencia dentro de los 72 meses anteriores. La vía de 36 en 48 es solo para quien ha sido técnico certificado durante los últimos 12 meses."
+  },
+  "TX05": {
+   "q": "¿Cómo debe rotular una empresa ACR sus vehículos de servicio?",
+   "o": [
+    "Número de licencia y nombre de la empresa en ambos lados, con letras de por lo menos 2 in de alto",
+    "Número de licencia solo en la parte trasera, con letras de por lo menos 1 in de alto",
+    "Nombre de la empresa solo en la puerta del conductor",
+    "Teléfono de TDLR en ambos lados, con letras de por lo menos 3 in de alto"
+   ],
+   "e": "Los vehículos deben mostrar el número de licencia y el nombre de la empresa en ambos lados, con letras de no menos de 2 in de alto."
+  },
+  "TX06": {
+   "q": "¿En qué artículo se puede omitir el número de licencia del contratista?",
+   "o": [
+    "Una camiseta o gorra de la empresa que se regala como promoción",
+    "Un anuncio en el periódico que ofrece reparación de AC",
+    "El sitio web de la empresa que ofrece instalaciones",
+    "Un letrero en el jardín de una obra que anuncia los servicios"
+   ],
+   "e": "Los anuncios deben mostrar el número de licencia. Las excepciones indicadas incluyen artículos promocionales como gorras y camisetas, papel membretado y formularios de oficina, letreros en el local permanente del negocio, listados en el directorio telefónico con solo nombre, dirección y teléfono, y anuncios de televisión nacional."
+  },
+  "TX07": {
+   "q": "¿Dónde debe aparecer el aviso al consumidor de TDLR (“Regulated by The Texas Department of Licensing and Regulation...”)?",
+   "o": [
+    "En las propuestas, facturas y contratos escritos, y en un letrero en el lugar de negocios",
+    "Solo en el sitio web de la empresa",
+    "Solo en las puertas de los vehículos",
+    "Solo en contratos de más de $5,000"
+   ],
+   "e": "La regla exige el aviso de TDLR en las propuestas, facturas y contratos escritos, y en un letrero visible en el lugar de negocios que visita el público. Se requiere una factura para todo trabajo ACR."
+  },
+  "TX08": {
+   "q": "¿Cuánto tiempo debe guardar una empresa ACR los registros de los trabajos en su oficina permanente?",
+   "o": [
+    "Por lo menos 3 años después de terminado el trabajo",
+    "Por lo menos 1 año después de terminado el trabajo",
+    "Por lo menos 5 años después de terminado el trabajo",
+    "Hasta que termine la garantía"
+   ],
+   "e": "Los registros se guardan en la oficina permanente por lo menos tres años después de terminado el trabajo. (Los registros de lesiones de OSHA son otra regla: 5 años.)"
+  },
+  "TX09": {
+   "q": "¿Qué parte del trabajo ACR NUNCA puede subcontratar una empresa con licencia a una persona sin licencia?",
+   "o": [
+    "El diseño del sistema",
+    "Excavar una zanja para el juego de líneas",
+    "Llevar el equipo viejo a reciclar",
+    "Pintar la base de la unidad exterior"
+   ],
+   "e": "El trabajo de diseño no se puede subcontratar a personas sin licencia. Otros trabajos que requieren licencia se pueden subcontratar solo cuando los propios empleados de la empresa trabajan bajo el titular de la licencia asignado, quien sigue siendo responsable ante el cliente."
+  },
+  "TX10": {
+   "q": "¿Cuál es el seguro mínimo de responsabilidad civil general (general liability) para un contratista ACR Clase A?",
+   "o": [
+    "$300,000 por evento, $600,000 en total (aggregate), $300,000 por productos/operaciones terminadas",
+    "$100,000 por evento, $200,000 en total, $100,000 por productos/operaciones terminadas",
+    "$500,000 por evento, $1,000,000 en total, $500,000 por productos/operaciones terminadas",
+    "$1,000,000 por evento, $2,000,000 en total, $1,000,000 por productos/operaciones terminadas"
+   ],
+   "e": "La Clase A requiere $300,000 por evento, $600,000 en total (aggregate) y $300,000 en total por productos/operaciones terminadas (products/completed operations). Los límites de $100,000/$200,000/$100,000 son para la Clase B."
+  }
+ }
+}

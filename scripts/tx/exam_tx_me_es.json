@@ -1,0 +1,1096 @@
+{
+ "areas": {
+  "1": "Definiciones, teoría y planos",
+  "2": "Acometidas, equipo de acometida y sistemas derivados separadamente",
+  "3": "Alimentadores",
+  "4": "Circuitos ramales y conductores",
+  "5": "Métodos y materiales de alambrado",
+  "6": "Equipos y dispositivos",
+  "7": "Motores y generadores",
+  "8": "Dispositivos de control y medios de desconexión",
+  "9": "Ocupaciones, equipos y condiciones especiales",
+  "10": "Energía renovable"
+ },
+ "q": {
+  "MK01": {
+   "q": "En un sistema trifásico en estrella (wye) de 4 hilos, ¿cómo se compara el voltaje entre líneas con el voltaje de línea a neutro?",
+   "o": [
+    "Es 1.732 veces el voltaje de línea a neutro",
+    "Es igual al voltaje de línea a neutro",
+    "Es el doble del voltaje de línea a neutro",
+    "Es 1.414 veces el voltaje de línea a neutro"
+   ],
+   "e": "En un sistema en estrella, el voltaje entre líneas es √3 (1.732) veces el voltaje de línea a neutro. Ejemplo: 120 V × 1.732 = 208 V; 277 V × 1.732 = 480 V."
+  },
+  "MK02": {
+   "q": "Un transformador monofásico baja 480 V a 120 V. Sin contar las pérdidas, ¿cómo se compara la corriente del secundario con la del primario?",
+   "o": [
+    "La corriente del secundario es 4 veces la del primario",
+    "La corriente del secundario es 1/4 de la del primario",
+    "Son iguales",
+    "La corriente del secundario es 2 veces la del primario"
+   ],
+   "e": "La potencia que entra es igual a la que sale. La relación de voltaje es 480 ÷ 120 = 4, así que la corriente va al revés: el lado de bajo voltaje lleva 4 veces la corriente."
+  },
+  "MK03": {
+   "q": "El factor de potencia es la relación entre:",
+   "o": [
+    "La potencia real (watts) y la potencia aparente (volt-amperes)",
+    "La potencia aparente y la potencia real",
+    "La potencia reactiva y la potencia real",
+    "El voltaje y la corriente"
+   ],
+   "e": "FP = W ÷ VA. Una carga con factor de potencia de 0.8 consume 1,000 VA para entregar 800 W de potencia real."
+  },
+  "MK04": {
+   "q": "Según el NEC 2026, los sistemas de manejo de energía y los sistemas de control de potencia (PCS) se cubren en:",
+   "o": [
+    "El Artículo 130",
+    "El Artículo 750",
+    "El Artículo 220",
+    "El Artículo 625"
+   ],
+   "e": "El NEC 2026 pasó el manejo de energía al nuevo Artículo 130 (antes era el Artículo 750). 130.2: el equipo de manejo de energía debe estar listado, y un sistema de control de potencia debe estar listado como PCS."
+  },
+  "MK05": {
+   "q": "Según el NEC 2026, los cálculos de carga de circuitos ramales, alimentadores y acometidas se encuentran en:",
+   "o": [
+    "El Artículo 120",
+    "El Artículo 220",
+    "El Artículo 210",
+    "Solo el Anexo D"
+   ],
+   "e": "El NEC 2026 pasó las reglas de cálculo de carga del Artículo 220 al Artículo 120. Por ejemplo, la tabla de cargas unitarias comerciales (Tabla 220.42(A) en 2023) ahora es la Tabla 120.42(A), y la tabla de demanda para viviendas es la Tabla 120.45."
+  },
+  "MK06": {
+   "q": "¿Cuántos medios de desconexión de acometida se permiten para una sola acometida, y cómo deben instalarse (NEC 2026)?",
+   "o": [
+    "De dos a seis, cada uno en una envolvente, sección o compartimiento separado",
+    "Hasta seis, todos permitidos en una sola envolvente",
+    "Solo un medio de desconexión principal",
+    "Hasta ocho, agrupados en un panel de distribución"
+   ],
+   "e": "La sección 230.71 permite de dos a seis medios de desconexión, pero cada uno debe estar en su propia envolvente, sección de tablero de distribución o compartimiento. Seis breakers en un solo panel se permiten solo para equipo existente (excepción)."
+  },
+  "MK07": {
+   "q": "El medio de desconexión de la acometida de un edificio comercial típico (que no es vivienda unifamiliar ni una de las instalaciones muy pequeñas de 1 o 2 circuitos) debe tener una capacidad nominal de por lo menos:",
+   "o": [
+    "60 A",
+    "100 A",
+    "30 A",
+    "200 A"
+   ],
+   "e": "230.79(D): para instalaciones que no están en (A)–(C), el medio de desconexión de la acometida debe ser de por lo menos 60 A. Una vivienda unifamiliar necesita 100 A (230.79(C))."
+  },
+  "MK08": {
+   "q": "La protección de equipos contra fallas a tierra (GFPE) se exige en una acometida en estrella sólidamente puesta a tierra de más de 150 V a tierra pero no más de 1000 V entre fases, cuando cada medio de desconexión de la acometida tiene una capacidad de:",
+   "o": [
+    "1000 A o más",
+    "800 A o más",
+    "400 A o más",
+    "1200 A o más"
+   ],
+   "e": "230.95: una acometida de 480Y/277 V con un medio de desconexión de 1000 A o más necesita GFPE. Las acometidas de 208Y/120 V no están cubiertas porque no pasan de 150 V a tierra."
+  },
+  "MK09": {
+   "q": "¿Cuál es el ajuste máximo permitido para la protección contra fallas a tierra de la acometida (GFPE)?",
+   "o": [
+    "1200 A, con no más de 1 segundo de retardo para fallas a tierra de 3000 A o más",
+    "1000 A, sin retardo",
+    "800 A, con 2 segundos de retardo",
+    "3000 A, con 1 segundo de retardo"
+   ],
+   "e": "230.95(C): el ajuste máximo es 1200 A, y el retardo máximo es 1 segundo para corrientes de falla a tierra de 3000 A o más."
+  },
+  "MK10": {
+   "q": "¿Cuándo se debe hacer la prueba de funcionamiento de un sistema GFPE de acometida?",
+   "o": [
+    "Cuando se instala por primera vez en el sitio, con un registro escrito disponible para la AHJ",
+    "Solo si la AHJ lo pide",
+    "Cada 5 años",
+    "Solo en la fábrica"
+   ],
+   "e": "La sección 230.95(E) exige probar el funcionamiento del sistema GFPE cuando se instala por primera vez en el sitio (por ejemplo, por inyección de corriente primaria), con un registro escrito disponible para la autoridad con jurisdicción (AHJ)."
+  },
+  "MK11": {
+   "q": "¿Cuál de estos se puede conectar del lado de suministro del medio de desconexión de la acometida?",
+   "o": [
+    "Un dispositivo de protección contra sobretensiones (SPD) Tipo 1",
+    "Un panel de distribución de alumbrado",
+    "Un tomacorriente para el lector del medidor",
+    "Un circuito de calentador de agua"
+   ],
+   "e": "La sección 230.82 enumera el equipo permitido antes del medio de desconexión de la acometida, incluyendo medidores, limitadores de cable, SPD Tipo 1, conductores de bombas contra incendios y conductores de energía de reserva. Las cargas comunes no están en la lista."
+  },
+  "MK12": {
+   "q": "Según el NEC 2026, la protección contra sobrecorriente para transformadores de 1000 V o menos se encuentra en:",
+   "o": [
+    "La Tabla 450.5(B)",
+    "La Tabla 450.3(B)",
+    "La Tabla 450.4(B)",
+    "La Tabla 240.4(B)"
+   ],
+   "e": "El Artículo 450 se renumeró en 2026. La protección contra sobrecorriente de transformadores pasó de 450.3 a 450.5, así que la antigua Tabla 450.3(B) ahora es la Tabla 450.5(B). Los autotransformadores ahora están en 450.6."
+  },
+  "MK13": {
+   "q": "Un transformador tipo seco de 112.5 kVA o menos instalado en interiores debe estar separado del material combustible por lo menos:",
+   "o": [
+    "12 in. (a menos que se use una barrera resistente al fuego y aislante del calor)",
+    "6 in.",
+    "18 in.",
+    "30 in."
+   ],
+   "e": "450.21(A): los transformadores tipo seco en interiores de 112.5 kVA o menos necesitan 12 in. de separación del material combustible, a menos que estén separados por una barrera resistente al fuego y aislante del calor."
+  },
+  "MK14": {
+   "q": "Un transformador tipo seco en interiores de más de 112.5 kVA generalmente debe instalarse:",
+   "o": [
+    "En un cuarto de transformadores de construcción resistente al fuego",
+    "En cualquier lugar a 12 in. de los combustibles",
+    "Solo en exteriores",
+    "Solo en una bóveda"
+   ],
+   "e": "450.21(B): los transformadores tipo seco de más de 112.5 kVA van en un cuarto de transformadores de construcción resistente al fuego (con excepciones para ciertos sistemas de aislamiento)."
+  },
+  "MK15": {
+   "q": "El medio de desconexión del transformador que exige el NEC 2026 debe estar:",
+   "o": [
+    "A la vista del transformador, o con bloqueo en posición abierta y con su ubicación marcada en el transformador",
+    "Solo dentro de la envolvente del transformador",
+    "Solo en la acometida",
+    "A menos de 100 ft, en cualquier lugar"
+   ],
+   "e": "450.16 (antes 450.14, antes de 2026): el medio de desconexión debe estar a la vista del transformador, o ser un medio de desconexión remoto que se pueda bloquear en posición abierta (110.25), con su ubicación marcada en campo en el transformador."
+  },
+  "MK16": {
+   "q": "¿En qué transformadores la placa de datos debe mostrar el porcentaje de impedancia?",
+   "o": [
+    "De 25 kVA y mayores",
+    "En todos los transformadores",
+    "Solo de más de 112.5 kVA",
+    "Solo de más de 1000 V"
+   ],
+   "e": "La sección 450.13 (numeración de 2026) exige que la placa de datos de los transformadores de 25 kVA y mayores muestre el porcentaje de impedancia, que se necesita para calcular la corriente de falla."
+  },
+  "MK17": {
+   "q": "El puente de unión principal de una acometida con conductores de cobre de más de 1100 kcmil por fase (Tabla 250.102(C)(1)) debe ser por lo menos:",
+   "o": [
+    "El 12.5% del área del conductor no puesto a tierra más grande (o el área equivalente para juegos en paralelo)",
+    "Cobre de 2/0 AWG",
+    "Cobre de 3/0 AWG",
+    "El 25% del área del conductor no puesto a tierra más grande"
+   ],
+   "e": "Tabla 250.102(C)(1), Nota 1: para cobre de más de 1100 kcmil, el puente de unión debe ser por lo menos el 12.5% del área del conductor no puesto a tierra más grande."
+  },
+  "MK18": {
+   "q": "Se hace en campo una derivación (tap) de alimentador de 10 ft, y los conductores de la derivación salen de la envolvente donde se hace. La ampacidad de la derivación debe ser por lo menos:",
+   "o": [
+    "1/10 de la capacidad del dispositivo de sobrecorriente del alimentador",
+    "1/3 de la capacidad del dispositivo de sobrecorriente del alimentador",
+    "Igual que la del alimentador",
+    "1/2 de la capacidad del dispositivo de sobrecorriente del alimentador"
+   ],
+   "e": "240.21(B)(1): la derivación debe llevar la carga calculada y corresponder al dispositivo que alimenta; en instalaciones de campo que salen de la envolvente, también debe ser por lo menos 1/10 de la capacidad del OCPD del alimentador."
+  },
+  "MK19": {
+   "q": "Una derivación (tap) de alimentador de 25 ft debe tener una ampacidad de por lo menos:",
+   "o": [
+    "1/3 de la capacidad del dispositivo de sobrecorriente del alimentador",
+    "1/10 de la capacidad del dispositivo de sobrecorriente del alimentador",
+    "1/2 de la capacidad del dispositivo de sobrecorriente del alimentador",
+    "125% de la carga"
+   ],
+   "e": "240.21(B)(2): la derivación de 25 ft necesita por lo menos 1/3 de la capacidad del OCPD del alimentador y debe terminar en un solo breaker o juego de fusibles que limite la carga a la ampacidad de la derivación."
+  },
+  "MK20": {
+   "q": "¿Se puede usar la regla del \"siguiente tamaño mayor\" de 240.4(B) para proteger conductores de derivación (tap) de alimentador?",
+   "o": [
+    "No",
+    "Sí, siempre",
+    "Sí, hasta 800 A",
+    "Solo para derivaciones de 10 ft"
+   ],
+   "e": "La sección 240.21(B) dice que la regla del siguiente tamaño mayor de 240.4(B) no se permite para conductores de derivación."
+  },
+  "MK21": {
+   "q": "En una derivación (tap) de alimentador para transformador (primario más secundario), el largo total de los conductores del primario y del secundario no puede pasar de:",
+   "o": [
+    "25 ft",
+    "10 ft",
+    "50 ft",
+    "100 ft"
+   ],
+   "e": "240.21(B)(3): conductores del primario de por lo menos 1/3 del OCPD del alimentador, conductores del secundario de por lo menos (relación de voltaje primario a secundario) × 1/3 del OCPD, y un largo total no mayor de 25 ft."
+  },
+  "MK22": {
+   "q": "En una cocina comercial, se exige protección GFCI para tomacorrientes trifásicos alimentados por circuitos ramales de 150 V o menos a tierra con capacidad de:",
+   "o": [
+    "100 A o menos",
+    "50 A o menos",
+    "60 A o menos",
+    "30 A o menos"
+   ],
+   "e": "210.8(B): en lugares que no son viviendas, el GFCI aplica a tomacorrientes monofásicos de 50 A o menos y trifásicos de 100 A o menos, en circuitos de 150 V o menos a tierra, en los lugares de la lista (incluidas las cocinas)."
+  },
+  "MK23": {
+   "q": "En una vivienda, ¿qué salida de artefacto necesita protección GFCI según 210.8(D) cuando su circuito ramal es de 150 V o menos a tierra y de 60 A o menos?",
+   "o": [
+    "Una estufa eléctrica",
+    "Un refrigerador",
+    "Un ventilador de techo",
+    "Una calefacción central de gas (furnace)"
+   ],
+   "e": "La sección 210.8(D) enumera artefactos específicos, incluyendo lavaplatos, estufas eléctricas, hornos de pared, unidades de cocción montadas en mostrador, secadoras de ropa, hornos de microondas y bombas de sumidero."
+  },
+  "MK24": {
+   "q": "Los dispositivos GFCI usados para protección de personas según 210.8 deben ser:",
+   "o": [
+    "Clase A, instalados en un lugar fácilmente accesible",
+    "Clase C, en cualquier lugar",
+    "Del tipo de protección de equipos contra fallas a tierra (GFPE)",
+    "Clase A, en cualquier lugar"
+   ],
+   "e": "La sección 210.8 exige protección GFCI listada Clase A, instalada en un lugar fácilmente accesible (los tomacorrientes en azoteas tienen una excepción)."
+  },
+  "MK25": {
+   "q": "¿Qué equipo NO se permite instalar como equipo reacondicionado según 240.3?",
+   "o": [
+    "Breakers de caja moldeada",
+    "Breakers de potencia de bajo voltaje",
+    "Relevadores de protección electromecánicos",
+    "Transformadores de corriente"
+   ],
+   "e": "La sección 240.3 enumera el equipo reacondicionado que no se puede instalar: equipo GFPE, GFCI, portafusibles de bajo voltaje y fusibles no renovables, breakers de caja moldeada y unidades de disparo electrónicas para breakers de potencia de bajo voltaje."
+  },
+  "MK26": {
+   "q": "La regla del \"siguiente tamaño mayor\" de 240.4(B) se puede usar solo cuando la siguiente capacidad estándar más alta del dispositivo de sobrecorriente no pasa de:",
+   "o": [
+    "800 A",
+    "1000 A",
+    "600 A",
+    "1200 A"
+   ],
+   "e": "240.4(B): el siguiente tamaño mayor se permite solo si el dispositivo no pasa de 800 A, el circuito no alimenta varios tomacorrientes para cargas de cordón y clavija, y la ampacidad del conductor no corresponde a un tamaño estándar."
+  },
+  "MK27": {
+   "q": "Si el dispositivo de sobrecorriente es de más de 800 A, la ampacidad del conductor debe ser:",
+   "o": [
+    "Igual o mayor que la capacidad del dispositivo",
+    "Por lo menos el 80% de la capacidad del dispositivo",
+    "Por lo menos 1/3 de la capacidad del dispositivo",
+    "De cualquier tamaño, si la carga es menor de 800 A"
+   ],
+   "e": "240.4(C): arriba de 800 A no hay siguiente tamaño mayor; la ampacidad del conductor debe ser igual o mayor que la capacidad del dispositivo de sobrecorriente."
+  },
+  "MK28": {
+   "q": "La nueva sección 240.16 del NEC 2026 fija una capacidad de interrupción mínima para los dispositivos de sobrecorriente que cubre. Ese mínimo es:",
+   "o": [
+    "5,000 A",
+    "10,000 A",
+    "22,000 A",
+    "1,000 A"
+   ],
+   "e": "La nueva sección 240.16 fija una capacidad de interrupción mínima de 5,000 A. El dispositivo todavía debe tener capacidad para la corriente de falla disponible donde se instala."
+  },
+  "MK29": {
+   "q": "Los conductores de cobre de 16 AWG de un circuito de control de motor están protegidos por un dispositivo de sobrecorriente separado (Tabla 430.72(B)(2), Columna A). ¿Cuál es la protección contra sobrecorriente máxima?",
+   "o": [
+    "10 A",
+    "7 A",
+    "40 A",
+    "20 A"
+   ],
+   "e": "Tabla 430.72(B)(2), Columna A (protección separada), cobre: 18 AWG = 7 A, 16 AWG = 10 A. Dentro de la envolvente (Columna B), el 16 AWG se puede proteger hasta 40 A."
+  },
+  "MK30": {
+   "q": "En un edificio de oficinas, ¿qué lugar (que no es vivienda) exige protección GFCI para tomacorrientes de 125 V, 20 A?",
+   "o": [
+    "Azoteas",
+    "Oficinas privadas",
+    "Pasillos",
+    "Salas de conferencias"
+   ],
+   "e": "La sección 210.8(B) cubre baños, cocinas, azoteas, exteriores, a menos de 6 ft de lavabos, lugares húmedos o mojados en interiores, vestidores con regaderas, garajes y áreas de servicio de vehículos, sótanos sin terminar, áreas de lavandería y más."
+  },
+  "MK31": {
+   "q": "El área total de la sección transversal de los conductores en una canaleta metálica (wireway) no puede pasar de qué porcentaje del área interior de la canaleta?",
+   "o": [
+    "20%",
+    "40%",
+    "60%",
+    "75%"
+   ],
+   "e": "376.22(A): 20% de ocupación. Los empalmes y derivaciones pueden ocupar hasta el 75% en el punto donde se hacen (376.56(A))."
+  },
+  "MK32": {
+   "q": "En una canaleta metálica (wireway), los factores de ajuste de ampacidad por más de tres conductores portadores de corriente aplican solo cuando hay más de cuántos conductores portadores de corriente en cualquier sección transversal?",
+   "o": [
+    "30",
+    "3",
+    "9",
+    "20"
+   ],
+   "e": "376.22(B): los factores de ajuste de 310.15(C)(1) aplican solo cuando hay más de 30 conductores portadores de corriente en cualquier sección transversal de la canaleta."
+  },
+  "MK33": {
+   "q": "Los empalmes y derivaciones en una canaleta metálica (wireway) no pueden ocupar más de qué porcentaje de su área en ese punto?",
+   "o": [
+    "75%",
+    "20%",
+    "40%",
+    "50%"
+   ],
+   "e": "376.56(A): los conductores más los empalmes y derivaciones no pueden ocupar más del 75% del área en ese punto."
+  },
+  "MK34": {
+   "q": "Los tramos horizontales de canaleta metálica (wireway) deben soportarse en cada extremo y a intervalos que no pasen de:",
+   "o": [
+    "5 ft (máximo 10 ft si está listada para claros más largos)",
+    "3 ft",
+    "10 ft en todos los casos",
+    "15 ft"
+   ],
+   "e": "376.30(A): en cada extremo y cada 5 ft; los tramos individuales de más de 5 ft se soportan en cada extremo o unión; donde esté listada, los soportes pueden estar hasta cada 10 ft."
+  },
+  "MK35": {
+   "q": "Los tramos verticales de canaleta metálica (wireway) deben soportarse a intervalos que no pasen de:",
+   "o": [
+    "15 ft, con no más de una unión entre soportes",
+    "5 ft",
+    "10 ft, sin uniones",
+    "20 ft"
+   ],
+   "e": "376.30(B): la canaleta vertical se soporta cada 15 ft, con no más de una unión entre soportes."
+  },
+  "MK36": {
+   "q": "Los tramos horizontales de canaleta no metálica (wireway) deben soportarse a intervalos que no pasen de:",
+   "o": [
+    "3 ft",
+    "5 ft",
+    "4 ft",
+    "10 ft"
+   ],
+   "e": "378.30(A): la canaleta no metálica se soporta cada 3 ft en horizontal (a menos que esté listada de otra manera) y cada 4 ft en vertical (378.30(B))."
+  },
+  "MK37": {
+   "q": "Según el NEC 2026, la tabla del espacio para doblar cables en las terminales de gabinetes y canaletas (wireways) es:",
+   "o": [
+    "La Tabla 312.9(A)",
+    "La Tabla 312.6(A)",
+    "La Tabla 314.16(B)",
+    "La Tabla 300.7"
+   ],
+   "e": "En 2026 las reglas del espacio para doblar cables pasaron a 312.9. La desviación de conductores en canaletas (376.23(A)) ahora remite a la Tabla 312.9(A) (antes Tabla 312.6(A), antes de 2026)."
+  },
+  "MK38": {
+   "q": "El dispositivo de protección contra cortocircuito y falla a tierra del circuito ramal de un solo motocompresor hermético no puede pasar de qué porcentaje de su corriente de carga nominal (o de la corriente de selección del circuito ramal, la que sea mayor)?",
+   "o": [
+    "175%",
+    "125%",
+    "225%",
+    "250%"
+   ],
+   "e": "440.22(A): no más del 175%. La Excepción No. 2 permite llegar hasta el 225% solo si el 175% no aguanta la corriente de arranque."
+  },
+  "MK39": {
+   "q": "Si un compresor no arranca con el dispositivo al 175% de la RLA, ¿hasta cuánto se puede aumentar el dispositivo de protección?",
+   "o": [
+    "225% de la corriente de carga nominal o de la corriente de selección del circuito ramal",
+    "250%",
+    "300%",
+    "400%"
+   ],
+   "e": "440.22(A), Excepción No. 2: la capacidad se puede aumentar, pero no más del 225% de la corriente de carga nominal o de la corriente de selección del circuito ramal, la que sea mayor."
+  },
+  "MK40": {
+   "q": "El medio de desconexión del equipo de aire acondicionado debe estar ubicado:",
+   "o": [
+    "A la vista del equipo y fácilmente accesible desde el equipo",
+    "En cualquier lugar del edificio",
+    "Solo en el panel de distribución",
+    "A menos de 100 ft en cualquier dirección"
+   ],
+   "e": "440.14: a la vista y fácilmente accesible. Puede estar sobre la unidad o dentro de ella, pero no en paneles hechos para dar acceso al equipo ni donde tape la placa de datos."
+  },
+  "MK41": {
+   "q": "Para los cálculos de carga, un escaparate (vitrina de exhibición) debe contarse a no menos de:",
+   "o": [
+    "200 VA por pie lineal",
+    "180 VA por pie lineal",
+    "150 VA por pie lineal",
+    "100 VA por pie lineal"
+   ],
+   "e": "120.14(G) y 120.46(A): 200 VA por pie lineal de escaparate."
+  },
+  "MK42": {
+   "q": "Cada circuito ramal exigido para la salida de un letrero comercial se cuenta a un mínimo de:",
+   "o": [
+    "1,200 VA",
+    "1,800 VA",
+    "600 VA",
+    "180 VA"
+   ],
+   "e": "120.14(F): las salidas para letreros y alumbrado de contorno se cuentan a 1,200 VA por cada circuito ramal exigido (600.5(A))."
+  },
+  "MK43": {
+   "q": "El alumbrado de riel (track lighting) en una ocupación que no es vivienda debe incluirse en el cálculo de carga a:",
+   "o": [
+    "150 VA por cada 2 ft de riel o fracción",
+    "180 VA por cada 5 ft",
+    "200 VA por pie",
+    "100 VA por pie"
+   ],
+   "e": "120.46(B): 150 VA por cada 2 ft de riel de alumbrado o fracción."
+  },
+  "MK44": {
+   "q": "Un ensamble fijo de salidas múltiples en una tienda (que no se usa al mismo tiempo) se cuenta a:",
+   "o": [
+    "180 VA por cada 5 ft o fracción",
+    "180 VA por cada 1 ft",
+    "200 VA por cada pie",
+    "1,500 VA por ensamble"
+   ],
+   "e": "120.14(H): 180 VA por cada 5 ft donde no es probable que los artefactos se usen al mismo tiempo; 180 VA por cada 1 ft donde es probable que se usen simultáneamente."
+  },
+  "MK45": {
+   "q": "Un solo yugo (strap) con cuatro o más tomacorrientes se cuenta, en un cálculo de carga que no es de vivienda, a:",
+   "o": [
+    "90 VA por tomacorriente",
+    "180 VA por todo el dispositivo",
+    "180 VA por tomacorriente",
+    "360 VA por dispositivo"
+   ],
+   "e": "120.14(I): un tomacorriente sencillo, doble o triple en un solo yugo cuenta 180 VA; un dispositivo con cuatro o más tomacorrientes cuenta 90 VA por tomacorriente."
+  },
+  "MK46": {
+   "q": "Varios motores pueden estar en un solo circuito ramal de 20 A, 120 V sin protección individual de circuito ramal si cada motor es de:",
+   "o": [
+    "1 hp o menos, con una corriente a plena carga de 6 A o menos",
+    "2 hp o menos",
+    "1/2 hp o menos, sin sobrecarga",
+    "Cualquier tamaño, si el total es menor de 16 A"
+   ],
+   "e": "430.53(A): cada motor de no más de 1 hp y con corriente a plena carga de no más de 6 A, en un circuito de 120 V de hasta 20 A (o de hasta 1000 V, 15 A); cada uno todavía necesita protección contra sobrecarga."
+  },
+  "MK47": {
+   "q": "Una derivación (tap) de 10 ft a un solo motor, desde un circuito ramal que alimenta varios motores, debe tener una ampacidad de por lo menos:",
+   "o": [
+    "1/10 de la capacidad del dispositivo de protección del circuito ramal",
+    "1/3 de la ampacidad de los conductores del circuito ramal",
+    "Solo el 125% de la FLC del motor",
+    "Igual que la del circuito ramal"
+   ],
+   "e": "430.53(D): las derivaciones de motor de 10 ft necesitan por lo menos 1/10 de la capacidad del OCPD del circuito ramal (y la ampacidad de 430.22 para el motor). Las derivaciones de 25 ft necesitan 1/3 de la ampacidad de los conductores del circuito ramal."
+  },
+  "MK48": {
+   "q": "Los conductores desde las terminales del generador hasta el primer dispositivo de sobrecorriente deben tener una ampacidad de por lo menos:",
+   "o": [
+    "115% de la corriente de la placa de datos del generador",
+    "100% de la corriente de la placa de datos",
+    "125% de la corriente de la placa de datos",
+    "150% de la corriente de la placa de datos"
+   ],
+   "e": "445.13(A): 115% de la corriente de la placa de datos; el 100% se permite solo si el diseño del generador evita la sobrecarga."
+  },
+  "MK49": {
+   "q": "Los generadores de más de 15 kW (excepto en viviendas de una y dos familias) deben tener:",
+   "o": [
+    "Un dispositivo remoto de paro de emergencia afuera del cuarto de equipos o en el exterior de la envolvente del generador",
+    "Un GFCI en la salida",
+    "Un interruptor de transferencia dentro del generador",
+    "Un breaker de falla de arco"
+   ],
+   "e": "445.19(B): un paro de emergencia remoto, fácilmente accesible, afuera del cuarto de equipos o en el exterior de la envolvente."
+  },
+  "MK50": {
+   "q": "Los generadores portátiles de 15 kW o menos deben tener protección GFCI para:",
+   "o": [
+    "Todas las salidas de tomacorriente de 125 V y 125/250 V, de 15 A y 20 A",
+    "Solo los tomacorrientes de 240 V",
+    "Solo los tomacorrientes de más de 30 A",
+    "Ningún tomacorriente"
+   ],
+   "e": "445.20: se exige protección GFCI para las salidas de tomacorriente de 125 V y 125/250 V, de 15 A y 20 A, de los generadores portátiles de 15 kW o menos."
+  },
+  "MK51": {
+   "q": "El dispositivo de protección contra cortocircuito y falla a tierra de un alimentador de motores da 173 A en el cálculo. ¿Cuál es la capacidad estándar máxima?",
+   "o": [
+    "150 A (el siguiente tamaño estándar MENOR)",
+    "175 A (el siguiente tamaño mayor)",
+    "200 A",
+    "125 A"
+   ],
+   "e": "La sección 430.62(A) dice que el dispositivo del alimentador NO puede ser mayor que el valor calculado. A diferencia de los circuitos ramales, se redondea hacia abajo: 150 A."
+  },
+  "MK52": {
+   "q": "Un alimentador alimenta motores y otras cargas (carga combinada). Su dispositivo de protección contra cortocircuito y falla a tierra debe tener una capacidad de:",
+   "o": [
+    "No menos que las otras cargas más el valor para motores de 430.62",
+    "125% de la carga total",
+    "No más que el dispositivo del motor más pequeño",
+    "Solo igual al dispositivo del motor más grande"
+   ],
+   "e": "430.63: capacidad no menor que la exigida para la carga que no es de motores más la capacidad exigida por 430.52/440.22/430.62 para la carga de motores."
+  },
+  "MK53": {
+   "q": "El medio de desconexión de un motor normalmente debe estar ubicado:",
+   "o": [
+    "A la vista del lugar del motor y de la maquinaria impulsada",
+    "En el cuarto del tablero principal",
+    "A menos de 100 ft",
+    "En el panel de distribución"
+   ],
+   "e": "430.102(B)(1): a la vista del motor y de la maquinaria impulsada. El medio de desconexión del controlador puede servir si está a la vista del motor (430.102(B)(2))."
+  },
+  "MK54": {
+   "q": "El medio de desconexión de un motor debe abrir:",
+   "o": [
+    "Todos los conductores de suministro no puestos a tierra al mismo tiempo",
+    "Solo un conductor no puesto a tierra",
+    "Solo el conductor puesto a tierra",
+    "Solo el circuito de control"
+   ],
+   "e": "430.103: el medio de desconexión debe abrir todos los conductores de suministro no puestos a tierra."
+  },
+  "MK55": {
+   "q": "Para un motor portátil de 1/3 hp o menos, el controlador puede ser:",
+   "o": [
+    "Una clavija y un tomacorriente",
+    "Solo un interruptor de circuito de motor",
+    "Solo un arrancador magnético",
+    "Una luz piloto"
+   ],
+   "e": "430.81(B): una clavija y un tomacorriente (o conector de cordón) pueden servir como controlador para motores portátiles de 1/3 hp o menos."
+  },
+  "MK56": {
+   "q": "El dispositivo de sobrecorriente de una fuente individual para bomba contra incendios debe dimensionarse para:",
+   "o": [
+    "Llevar indefinidamente la corriente de rotor bloqueado del motor de bomba contra incendios más grande más todas las demás cargas de bombas y accesorios",
+    "Disparar al 125% de la FLC de la bomba contra incendios",
+    "Disparar al 250% de la FLC como cualquier motor",
+    "Proteger el motor contra sobrecarga"
+   ],
+   "e": "695.5(B)(2) (antes 695.4(B)(2), antes de 2026): el OCPD debe llevar indefinidamente la suma de la corriente de rotor bloqueado del motor de bomba contra incendios más grande más la corriente a plena carga de los demás motores de bombas y del equipo accesorio. (La idea del diseño: la bomba contra incendios sigue funcionando en vez de disparar por sobrecarga.)"
+  },
+  "MK57": {
+   "q": "Durante el arranque del motor, el voltaje en las terminales de línea del controlador de la bomba contra incendios no puede bajar más de:",
+   "o": [
+    "15% debajo del normal",
+    "5% debajo del normal",
+    "10% debajo del normal",
+    "20% debajo del normal"
+   ],
+   "e": "695.8(A) (antes 695.7, antes de 2026): no más del 15% debajo del voltaje nominal normal del controlador en condiciones de arranque del motor."
+  },
+  "MK58": {
+   "q": "Con la bomba contra incendios funcionando al 115% de su corriente a plena carga, el voltaje en las terminales del motor no puede bajar más de:",
+   "o": [
+    "5% debajo del voltaje nominal del motor",
+    "15%",
+    "3%",
+    "10%"
+   ],
+   "e": "695.8(D): no más del 5% debajo del voltaje nominal del motor cuando funciona al 115% de la corriente a plena carga."
+  },
+  "MK59": {
+   "q": "La protección de equipos contra fallas a tierra en un circuito de potencia de bomba contra incendios:",
+   "o": [
+    "No se permite",
+    "Se exige",
+    "Se exige solo arriba de 1000 A",
+    "Es opcional"
+   ],
+   "e": "695.7(G) (numeración de 2026): no se debe instalar protección de equipos contra fallas a tierra en ningún circuito de potencia de bomba contra incendios."
+  },
+  "MK60": {
+   "q": "Los conductores de suministro de la bomba contra incendios que pasan por dentro de un edificio deben estar protegidos contra el fuego por lo menos:",
+   "o": [
+    "2 horas",
+    "1 hora",
+    "30 minutos",
+    "4 horas"
+   ],
+   "e": "695.7(A)(2)(d): por ejemplo, ahogados en por lo menos 2 in. de concreto, o con un sistema listado de protección de circuitos eléctricos de 2 horas."
+  },
+  "MK61": {
+   "q": "Según el NEC 2026, los factores de demanda para los tomacorrientes de energía en muelle (shore power) de una marina están en:",
+   "o": [
+    "La Tabla 120.120",
+    "La Tabla 555.6",
+    "La Tabla 551.73(A)",
+    "La Tabla 120.45"
+   ],
+   "e": "En 2026 la tabla de demanda para marinas pasó al Artículo 120, Parte VII, como Tabla 120.120 (antes Tabla 555.6). Cuando se usa, no se permite la reducción del neutro de 120.61(B)."
+  },
+  "MK62": {
+   "q": "Para el cálculo de la acometida de un parque de vehículos recreativos (RV), un sitio con suministro de 50 A, 120/240 V se cuenta a un mínimo de:",
+   "o": [
+    "12,000 VA",
+    "9,600 VA",
+    "3,600 VA",
+    "16,000 VA"
+   ],
+   "e": "120.130(A) (antes 551.73, antes de 2026): 12,000 VA por sitio de 50 A; 3,600 VA por sitio con 20 A y 30 A; 2,400 VA solo con 20 A; 600 VA para sitios de tiendas de campaña."
+  },
+  "MK63": {
+   "q": "Cada lote de un parque de casas móviles se cuenta a no menos de:",
+   "o": [
+    "16,000 VA (o la carga calculada de la casa más grande que acepte el lote, si es mayor)",
+    "12,000 VA",
+    "10,000 VA",
+    "8,000 VA"
+   ],
+   "e": "120.141 (antes 550.31): lo que sea mayor entre 16,000 VA por lote o el cálculo de 120.140 para la casa típica más grande; después se aplican los factores de demanda de la Tabla 120.141."
+  },
+  "MK64": {
+   "q": "Según el NEC 2026, las cargas de tomacorrientes de un centro de atención médica en circuitos ramales de uso general pueden usar un factor de demanda de:",
+   "o": [
+    "100% de los primeros 10,000 VA y 20% del resto",
+    "100% de los primeros 10,000 VA y 50% del resto",
+    "70% de todos los tomacorrientes",
+    "No se permite ninguno"
+   ],
+   "e": "Nueva Tabla 120.110: los primeros 10,000 VA al 100%, el resto al 20%. Los edificios que no son de atención médica usan la Tabla 120.47 (el resto al 50%)."
+  },
+  "MK65": {
+   "q": "Un sistema de manejo de energía NO puede anular los controles necesarios para mantener disponible la energía alterna para:",
+   "o": [
+    "Bombas contra incendios y sistemas de emergencia",
+    "Calentadores de agua",
+    "Calefacción de espacios",
+    "Cargadores de EV"
+   ],
+   "e": "130.20: un sistema de manejo de energía no debe anular los controles de bombas contra incendios, centros de atención médica, sistemas de emergencia, sistemas de reserva exigidos por ley y sistemas de energía para operaciones críticas."
+  },
+  "MK66": {
+   "q": "Una salida para equipo de suministro de vehículos eléctricos (EVSE) de más de 16 A o de más de 120 V debe alimentarse con:",
+   "o": [
+    "Un circuito ramal individual",
+    "Un circuito de tomacorrientes de uso general",
+    "El circuito de lavandería",
+    "Cualquier circuito de 20 A"
+   ],
+   "e": "625.40: cada una de estas salidas necesita un circuito ramal individual (excepto donde un sistema de control de potencia listado maneja varios EVSE, 625.42)."
+  },
+  "MK67": {
+   "q": "Para dimensionar circuitos ramales y alimentadores, el equipo de suministro de vehículos eléctricos (EVSE) se trata como:",
+   "o": [
+    "Una carga continua",
+    "Una carga no continua",
+    "Una carga de motor",
+    "Una carga intermitente"
+   ],
+   "e": "625.41: el EVSE y el WPTE, incluido el equipo bidireccional, son cargas continuas, así que los conductores y los OCPD se dimensionan al 125%."
+  },
+  "MK68": {
+   "q": "En un sitio comercial de carga de EV (que no es vivienda de una o dos familias), el NEC 2026 exige un medio de desconexión de emergencia del EVSE ubicado:",
+   "o": [
+    "A por lo menos 20 ft y no más de 100 ft del equipo, a la vista de él",
+    "A menos de 6 ft de cada cargador",
+    "Solo en la acometida",
+    "Dentro del cuarto eléctrico"
+   ],
+   "e": "Nueva sección 625.43(D)(1): fácilmente accesible, de 20 ft a 100 ft del equipo y a la vista, desconecta todos los EVSE a la vista, con restablecimiento manual, marcado \"EVSE EMERGENCY DISCONNECT\"."
+  },
+  "MK69": {
+   "q": "Un sistema de control de potencia (PCS) limita la corriente total de varios cargadores de EV. La carga del alimentador entonces se basa en:",
+   "o": [
+    "La corriente máxima que el PCS está ajustado a permitir",
+    "La suma de las placas de datos de todos los cargadores",
+    "Un solo cargador",
+    "7,200 VA por cargador"
+   ],
+   "e": "625.42(A): la carga máxima de EVSE en una acometida, alimentador o circuito ramal es la carga máxima que permite el PCS (Artículo 130, Parte II)."
+  },
+  "MK70": {
+   "q": "Un EVSE conectado con cordón y clavija debe tener una clavija con capacidad de por lo menos:",
+   "o": [
+    "125% de la capacidad máxima del equipo",
+    "100% de la capacidad",
+    "150% de la capacidad",
+    "80% de la capacidad del circuito"
+   ],
+   "e": "625.44: clavija con capacidad no menor del 125% de la capacidad máxima del equipo. No se puede instalar un tomacorriente de 50 A en un circuito de 40 A para EVSE."
+  },
+  "MC01": {
+   "q": "Una carga trifásica de 480 V consume 60 A con factor de potencia de 0.85. ¿Cuál es la potencia real?",
+   "o": [
+    "42.4 kW",
+    "49.9 kW",
+    "24.5 kW",
+    "58.7 kW"
+   ],
+   "e": "P = 1.732 × E × I × FP = 1.732 × 480 × 60 × 0.85 = 42,399 W = 42.4 kW. Sin el FP se obtiene la potencia aparente (kVA)."
+  },
+  "MC02": {
+   "q": "Un transformador monofásico de 45 kVA tiene primario de 480 V y secundario de 120/240 V. ¿Cuál es la corriente a plena carga en el secundario de 240 V?",
+   "o": [
+    "187.5 A",
+    "93.8 A",
+    "375.0 A",
+    "108.3 A"
+   ],
+   "e": "Monofásico: I = VA ÷ E = 45,000 ÷ 240 = 187.5 A (el primario es de 93.8 A)."
+  },
+  "MC03": {
+   "q": "¿Cuál es la carga de alumbrado general de un edificio de oficinas de 12,000 sq ft, usando la Tabla 120.42(A)?",
+   "o": [
+    "15,600 VA",
+    "42,000 VA",
+    "19,500 VA",
+    "24,000 VA"
+   ],
+   "e": "Tabla 120.42(A): oficinas = 1.3 VA por sq ft. 12,000 × 1.3 = 15,600 VA. Las cargas unitarias de la Tabla 120.42(A) se usan tal como aparecen; el multiplicador de 125% de 120.42(B)(4) es solo para el método del código de energía. (Las ediciones anteriores del código usaban 3.5 VA por sq ft.)"
+  },
+  "MC04": {
+   "q": "El edificio de oficinas de 12,000 sq ft tiene 160 tomacorrientes de uso general (180 VA cada uno). ¿Qué carga de tomacorrientes se usa para la acometida (120.43)?",
+   "o": [
+    "19,400 VA",
+    "28,800 VA",
+    "12,000 VA",
+    "14,400 VA"
+   ],
+   "e": "160 × 180 = 28,800 VA. Tabla 120.47: los primeros 10,000 VA al 100% + 18,800 × 50% = 19,400 VA. 120.43: use lo que sea mayor entre eso o 1 VA por sq ft (12,000 VA) → 19,400 VA."
+  },
+  "MC05": {
+   "q": "Una tienda de venta al detalle de 8,000 sq ft tiene 40 pies lineales de escaparate. ¿Cuál es la carga combinada de alumbrado general y escaparate?",
+   "o": [
+    "23,200 VA",
+    "15,200 VA",
+    "32,000 VA",
+    "22,400 VA"
+   ],
+   "e": "Tabla 120.42(A): tiendas = 1.9 VA/sq ft → 8,000 × 1.9 = 15,200 VA. Escaparate, 120.46(A): 40 × 200 = 8,000 VA. Total 23,200 VA."
+  },
+  "MC06": {
+   "q": "Un motel (sin cocina en las habitaciones) tiene una carga conectada de alumbrado general de 150,000 VA. ¿Cuál es la carga de demanda usando la Tabla 120.45?",
+   "o": [
+    "69,500 VA",
+    "75,000 VA",
+    "54,450 VA",
+    "150,000 VA"
+   ],
+   "e": "Tabla 120.45, hoteles y moteles: los primeros 20,000 × 60% = 12,000; los siguientes 80,000 × 50% = 40,000; el resto 50,000 × 35% = 17,500. Total 69,500 VA."
+  },
+  "MC07": {
+   "q": "Un almacén (bodega) de 30,000 sq ft. ¿Cuál es la carga de demanda de alumbrado general?",
+   "o": [
+    "24,250 VA",
+    "36,000 VA",
+    "7,500 VA",
+    "18,375 VA"
+   ],
+   "e": "Tabla 120.42(A): almacén 1.2 VA/sq ft → 36,000 VA. Tabla 120.45: los primeros 12,500 al 100% + el resto 23,500 al 50% = 24,250 VA."
+  },
+  "MC08": {
+   "q": "Método opcional (120.84): 20 apartamentos, cada uno de 1,000 sq ft, con 2 circuitos para pequeños artefactos, un circuito de lavandería, estufa de 12 kW, calentador de agua de 4.5 kW, secadora de 5 kW, calefacción eléctrica de 10 kW y aire acondicionado de 5 kVA. ¿Cuál es la carga calculada (sin incluir las cargas del edificio)?",
+   "o": [
+    "288,800 VA",
+    "250,800 VA",
+    "266,000 VA",
+    "326,800 VA"
+   ],
+   "e": "Por unidad: alumbrado 1,000 × 2 = 2,000 + pequeños artefactos 3,000 + lavandería 1,500 + estufa 12,000 + calentador de agua 4,500 + secadora 5,000 + lo mayor entre calefacción o aire acondicionado (10,000) = 38,000 VA. × 20 = 760,000 VA. Tabla 120.84(C): 18–20 unidades = 38% → 288,800 VA."
+  },
+  "MC09": {
+   "q": "Método opcional: un restaurante nuevo totalmente eléctrico tiene una carga conectada total de 300 kVA. ¿Cuál es la carga calculada usando la Tabla 120.88?",
+   "o": [
+    "170.0 kVA",
+    "240.0 kVA",
+    "250.0 kVA",
+    "300.0 kVA"
+   ],
+   "e": "Tabla 120.88, totalmente eléctrico, 201–325 kVA: 10% de la cantidad arriba de 200 + 160.0 = 10% × 100 + 160 = 170.0 kVA. (Un restaurante que no es totalmente eléctrico daría 50% × 100 + 200 = 250 kVA.)"
+  },
+  "MC10": {
+   "q": "Método opcional (120.86): una escuela de 50,000 sq ft tiene una carga conectada de 900,000 VA. ¿Cuál es la carga calculada?",
+   "o": [
+    "712,500 VA",
+    "675,000 VA",
+    "337,500 VA",
+    "900,000 VA"
+   ],
+   "e": "900,000 ÷ 50,000 = 18 VA/sq ft. Tabla 120.86: los primeros 3 VA/sq ft al 100% = 150,000; la parte arriba de 3 y hasta 20 VA/sq ft al 75% = 15 × 50,000 × 0.75 = 562,500. Total 712,500 VA."
+  },
+  "MC11": {
+   "q": "Una acometida tiene 3 juegos en paralelo de cobre de 500 kcmil por fase. ¿Cuál es el puente de unión principal mínimo de cobre? (Cap. 9, Tabla 8: 3/0 = 167.8 kcmil, 4/0 = 211.6 kcmil)",
+   "o": [
+    "4/0 AWG",
+    "3/0 AWG",
+    "2/0 AWG",
+    "250 kcmil"
+   ],
+   "e": "Área equivalente = 3 × 500 = 1,500 kcmil, más de 1,100 kcmil. Tabla 250.102(C)(1), Nota 1: 12.5% × 1,500 = 187.5 kcmil. El 3/0 (167.8) es muy chico; el 4/0 (211.6) es el mínimo."
+  },
+  "MC12": {
+   "q": "Una acometida con conductores no puestos a tierra de cobre de 400 kcmil. ¿Cuál es el puente de unión principal mínimo de cobre según la Tabla 250.102(C)(1)?",
+   "o": [
+    "1/0 AWG",
+    "2 AWG",
+    "2/0 AWG",
+    "4 AWG"
+   ],
+   "e": "Tabla 250.102(C)(1): cobre de más de 350 hasta 600 kcmil → cobre de 1/0 AWG. (De más de 3/0 hasta 350 kcmil sería 2 AWG.)"
+  },
+  "MC13": {
+   "q": "Un transformador trifásico de 75 kVA con primario de 480 V está protegido solo en el primario. ¿Cuál es el dispositivo de sobrecorriente estándar máximo del primario (Tabla 450.5(B), incluyendo la Nota 1)?",
+   "o": [
+    "125 A",
+    "110 A",
+    "225 A",
+    "100 A"
+   ],
+   "e": "FLC del primario = 75,000 ÷ (1.732 × 480) = 90.2 A. Tabla 450.5(B) (antes 450.3(B)): solo primario, 9 A o más = 125% → 112.8 A. La Nota 1 permite el siguiente tamaño estándar mayor: 125 A."
+  },
+  "MC14": {
+   "q": "El mismo transformador de 75 kVA, 480–208Y/120 V tiene protección en el secundario. ¿Cuál es la capacidad estándar máxima del dispositivo de sobrecorriente del primario?",
+   "o": [
+    "225 A",
+    "250 A",
+    "125 A",
+    "300 A"
+   ],
+   "e": "Tabla 450.5(B), protección en primario y secundario: primario no más del 250% = 90.2 × 2.5 = 225.5 A. La Nota 1 (siguiente tamaño mayor) aplica solo al 125%, así que se usa el siguiente tamaño estándar menor: 225 A."
+  },
+  "MC15": {
+   "q": "Una derivación (tap) de 10 ft instalada en campo sale de la envolvente de un dispositivo de alimentador de 400 A y alimenta una carga de 30 A a través de un breaker de 30 A. ¿Qué ampacidad mínima de la derivación exige 240.21(B)(1)?",
+   "o": [
+    "40 A",
+    "30 A",
+    "133.3 A",
+    "400 A"
+   ],
+   "e": "La derivación debe llevar la carga de 30 A Y ser por lo menos 1/10 del OCPD del alimentador en derivaciones de campo que salen de la envolvente: 400 ÷ 10 = 40 A. Manda el valor mayor: 40 A."
+  },
+  "MC16": {
+   "q": "Se hace una derivación (tap) de 25 ft de un alimentador protegido a 400 A. ¿Cuál es el conductor de cobre de 75°C más pequeño permitido?",
+   "o": [
+    "1/0 AWG",
+    "1 AWG",
+    "2 AWG",
+    "2/0 AWG"
+   ],
+   "e": "240.21(B)(2): por lo menos 1/3 × 400 = 133.3 A. Tabla 310.16 (cobre a 75°C): 1 AWG = 130 A (muy chico); 1/0 AWG = 150 A."
+  },
+  "MC17": {
+   "q": "Una derivación (tap) de transformador (240.21(B)(3)) desde un alimentador de 150 A: primario de 480 V, secundario de 208 V. ¿Qué ampacidades mínimas se exigen para los conductores del primario y del secundario?",
+   "o": [
+    "50.0 A primario; 115.4 A secundario",
+    "50.0 A primario; 50.0 A secundario",
+    "15.0 A primario; 34.6 A secundario",
+    "150 A primario; 346.2 A secundario"
+   ],
+   "e": "Primario ≥ 1/3 × 150 = 50.0 A. Secundario ≥ (480 ÷ 208) × 1/3 × 150 = 2.308 × 50.0 = 115.4 A. Largo total no mayor de 25 ft."
+  },
+  "MC18": {
+   "q": "Un consultorio médico (centro de atención médica) tiene 40,000 VA de carga de tomacorrientes de uso general a 120 V. ¿Cuál es la carga de demanda según la Tabla 120.110?",
+   "o": [
+    "16,000 VA",
+    "25,000 VA",
+    "40,000 VA",
+    "8,000 VA"
+   ],
+   "e": "Tabla 120.110 (nueva en 2026): los primeros 10,000 VA al 100% + 30,000 × 20% = 16,000 VA."
+  },
+  "MC19": {
+   "q": "Una cocina comercial tiene seis equipos eléctricos de cocción: 14, 12, 10, 8, 6 y 5 kW. ¿Cuál es la carga de demanda (Tabla 120.56)?",
+   "o": [
+    "35.75 kW",
+    "55.00 kW",
+    "38.50 kW",
+    "26.00 kW"
+   ],
+   "e": "Total 55 kW. Tabla 120.56: 6 o más unidades = 65% → 35.75 kW. Revisión: no menos que los dos más grandes (14 + 12 = 26 kW). Use 35.75 kW."
+  },
+  "MC20": {
+   "q": "Una oficina tiene 30 dispositivos de cuatro tomacorrientes (cuádruples), cada uno en un solo yugo. ¿Qué carga se usa en el cálculo?",
+   "o": [
+    "10,800 VA",
+    "5,400 VA",
+    "21,600 VA",
+    "16,200 VA"
+   ],
+   "e": "120.14(I): cuatro o más tomacorrientes en un solo yugo = 90 VA por tomacorriente. 30 × 4 × 90 = 10,800 VA."
+  },
+  "MC21": {
+   "q": "Un alimentador alimenta 3 cargadores de EV de 48 A cada uno, sin manejo de carga. ¿Cuál es la capacidad estándar mínima del dispositivo de sobrecorriente del alimentador?",
+   "o": [
+    "200 A",
+    "175 A",
+    "150 A",
+    "60 A"
+   ],
+   "e": "625.41: los EVSE son cargas continuas. 3 × 48 = 144 A × 125% = 180.0 A → siguiente tamaño estándar 200 A (Tabla 240.6(A))."
+  },
+  "MC22": {
+   "q": "Una canaleta metálica (wireway) de 6 in. × 6 in.: ¿cuál es el área total máxima de la sección transversal de los conductores permitida?",
+   "o": [
+    "7.2 sq in.",
+    "14.4 sq in.",
+    "27 sq in.",
+    "36 sq in."
+   ],
+   "e": "376.22(A): 20% del área interior. 6 × 6 = 36 sq in. × 0.20 = 7.2 sq in."
+  },
+  "MC23": {
+   "q": "En la misma canaleta (wireway) de 6 in. × 6 in., ¿cuál es la ocupación máxima en un punto donde se hacen empalmes y derivaciones?",
+   "o": [
+    "27 sq in.",
+    "7.2 sq in.",
+    "18 sq in.",
+    "14.4 sq in."
+   ],
+   "e": "376.56(A): los conductores, empalmes y derivaciones no pueden pasar del 75% del área en ese punto: 36 × 0.75 = 27 sq in."
+  },
+  "MC24": {
+   "q": "Un compresor hermético tiene una corriente de carga nominal de 24 A. Aplicando 440.22(A) sin excepciones, ¿cuál es el breaker de tiempo inverso estándar máximo?",
+   "o": [
+    "40 A",
+    "45 A",
+    "50 A",
+    "30 A"
+   ],
+   "e": "175% × 24 = 42.0 A. La regla dice \"sin pasar de\", así que sin usar la Excepción No. 1 se baja a 40 A. (Con la Excepción No. 1 se permitiría el siguiente tamaño mayor, 45 A, pero el examen de PSI dice que no se usen las excepciones a menos que la pregunta lo indique.)"
+  },
+  "MC25": {
+   "q": "Un calentador eléctrico fijo de espacio de 15 kW, 480 V, trifásico. ¿Cuál es el dispositivo de sobrecorriente estándar mínimo del circuito ramal?",
+   "o": [
+    "25 A",
+    "20 A",
+    "40 A",
+    "35 A"
+   ],
+   "e": "I = 15,000 ÷ (1.732 × 480) = 18.0 A. 424.5: 125% → 22.6 A → siguiente tamaño estándar 25 A."
+  },
+  "MC26": {
+   "q": "Un alimentador alimenta tres motores trifásicos de 460 V: 40 hp, 25 hp y 10 hp (Design B). ¿Cuál es la ampacidad mínima de los conductores del alimentador?",
+   "o": [
+    "113.0 A",
+    "100.0 A",
+    "125.0 A",
+    "178.0 A"
+   ],
+   "e": "Tabla 430.250: 40 hp = 52 A, 25 hp = 34 A, 10 hp = 14 A. 430.24: 125% × 52 + 34 + 14 = 113.0 A."
+  },
+  "MC27": {
+   "q": "Para los mismos tres motores, el breaker del circuito ramal del motor de 40 hp es de 125 A (tiempo inverso). ¿Cuál es el breaker estándar máximo del alimentador (430.62(A))?",
+   "o": [
+    "150 A",
+    "175 A",
+    "125 A",
+    "250 A"
+   ],
+   "e": "430.62(A): el dispositivo de circuito ramal más grande, 125 A, + la FLC de los demás (34 + 14) = 173 A. El dispositivo del alimentador NO puede ser mayor que esto, así que se redondea hacia abajo: 150 A."
+  },
+  "MC28": {
+   "q": "Un circuito ramal con conductores de 115 A alimenta varios motores. Una derivación (tap) de 25 ft va a un motor. ¿Qué ampacidad mínima de la derivación exige 430.53(D)?",
+   "o": [
+    "38.3 A",
+    "11.5 A",
+    "115 A",
+    "143.8 A"
+   ],
+   "e": "430.53(D): una derivación de 25 ft necesita por lo menos 1/3 de la ampacidad de los conductores del circuito ramal: 115 ÷ 3 = 38.3 A (y no menos que lo que exige 430.22 para el motor)."
+  },
+  "MC29": {
+   "q": "Un generador trifásico de 100 kW, 480 V (factor de potencia unitario). ¿Qué ampacidad mínima se exige para los conductores desde las terminales del generador hasta el primer dispositivo de sobrecorriente?",
+   "o": [
+    "138.3 A",
+    "120.3 A",
+    "150.4 A",
+    "239.6 A"
+   ],
+   "e": "I = 100,000 ÷ (1.732 × 480) = 120.3 A. 445.13(A): 115% → 138.3 A."
+  },
+  "MC30": {
+   "q": "Un motor trifásico de jaula de ardilla de 30 hp, 460 V está protegido con fusibles de doble elemento con retardo de tiempo. ¿Cuál es la capacidad máxima del fusible usando la Tabla 430.52(C)(1), sin excepciones?",
+   "o": [
+    "70 A",
+    "80 A",
+    "110 A",
+    "100 A"
+   ],
+   "e": "Tabla 430.250: 30 hp a 460 V = 40 A. Tabla 430.52(C)(1): fusible de doble elemento al 175% → 70.0 A, que es un tamaño estándar (70 A)."
+  },
+  "MC31": {
+   "q": "Un motor trifásico de 50 hp, 460 V está protegido con un breaker de tiempo inverso. ¿Cuál es la ampacidad mínima de los conductores del circuito ramal y el breaker máximo (sin excepciones)?",
+   "o": [
+    "81.25 A; 150 A",
+    "81.25 A; 175 A",
+    "65 A; 150 A",
+    "74.75 A; 110 A"
+   ],
+   "e": "Tabla 430.250: 50 hp a 460 V = 65 A. 430.22: 65 × 1.25 = 81.25 A. Tabla 430.52(C)(1): 250% = 162.5 A → no es un tamaño estándar, así que sin la excepción se usa 150 A."
+  },
+  "MC32": {
+   "q": "¿Cuál es la capacidad mínima en amperes del medio de desconexión para un motor trifásico de 50 hp, 460 V?",
+   "o": [
+    "74.75 A",
+    "65 A",
+    "81.25 A",
+    "113.75 A"
+   ],
+   "e": "Tabla 430.250: 65 A. 430.110(A): por lo menos 115% → 65 × 1.15 = 74.75 A. El interruptor que usted instale debe tener por lo menos esta capacidad."
+  },
+  "MC33": {
+   "q": "Un parque de vehículos recreativos (RV) tiene 30 sitios, cada uno con suministro de 20 A y 30 A. ¿Cuál es la carga calculada de la acometida?",
+   "o": [
+    "45,360 VA",
+    "108,000 VA",
+    "44,280 VA",
+    "151,200 VA"
+   ],
+   "e": "120.130(A): 3,600 VA por sitio con 20 A y 30 A. 30 × 3,600 = 108,000 VA. Tabla 120.130(A): 25–35 sitios = 42% → 45,360 VA."
+  },
+  "MC34": {
+   "q": "Un alimentador de una marina alimenta 12 tomacorrientes de energía en muelle (shore power) de 50 A, 125/250 V (uno por atracadero). ¿Cuál es la demanda en amperes (Tabla 120.120)?",
+   "o": [
+    "480 A",
+    "540 A",
+    "600 A",
+    "420 A"
+   ],
+   "e": "Suma de las capacidades de los tomacorrientes: 12 × 50 = 600 A. Tabla 120.120 (antes Tabla 555.6): 9–14 tomacorrientes = 80% → 480 A."
+  },
+  "MC35": {
+   "q": "Un parque de casas móviles tiene 30 lotes. Usando 16,000 VA por lote, ¿cuál es la carga calculada del alimentador/acometida?",
+   "o": [
+    "115,200 VA",
+    "480,000 VA",
+    "120,000 VA",
+    "86,400 VA"
+   ],
+   "e": "120.141: 16,000 VA por lote × 30 = 480,000 VA. Tabla 120.141: 22–40 casas = 24% → 115,200 VA."
+  },
+  "MC36": {
+   "q": "Una casa móvil de 14 ft × 70 ft tiene dos circuitos para pequeños artefactos y un circuito de lavandería. ¿Cuál es la carga de alumbrado y artefactos por fase (leg) a 240 V (120.140(A))?",
+   "o": [
+    "18.98 A",
+    "31.00 A",
+    "37.95 A",
+    "17.55 A"
+   ],
+   "e": "Alumbrado 14 × 70 × 3 VA = 2,940 VA; pequeños artefactos 2 × 1,500 = 3,000; lavandería 1,500; total 7,440 VA. Los primeros 3,000 al 100% + 4,440 × 35% = 4,554 VA ÷ 240 = 18.98 A por fase."
+  },
+  "MC37": {
+   "q": "Una fuente individual alimenta un motor de bomba contra incendios con corriente de rotor bloqueado de 520 A y una bomba jockey con 3 A de FLC (sin otras cargas). ¿Cuál es el dispositivo de sobrecorriente estándar mínimo?",
+   "o": [
+    "600 A",
+    "500 A",
+    "700 A",
+    "150 A"
+   ],
+   "e": "695.5(B)(2)(a)(1): llevar indefinidamente 520 + 3 = 523 A. No es un tamaño estándar, así que se usa el siguiente tamaño estándar: 600 A."
+  },
+  "MC38": {
+   "q": "Cuatro cargadores de EV de 80 A están controlados por un sistema de control de potencia listado, ajustado para limitar el total a 160 A. ¿Qué ampacidad mínima se exige para el alimentador?",
+   "o": [
+    "200 A",
+    "400 A",
+    "160 A",
+    "100 A"
+   ],
+   "e": "625.42(A): la carga del alimentador es el máximo que permite el PCS (160 A). 625.41: carga continua → 160 × 1.25 = 200 A. Sin el PCS sería 4 × 80 × 1.25 = 400 A."
+  }
+ }
+}

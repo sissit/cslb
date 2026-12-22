@@ -1,0 +1,1216 @@
+{
+ "areas": {
+  "1": "Definiciones, teoría y planos",
+  "2": "Acometidas, equipo de acometida y sistemas derivados separadamente",
+  "3": "Alimentadores",
+  "4": "Circuitos ramales y conductores",
+  "5": "Métodos y materiales de alambrado",
+  "6": "Equipos y dispositivos",
+  "7": "Motores y generadores",
+  "8": "Dispositivos de control y medios de desconexión",
+  "9": "Ocupaciones, equipos y condiciones especiales",
+  "10": "Energía renovable"
+ },
+ "q": {
+  "K01": {
+   "q": "El equipo al que se puede llegar rápidamente para operarlo o inspeccionarlo, sin tener que pasar por encima de obstáculos ni usar una escalera portátil, se describe en el Artículo 100 como:",
+   "o": [
+    "Fácilmente accesible",
+    "Accesible",
+    "A la vista de",
+    "Expuesto"
+   ],
+   "e": "El Artículo 100 define \"accesible, fácilmente\" de esta manera. \"Accesible\" a secas solo significa que usted puede llegar a él, aunque tenga que quitar una tapa o usar una escalera."
+  },
+  "K02": {
+   "q": "Una carga en la que se espera que la corriente máxima continúe por 3 horas o más es una:",
+   "o": [
+    "Carga continua",
+    "Carga de demanda",
+    "Carga conectada",
+    "Carga no coincidente"
+   ],
+   "e": "El Artículo 100 define la carga continua como aquella que se espera que funcione a corriente máxima por 3 horas o más. Las cargas continuas se dimensionan al 125%."
+  },
+  "K03": {
+   "q": "El conductor de un sistema o circuito que se pone a tierra intencionalmente, como el neutro, se llama:",
+   "o": [
+    "Conductor puesto a tierra",
+    "Conductor de puesta a tierra",
+    "Conductor de puesta a tierra de equipos",
+    "Puente de unión"
+   ],
+   "e": "El conductor puesto a tierra es un conductor que lleva corriente y que se conecta a tierra intencionalmente (muchas veces es el neutro). El conductor de puesta a tierra de equipos es el conductor verde o desnudo que une las partes metálicas."
+  },
+  "K04": {
+   "q": "En la acometida, la conexión entre el conductor puesto a tierra (neutro) y el conductor de puesta a tierra de equipos se hace con el:",
+   "o": [
+    "Puente de unión principal",
+    "Puente de unión del sistema",
+    "Conductor del electrodo de puesta a tierra",
+    "Puente de unión del lado de suministro"
+   ],
+   "e": "El puente de unión principal conecta el conductor puesto a tierra con el conductor de puesta a tierra de equipos en la acometida. El puente de unión del sistema hace el mismo trabajo en un sistema derivado separadamente, como un transformador."
+  },
+  "K05": {
+   "q": "En un circuito en serie con tres resistencias, ¿cuál afirmación es correcta?",
+   "o": [
+    "La misma corriente pasa por cada resistencia",
+    "El mismo voltaje hay en cada resistencia",
+    "La resistencia total es menor que la resistencia más pequeña",
+    "La corriente se divide entre las resistencias"
+   ],
+   "e": "En un circuito en serie hay un solo camino, así que la corriente es la misma en todas partes. El voltaje se divide entre las resistencias, y la resistencia total es la suma de todas ellas."
+  },
+  "K06": {
+   "q": "Los conductores de la acometida aérea (300 V a tierra o menos) sobre una entrada de vehículos residencial que no tiene tráfico de camiones deben tener un espacio libre mínimo de:",
+   "o": [
+    "12 ft",
+    "10 ft",
+    "15 ft",
+    "18 ft"
+   ],
+   "e": "La sección 230.24(B) fija 12 ft sobre propiedades residenciales y entradas de vehículos a 300 V a tierra o menos. Son 10 ft sobre aceras y 18 ft sobre calles y carreteras públicas."
+  },
+  "K07": {
+   "q": "El medio de desconexión de la acometida para una vivienda unifamiliar debe tener una capacidad nominal de por lo menos:",
+   "o": [
+    "100 A",
+    "60 A",
+    "125 A",
+    "200 A"
+   ],
+   "e": "La sección 230.79(C) exige un medio de desconexión de acometida de mínimo 100 A, de 3 hilos, para una vivienda unifamiliar."
+  },
+  "K08": {
+   "q": "Según el NEC 2026, el medio de desconexión de emergencia exigido para las acometidas de viviendas de una y dos familias debe estar ubicado:",
+   "o": [
+    "Afuera, fácilmente accesible, en la vivienda o a la vista de ella",
+    "Adentro de la casa, al lado del panel",
+    "En el garaje, a por lo menos 6 ft de la puerta",
+    "Solo en el poste de la compañía eléctrica"
+   ],
+   "e": "El NEC 2026 pasó las antiguas reglas del medio de desconexión de emergencia de 230.85 a 230.70. El medio de desconexión debe estar afuera y ser fácilmente accesible, en la vivienda o a la vista de ella, y marcado como desconexión de emergencia."
+  },
+  "K09": {
+   "q": "¿Qué largo mínimo debe tener un electrodo de puesta a tierra de varilla o de tubo?",
+   "o": [
+    "8 ft",
+    "6 ft",
+    "10 ft",
+    "5 ft"
+   ],
+   "e": "La sección 250.52(A)(5) exige que los electrodos de varilla y de tubo tengan por lo menos 8 ft de largo."
+  },
+  "K10": {
+   "q": "Si un solo electrodo de varilla no tiene una resistencia a tierra de 25 ohms o menos, el instalador debe:",
+   "o": [
+    "Agregar un electrodo suplementario",
+    "Usar solamente una varilla más larga",
+    "Unirlo a la tubería de gas",
+    "Nada; una sola varilla siempre es suficiente"
+   ],
+   "e": "La sección 250.53(A)(2) exige un electrodo suplementario a menos que la varilla sola mida 25 ohms o menos."
+  },
+  "K11": {
+   "q": "Cuando se usan dos electrodos de varilla, deben estar separados por lo menos:",
+   "o": [
+    "6 ft entre sí",
+    "3 ft entre sí",
+    "8 ft entre sí",
+    "10 ft entre sí"
+   ],
+   "e": "La sección 250.53(A)(3) exige que los electrodos de varilla estén separados por lo menos 6 ft. Separarlos más funciona mejor."
+  },
+  "K12": {
+   "q": "Un electrodo empotrado en concreto hecho de cobre desnudo debe tener por lo menos:",
+   "o": [
+    "20 ft de calibre 4 AWG o mayor",
+    "10 ft de calibre 6 AWG o mayor",
+    "20 ft de calibre 6 AWG o mayor",
+    "8 ft de calibre 2 AWG o mayor"
+   ],
+   "e": "La sección 250.52(A)(3) exige por lo menos 20 ft de cobre desnudo no menor de 4 AWG (o varilla de refuerzo de 1/2 in.) empotrado en concreto cerca del fondo de la zapata."
+  },
+  "K13": {
+   "q": "Una tubería metálica subterránea de agua puede servir como electrodo de puesta a tierra solo si está en contacto directo con la tierra por lo menos:",
+   "o": [
+    "10 ft",
+    "5 ft",
+    "8 ft",
+    "20 ft"
+   ],
+   "e": "La sección 250.52(A)(1) exige 10 ft o más de tubería metálica de agua en contacto directo con la tierra. Además debe complementarse con otro electrodo (250.53(D))."
+  },
+  "K14": {
+   "q": "El medio de desconexión de la acometida debe instalarse en un lugar fácilmente accesible:",
+   "o": [
+    "Lo más cerca del punto donde los conductores de acometida entran al edificio",
+    "A no más de 25 ft del medidor",
+    "En cualquier cuarto del edificio",
+    "Solo en la pared exterior"
+   ],
+   "e": "La sección 230.70 exige el medio de desconexión de la acometida en un lugar fácilmente accesible, afuera o adentro, lo más cerca del punto de entrada de los conductores de acometida."
+  },
+  "K15": {
+   "q": "En un transformador que crea un sistema derivado separadamente, el neutro se conecta al conductor de puesta a tierra de equipos con el:",
+   "o": [
+    "Puente de unión del sistema",
+    "Puente de unión principal",
+    "Puente de unión de equipos",
+    "Solo el conductor del electrodo de puesta a tierra"
+   ],
+   "e": "Para un sistema derivado separadamente, la sección 250.30(A)(1) exige un puente de unión del sistema. El puente de unión principal se usa en la acometida."
+  },
+  "K16": {
+   "q": "Un alimentador que alimenta cargas continuas y no continuas debe tener una ampacidad de por lo menos:",
+   "o": [
+    "125% de la carga continua más 100% de la carga no continua",
+    "100% de todas las cargas",
+    "125% de todas las cargas",
+    "80% de la carga continua"
+   ],
+   "e": "La sección 215.2(A)(1) dimensiona los conductores del alimentador al 125% de la carga continua más el 100% de la carga no continua."
+  },
+  "K17": {
+   "q": "Un conductor de cobre de puesta a tierra de equipos para un alimentador protegido por un breaker de 200 A debe ser por lo menos:",
+   "o": [
+    "6 AWG",
+    "8 AWG",
+    "4 AWG",
+    "3 AWG"
+   ],
+   "e": "La Tabla 250.122 indica 6 AWG de cobre (4 AWG de aluminio) para un dispositivo de sobrecorriente de 200 A."
+  },
+  "K18": {
+   "q": "Por regla general, un edificio alimentado por un alimentador puede recibir:",
+   "o": [
+    "Solo un alimentador o circuito ramal",
+    "Hasta tres alimentadores",
+    "Cualquier número de alimentadores",
+    "Dos alimentadores de paneles diferentes"
+   ],
+   "e": "La sección 225.30 permite solo un alimentador o circuito ramal a un edificio, con excepciones listadas como bombas contra incendio y sistemas de emergencia."
+  },
+  "K19": {
+   "q": "El medio de desconexión para un edificio separado alimentado por un alimentador debe estar ubicado:",
+   "o": [
+    "En un lugar fácilmente accesible, lo más cerca del punto de entrada de los conductores",
+    "Solo en la casa principal",
+    "A no más de 100 ft del edificio",
+    "En un poste de la compañía eléctrica"
+   ],
+   "e": "La sección 225.32 exige el medio de desconexión en un lugar fácilmente accesible, afuera o adentro, lo más cerca del punto de entrada de los conductores."
+  },
+  "K20": {
+   "q": "La nota informativa del NEC sobre caída de voltaje recomienda un máximo de aproximadamente ___ en un alimentador, y ___ en total para alimentador más circuito ramal.",
+   "o": [
+    "3%; 5%",
+    "5%; 3%",
+    "2%; 4%",
+    "1%; 3%"
+   ],
+   "e": "La nota informativa de 215.2 sugiere aproximadamente 3% en alimentadores y 5% para alimentadores y circuitos ramales juntos. Es una recomendación, no un requisito."
+  },
+  "K21": {
+   "q": "Usando la columna de 75°C de la Tabla 310.16, la ampacidad del cobre THHN calibre 12 AWG es:",
+   "o": [
+    "25 A",
+    "20 A",
+    "30 A",
+    "35 A"
+   ],
+   "e": "La Tabla 310.16 da para 12 AWG de cobre 20 A (60°C), 25 A (75°C) y 30 A (90°C). Por lo general las terminales lo limitan a la columna de 60°C o de 75°C."
+  },
+  "K22": {
+   "q": "A menos que se permita específicamente en otra parte, la protección contra sobrecorriente para conductores de cobre de 12 AWG no puede pasar de:",
+   "o": [
+    "20 A",
+    "25 A",
+    "30 A",
+    "15 A"
+   ],
+   "e": "La sección 240.4(D) limita el cobre 14 AWG a 15 A, el cobre 12 AWG a 20 A y el cobre 10 AWG a 30 A."
+  },
+  "K23": {
+   "q": "Los tomacorrientes de la encimera (mostrador) de la cocina de una vivienda deben alimentarse con por lo menos:",
+   "o": [
+    "Dos circuitos ramales de 20 A para pequeños artefactos",
+    "Un circuito ramal de 20 A",
+    "Dos circuitos ramales de 15 A",
+    "Un circuito ramal de 30 A"
+   ],
+   "e": "Las secciones 210.11(C)(1) y 210.52(B) exigen por lo menos dos circuitos ramales de 20 A para pequeños artefactos para los tomacorrientes de la encimera de la cocina."
+  },
+  "K24": {
+   "q": "Las salidas de tomacorriente del baño de una vivienda deben alimentarse con por lo menos un circuito ramal de:",
+   "o": [
+    "20 A",
+    "15 A",
+    "30 A",
+    "25 A"
+   ],
+   "e": "La sección 210.11(C)(3) exige por lo menos un circuito ramal de 20 A para las salidas de tomacorriente del baño."
+  },
+  "K25": {
+   "q": "En las áreas habitables de una vivienda, los tomacorrientes deben colocarse de modo que ningún punto a lo largo de la línea del piso de una pared quede a más de ___ de un tomacorriente.",
+   "o": [
+    "6 ft",
+    "12 ft",
+    "4 ft",
+    "8 ft"
+   ],
+   "e": "La sección 210.52(A)(1) es la regla de los 6 ft: ningún punto de la línea de la pared puede estar a más de 6 ft de un tomacorriente, así que quedan a no más de 12 ft uno del otro."
+  },
+  "K26": {
+   "q": "Los tomacorrientes de la encimera de la cocina a lo largo de una pared deben colocarse de modo que ningún punto de la línea de la pared quede a más de ___ de un tomacorriente.",
+   "o": [
+    "24 in.",
+    "36 in.",
+    "48 in.",
+    "12 in."
+   ],
+   "e": "La sección 210.52(C)(1) exige que ningún punto a lo largo de la línea de la pared de la encimera quede a más de 24 in. (medido horizontalmente) de un tomacorriente."
+  },
+  "K27": {
+   "q": "Un tomacorriente de baño debe instalarse a no más de ___ del borde exterior de cada lavamanos.",
+   "o": [
+    "3 ft",
+    "2 ft",
+    "4 ft",
+    "6 ft"
+   ],
+   "e": "La sección 210.52(D) exige por lo menos un tomacorriente a no más de 3 ft del borde exterior de cada lavamanos."
+  },
+  "K28": {
+   "q": "¿Qué capacidad del dispositivo de sobrecorriente del circuito ramal se requiere para una carga continua de 16 A?",
+   "o": [
+    "Por lo menos 20 A",
+    "Por lo menos 16 A",
+    "Por lo menos 15 A",
+    "Por lo menos 25 A"
+   ],
+   "e": "La sección 210.20(A) exige que el dispositivo de sobrecorriente sea por lo menos el 125% de la carga continua: 16 A × 1.25 = 20 A."
+  },
+  "K29": {
+   "q": "En un circuito ramal multiconductor, los conductores no puestos a tierra deben:",
+   "o": [
+    "Abrirse al mismo tiempo con un medio de desconexión simultáneo",
+    "Tener cada uno solo un interruptor unipolar separado",
+    "Compartir un solo conductor no puesto a tierra",
+    "Estar en la misma fase"
+   ],
+   "e": "La sección 210.4(B) exige un medio que desconecte al mismo tiempo todos los conductores no puestos a tierra de un circuito ramal multiconductor, como un breaker de 2 polos o un amarre de manijas (handle tie)."
+  },
+  "K30": {
+   "q": "En un circuito ramal de 20 A con dos o más tomacorrientes, los tomacorrientes pueden ser de:",
+   "o": [
+    "15 A o 20 A",
+    "Solo 20 A",
+    "Solo 30 A",
+    "Solo 15 A"
+   ],
+   "e": "La Tabla 210.21(B)(3) permite tomacorrientes de 15 A o 20 A en un circuito de 20 A que tiene más de un tomacorriente."
+  },
+  "K31": {
+   "q": "La protección AFCI para circuitos ramales de 120 V, 15 A y 20 A en los dormitorios de una vivienda la exige la sección:",
+   "o": [
+    "210.12",
+    "210.8",
+    "406.4",
+    "250.122"
+   ],
+   "e": "La sección 210.12 cubre la protección con interruptor de circuito por falla de arco (AFCI), incluyendo dormitorios y la mayoría de los demás cuartos de la vivienda. La sección 210.8 cubre el GFCI."
+  },
+  "K32": {
+   "q": "El NEC 2026 agrega circuitos ramales de 10 A. Se permite que alimenten:",
+   "o": [
+    "Solo salidas de iluminación y ciertos extractores de aire de viviendas",
+    "Tomacorrientes de uso general",
+    "Tomacorrientes de la encimera de la cocina",
+    "Cualquier carga menor de 1,200 VA"
+   ],
+   "e": "Nuevo en 2026, la sección 210.23(A) permite circuitos ramales de 10 A solo para salidas de iluminación y extractores de aire de baño o lavandería de viviendas en esos circuitos de iluminación, nunca para tomacorrientes."
+  },
+  "K33": {
+   "q": "Los conductores se pueden instalar en paralelo cuando son de calibre:",
+   "o": [
+    "1/0 AWG y mayores",
+    "1 AWG y mayores",
+    "2/0 AWG y mayores",
+    "4 AWG y mayores"
+   ],
+   "e": "La sección 310.10(G) por lo general permite conductores en paralelo de calibre 1/0 AWG y mayores, con el mismo largo, material, calibre, aislamiento y forma de terminación."
+  },
+  "K34": {
+   "q": "Según el NEC 2026, la carga de alumbrado general de una vivienda que se usa para contar el número de circuitos ramales es:",
+   "o": [
+    "3 VA por sq ft",
+    "2 VA por sq ft",
+    "1 VA por sq ft",
+    "3.5 VA por sq ft"
+   ],
+   "e": "La sección 120.13 todavía usa 3 VA por sq ft para calcular el número de circuitos ramales. El cálculo de alimentador y acometida (120.41) ahora usa 2 VA por sq ft."
+  },
+  "K35": {
+   "q": "Las salidas de tomacorriente de lavandería en una vivienda deben alimentarse con por lo menos un circuito ramal de:",
+   "o": [
+    "20 A",
+    "15 A",
+    "30 A",
+    "40 A"
+   ],
+   "e": "La sección 210.11(C)(2) exige por lo menos un circuito ramal de 20 A para las salidas de tomacorriente de lavandería."
+  },
+  "K36": {
+   "q": "El cable tipo NM debe asegurarse a no más de ___ de cada caja y a intervalos que no pasen de ___.",
+   "o": [
+    "12 in.; 4 1/2 ft",
+    "8 in.; 4 1/2 ft",
+    "12 in.; 6 ft",
+    "18 in.; 3 ft"
+   ],
+   "e": "La sección 334.30 exige que el cable NM se asegure a no más de 12 in. de cada caja y a intervalos de no más de 4 1/2 ft."
+  },
+  "K37": {
+   "q": "El EMT debe sujetarse firmemente a no más de ___ de cada caja y por lo menos cada ___.",
+   "o": [
+    "3 ft; 10 ft",
+    "12 in.; 4 1/2 ft",
+    "3 ft; 6 ft",
+    "5 ft; 10 ft"
+   ],
+   "e": "La sección 358.30(A) exige que el EMT se sujete a no más de 3 ft de cada caja de salida, caja de empalmes o accesorio, y por lo menos cada 10 ft."
+  },
+  "K38": {
+   "q": "Entre puntos de halado, un tramo de tubo conduit no puede tener más del equivalente a:",
+   "o": [
+    "Cuatro curvas de un cuarto (360° en total)",
+    "Tres curvas de un cuarto (270° en total)",
+    "Seis curvas de un cuarto",
+    "Dos curvas de un cuarto"
+   ],
+   "e": "Los artículos de canalizaciones (por ejemplo 344.26 y 358.26) limitan las curvas entre puntos de halado a 360° en total."
+  },
+  "K39": {
+   "q": "Cuando un cable pasa por un agujero taladrado en un montante (stud) de madera, el borde del agujero debe quedar a por lo menos ___ del borde más cercano, o se requiere una placa de acero.",
+   "o": [
+    "1 1/4 in.",
+    "1 in.",
+    "1 1/2 in.",
+    "3/4 in."
+   ],
+   "e": "La sección 300.4(A)(1) exige 1 1/4 in. desde el borde del miembro de la estructura. Si queda más cerca, proteja el cable con una placa de acero de por lo menos 1/16 in. de grueso."
+  },
+  "K40": {
+   "q": "Por regla general, el recubrimiento (profundidad) mínimo para cable de enterramiento directo (que no esté debajo de un edificio, losa o entrada de vehículos) es:",
+   "o": [
+    "24 in.",
+    "12 in.",
+    "18 in.",
+    "6 in."
+   ],
+   "e": "La Tabla 300.5, Columna 1, exige 24 in. de recubrimiento para cables o conductores de enterramiento directo en lugares generales."
+  },
+  "K41": {
+   "q": "Las canalizaciones deben instalarse como un sistema completo:",
+   "o": [
+    "Antes de instalar los conductores",
+    "Después de halar los conductores",
+    "Solo en trabajos subterráneos",
+    "Solo en lugares mojados"
+   ],
+   "e": "La sección 300.18(A) exige que las canalizaciones se instalen completas entre los puntos de salida, de empalme o de unión antes de instalar los conductores."
+  },
+  "K42": {
+   "q": "En los cálculos de ocupación de cajas, cada conductor de 12 AWG cuenta como:",
+   "o": [
+    "2.25 cu in.",
+    "2.00 cu in.",
+    "2.50 cu in.",
+    "3.00 cu in."
+   ],
+   "e": "La Tabla 314.16(B) da 2.00 cu in. para 14 AWG, 2.25 para 12 AWG, 2.50 para 10 AWG y 3.00 para 8 AWG."
+  },
+  "K43": {
+   "q": "En la ocupación de cajas, un tomacorriente o interruptor montado en un solo yugo cuenta como:",
+   "o": [
+    "Dos conductores, según el conductor más grande conectado a él",
+    "Un conductor",
+    "Cero conductores",
+    "Cuatro conductores"
+   ],
+   "e": "La sección 314.16(B)(4) cuenta cada yugo o soporte como dos conductores, según el conductor más grande conectado al dispositivo."
+  },
+  "K44": {
+   "q": "En la ocupación de cajas, todos los conductores de puesta a tierra de equipos que hay en la caja juntos cuentan como:",
+   "o": [
+    "Un conductor, según el más grande",
+    "Un conductor cada uno",
+    "Cero conductores",
+    "Dos conductores"
+   ],
+   "e": "La sección 314.16(B)(5) cuenta todos los conductores de puesta a tierra de equipos juntos como un solo conductor, según el más grande. Algunos conductores de tierra aislada suman uno más."
+  },
+  "K45": {
+   "q": "En una pared de material no combustible, como concreto o azulejo, una caja puede quedar rebajada de la superficie terminada no más de:",
+   "o": [
+    "1/4 in.",
+    "1/8 in.",
+    "1/2 in.",
+    "Debe quedar al ras"
+   ],
+   "e": "La sección 314.20 permite que la caja quede rebajada hasta 1/4 in. en paredes no combustibles. En paredes combustibles, como de madera, la caja debe quedar al ras o sobresalir."
+  },
+  "K46": {
+   "q": "En cada caja, los conductores deben tener por lo menos ___ de longitud libre, y sobresalir por lo menos ___ fuera de la abertura.",
+   "o": [
+    "6 in.; 3 in.",
+    "4 in.; 2 in.",
+    "8 in.; 4 in.",
+    "12 in.; 6 in."
+   ],
+   "e": "La sección 300.14 exige por lo menos 6 in. de conductor libre en cada caja, y si la abertura mide menos de 8 in., por lo menos 3 in. deben sobresalir de ella."
+  },
+  "K47": {
+   "q": "Para tres o más conductores en una canalización, el porcentaje máximo de ocupación es:",
+   "o": [
+    "40%",
+    "53%",
+    "31%",
+    "60%"
+   ],
+   "e": "La Tabla 1 del Capítulo 9 permite 53% para un conductor, 31% para dos y 40% para tres o más."
+  },
+  "K48": {
+   "q": "El tubo conduit metálico flexible debe asegurarse a no más de ___ de cada caja y a intervalos que no pasen de ___.",
+   "o": [
+    "12 in.; 4 1/2 ft",
+    "3 ft; 10 ft",
+    "18 in.; 6 ft",
+    "6 in.; 3 ft"
+   ],
+   "e": "La sección 348.30(A) exige que el FMC se asegure a no más de 12 in. de cada caja y a intervalos de no más de 4 1/2 ft."
+  },
+  "K49": {
+   "q": "Para un panel de distribución de 120/240 V con partes energizadas expuestas en un lado y sin partes puestas a tierra en el otro (Condición 1), la profundidad mínima del espacio de trabajo es:",
+   "o": [
+    "3 ft",
+    "3 1/2 ft",
+    "4 ft",
+    "2 1/2 ft"
+   ],
+   "e": "La Tabla 110.26(A)(1) exige 3 ft para 0–150 V a tierra en la Condición 1. Las Condiciones 2 y 3 también son 3 ft a este voltaje."
+  },
+  "K50": {
+   "q": "El espacio de trabajo delante del equipo eléctrico debe tener por lo menos ___ de ancho, o el ancho del equipo, lo que sea mayor.",
+   "o": [
+    "30 in.",
+    "24 in.",
+    "36 in.",
+    "42 in."
+   ],
+   "e": "La sección 110.26(A)(2) exige un ancho de 30 in. o el ancho del equipo, lo que sea mayor."
+  },
+  "K51": {
+   "q": "La altura libre mínima en el espacio de trabajo alrededor del equipo de acometida y de los paneles de distribución es:",
+   "o": [
+    "6 1/2 ft",
+    "6 ft",
+    "7 ft",
+    "8 ft"
+   ],
+   "e": "La sección 110.26(A)(3) exige 6 1/2 ft (2.0 m) de altura libre, o la altura del equipo si es más alto."
+  },
+  "K52": {
+   "q": "El centro del agarre de la palanca de operación de un breaker en su posición más alta no puede estar a más de ___ sobre el piso.",
+   "o": [
+    "6 ft 7 in.",
+    "6 ft",
+    "7 ft",
+    "5 ft 6 in."
+   ],
+   "e": "Las secciones 240.24(A) y 404.8(A) limitan el centro del agarre de la palanca de operación a 6 ft 7 in. sobre el piso o la plataforma de trabajo."
+  },
+  "K53": {
+   "q": "¿Cuál de estas NO es una capacidad estándar en amperes para fusibles y breakers de tiempo inverso?",
+   "o": [
+    "75 A",
+    "70 A",
+    "80 A",
+    "110 A"
+   ],
+   "e": "La sección 240.6(A) lista 70, 80, 90, 100 y 110 A como tamaños estándar, pero no 75 A."
+  },
+  "K54": {
+   "q": "En un clóset de ropa, ¿cuál luminaria NO está permitida?",
+   "o": [
+    "Luminaria incandescente con lámpara abierta o parcialmente encerrada",
+    "Luminaria LED montada en superficie",
+    "Luminaria fluorescente empotrada con lente sólido",
+    "Luminaria montada en superficie con lámpara completamente encerrada"
+   ],
+   "e": "La sección 410.16(B) prohíbe en los clósets de ropa las luminarias incandescentes con lámparas abiertas o parcialmente encerradas, y las luminarias colgantes."
+  },
+  "K55": {
+   "q": "Cada circuito de un panel de distribución debe identificarse con un directorio de circuitos legible que describa su:",
+   "o": [
+    "Propósito o uso claro, evidente y específico",
+    "Solo el calibre del cable",
+    "Nombre del instalador",
+    "Fecha de instalación"
+   ],
+   "e": "La sección 408.4(A) exige que cada circuito se identifique de forma legible en cuanto a su propósito o uso claro, evidente y específico."
+  },
+  "K56": {
+   "q": "No se permiten luminarias conectadas con cordón ni colgantes a menos de ___ horizontalmente y ___ verticalmente desde la parte de arriba del borde de una bañera.",
+   "o": [
+    "3 ft; 8 ft",
+    "6 ft; 8 ft",
+    "3 ft; 6 ft",
+    "5 ft; 10 ft"
+   ],
+   "e": "La sección 410.10(D) prohíbe luminarias conectadas con cordón, colgantes, iluminación de riel y ventiladores de techo a menos de 3 ft horizontalmente y 8 ft verticalmente del borde de la bañera o del umbral de la ducha."
+  },
+  "K57": {
+   "q": "Donde los interruptores controlan cargas de iluminación, por lo general el conductor puesto a tierra (neutro) debe:",
+   "o": [
+    "Estar disponible en el lugar del interruptor",
+    "Omitirse para ahorrar cable",
+    "Interrumpirse junto con el vivo",
+    "Instalarse solo para interruptores de 3 vías"
+   ],
+   "e": "La sección 404.2(C) por lo general exige el conductor puesto a tierra en los lugares de los interruptores para que se puedan instalar controles electrónicos, como sensores de ocupación."
+  },
+  "K58": {
+   "q": "Según el NEC 2026, las reglas generales para tomacorrientes y otros dispositivos de alambrado se encuentran en:",
+   "o": [
+    "Artículo 406, Parte III",
+    "Artículo 404, Parte III",
+    "Artículo 210, Parte I",
+    "Artículo 410"
+   ],
+   "e": "El NEC 2026 pasó las reglas de dispositivos de alambrado a una nueva Parte III del Artículo 406. El Artículo 404 ahora cubre solo interruptores."
+  },
+  "K59": {
+   "q": "Los tomacorrientes de 15 A y 20 A, 125 V instalados en un lugar mojado deben tener una envolvente (cubierta) que sea:",
+   "o": [
+    "A prueba de intemperie, esté o no esté conectada la clavija",
+    "A prueba de intemperie solo cuando la tapa está cerrada",
+    "Solo a prueba de lluvia",
+    "De metal"
+   ],
+   "e": "El NEC exige una cubierta \"en uso\" (de servicio extra pesado) para estos tomacorrientes en lugares mojados, para que sigan a prueba de intemperie con una clavija conectada."
+  },
+  "K60": {
+   "q": "Un calentador de agua eléctrico fijo de 120 galones o menos se considera una:",
+   "o": [
+    "Carga continua, así que el circuito ramal se dimensiona al 125%",
+    "Carga no continua",
+    "Carga de motor",
+    "Carga de demanda al 75%"
+   ],
+   "e": "La sección 422.13 trata los calentadores de agua de almacenamiento de 120 galones o menos como cargas continuas, así que la capacidad del circuito ramal debe ser por lo menos el 125% de la placa de datos."
+  },
+  "K61": {
+   "q": "Para dimensionar los conductores y la protección del circuito ramal de un motor (excepto las sobrecargas), la corriente del motor se toma de:",
+   "o": [
+    "Las tablas del NEC (430.247–430.250)",
+    "La placa de datos del motor",
+    "Una lectura con amperímetro de gancho",
+    "El catálogo del fabricante"
+   ],
+   "e": "La sección 430.6(A)(1) exige la corriente a plena carga de las tablas, no la de la placa de datos, para conductores, protección contra cortocircuito y medios de desconexión. Las sobrecargas usan la placa de datos."
+  },
+  "K62": {
+   "q": "Los conductores del circuito ramal para un solo motor de servicio continuo deben tener una ampacidad de por lo menos:",
+   "o": [
+    "125% de la corriente a plena carga del motor según la tabla",
+    "100% de la corriente de la placa de datos",
+    "150% de la corriente a plena carga según la tabla",
+    "250% de la corriente a plena carga según la tabla"
+   ],
+   "e": "La sección 430.22 exige el 125% de la corriente a plena carga de las tablas."
+  },
+  "K63": {
+   "q": "Un motor con factor de servicio de 1.15 necesita protección separada contra sobrecarga ajustada a no más de:",
+   "o": [
+    "125% de la corriente a plena carga de la placa de datos",
+    "115% de la placa de datos",
+    "140% de la placa de datos",
+    "100% de la corriente de la tabla"
+   ],
+   "e": "La sección 430.32(A)(1) permite el 125% de la corriente a plena carga de la placa de datos para motores con factor de servicio de 1.15 o más (115% para los demás)."
+  },
+  "K64": {
+   "q": "Un medio de desconexión que está \"a la vista de\" un motor debe ser visible y estar a no más de ___ de él.",
+   "o": [
+    "50 ft",
+    "25 ft",
+    "75 ft",
+    "100 ft"
+   ],
+   "e": "El Artículo 100 define \"a la vista de\" como visible y a no más de 50 ft de distancia."
+  },
+  "K65": {
+   "q": "Para un motor de jaula de ardilla, el ajuste máximo de un breaker de tiempo inverso para la protección del circuito ramal contra cortocircuito es por lo general:",
+   "o": [
+    "250% de la corriente a plena carga",
+    "175% de la corriente a plena carga",
+    "300% de la corriente a plena carga",
+    "800% de la corriente a plena carga"
+   ],
+   "e": "La Tabla 430.52(C)(1) da 250% para breakers de tiempo inverso, 175% para fusibles de doble elemento y 300% para fusibles sin retardo de tiempo (la mayoría de los motores)."
+  },
+  "K66": {
+   "q": "Para la mayoría de los motores de CA, la capacidad máxima de un fusible de doble elemento (con retardo de tiempo) usado como protección del circuito ramal contra cortocircuito es por lo general:",
+   "o": [
+    "175% de la corriente a plena carga",
+    "250% de la corriente a plena carga",
+    "125% de la corriente a plena carga",
+    "300% de la corriente a plena carga"
+   ],
+   "e": "La Tabla 430.52(C)(1) da 175% para fusibles de doble elemento con retardo de tiempo para la mayoría de los motores de CA."
+  },
+  "K67": {
+   "q": "Los conductores que alimentan varios motores deben tener una ampacidad de por lo menos:",
+   "o": [
+    "125% de la FLC del motor más grande más la suma de la FLC de los demás motores",
+    "125% de la suma de todos los motores",
+    "100% de la suma de todos los motores",
+    "Solo la FLC del motor más grande"
+   ],
+   "e": "La sección 430.24 exige el 125% de la corriente a plena carga (FLC) del motor de mayor capacidad más la suma de los demás (más otras cargas)."
+  },
+  "K68": {
+   "q": "Por lo general, el medio de desconexión de un motor debe tener su capacidad nominal en:",
+   "o": [
+    "Caballos de fuerza (hp)",
+    "Solo kilowatts",
+    "Solo volt-amperes",
+    "Kilovolt-amperes"
+   ],
+   "e": "La sección 430.109(A) exige que el medio de desconexión sea un interruptor de circuito de motor listado con capacidad en caballos de fuerza, un breaker de caja moldeada listado, u otro tipo que la sección permita."
+  },
+  "K69": {
+   "q": "Cada medio de desconexión debe estar marcado de forma legible para indicar:",
+   "o": [
+    "Su propósito, a menos que esté ubicado y dispuesto de modo que el propósito sea evidente",
+    "El número de licencia del instalador",
+    "El calibre del cable",
+    "La fecha de instalación"
+   ],
+   "e": "La sección 110.22(A) exige que cada medio de desconexión esté marcado para mostrar su propósito, a menos que sea evidente."
+  },
+  "K70": {
+   "q": "El medio de desconexión para un equipo de aire acondicionado debe estar:",
+   "o": [
+    "A la vista del equipo y fácilmente accesible desde él",
+    "Solo adentro de la casa",
+    "Solo en el panel de la acometida",
+    "A no más de 100 ft"
+   ],
+   "e": "La sección 440.14 exige que el medio de desconexión esté a la vista del equipo de aire acondicionado o de refrigeración y sea fácilmente accesible desde él."
+  },
+  "K71": {
+   "q": "El medio de desconexión de un motor debe abrir:",
+   "o": [
+    "Todos los conductores de alimentación no puestos a tierra al mismo tiempo",
+    "Solo el conductor puesto a tierra",
+    "Solo un conductor no puesto a tierra",
+    "Solo el circuito de control"
+   ],
+   "e": "La sección 430.103 exige que el medio de desconexión abra todos los conductores de alimentación no puestos a tierra al mismo tiempo."
+  },
+  "K72": {
+   "q": "En una vivienda con una piscina instalada permanentemente, por lo menos un tomacorriente de 125 V, 15 A o 20 A debe estar ubicado entre:",
+   "o": [
+    "6 ft y 20 ft de la pared interior de la piscina",
+    "3 ft y 10 ft",
+    "10 ft y 25 ft",
+    "6 ft y 10 ft"
+   ],
+   "e": "La sección 680.22(A)(1) exige por lo menos un tomacorriente a no menos de 6 ft y no más de 20 ft de la pared interior de la piscina."
+  },
+  "K73": {
+   "q": "El conductor de unión equipotencial de una piscina debe ser de cobre sólido, no menor de:",
+   "o": [
+    "8 AWG",
+    "6 AWG",
+    "10 AWG",
+    "4 AWG"
+   ],
+   "e": "La sección 680.26(B) exige cobre sólido no menor de 8 AWG para la malla de unión equipotencial."
+  },
+  "K74": {
+   "q": "Un lugar peligroso (clasificado) Clase I es uno donde el peligro es:",
+   "o": [
+    "Gases inflamables, vapores producidos por líquidos inflamables o vapores producidos por líquidos combustibles",
+    "Polvo combustible",
+    "Fibras o partículas volátiles (pelusas) que se pueden encender",
+    "Alto voltaje"
+   ],
+   "e": "La sección 500.5(B) define la Clase I para gases y vapores. La Clase II es polvo combustible y la Clase III es fibras y partículas volátiles."
+  },
+  "K75": {
+   "q": "La alimentación eléctrica temporal para luces decorativas de días festivos puede quedarse instalada no más de:",
+   "o": [
+    "90 días",
+    "30 días",
+    "60 días",
+    "6 meses"
+   ],
+   "e": "La sección 590.3(B) limita el alambrado temporal para luces de Navidad y de días festivos parecidos a 90 días."
+  },
+  "K76": {
+   "q": "En obras de construcción, los tomacorrientes monofásicos de 125 V, 15, 20 y 30 A que usa el personal deben tener:",
+   "o": [
+    "Protección GFCI para personas",
+    "Protección AFCI",
+    "Solo cubiertas a prueba de intemperie",
+    "Ninguna protección especial"
+   ],
+   "e": "La sección 590.6(A) exige protección con interruptor de circuito por falla a tierra (GFCI) para estos tomacorrientes usados con energía temporal en obras de construcción y lugares parecidos."
+  },
+  "K77": {
+   "q": "La iluminación de emergencia alimentada por una batería de almacenamiento debe seguir funcionando por lo menos:",
+   "o": [
+    "1 1/2 horas",
+    "1 hora",
+    "2 horas",
+    "30 minutos"
+   ],
+   "e": "La sección 700.12 exige que la batería alimente la carga de emergencia por lo menos 1 1/2 horas."
+  },
+  "K78": {
+   "q": "Un interruptor de apagado de emergencia para un jacuzzi o spa (fuera de las excepciones para viviendas unifamiliares) debe estar ubicado a por lo menos ___ de la unidad, a la vista de ella y a no más de ___ de ella.",
+   "o": [
+    "5 ft; 50 ft",
+    "3 ft; 25 ft",
+    "6 ft; 20 ft",
+    "10 ft; 100 ft"
+   ],
+   "e": "La sección 680.41 exige un interruptor de emergencia claramente rotulado a por lo menos 5 ft de distancia, junto al spa y a la vista de él, y a no más de 50 ft de distancia."
+  },
+  "K79": {
+   "q": "En un lugar Clase I, División 1, un sello de tubo conduit en una envolvente que contiene dispositivos que producen arcos debe instalarse a no más de:",
+   "o": [
+    "18 in. de la envolvente",
+    "12 in. de la envolvente",
+    "24 in. de la envolvente",
+    "36 in. de la envolvente"
+   ],
+   "e": "La sección 501.15(A)(1) exige el sello a no más de 18 in. de la envolvente."
+  },
+  "K80": {
+   "q": "Los circuitos ramales para luminarias subacuáticas de piscinas y spas que operan por encima del límite de voltaje bajo de contacto requieren:",
+   "o": [
+    "Protección GFCI",
+    "Protección AFCI",
+    "Un breaker de 50 A",
+    "Ninguna protección"
+   ],
+   "e": "La sección 680.23(A)(3) exige protección GFCI para estas luminarias durante el cambio de lámparas y el uso normal."
+  },
+  "K81": {
+   "q": "La corriente máxima de un circuito de fuente PV se calcula como:",
+   "o": [
+    "125% de la corriente de cortocircuito del módulo (Isc) multiplicada por el número de cadenas (strings) en paralelo",
+    "100% de la Isc",
+    "156% de la Imp",
+    "80% de la Isc"
+   ],
+   "e": "La sección 690.8(A)(1) fija la corriente máxima del circuito en el 125% de la suma de las corrientes de cortocircuito de los módulos en paralelo."
+  },
+  "K82": {
+   "q": "Los conductores y dispositivos de sobrecorriente de los circuitos PV se dimensionan al 125% de la corriente máxima del circuito, lo que en la práctica es:",
+   "o": [
+    "156% de la Isc",
+    "125% de la Isc",
+    "100% de la Isc",
+    "200% de la Isc"
+   ],
+   "e": "La sección 690.8(B) aplica otro 125% a la corriente máxima: 1.25 × 1.25 = 1.56 veces la corriente de cortocircuito."
+  },
+  "K83": {
+   "q": "Con el apagado rápido PV, los conductores fuera del límite del arreglo (array) deben bajar a no más de ___ dentro de 30 segundos.",
+   "o": [
+    "30 V",
+    "80 V",
+    "50 V",
+    "120 V"
+   ],
+   "e": "La sección 690.12(B)(1) exige que los conductores controlados que estén a más de 1 ft fuera del arreglo bajen a 30 V o menos dentro de 30 segundos."
+  },
+  "K84": {
+   "q": "El medio de desconexión del sistema PV debe instalarse:",
+   "o": [
+    "En un lugar fácilmente accesible",
+    "Solo en el techo",
+    "Solo adentro del ático",
+    "A no más de 6 in. del inversor"
+   ],
+   "e": "La sección 690.13(A) exige el medio de desconexión del sistema PV en un lugar fácilmente accesible."
+  },
+  "C01": {
+   "q": "Un calentador de 1,800 W está conectado a un circuito de 120 V. ¿Qué corriente consume?",
+   "o": [
+    "15 A",
+    "12 A",
+    "20 A",
+    "7.5 A"
+   ],
+   "e": "I = P ÷ E = 1,800 W ÷ 120 V = 15 A."
+  },
+  "C02": {
+   "q": "Un elemento calefactor de 240 V tiene una resistencia de 20 ohms. ¿Cuánta potencia usa?",
+   "o": [
+    "2,880 W",
+    "12 W",
+    "4,800 W",
+    "1,440 W"
+   ],
+   "e": "P = E² ÷ R = 240² ÷ 20 = 57,600 ÷ 20 = 2,880 W."
+  },
+  "C03": {
+   "q": "Un circuito de 120 V, 2 hilos, usa cobre de 12 AWG (6,530 mils circulares). La carga es de 16 A y el largo de ida (un solo sentido) es de 100 ft. Usando K = 12.9, ¿cuál es la caída de voltaje?",
+   "o": [
+    "6.32 V",
+    "3.16 V",
+    "5.47 V",
+    "9.48 V"
+   ],
+   "e": "Caída de voltaje monofásica: VD = 2 × K × I × L ÷ CM = 2 × 12.9 × 16 × 100 ÷ 6,530 = 6.32 V (aproximadamente 5.3%). Los mils circulares de los conductores están en el Capítulo 9, Tabla 8."
+  },
+  "C04": {
+   "q": "Un alimentador trifásico de 480 V lleva 100 A en un largo de ida de 200 ft con cobre de 3 AWG (52,620 mils circulares). Usando K = 12.9, ¿cuál es la caída de voltaje?",
+   "o": [
+    "8.49 V",
+    "9.81 V",
+    "4.90 V",
+    "25.48 V"
+   ],
+   "e": "Caída de voltaje trifásica: VD = 1.732 × K × I × L ÷ CM = 1.732 × 12.9 × 100 × 200 ÷ 52,620 = 8.49 V (aproximadamente 1.8%)."
+  },
+  "C05": {
+   "q": "Una vivienda de 2,400 sq ft (método estándar del NEC 2026) tiene alumbrado general, dos circuitos para pequeños artefactos y un circuito de lavandería. ¿Cuál es la carga de demanda de estos después de aplicar la Tabla 120.45?",
+   "o": [
+    "5,205 VA",
+    "6,045 VA",
+    "9,300 VA",
+    "3,255 VA"
+   ],
+   "e": "120.41: 2,400 × 2 VA = 4,800 VA; pequeños artefactos 2 × 1,500 = 3,000 VA; lavandería 1,500 VA; total 9,300 VA. Tabla 120.45: primeros 3,000 VA al 100% + (9,300 − 3,000) × 35% = 5,205 VA. Si usa los antiguos 3 VA por sq ft, la respuesta sale mal."
+  },
+  "C06": {
+   "q": "Usando el resultado de la vivienda de 2,400 sq ft de arriba (5,205 VA), agregue una estufa (range) de 12 kW (Tabla 120.55, Columna C) y una secadora de 5 kW. ¿Cuál es la carga calculada de la acometida en amperes a 240 V?",
+   "o": [
+    "75.9 A",
+    "92.5 A",
+    "151.7 A",
+    "55.0 A"
+   ],
+   "e": "Estufa: una unidad de no más de 12 kW = 8,000 VA (Columna C). Secadora: el mayor entre 5,000 W o la placa de datos = 5,000 VA (120.54). Total = 5,205 + 8,000 + 5,000 = 18,205 VA; ÷ 240 V = 75.9 A."
+  },
+  "C07": {
+   "q": "Método opcional (120.82): una vivienda de 2,000 sq ft tiene una estufa de 12 kW, secadora de 5 kW, calentador de agua de 4.5 kW, lavaplatos de 1.2 kW, dos circuitos para pequeños artefactos, un circuito de lavandería y un aire acondicionado de 5 kVA. ¿Cuál es la carga calculada en amperes a 240 V?",
+   "o": [
+    "92.8 A",
+    "97.8 A",
+    "150.8 A",
+    "96.2 A"
+   ],
+   "e": "Cargas generales: alumbrado 2,000 × 2 = 4,000 VA + 3,000 + 1,500 + 12,000 + 5,000 + 4,500 + 1,200 = 31,200 VA. 120.82(B): primeros 8,000 VA al 100% + 40% de 23,200 = 17,280 VA. 120.82(C): aire acondicionado al 100% = 5,000 VA. Total 22,280 VA ÷ 240 = 92.8 A. (Las ediciones anteriores del código usaban los primeros 10 kVA y 3 VA por sq ft.)"
+  },
+  "C08": {
+   "q": "Una acometida usa conductores de entrada de acometida de cobre 2/0 AWG. ¿Qué conductor del electrodo de puesta a tierra de cobre mínimo exige la Tabla 250.66?",
+   "o": [
+    "4 AWG",
+    "6 AWG",
+    "2 AWG",
+    "8 AWG"
+   ],
+   "e": "Tabla 250.66: conductores de acometida de cobre 2/0 o 3/0 AWG → GEC (conductor del electrodo de puesta a tierra) de cobre 4 AWG. (Un GEC que solo va a una varilla no necesita ser mayor de 6 AWG de cobre, según 250.66(A).)"
+  },
+  "C09": {
+   "q": "Una acometida tiene conductores de entrada de acometida de cobre de 350 kcmil por fase. ¿Qué calibre de conductor del electrodo de puesta a tierra de cobre exige la Tabla 250.66?",
+   "o": [
+    "2 AWG",
+    "1/0 AWG",
+    "4 AWG",
+    "2/0 AWG"
+   ],
+   "e": "Tabla 250.66: conductores de acometida de cobre de más de 3/0 AWG hasta 350 kcmil → GEC de cobre 2 AWG."
+  },
+  "C10": {
+   "q": "Una vivienda de 3,000 sq ft: ¿cuántos circuitos ramales de alumbrado general de 15 A, 120 V se requieren como mínimo?",
+   "o": [
+    "5",
+    "4",
+    "3",
+    "7"
+   ],
+   "e": "120.13: 3,000 × 3 VA = 9,000 VA. Cada circuito de 15 A, 120 V lleva 1,800 VA. 9,000 ÷ 1,800 = 5.00 → redondee hacia arriba a 5 circuitos. El valor de 2 VA por sq ft se aplica solo a los cálculos de alimentador y acometida."
+  },
+  "C11": {
+   "q": "Un alimentador alimenta 100 A de carga continua y 40 A de carga no continua. ¿Cuál es la capacidad mínima del dispositivo de sobrecorriente del alimentador?",
+   "o": [
+    "175 A",
+    "150 A",
+    "140 A",
+    "200 A"
+   ],
+   "e": "215.3: 125% × 100 A + 40 A = 165 A. El siguiente tamaño estándar igual o mayor en 240.6(A) es 175 A."
+  },
+  "C12": {
+   "q": "Un alimentador está protegido por un breaker de 175 A. ¿Cuál es el conductor de puesta a tierra de equipos de cobre mínimo?",
+   "o": [
+    "6 AWG",
+    "8 AWG",
+    "4 AWG",
+    "3 AWG"
+   ],
+   "e": "Tabla 250.122: un dispositivo de sobrecorriente de hasta 200 A requiere 6 AWG de cobre. (La fila de 100 A es 8 AWG; 175 A cae en la fila de 200 A.)"
+  },
+  "C13": {
+   "q": "¿Cuál es la corriente a plena carga de una carga trifásica de 50 kVA, 208 V?",
+   "o": [
+    "138.8 A",
+    "240.4 A",
+    "120.3 A",
+    "80.1 A"
+   ],
+   "e": "I = VA ÷ (1.732 × E) = 50,000 ÷ (1.732 × 208) = 138.8 A."
+  },
+  "C14": {
+   "q": "Un transformador trifásico de 75 kVA tiene un primario de 480 V. ¿Cuál es la corriente a plena carga del primario?",
+   "o": [
+    "90.2 A",
+    "156.2 A",
+    "208.2 A",
+    "112.8 A"
+   ],
+   "e": "I = 75,000 ÷ (1.732 × 480) = 90.2 A."
+  },
+  "C15": {
+   "q": "Nueve conductores de cobre THHN de 12 AWG que llevan corriente están en una sola canalización a una temperatura ambiente de 30°C. Usando la columna de 90°C, ¿cuál es la ampacidad ajustada de cada conductor?",
+   "o": [
+    "21 A",
+    "24 A",
+    "15 A",
+    "30 A"
+   ],
+   "e": "Tabla 310.16 (90°C): 12 AWG = 30 A. Tabla 310.15(C)(1): 7–9 conductores = 70%. 30 × 0.70 = 21 A. (La protección contra sobrecorriente sigue limitada a 20 A por 240.4(D).)"
+  },
+  "C16": {
+   "q": "Tres conductores de cobre THHN de 10 AWG que llevan corriente pasan por un área con temperatura ambiente de 40°C. Usando la columna de 90°C, ¿cuál es la ampacidad corregida?",
+   "o": [
+    "36.4 A",
+    "40 A",
+    "32.8 A",
+    "35.0 A"
+   ],
+   "e": "Tabla 310.16 (90°C): 10 AWG = 40 A. Tabla 310.15(B)(1), 36–40°C para aislamiento de 90°C = 0.91. 40 × 0.91 = 36.4 A."
+  },
+  "C17": {
+   "q": "Seis conductores de cobre THHN de 8 AWG que llevan corriente están en una sola canalización a una temperatura ambiente de 45°C. Usando la columna de 90°C, ¿cuál es la ampacidad después de la corrección y el ajuste?",
+   "o": [
+    "38.28 A",
+    "44.00 A",
+    "47.85 A",
+    "33.49 A"
+   ],
+   "e": "Tabla 310.16 (90°C): 8 AWG = 55 A. Corrección por temperatura 41–45°C = 0.87. Ajuste para 4–6 conductores = 80%. 55 × 0.87 × 0.80 = 38.28 A."
+  },
+  "C18": {
+   "q": "Un circuito ramal alimenta una carga continua de iluminación de 13 A. ¿Cuál es la capacidad estándar mínima del dispositivo de sobrecorriente?",
+   "o": [
+    "20 A",
+    "15 A",
+    "25 A",
+    "30 A"
+   ],
+   "e": "210.20(A): 13 A × 1.25 = 16.25 A, así que un breaker de 15 A es muy pequeño. El siguiente tamaño estándar es 20 A."
+  },
+  "C19": {
+   "q": "¿Cuántos circuitos de 20 A, 120 V se necesitan para 42 tomacorrientes en una oficina (que no es vivienda), contando cada uno a 180 VA, si cada circuito se carga a no más de su capacidad completa?",
+   "o": [
+    "4",
+    "5",
+    "6",
+    "3"
+   ],
+   "e": "Las salidas de tomacorriente que no son de vivienda se cuentan a 180 VA cada una (Artículo 120): 42 × 180 VA = 7,560 VA. Un circuito de 20 A, 120 V = 2,400 VA. 7,560 ÷ 2,400 = 3.15 → 4 circuitos."
+  },
+  "C20": {
+   "q": "Una caja de dispositivo contiene cuatro conductores aislados de 12 AWG, dos conductores de puesta a tierra de equipos de 12 AWG y un tomacorriente. ¿Qué volumen mínimo de caja se requiere?",
+   "o": [
+    "15.75 cu in.",
+    "18 cu in.",
+    "13.5 cu in.",
+    "14 cu in."
+   ],
+   "e": "Cuenta: 4 conductores + 1 por todos los EGC (conductores de puesta a tierra de equipos) (314.16(B)(5)) + 2 por el yugo del tomacorriente (314.16(B)(4)) = 7. 7 × 2.25 cu in. = 15.75 cu in."
+  },
+  "C21": {
+   "q": "¿Cuántos conductores THHN de 12 AWG se pueden instalar en EMT de 3/4 in.? (Área al 40% de ocupación = 0.213 sq in.; un THHN de 12 AWG = 0.0133 sq in.)",
+   "o": [
+    "16",
+    "9",
+    "22",
+    "12"
+   ],
+   "e": "Capítulo 9, Tabla 4: EMT de 3/4 in. al 40% = 0.213 sq in. Tabla 5: THHN de 12 AWG = 0.0133 sq in. 0.213 ÷ 0.0133 = 16.02 → 16 conductores (el Anexo C da la misma respuesta)."
+  },
+  "C22": {
+   "q": "Una caja de paso tiene un tubo conduit de 2 in. que entra por un lado y sale por el lado opuesto (halado recto). ¿Cuál es el largo mínimo de la caja?",
+   "o": [
+    "16 in.",
+    "12 in.",
+    "8 in.",
+    "24 in."
+   ],
+   "e": "314.28(A)(1): los halados rectos necesitan un largo de por lo menos 8 veces el tamaño comercial de la canalización más grande. 8 × 2 in. = 16 in."
+  },
+  "C23": {
+   "q": "Un calentador de agua de almacenamiento de 4,500 W, 240 V (50 galones). ¿Cuál es la capacidad mínima del dispositivo de sobrecorriente del circuito ramal?",
+   "o": [
+    "25 A",
+    "20 A",
+    "30 A",
+    "15 A"
+   ],
+   "e": "I = 4,500 ÷ 240 = 18.75 A. La sección 422.13 lo trata como carga continua: 18.75 × 1.25 = 23.44 A. El siguiente tamaño estándar es 25 A."
+  },
+  "C24": {
+   "q": "Un calefactor de ambiente eléctrico fijo de 10 kW, 240 V, monofásico. ¿Cuál es la protección mínima contra sobrecorriente del circuito ramal?",
+   "o": [
+    "60 A",
+    "50 A",
+    "45 A",
+    "70 A"
+   ],
+   "e": "I = 10,000 ÷ 240 = 41.7 A. 424.4(B): 125% → 52.1 A. El siguiente tamaño estándar es 60 A."
+  },
+  "C25": {
+   "q": "¿Cuál es la corriente a plena carga del secundario de un transformador trifásico de 45 kVA, 480–208Y/120 V?",
+   "o": [
+    "124.9 A",
+    "54.1 A",
+    "216.3 A",
+    "375.0 A"
+   ],
+   "e": "I = 45,000 ÷ (1.732 × 208) = 124.9 A."
+  },
+  "C26": {
+   "q": "Un motor de inducción trifásico de 10 hp, 230 V tiene una corriente a plena carga de tabla de 28 A. ¿Cuál es la ampacidad mínima de los conductores de su circuito ramal?",
+   "o": [
+    "35 A",
+    "28 A",
+    "42 A",
+    "70 A"
+   ],
+   "e": "Tabla 430.250: 10 hp, 230 V = 28 A. 430.22: 28 × 1.25 = 35 A."
+  },
+  "C27": {
+   "q": "Un motor monofásico de 5 hp, 230 V (FLC de tabla 28 A) está protegido por un breaker de tiempo inverso. ¿Cuál es la capacidad máxima del breaker usando el porcentaje de la Tabla 430.52(C)(1)?",
+   "o": [
+    "70 A",
+    "50 A",
+    "80 A",
+    "60 A"
+   ],
+   "e": "Tabla 430.248: 5 hp, 230 V monofásico = 28 A. Tabla 430.52(C)(1): breaker de tiempo inverso 250%. 28 × 2.5 = 70 A, que es un tamaño estándar."
+  },
+  "C28": {
+   "q": "Un alimentador alimenta tres motores trifásicos de 460 V: 10 hp (14 A), 7.5 hp (11 A) y 5 hp (7.6 A), corrientes de tabla. ¿Cuál es la ampacidad mínima de los conductores del alimentador?",
+   "o": [
+    "36.1 A",
+    "32.6 A",
+    "40.8 A",
+    "34.5 A"
+   ],
+   "e": "430.24: 125% del más grande (14 × 1.25 = 17.5) + 11 + 7.6 = 36.1 A."
+  },
+  "C29": {
+   "q": "Un motor tiene una corriente a plena carga en la placa de datos de 26 A y un factor de servicio de 1.15. ¿Cuál es la capacidad máxima del dispositivo de sobrecarga separado?",
+   "o": [
+    "32.5 A",
+    "29.9 A",
+    "26 A",
+    "36.4 A"
+   ],
+   "e": "430.32(A)(1): factor de servicio de 1.15 o más → 125% de la placa de datos. 26 × 1.25 = 32.5 A."
+  },
+  "C30": {
+   "q": "Un motor con una corriente a plena carga de tabla de 28 A. ¿Cuál es la capacidad mínima en amperes de su medio de desconexión?",
+   "o": [
+    "32.2 A",
+    "28 A",
+    "35 A",
+    "70 A"
+   ],
+   "e": "430.110(A): el medio de desconexión debe tener una capacidad de por lo menos el 115% de la corriente a plena carga. 28 × 1.15 = 32.2 A."
+  },
+  "C31": {
+   "q": "Un compresor hermético tiene una corriente de carga nominal de 20 A. ¿Cuál es la ampacidad mínima de los conductores de su circuito ramal?",
+   "o": [
+    "25 A",
+    "20 A",
+    "23 A",
+    "35 A"
+   ],
+   "e": "440.32: 125% de la corriente de carga nominal. 20 × 1.25 = 25 A."
+  },
+  "C32": {
+   "q": "Un cargador de vehículo eléctrico (EVSE) consume 48 A de forma continua. ¿Cuál es la capacidad mínima del dispositivo de sobrecorriente del circuito ramal?",
+   "o": [
+    "60 A",
+    "50 A",
+    "48 A",
+    "70 A"
+   ],
+   "e": "625.41: la carga de vehículos eléctricos es una carga continua. 48 × 1.25 = 60 A, que es un tamaño estándar."
+  },
+  "C33": {
+   "q": "Cinco secadoras eléctricas domésticas de 5 kW en un edificio multifamiliar. ¿Cuál es la carga de demanda usando la tabla de factores de demanda para secadoras (85% para cinco secadoras)?",
+   "o": [
+    "21,250 VA",
+    "25,000 VA",
+    "18,750 VA",
+    "17,500 VA"
+   ],
+   "e": "5 × 5,000 VA = 25,000 VA. Factores de demanda para secadoras (Tabla 120.54): cinco secadoras = 85%. 25,000 × 0.85 = 21,250 VA."
+  },
+  "C34": {
+   "q": "La estufa de una vivienda tiene una demanda calculada de 8 kW. ¿Qué carga se usa para el neutro de la acometida?",
+   "o": [
+    "5,600 W",
+    "8,000 W",
+    "4,000 W",
+    "6,400 W"
+   ],
+   "e": "120.61(B)(1): la carga del neutro para estufas y secadoras domésticas se puede tomar al 70% de la demanda. 8,000 × 0.70 = 5,600 W."
+  },
+  "C35": {
+   "q": "Tres circuitos de fuente PV en paralelo tienen cada uno una Isc de módulo de 9.5 A. ¿Cuál es la corriente máxima del circuito y la ampacidad mínima de los conductores (antes de la corrección)?",
+   "o": [
+    "35.6 A; 44.5 A",
+    "28.5 A; 35.6 A",
+    "35.6 A; 35.6 A",
+    "14.8 A; 18.5 A"
+   ],
+   "e": "690.8(A)(1): 125% × 9.5 × 3 = 35.6 A. 690.8(B): conductores al 125% de eso = 44.5 A."
+  },
+  "C36": {
+   "q": "Una sola cadena (string) PV tiene una corriente de cortocircuito de módulo de 10 A. ¿Cuál es la capacidad estándar mínima del dispositivo de sobrecorriente para ese circuito?",
+   "o": [
+    "20 A",
+    "15 A",
+    "12.5 A",
+    "10 A"
+   ],
+   "e": "Corriente máxima = 10 × 1.25 = 12.5 A (690.8(A)). Dispositivo de sobrecorriente (OCPD) al 125% de eso = 15.6 A (690.9(B)). El siguiente tamaño estándar por encima de 15.6 A es 20 A."
+  }
+ }
+}

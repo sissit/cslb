@@ -27,6 +27,11 @@ The California section is at https://constructionexam.org/ca/; every page there 
 
 - [California B license application guide](https://constructionexam.org/ca/guide.html): Application steps, documents, official fees, qualifier rules, exam waivers and exams
 
+## Texas trade licenses and EPA 608
+
+- [Texas practice tests](https://constructionexam.org/tx/): TDLR electrician (journeyman, master, residential wireman), TSBPE plumber (journeyman IPC and UPC, tradesman) and TDLR HVAC (ACR) exams, each with practice questions, a page of all questions with answers and timed mock exams
+- [EPA 608 certification practice](https://constructionexam.org/us/epa-608-certification.html): Core, Type I, II and III
+
 ## About
 
 - [Site home](https://constructionexam.org/): All exam sections on this site

@@ -7,7 +7,7 @@ export default async function handler(req, res) {
   if (b.website) return res.status(200).json({ ok: true }); // 防机器人的隐藏字段
   const kind = KINDS.includes(b.kind) ? b.kind : 'idea';
   const message = String(b.message || '').trim().slice(0, 2000);
-  const qid = /^[LB]\d{1,3}$/.test(b.qid || '') ? b.qid : null;
+  const qid = /^[A-Z]{1,3}\d{1,3}$/.test(b.qid || '') ? b.qid : null; // L12, B34 (California), K12, MC38, E330 … (Texas, EPA)
   const contact = String(b.contact || '').trim().slice(0, 120) || null;
   const page = String(b.page || '').slice(0, 200) || null;
   const lang = ['zh', 'en', 'es'].includes(b.lang) ? b.lang : null;

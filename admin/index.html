@@ -81,7 +81,7 @@
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const Q=Object.fromEntries((window.QUESTIONS||[]).map(q=>[q.id,q]));
 const KIND={question:'题目有误',site:'网站问题',idea:'建议'},ST={new:'待处理',done:'已处理',ignored:'忽略'},LANG={zh:'中文',en:'英文',es:'西语'};
-const PG={index:'首页',practice:'章节练习',exam:'模拟考试',notes:'知识点讲义',guide:'申请指南'};
+const PG={hub:'网站首页（全部考试）','tx/index':'德州考试目录',index:'加州首页',practice:'章节练习',exam:'模拟考试',notes:'知识点讲义',guide:'申请指南'};
 let range=sessionStorage.getItem('cslb-admin-range')||'30',pw=sessionStorage.getItem('cslb-admin')||'',data=null,filter='new';
 async function api(method,body){
   const r=await fetch(method==='GET'?'/api/admin?range='+range:'/api/admin',{method,headers:{'x-admin-password':pw,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});
