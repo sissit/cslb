@@ -14,6 +14,7 @@ SLUG = "texas-journeyman-electrician"
 URL = f"{SITE}/exam-prep/{SLUG}"
 QURL = f"{SITE}/exam-prep/{SLUG}-questions"
 CHECKED = {"en": "December 14, 2026", "es": "14 de diciembre de 2026", "zh": "2026 年 12 月 14 日"}
+MODIFIED = "2026-12-14"   # an exam config can override both (see examprep_gen.build)
 
 ES = json.load(open(os.path.join(os.path.dirname(__file__), "exam_tx_je_es.json")))
 ZH = json.load(open(os.path.join(os.path.dirname(__file__), "exam_tx_je_zh.json")))
@@ -320,7 +321,7 @@ def make_hub(TXd, OUT, slug, url, titles, desc, sources, bankfile, totals, jsrc,
   <p class="disc">{t["disc"]}</p>
 </article>''')
     body = "\n".join(arts) + '\n<section class="xp" id="xp" aria-live="polite"><noscript>Turn on JavaScript to use the practice test, or read <a href="/exam-prep/' + slug + '-questions">all questions with answers</a>.</noscript></section>\n' + "\n".join(tails)
-    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": titles["en"], "description": desc, "url": url, "inLanguage": ["en", "es", "zh"], "dateModified": "2026-12-14",
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": titles["en"], "description": desc, "url": url, "inLanguage": ["en", "es", "zh"], "dateModified": MODIFIED,
            "about": {"@type": "Thing", "name": about},
            "publisher": {"@type": "Organization", "@id": SITE + "/#org", "name": "ConstructionExam.org"}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -374,7 +375,7 @@ def qpage():
   <div class="cta"><div><b>{t["cta_t"]}</b><p>{t["cta_b"]}</p></div><a href="/join?src=exam-prep#{l}">{t["cta"]}</a></div>
   <p class="disc">{t["disc"]}</p>
 </article>''')
-    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": QTITLES["en"], "description": QDESC, "url": QURL, "inLanguage": ["en", "es", "zh"], "dateModified": "2026-12-14"},
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": QTITLES["en"], "description": QDESC, "url": QURL, "inLanguage": ["en", "es", "zh"], "dateModified": MODIFIED},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Texas Journeyman Electrician practice test", "item": URL},

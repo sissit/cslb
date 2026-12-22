@@ -81,7 +81,7 @@ def qpage(cfg, TR):
   <div class="cta"><div><b>{t["cta_t"]}</b><p>{t["cta_b"]}</p></div><a href="/join?src={cfg["jsrc"]}#{l}">{t["cta"]}</a></div>
   <p class="disc">{t["disc"]}</p>
 </article>''')
-    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": cfg["qtitles"]["en"], "description": cfg["qdesc"], "url": qurl, "inLanguage": ["en", "es", "zh"], "dateModified": "2026-12-14"},
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": cfg["qtitles"]["en"], "description": cfg["qdesc"], "url": qurl, "inLanguage": ["en", "es", "zh"], "dateModified": J.MODIFIED},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Exam practice", "item": SITE + "/exam-prep"},
@@ -93,7 +93,10 @@ def build(cfg):
     TR = load_tr(cfg)
     open(f"assets/{cfg['bankfile']}", "w").write(bank_js(cfg, TR))
     url = f"{SITE}/exam-prep/{cfg['slug']}"
+    _chk, _mod = J.CHECKED, J.MODIFIED
+    if cfg.get("checked"): J.CHECKED, J.MODIFIED = cfg["checked"], cfg["modified"]
     J.make_hub(cfg["tx"], cfg.get("hub_outline", cfg["bank"].OUTLINE), cfg["slug"], url, cfg["titles"], cfg["desc"], cfg["sources"], cfg["bankfile"],
                cfg["totals"], cfg["jsrc"], cfg["about"], cfg.get("extra_links", ""), areas=cfg["areas"], family=cfg["family"], eyebrow=cfg["eyebrow"], guide_href=cfg.get("guide_href", "/guides"))
     qpage(cfg, TR)
+    J.CHECKED, J.MODIFIED = _chk, _mod
     print("exam-prep/" + cfg["slug"], "assets/" + cfg["bankfile"])

@@ -161,6 +161,7 @@ CFG = dict(
     about="NASCLA Commercial General Building",
     family=[(SLUG, {"en": "NASCLA Commercial", "es": "NASCLA Comercial", "zh": "NASCLA 商业总包"})],
     eyebrow="NASCLA · PSI · multi-state", guide_href="https://www.nascla.org/page/ParticipatingAgencies",
+    checked={"en": "December 22, 2026", "es": "22 de diciembre de 2026", "zh": "2026 年 12 月 22 日"}, modified="2026-12-22",
     hub_outline={"a": {int(k): v for k, v in B.REAL.items()}},
 )
 
