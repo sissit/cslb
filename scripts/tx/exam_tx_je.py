@@ -471,6 +471,10 @@ c("C36", 10, "Each of several parallel PV strings has a module short-circuit cur
   ["20 A", "15 A", "12.5 A", "10 A"],
   "Maximum current = 10 × 1.25 = 12.5 A (690.8(A)). OCPD at 125% of that = 15.6 A (690.9(B)). The next standard size above 15.6 A is 20 A. (A single string with no parallel source usually needs no OCPD, per 690.9(A).)", "690.8; 690.9(A), (B); Table 240.6(A)")
 
+# 2026-12-22 additions: written from facts already verified against the 2026 NEC (see learning notes), blind-reviewed
+import json as _json, os as _os
+Q += [dict(id=_x["id"], p=_x["p"], t=_x["t"], q=_x["q"], o=_x["o"], e=_x["e"], r=_x["r"], v=_x.get("v", "v"))
+      for _x in _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "exam_tx_je_add.json"), encoding="utf-8"))]
 assert len({x['id'] for x in Q}) == len(Q)
 for x in Q:
     assert len(x['o']) == 4 and len(set(x['o'])) == 4, x['id']

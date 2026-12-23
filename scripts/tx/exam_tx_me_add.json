@@ -1,0 +1,887 @@
+[
+ {
+  "id": "MK71",
+  "p": "k",
+  "t": 1,
+  "q": "A balanced 3-phase load is connected in delta. How does the current in each line compare with the current in each phase (winding) of the load?",
+  "o": [
+   "Line current is 1.732 times the phase current",
+   "Line current equals the phase current",
+   "Line current is 1/3 of the phase current",
+   "Line current is 3 times the current in each winding"
+  ],
+  "e": "In a delta connection each line feeds two phases, so line current = √3 × phase current. Example: 20 A per phase × 1.732 = 34.6 A per line. (In a wye connection it is the voltage, not the current, that differs by 1.732.)",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "MK72",
+  "p": "k",
+  "t": 1,
+  "q": "A 240 V, 3-phase, 4-wire delta system has one transformer winding center-tapped to supply 120 V loads. What is the voltage from the high leg to the neutral?",
+  "o": [
+   "208 V",
+   "120 V",
+   "240 V",
+   "277 V"
+  ],
+  "e": "The two legs on the tapped winding are 120 V to neutral. The high leg is 240 V × 0.866 = 207.8 V (about 208 V) to neutral, so 120 V loads must not be connected to it.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "MK73",
+  "p": "k",
+  "t": 1,
+  "q": "Power-factor-correction capacitors are added at a plant with large induction motor loads. What happens to the true power (kW) and to the line current?",
+  "o": [
+   "kW stays the same; line current drops",
+   "kW drops; line current stays the same",
+   "Both kW and line current rise",
+   "kW rises and line current drops by the same percent"
+  ],
+  "e": "The capacitors supply the reactive power (kVAR) the motors need, so apparent power (kVA) and line current go down. The real work done, kW, does not change. Power factor = kW ÷ kVA, so the power factor rises.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "MK74",
+  "p": "k",
+  "t": 1,
+  "q": "In the 2026 NEC, the rule that 'in sight from' (within sight) means visible and not more than 50 ft away is located in:",
+  "o": [
+   "110.29",
+   "Article 100",
+   "430.102",
+   "110.26"
+  ],
+  "e": "The 2026 NEC moved this from the Article 100 definitions to new 110.29 (was Article 100 before 2026). Motor, A/C and EVSE disconnect rules that say 'in sight' rely on it. 110.26 is working space.",
+  "r": "110.29",
+  "v": "v"
+ },
+ {
+  "id": "MK75",
+  "p": "k",
+  "t": 2,
+  "q": "A 208Y/120 V, 3-phase, 4-wire service has one 2000 A service disconnect. Does 230.95 require ground-fault protection of equipment (GFPE)?",
+  "o": [
+   "No, because the system is not more than 150 V to ground",
+   "Yes, because the disconnect is rated 1000 A or more",
+   "Yes, but only because the disconnect is over 1200 A",
+   "No, because GFPE applies only to disconnects over 3000 A"
+  ],
+  "e": "230.95 covers solidly grounded wye services of more than 150 V to ground (and not over 1000 V phase-to-phase) with a disconnect of 1000 A or more. A 208Y/120 V system is 120 V to ground, so the rule does not apply at any size. A 480Y/277 V service with the same 2000 A disconnect would need GFPE.",
+  "r": "230.95",
+  "v": "v"
+ },
+ {
+  "id": "MK76",
+  "p": "k",
+  "t": 2,
+  "q": "A grounding electrode conductor is the only connection to a ground rod. Regardless of the service conductor size, this conductor is not required to be larger than:",
+  "o": [
+   "6 AWG copper",
+   "4 AWG copper",
+   "2 AWG copper",
+   "1/0 AWG copper"
+  ],
+  "e": "250.66(A): the part of the GEC that is the sole connection to a rod electrode need not be larger than 6 AWG copper. The larger Table 250.66 sizes (for example 2 AWG copper for 350 kcmil service conductors) apply to other electrodes such as a metal water pipe.",
+  "r": "250.66(A); Table 250.66",
+  "v": "v"
+ },
+ {
+  "id": "MK77",
+  "p": "k",
+  "t": 2,
+  "q": "Under the 2026 NEC, the rules for autotransformers rated 1000 V and less are in:",
+  "o": [
+   "450.6",
+   "450.4",
+   "450.5",
+   "450.16"
+  ],
+  "e": "Article 450 was renumbered in 2026. Autotransformers moved to 450.6 (new; was 450.4 before 2026). 450.5 is now general transformer overcurrent protection and 450.16 is the transformer disconnect.",
+  "r": "450.6",
+  "v": "v"
+ },
+ {
+  "id": "MK78",
+  "p": "k",
+  "t": 3,
+  "q": "A feeder tap of not over 25 ft is installed under 240.21(B)(2). At its load end the tap must terminate in:",
+  "o": [
+   "One breaker or one set of fuses that limits the load to the tap ampacity",
+   "A main-lug-only panelboard with up to six branch breakers",
+   "Several breakers whose combined ratings do not exceed the tap conductor ampacity",
+   "A splice box, with overcurrent protection anywhere downstream"
+  ],
+  "e": "240.21(B)(2): the 25-ft tap needs an ampacity of at least 1/3 of the feeder OCPD, must be protected from physical damage, and must end in a single circuit breaker or a single set of fuses that limits the load to the tap conductor ampacity.",
+  "r": "240.21(B)(2)",
+  "v": "v"
+ },
+ {
+  "id": "MK79",
+  "p": "k",
+  "t": 3,
+  "q": "For a transformer feeder tap under 240.21(B)(3), the conductors on the secondary side must have an ampacity of at least:",
+  "o": [
+   "Voltage ratio (primary ÷ secondary) × 1/3 of the feeder OCPD",
+   "1/3 of the feeder OCPD rating, the same as the primary conductors",
+   "1/10 of the feeder OCPD rating times the voltage ratio",
+   "125% of the transformer's rated secondary current"
+  ],
+  "e": "240.21(B)(3): primary conductors at least 1/3 of the feeder OCPD; secondary conductors at least the primary-to-secondary voltage ratio × 1/3 of the OCPD; total length of primary plus secondary not over 25 ft. Example: 200 A feeder, 480 V to 240 V: 2 × 66.7 = 133.3 A.",
+  "r": "240.21(B)(3)",
+  "v": "v"
+ },
+ {
+  "id": "MK80",
+  "p": "k",
+  "t": 3,
+  "q": "After the Table 120.56 demand factor is applied to the electric cooking equipment of a commercial kitchen, the feeder demand may never be less than:",
+  "o": [
+   "The sum of the two largest pieces of equipment",
+   "The largest piece of equipment alone",
+   "65% of the connected load, in every case",
+   "The sum of the three largest pieces of equipment"
+  ],
+  "e": "120.56 applies the Table 120.56 factor (for example 65% for 6 or more units), but the result may not be less than the two largest kitchen equipment loads added together.",
+  "r": "120.56; Table 120.56",
+  "v": "v"
+ },
+ {
+  "id": "MK81",
+  "p": "k",
+  "t": 4,
+  "q": "In a restaurant kitchen (non-dwelling), 210.8(B) GFCI protection applies to single-phase receptacles on branch circuits of 150 V or less to ground rated up to:",
+  "o": [
+   "50 A",
+   "20 A",
+   "100 A",
+   "60 A"
+  ],
+  "e": "210.8(B): other than dwellings, GFCI applies to single-phase receptacles rated 50 A or less and 3-phase receptacles rated 100 A or less, on circuits of 150 V or less to ground, in the listed locations (kitchens included).",
+  "r": "210.8(B)",
+  "v": "v"
+ },
+ {
+  "id": "MK82",
+  "p": "k",
+  "t": 4,
+  "q": "New switchboard equipment is installed where the available fault current is 18,000 A. A breaker meets the 5,000 A minimum interrupting rating of 240.16. Is that enough?",
+  "o": [
+   "No, it must be rated for the fault current available there",
+   "Yes, 5,000 A satisfies the NEC at any location",
+   "Yes, as long as the breaker is rated 100 A or less",
+   "No, every breaker must have at least a 22,000 A rating"
+  ],
+  "e": "240.16 (new in 2026) sets 5,000 A as the floor, not the target. The device must still have an interrupting rating at least equal to the 18,000 A available where it is installed.",
+  "r": "240.16",
+  "v": "v"
+ },
+ {
+  "id": "MK83",
+  "p": "k",
+  "t": 4,
+  "q": "The 'next size up' overcurrent device rule of 240.4(B) is NOT permitted when the branch circuit:",
+  "o": [
+   "Supplies more than one receptacle for cord-and-plug-connected portable loads",
+   "Has a conductor ampacity that does not correspond to a standard device rating",
+   "Has a next higher standard device of 800 A or less",
+   "Supplies one fixed appliance"
+  ],
+  "e": "240.4(B) allows the next higher standard device only if the circuit does not supply multiple receptacles for cord-and-plug-connected portable loads, the ampacity does not match a standard rating, and the device is not over 800 A.",
+  "r": "240.4(B)",
+  "v": "v"
+ },
+ {
+  "id": "MK84",
+  "p": "k",
+  "t": 4,
+  "q": "A fixed multioutlet assembly runs along a school lab bench where several appliances are likely to be used at the same time. For the load calculation it is counted at:",
+  "o": [
+   "180 VA for each 1 ft",
+   "180 VA for each 5 ft",
+   "200 VA for each 1 ft",
+   "90 VA for each 1 ft"
+  ],
+  "e": "120.14(H): 180 VA per 1 ft (or fraction) where appliances are likely to be used simultaneously; 180 VA per 5 ft where they are not. 200 VA per ft is the show-window value.",
+  "r": "120.14(H)",
+  "v": "v"
+ },
+ {
+  "id": "MK85",
+  "p": "k",
+  "t": 4,
+  "q": "In an office building (not a health care facility), Table 120.47 allows the general-purpose receptacle load to be taken at:",
+  "o": [
+   "First 10,000 VA at 100%, remainder at 50%",
+   "First 10,000 VA at 100%, remainder at 20%",
+   "First 3,000 VA at 100%, remainder at 35%",
+   "First 8,000 VA at 100%, remainder at 40%"
+  ],
+  "e": "Table 120.47: first 10 kVA at 100% and the rest at 50%. The 20% remainder is the health care table (Table 120.110), 3,000 VA/35% is dwelling lighting (Table 120.45), and 8 kVA/40% is the dwelling optional method (120.82).",
+  "r": "Table 120.47",
+  "v": "v"
+ },
+ {
+  "id": "MK86",
+  "p": "k",
+  "t": 5,
+  "q": "Vertical runs of nonmetallic wireway must be supported at intervals not exceeding:",
+  "o": [
+   "4 ft",
+   "3 ft",
+   "5 ft",
+   "15 ft"
+  ],
+  "e": "378.30(B): vertical nonmetallic wireway is supported every 4 ft. Horizontal runs are every 3 ft (378.30(A)); metal wireway vertical runs may go 15 ft (376.30(B)).",
+  "r": "378.30(B)",
+  "v": "v"
+ },
+ {
+  "id": "MK87",
+  "p": "k",
+  "t": 5,
+  "q": "A raceway will contain exactly two conductors. Chapter 9, Table 1 limits the conductor fill to:",
+  "o": [
+   "31%",
+   "40%",
+   "53%",
+   "75%"
+  ],
+  "e": "Chapter 9, Table 1: one conductor 53%, two conductors 31%, three or more conductors 40%. Two conductors get the lowest fill.",
+  "r": "Chapter 9, Table 1",
+  "v": "v"
+ },
+ {
+  "id": "MK88",
+  "p": "k",
+  "t": 5,
+  "q": "For a straight pull through a pull box, the minimum length of the box is based on:",
+  "o": [
+   "8 times the trade size of the largest raceway",
+   "6 times the trade size of the largest raceway",
+   "The total area of the conductors at 40% fill",
+   "4 times the trade size of the smallest raceway"
+  ],
+  "e": "314.28(A)(1): for straight pulls the box length must be at least 8 times the trade size of the largest raceway. Example: a 3 in. raceway needs a box at least 24 in. long.",
+  "r": "314.28(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "MK89",
+  "p": "k",
+  "t": 6,
+  "q": "An A/C disconnect will be mounted on the condensing unit itself. 440.14 permits this, except:",
+  "o": [
+   "On a panel meant for equipment access, or over the nameplate",
+   "Where the disconnect is within sight of the unit and its compressor",
+   "Where it can be reached without a ladder",
+   "Where it is readily accessible from the unit"
+  ],
+  "e": "440.14: the disconnect must be within sight from and readily accessible from the equipment. It may be on or in the unit, but not on panels designed to allow access to the equipment, and not where it obscures the nameplate.",
+  "r": "440.14",
+  "v": "v"
+ },
+ {
+  "id": "MK90",
+  "p": "k",
+  "t": 6,
+  "q": "Under the 2026 NEC, the rule that branch-circuit conductors and overcurrent devices for fixed electric space-heating equipment be sized at 125% of the load is in:",
+  "o": [
+   "424.5",
+   "424.4(B)",
+   "422.13",
+   "210.19"
+  ],
+  "e": "New 424.5 (was 424.4(B) before 2026) treats fixed electric space heating as a continuous load sized at 125%. 422.13 is the similar rule for storage water heaters.",
+  "r": "424.5",
+  "v": "v"
+ },
+ {
+  "id": "MK91",
+  "p": "k",
+  "t": 6,
+  "q": "A transformer of 1000 V or less has both primary and secondary overcurrent protection under Table 450.5(B). The primary device may be rated as high as:",
+  "o": [
+   "250% of the rated primary current",
+   "125% of the rated primary current",
+   "167% of the rated primary current",
+   "300% of the rated primary current"
+  ],
+  "e": "Table 450.5(B) (was Table 450.3(B) before 2026), primary and secondary protection: the primary device may be up to 250%. If 250% is not a standard rating, use the next lower standard size; the next-higher allowance of Note 1 is only for the 125% value.",
+  "r": "Table 450.5(B)",
+  "v": "v"
+ },
+ {
+  "id": "MK92",
+  "p": "k",
+  "t": 6,
+  "q": "A transformer of 1000 V or less is protected on the primary side only, and its primary current is 9 A or more. If 125% of the primary current is not a standard rating, Table 450.5(B) Note 1 allows:",
+  "o": [
+   "The next higher standard rating",
+   "Only the next lower standard rating",
+   "Any rating up to 250%",
+   "No adjustment; the exact value must be used"
+  ],
+  "e": "Table 450.5(B), primary-only protection, 9 A or more: 125% of primary current. Note 1 permits the next higher standard rating when 125% does not match one (for example 112.8 A goes to 125 A).",
+  "r": "450.5; Table 450.5(B)",
+  "v": "v"
+ },
+ {
+  "id": "MK93",
+  "p": "k",
+  "t": 7,
+  "q": "Conductors from generator terminals to the first overcurrent device are normally sized at 115% of nameplate current. They may be sized at 100% when:",
+  "o": [
+   "The generator's design and operation prevent overloading",
+   "The run from the terminals to the first overcurrent device is under 25 ft",
+   "The generator is rated 15 kW or less",
+   "The conductors have 90°C insulation"
+  ],
+  "e": "445.13(A): the ampacity must be at least 115% of the nameplate current. 100% is allowed only where the design and operation of the generator prevent overloading.",
+  "r": "445.13(A)",
+  "v": "v"
+ },
+ {
+  "id": "MK94",
+  "p": "k",
+  "t": 7,
+  "q": "A branch circuit supplies several motors. A tap not over 25 ft long runs to one motor (430.53(D)). The tap ampacity must be at least:",
+  "o": [
+   "1/3 of the ampacity of the branch-circuit conductors",
+   "1/10 of the rating of the branch-circuit protective device",
+   "1/3 of the rating of the branch-circuit protective device",
+   "Equal to the ampacity of the branch-circuit conductors"
+  ],
+  "e": "430.53(D): a 25-ft motor tap needs at least 1/3 of the branch-circuit conductor ampacity (and not less than the motor's 430.22 ampacity). The 10-ft tap uses 1/10 of the protective device rating; 1/3 of the device rating is the feeder tap rule of 240.21(B)(2).",
+  "r": "430.53(D)",
+  "v": "v"
+ },
+ {
+  "id": "MK95",
+  "p": "k",
+  "t": 7,
+  "q": "Several small motors share one 120 V, 20 A branch circuit under 430.53(A), without individual branch-circuit short-circuit protection. What must each motor still have?",
+  "o": [
+   "Overload protection",
+   "A GFCI device",
+   "Its own inverse-time breaker",
+   "Nothing more; the 20 A breaker covers them"
+  ],
+  "e": "430.53(A): each motor must be 1 hp or less with a full-load current of 6 A or less, but each motor still needs its own overload protection.",
+  "r": "430.53(A)",
+  "v": "v"
+ },
+ {
+  "id": "MK96",
+  "p": "k",
+  "t": 8,
+  "q": "Motor control circuit conductors of 16 AWG copper stay entirely inside the controller enclosure (Table 430.72(B)(2), Column B). What is the maximum overcurrent protection?",
+  "o": [
+   "40 A",
+   "10 A",
+   "7 A",
+   "20 A"
+  ],
+  "e": "Table 430.72(B)(2), Column B (conductors within the enclosure): 16 AWG copper up to 40 A. With separate protection (Column A), 16 AWG is limited to 10 A and 18 AWG to 7 A.",
+  "r": "430.72(B); Table 430.72(B)(2)",
+  "v": "v"
+ },
+ {
+  "id": "MK97",
+  "p": "k",
+  "t": 8,
+  "q": "A motor controller's disconnecting means is in sight from both the motor and the driven machinery. Under 430.102(B), may it also serve as the motor disconnect?",
+  "o": [
+   "Yes",
+   "No, a separate disconnect is always needed at the motor",
+   "Only for motors of 2 hp or less",
+   "Only if it can be locked open at the panelboard"
+  ],
+  "e": "430.102(B)(1) requires a motor disconnect in sight from the motor and driven machinery. 430.102(B)(2) lets the controller disconnect serve this purpose when it is in sight from the motor location and the driven machinery.",
+  "r": "430.102(B)",
+  "v": "v"
+ },
+ {
+  "id": "MK98",
+  "p": "k",
+  "t": 9,
+  "q": "Under the 2026 NEC, the demand factors for patient care branch circuits in health care facilities are in:",
+  "o": [
+   "120.111",
+   "120.110",
+   "Table 120.47",
+   "120.43"
+  ],
+  "e": "New 120.111 (2026) gives the demand factors for patient care branch circuits in health care facilities. 120.110 (Table 120.110) is the separate health care receptacle rule (first 10,000 VA at 100%, rest at 20%). Table 120.47 is the general non-dwelling receptacle table, and 120.43 sets the 1 VA per sq ft minimum for receptacle load.",
+  "r": "120.111",
+  "v": "v"
+ },
+ {
+  "id": "MK100",
+  "p": "k",
+  "t": 10,
+  "q": "At a commercial EV charging site, the new EVSE emergency disconnect of 625.43(D) must reset how, and what must it be marked?",
+  "o": [
+   "Manual reset; marked EVSE EMERGENCY DISCONNECT",
+   "Automatic reset; marked EMERGENCY STOP",
+   "Manual reset; marked SERVICE DISCONNECT",
+   "Automatic reset after a time delay; no marking"
+  ],
+  "e": "625.43(D)(1) (new in 2026): readily accessible, 20 ft to 100 ft from the equipment and in sight, opens all EVSE in sight, requires a manual reset, and is marked EVSE EMERGENCY DISCONNECT.",
+  "r": "625.43(D)",
+  "v": "v"
+ },
+ {
+  "id": "MC39",
+  "p": "c",
+  "t": 1,
+  "q": "A 208 V, 3-phase load uses 50 kW of true power at a 0.80 power factor. What is the line current?",
+  "o": [
+   "173.5 A",
+   "138.8 A",
+   "111.0 A",
+   "300.5 A"
+  ],
+  "e": "I = P ÷ (1.732 × E × PF) = 50,000 ÷ (1.732 × 208 × 0.80) = 173.5 A. Leaving out the power factor gives 138.8 A, and the single-phase formula gives 300.5 A.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "MC40",
+  "p": "c",
+  "t": 1,
+  "q": "A 480 V, 3-phase load draws 150 kVA and uses 120 kW. What is its reactive power?",
+  "o": [
+   "90 kVAR",
+   "30 kVAR",
+   "192.1 kVAR",
+   "72 kVAR"
+  ],
+  "e": "Power triangle: kVAR = √(kVA² − kW²) = √(150² − 120²) = 90 kVAR. The power factor is 120 ÷ 150 = 0.80. Simply subtracting 150 − 120 = 30 is wrong because the sides add as vectors.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "MC41",
+  "p": "c",
+  "t": 1,
+  "q": "A single-phase transformer is 7,200 V primary, 240 V secondary. The secondary carries 200 A. Ignoring losses, what is the primary current?",
+  "o": [
+   "6.67 A",
+   "6,000 A",
+   "3.85 A",
+   "11.55 A"
+  ],
+  "e": "Turns ratio = 7,200 ÷ 240 = 30. Current goes the opposite way from voltage: 200 ÷ 30 = 6.67 A (check: 200 × 240 = 48,000 VA = 7,200 × 6.67). Multiplying by 30 (6,000 A) is backwards; 1.732 does not apply to a single-phase unit.",
+  "r": "Transformer theory",
+  "v": "v"
+ },
+ {
+  "id": "MC42",
+  "p": "c",
+  "t": 2,
+  "q": "Optional method: a new restaurant that is NOT all-electric (gas cooking) has a total connected load of 260 kVA and a 208Y/120 V, 3-phase service. What is the calculated service load in amperes using Table 120.88?",
+  "o": [
+   "638.4 A",
+   "460.8 A",
+   "721.7 A",
+   "1,105.8 A"
+  ],
+  "e": "Table 120.88 (new (was Table 220.88 before 2026)), not all-electric, 201–325 kVA: 50% of the amount over 200 kVA + 200 kVA = 50% × 60 + 200 = 230 kVA. I = 230,000 ÷ (1.732 × 208) = 638.4 A. The all-electric row (10% over 200 + 160 = 166 kVA) would give 460.8 A.",
+  "r": "120.88; Table 120.88",
+  "v": "v"
+ },
+ {
+  "id": "MC43",
+  "p": "c",
+  "t": 2,
+  "q": "Optional method (120.84): an apartment building has 18 units, each 850 sq ft with two small-appliance circuits, a laundry circuit, a 10 kW range, 4 kW water heater, 5.5 kW dryer and a 4 kVA air conditioner (no electric heat). The service is 208Y/120 V, 3-phase. What is the calculated load in amperes (house loads not included)?",
+  "o": [
+   "563.9 A",
+   "580.0 A",
+   "976.7 A",
+   "846.5 A"
+  ],
+  "e": "Per unit: lighting 850 × 2 = 1,700 + small appliance 3,000 + laundry 1,500 + range 10,000 + water heater 4,000 + dryer 5,500 + A/C 4,000 = 29,700 VA. × 18 = 534,600 VA. Table 120.84(C): 18–20 units = 38% → 203,148 VA. I = 203,148 ÷ (1.732 × 208) = 563.9 A. (120.84 was 220.84 before 2026.)",
+  "r": "120.84; Table 120.84(C)",
+  "v": "v"
+ },
+ {
+  "id": "MC44",
+  "p": "c",
+  "t": 2,
+  "q": "A service has two parallel sets of 4/0 AWG copper per phase. What is the minimum copper main bonding jumper using Table 250.102(C)(1)? (Chapter 9 Table 8: 4/0 = 211.6 kcmil)",
+  "o": [
+   "1/0 AWG",
+   "2 AWG",
+   "4 AWG",
+   "3/0 AWG"
+  ],
+  "e": "For parallel sets, use the equivalent area: 2 × 211.6 = 423.2 kcmil. Table 250.102(C)(1): copper over 350 through 600 kcmil → 1/0 AWG. Sizing from one 4/0 set alone (over 3/0 through 350 kcmil) wrongly gives 2 AWG.",
+  "r": "Table 250.102(C)(1); Chapter 9, Table 8",
+  "v": "v"
+ },
+ {
+  "id": "MC45",
+  "p": "c",
+  "t": 2,
+  "q": "A 10,000 sq ft retail store has its general lighting load (Table 120.42(A)), 30 linear ft of show window, 60 general-purpose receptacles (180 VA each) and one required sign circuit. The service is 208Y/120 V, 3-phase. What is the calculated load in amperes for the general lighting plus these loads (no other loads)?",
+  "o": [
+   "101.6 A",
+   "102.7 A",
+   "176.0 A",
+   "84.9 A"
+  ],
+  "e": "Lighting: Table 120.42(A) retail 1.9 VA/sq ft × 10,000 = 19,000 VA. Show window 120.46(A): 30 × 200 = 6,000 VA. Receptacles 60 × 180 = 10,800 VA → Table 120.47: 10,000 + 800 × 50% = 10,400 VA (more than 1 VA/sq ft = 10,000, 120.43). Sign 120.14(F): 1,200 VA. Total 36,600 VA ÷ (1.732 × 208) = 101.6 A.",
+  "r": "Table 120.42(A); 120.46(A); 120.43; Table 120.47; 120.14(F)",
+  "v": "v"
+ },
+ {
+  "id": "MC46",
+  "p": "c",
+  "t": 3,
+  "q": "A feeder supplies 80 A of continuous load and 50 A of noncontinuous load. All terminations are rated 75°C. What is the smallest copper feeder conductor permitted by Table 310.16?",
+  "o": [
+   "1/0 AWG",
+   "1 AWG",
+   "2/0 AWG",
+   "3/0 AWG"
+  ],
+  "e": "215.4(A)(1) (new (was 215.2(A)(1) before 2026)): 125% × 80 + 50 = 150 A. Table 310.16, 75°C copper: 1 AWG = 130 A (too small); 1/0 AWG = 150 A (OK). Forgetting the 125% gives 130 A and the wrong 1 AWG.",
+  "r": "215.4(A)(1); Table 310.16",
+  "v": "v"
+ },
+ {
+  "id": "MC47",
+  "p": "c",
+  "t": 3,
+  "q": "A 150 kVA, 3-phase transformer is 480 V primary, 208Y/120 V secondary. What is the secondary full-load current used to size the secondary feeder?",
+  "o": [
+   "416.4 A",
+   "180.4 A",
+   "721.2 A",
+   "1,250.0 A"
+  ],
+  "e": "I = VA ÷ (1.732 × E) = 150,000 ÷ (1.732 × 208) = 416.4 A. The primary current is 180.4 A. Dividing by 208 alone is the single-phase formula; the 120 V line-to-neutral voltage is not used in the 3-phase formula.",
+  "r": "3-phase power formula",
+  "v": "v"
+ },
+ {
+  "id": "MC48",
+  "p": "c",
+  "t": 3,
+  "q": "A feeder supplies 60 A of continuous load and 25 A of noncontinuous load. The overcurrent device is the minimum standard size. What is the minimum copper equipment grounding conductor?",
+  "o": [
+   "8 AWG",
+   "10 AWG",
+   "6 AWG",
+   "4 AWG"
+  ],
+  "e": "215.5 (new (was 215.3 before 2026)): 125% × 60 + 25 = 100 A → 100 A is a standard size (Table 240.6(A)). Table 250.122: a 100 A device requires 8 AWG copper. 6 AWG is the 200 A row.",
+  "r": "215.5; Table 240.6(A); Table 250.122",
+  "v": "v"
+ },
+ {
+  "id": "MC49",
+  "p": "c",
+  "t": 3,
+  "q": "A 480 V, 3-phase copper feeder carries 150 A over a one-way length of 250 ft. To meet the 3% feeder voltage-drop recommendation (K = 12.9), what is the minimum conductor size in circular mils?",
+  "o": [
+   "58,184 cmil",
+   "67,188 cmil",
+   "34,911 cmil",
+   "33,594 cmil"
+  ],
+  "e": "Allowed drop = 3% × 480 = 14.4 V. CM = 1.732 × K × I × L ÷ VD = 1.732 × 12.9 × 150 × 250 ÷ 14.4 = 58,184 cmil. (3 AWG at 52,620 cmil is too small.) The 3% is only a recommendation in Informational Note No. 2 to 215.4(A)(2).",
+  "r": "215.4(A)(2) Informational Note No. 2; Chapter 9, Table 8",
+  "v": "v"
+ },
+ {
+  "id": "MC50",
+  "p": "c",
+  "t": 4,
+  "q": "Five current-carrying 10 AWG THHN copper conductors share one raceway in a 45°C ambient. Using the 90°C column, what is the ampacity of each conductor after correction and adjustment?",
+  "o": [
+   "27.84 A",
+   "32.00 A",
+   "34.80 A",
+   "24.36 A"
+  ],
+  "e": "Table 310.16 (90°C): 10 AWG = 40 A. Table 310.15(B)(1)(1), 41–45°C = 0.87. Table 310.15(C)(1), 4–6 conductors = 80%. 40 × 0.87 × 0.80 = 27.84 A.",
+  "r": "Table 310.16; Table 310.15(B)(1)(1); Table 310.15(C)(1)",
+  "v": "v"
+ },
+ {
+  "id": "MC51",
+  "p": "c",
+  "t": 4,
+  "q": "A 10,000 sq ft retail store has a general lighting load of 19,000 VA (1.9 VA/sq ft) at 120 V. The lighting is a continuous load. How many 20 A, 120 V branch circuits are needed at minimum?",
+  "o": [
+   "10",
+   "8",
+   "9",
+   "14"
+  ],
+  "e": "19,000 ÷ 120 = 158.3 A. A continuous load may load a 20 A circuit to only 20 ÷ 1.25 = 16 A (210.20(A)). 158.3 ÷ 16 = 9.90 → 10 circuits. Ignoring the 125% gives 7.92 → 8.",
+  "r": "210.20(A); Table 120.42(A)",
+  "v": "v"
+ },
+ {
+  "id": "MC52",
+  "p": "c",
+  "t": 4,
+  "q": "A store has 75 ft of lighting track. What load must be included for the track in the load calculation?",
+  "o": [
+   "5,700 VA",
+   "5,625 VA",
+   "11,250 VA",
+   "2,850 VA"
+  ],
+  "e": "120.46(B): 150 VA for every 2 ft of track or fraction. 75 ÷ 2 = 37.5 → 38 sections × 150 = 5,700 VA. Using 37.5 exactly (5,625 VA) ignores the 'or fraction' rule.",
+  "r": "120.46(B)",
+  "v": "v"
+ },
+ {
+  "id": "MC53",
+  "p": "c",
+  "t": 4,
+  "q": "A lab has 30 ft of fixed multioutlet assembly where appliances are likely to be used at the same time, and 22 ft where they are not. What load is used for the multioutlet assemblies?",
+  "o": [
+   "6,300 VA",
+   "9,360 VA",
+   "1,980 VA",
+   "6,192 VA"
+  ],
+  "e": "120.14(H): simultaneous use = 180 VA per ft: 30 × 180 = 5,400 VA. Not simultaneous = 180 VA per 5 ft or fraction: 22 ÷ 5 = 4.4 → 5 × 180 = 900 VA. Total 6,300 VA.",
+  "r": "120.14(H)",
+  "v": "v"
+ },
+ {
+  "id": "MC54",
+  "p": "c",
+  "t": 5,
+  "q": "A 3/4 in. EMT already holds six 12 AWG THHN conductors. How many 10 AWG THHN conductors can be added? (40% fill of 3/4 in. EMT = 0.213 sq in.; 12 AWG THHN = 0.0133 sq in.; 10 AWG THHN = 0.0211 sq in.)",
+  "o": [
+   "6",
+   "10",
+   "7",
+   "4"
+  ],
+  "e": "Space used: 6 × 0.0133 = 0.0798 sq in. Left: 0.213 − 0.0798 = 0.1332 sq in. 0.1332 ÷ 0.0211 = 6.31 → 6 conductors (you cannot round up). 0.213 ÷ 0.0211 = 10 ignores the conductors already in the raceway.",
+  "r": "Chapter 9, Tables 1, 4, 5",
+  "v": "v"
+ },
+ {
+  "id": "MC55",
+  "p": "c",
+  "t": 5,
+  "q": "A junction box contains four 10 AWG and four 12 AWG insulated conductors, plus six equipment grounding conductors (largest 10 AWG). No devices or clamps. What minimum box volume is required?",
+  "o": [
+   "22.75 cu in.",
+   "21.50 cu in.",
+   "34.00 cu in.",
+   "26.50 cu in."
+  ],
+  "e": "Table 314.16(B)(4): 10 AWG = 2.50, 12 AWG = 2.25 cu in. Conductors: 4 × 2.50 + 4 × 2.25 = 19.00. EGCs (314.16(B)(5)): the first four count as one, each additional counts 1/4: 1 + 2 × 1/4 = 1.5 × 2.50 = 3.75. Total 22.75 cu in.",
+  "r": "314.16(B)(5); Table 314.16(B)(4)",
+  "v": "v"
+ },
+ {
+  "id": "MC56",
+  "p": "c",
+  "t": 6,
+  "q": "A commercial kitchen has six electric cooking units: 20, 18, 3, 3, 2 and 2 kW. What is the feeder demand load using Table 120.56?",
+  "o": [
+   "38.0 kW",
+   "31.2 kW",
+   "48.0 kW",
+   "44.5 kW"
+  ],
+  "e": "Total 48 kW × 65% (6 or more units) = 31.2 kW. But the demand may not be less than the sum of the two largest units: 20 + 18 = 38 kW. 38 kW governs. (Table 120.56 was Table 220.56 before 2026.)",
+  "r": "120.56; Table 120.56",
+  "v": "v"
+ },
+ {
+  "id": "MC57",
+  "p": "c",
+  "t": 6,
+  "q": "An 18 kW, 208 V, 3-phase fixed electric space heater. What is the minimum standard branch-circuit overcurrent device?",
+  "o": [
+   "70 A",
+   "60 A",
+   "110 A",
+   "50 A"
+  ],
+  "e": "I = 18,000 ÷ (1.732 × 208) = 50.0 A. 424.5 (new (was 424.4(B) before 2026)): 125% → 62.5 A → next standard size 70 A (Table 240.6(A)). The single-phase formula gives 86.5 × 1.25 = 108.2 → 110 A.",
+  "r": "424.5; Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "MC58",
+  "p": "c",
+  "t": 7,
+  "q": "A 460 V, 3-phase feeder supplies three Design B motors (50 hp, 30 hp and 7.5 hp) and a 20 A noncontinuous resistive load. What is the minimum feeder conductor ampacity?",
+  "o": [
+   "152.25 A",
+   "136.00 A",
+   "165.00 A",
+   "132.25 A"
+  ],
+  "e": "Table 430.250 at 460 V: 50 hp = 65 A, 30 hp = 40 A, 7.5 hp = 11 A. 430.24: 125% of the largest motor + the other motors + the other load: 1.25 × 65 + 40 + 11 + 20 = 152.25 A. Leaving out the 125% gives 136 A; 125% of every motor gives 165 A; forgetting the 20 A load gives 132.25 A.",
+  "r": "430.24; Table 430.250",
+  "v": "v"
+ },
+ {
+  "id": "MC59",
+  "p": "c",
+  "t": 7,
+  "q": "A feeder supplies only three 460 V, 3-phase motors: 50 hp, 30 hp and 7.5 hp. Each branch has the largest inverse-time breaker allowed by Table 430.52(C)(1) without exceptions; the 50 hp branch breaker is 150 A. What is the maximum standard feeder breaker under 430.62(A)?",
+  "o": [
+   "200 A",
+   "225 A",
+   "150 A",
+   "250 A"
+  ],
+  "e": "430.62(A): largest branch device 150 A + FLC of the other motors (40 + 11) = 201 A. The feeder device may not be greater than this, so round DOWN to the standard 200 A. Rounding up to 225 A is the common mistake.",
+  "r": "430.62(A); Table 430.250; Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "MC60",
+  "p": "c",
+  "t": 7,
+  "q": "A 25 hp, 460 V, 3-phase squirrel-cage motor is protected by non-time-delay fuses. What is the maximum fuse rating using Table 430.52(C)(1), without exceptions?",
+  "o": [
+   "100 A",
+   "110 A",
+   "85 A",
+   "60 A"
+  ],
+  "e": "Table 430.250: 25 hp at 460 V = 34 A. Table 430.52(C)(1): non-time-delay fuse 300% → 34 × 3 = 102 A. 102 A is not a standard size and the exception is not used, so go down to 100 A.",
+  "r": "Table 430.250; Table 430.52(C)(1); Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "MC61",
+  "p": "c",
+  "t": 7,
+  "q": "A hermetic compressor has a rated-load current of 32 A (branch-circuit selection current not given). It will not start with the protective device at 175%. Using 440.22(A) Exception No. 2, what is the maximum standard inverse-time breaker?",
+  "o": [
+   "70 A",
+   "80 A",
+   "50 A",
+   "100 A"
+  ],
+  "e": "The stem allows Exception No. 2: not over 225% of the rated-load current. 32 × 2.25 = 72 A. The rating may not exceed 72 A, so use the standard 70 A. (At 175%: 56 A → 50 A.)",
+  "r": "440.22(A) Exc. No. 2; Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "MC62",
+  "p": "c",
+  "t": 7,
+  "q": "A 40 hp, 460 V, 3-phase motor has a nameplate full-load current of 49 A and a service factor of 1.0. The table FLC is 52 A. What is the maximum rating of a separate overload device?",
+  "o": [
+   "56.35 A",
+   "59.80 A",
+   "61.25 A",
+   "65.00 A"
+  ],
+  "e": "430.32(A)(1): overloads are sized from the NAMEPLATE current (430.6(A)), and a motor with a service factor below 1.15 gets 115%: 49 × 1.15 = 56.35 A. Using the table 52 A gives 59.80 A; using 125% gives 61.25 A.",
+  "r": "430.32(A)(1); 430.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "MC63",
+  "p": "c",
+  "t": 7,
+  "q": "A 5 hp, 230 V, single-phase motor is protected by dual-element time-delay fuses. What is the maximum fuse rating using Table 430.52(C)(1), without exceptions?",
+  "o": [
+   "45 A",
+   "50 A",
+   "70 A",
+   "80 A"
+  ],
+  "e": "Table 430.248: 5 hp, 230 V single-phase = 28 A. Table 430.52(C)(1): dual-element fuse 175% → 28 × 1.75 = 49 A. Not a standard size and no exception, so use 45 A.",
+  "r": "Table 430.248; Table 430.52(C)(1); Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "MC64",
+  "p": "c",
+  "t": 8,
+  "q": "A 40 hp, 460 V, 3-phase motor has a nameplate current of 48 A (table FLC 52 A). Is a 60 A motor-circuit switch large enough by ampere rating under 430.110(A)?",
+  "o": [
+   "Yes — at least 59.8 A is required",
+   "No — at least 65.0 A is required",
+   "Yes — at least 55.2 A is required",
+   "No — at least 78.0 A is required"
+  ],
+  "e": "430.6(A)(1): disconnects are sized from the table FLC, not the nameplate. 430.110(A): 115% × 52 = 59.8 A, so a 60 A switch is just enough. Using the nameplate gives 55.2 A; using 125% gives 65 A.",
+  "r": "430.110(A); 430.6(A)(1); Table 430.250",
+  "v": "v"
+ },
+ {
+  "id": "MC65",
+  "p": "c",
+  "t": 8,
+  "q": "A 120 V motor control circuit uses 18 AWG copper that leaves the control enclosure and has separate overcurrent protection (Table 430.72(B)(2), Column A). The coils and pilot lights total 600 VA. What current does the circuit carry, and what is the largest protective device permitted?",
+  "o": [
+   "5 A; 7 A",
+   "5 A; 10 A",
+   "2.5 A; 7 A",
+   "5 A; 20 A"
+  ],
+  "e": "I = 600 ÷ 120 = 5 A. Table 430.72(B)(2), Column A, copper: 18 AWG = 7 A maximum (16 AWG = 10 A). The 5 A load fits on 18 AWG protected at 7 A.",
+  "r": "430.72(B); Table 430.72(B)(2)",
+  "v": "v"
+ },
+ {
+  "id": "MC66",
+  "p": "c",
+  "t": 9,
+  "q": "An RV park has 28 sites: 10 with 50 A, 120/240 V supply and 18 with 20 A and 30 A supply. What is the calculated service load in amperes at 120/240 V?",
+  "o": [
+   "323.4 A",
+   "770.0 A",
+   "176.4 A",
+   "646.8 A"
+  ],
+  "e": "120.130(A) (new (was 551.73 before 2026)): 10 × 12,000 = 120,000 VA; 18 × 3,600 = 64,800 VA; total 184,800 VA. Table 120.130(A): 25–35 sites = 42% → 77,616 VA ÷ 240 = 323.4 A.",
+  "r": "120.130(A); Table 120.130(A)",
+  "v": "v"
+ },
+ {
+  "id": "MC67",
+  "p": "c",
+  "t": 9,
+  "q": "A mobile home park has 25 lots. The largest home the lots are designed for has a calculated load (120.140) of 18,500 VA. What is the calculated park feeder/service load in amperes at 120/240 V?",
+  "o": [
+   "462.5 A",
+   "400.0 A",
+   "1,927.1 A",
+   "925.0 A"
+  ],
+  "e": "120.141 (new (was 550.31 before 2026)): use the larger of 16,000 VA or the calculated load per lot → 18,500 VA. 25 × 18,500 = 462,500 VA. Table 120.141: 22–40 homes = 24% → 111,000 VA ÷ 240 = 462.5 A. Using 16,000 VA gives 400 A.",
+  "r": "120.141; Table 120.141",
+  "v": "v"
+ },
+ {
+  "id": "MC68",
+  "p": "c",
+  "t": 10,
+  "q": "Four PV source circuits (strings) in parallel each have a module short-circuit current of 11.2 A. What is the minimum standard overcurrent device for the combined output circuit?",
+  "o": [
+   "70 A",
+   "60 A",
+   "90 A",
+   "45 A"
+  ],
+  "e": "690.8(A)(1): maximum current = 125% × 4 × 11.2 = 56 A. 690.9(B): OCPD at least 125% of the maximum current = 70 A, a standard size (Table 240.6(A)). Stopping at 56 A gives 60 A, which is too small.",
+  "r": "690.8(A)(1); 690.9(B); Table 240.6(A)",
+  "v": "v"
+ }
+]

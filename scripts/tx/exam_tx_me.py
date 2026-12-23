@@ -443,6 +443,10 @@ c("MC38", 10, f"Four 80 A EV chargers are controlled by a listed power control s
   [f"{n0(pcs*1.25)} A", f"{n0(4*80*1.25)} A", f"{pcs} A", f"{n0(80*1.25)} A"],
   f"625.42(A): the feeder load is the maximum allowed by the PCS ({pcs} A). 625.41: continuous → {pcs} × 1.25 = {n0(pcs*1.25)} A. Without the PCS it would be 4 × 80 × 1.25 = {n0(4*80*1.25)} A.", "625.41; 625.42(A)", "v")
 
+# 2026-12-22 additions: written from facts already verified against the 2026 NEC (see learning notes), blind-reviewed
+import json as _json, os as _os
+Q += [dict(id=_x["id"], p=_x["p"], t=_x["t"], q=_x["q"], o=_x["o"], e=_x["e"], r=_x["r"], v=_x.get("v", "v"))
+      for _x in _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "exam_tx_me_add.json"), encoding="utf-8"))]
 assert len({x['id'] for x in Q}) == len(Q)
 for x in Q:
     assert len(x['o']) == 4 and len(set(x['o'])) == 4, x['id']

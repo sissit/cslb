@@ -741,6 +741,606 @@
     "45 A"
    ],
    "e": "625.41: el EVSE es una carga continua. 40 × 1.25 = 50 A → un breaker de 50 A."
+  },
+  "RK48": {
+   "q": "Un elemento de calentador de agua de 240 V se conecta por error a 120 V. Su resistencia no cambia. ¿Cómo se compara su potencia con su valor nominal?",
+   "o": [
+    "Una cuarta parte de la potencia nominal",
+    "La mitad de la potencia nominal",
+    "La misma potencia, pero calienta más despacio",
+    "El doble de la potencia nominal"
+   ],
+   "e": "P = E² ÷ R. Con la misma resistencia, la mitad del voltaje da (½)² = ¼ de la potencia. La corriente también baja a la mitad, así que el elemento no consume más corriente."
+  },
+  "RK49": {
+   "q": "Tres lámparas de una vivienda están conectadas en paralelo en un circuito de 120 V. ¿Cuál afirmación es correcta?",
+   "o": [
+    "Cada lámpara tiene los mismos 120 V",
+    "La corriente es la misma en todas las lámparas, sin importar su potencia",
+    "La resistencia total es la suma de las resistencias de las tres lámparas",
+    "Si una lámpara se funde, las otras dos se apagan"
+   ],
+   "e": "En un circuito en paralelo, cada rama recibe el voltaje completo de la fuente. Las corrientes de las ramas se suman para dar la corriente total, y la resistencia total es menor que la resistencia de la rama más pequeña. Una rama abierta no detiene a las demás."
+  },
+  "RK50": {
+   "q": "En una acometida de vivienda monofásica de 120/240 V, 3 hilos, un artefacto de 240 V, como un calentador de agua, se conecta:",
+   "o": [
+    "Entre los dos conductores no puestos a tierra",
+    "Entre un conductor no puesto a tierra y el neutro",
+    "Entre el neutro y el conductor de puesta a tierra de equipos",
+    "Entre un conductor no puesto a tierra y el conductor del electrodo de puesta a tierra"
+   ],
+   "e": "Cada conductor no puesto a tierra (vivo) tiene 120 V al neutro, y los dos conductores vivos tienen 240 V entre sí. Una carga de 240 V pura se conecta entre los dos vivos; el conductor de puesta a tierra de equipos nunca lleva corriente de carga."
+  },
+  "RK51": {
+   "q": "Según el NEC 2026, un electricista residencial que calcula la carga de la acometida de una casa nueva encuentra las reglas de cálculo de carga de vivienda en:",
+   "o": [
+    "El Artículo 120",
+    "El Artículo 220",
+    "El Artículo 230",
+    "El Artículo 310"
+   ],
+   "e": "El NEC 2026 pasó los cálculos de carga de circuitos ramales, alimentadores y acometidas al nuevo Artículo 120 (artículo 220 antes de 2026). El Artículo 230 cubre la acometida en sí, y el Artículo 310 cubre los conductores."
+  },
+  "RK52": {
+   "q": "Sin aplicar ninguna excepción, los conductores de la acometida aérea que pasan sobre el techo de una casa deben tener un espacio libre vertical sobre el techo de por lo menos:",
+   "o": [
+    "8 ft 6 in.",
+    "3 ft",
+    "10 ft",
+    "18 in."
+   ],
+   "e": "230.24(A) exige 8 ft 6 in. sobre la superficie del techo. Los valores de 3 ft y 18 in. vienen de excepciones (pendiente y alero), que se usan solo cuando la pregunta lo indica."
+  },
+  "RK53": {
+   "q": "El medio de desconexión de emergencia exterior de la acometida de una vivienda unifamiliar (NEC 2026) debe estar marcado:",
+   "o": [
+    "EMERGENCY DISCONNECT, con letras blancas sobre fondo rojo",
+    "MAIN DISCONNECT, con letras negras sobre fondo amarillo",
+    "SERVICE DISCONNECT, con letras de cualquier color sobre cualquier fondo",
+    "Con el número del medidor de la compañía eléctrica y la capacidad en amperes del panel"
+   ],
+   "e": "230.70(A)(1) exige el medio de desconexión de emergencia exterior para viviendas unifamiliares y bifamiliares, y 230.70(B)(2) exige que esté marcado EMERGENCY DISCONNECT con letras blancas sobre fondo rojo (letras de por lo menos ½ in. de alto)."
+  },
+  "RK54": {
+   "q": "El cálculo de carga de la acometida de una casa unifamiliar pequeña da 58 A a 240 V. ¿Cuál es la capacidad mínima permitida del medio de desconexión de la acometida?",
+   "o": [
+    "100 A",
+    "60 A",
+    "70 A",
+    "125 A"
+   ],
+   "e": "230.79(C) fija un mínimo de 100 A para el medio de desconexión de la acometida de una vivienda unifamiliar, aunque la carga calculada sea menor. El mínimo de 60 A es para otras instalaciones."
+  },
+  "RK55": {
+   "q": "La acometida de una casa usa conductores de entrada de acometida de cobre 2/0 AWG. El conductor del electrodo de puesta a tierra (GEC) va solo a dos varillas de tierra y a ningún otro electrodo. ¿Cuál es el calibre más grande que se exige para este GEC de cobre?",
+   "o": [
+    "6 AWG",
+    "4 AWG",
+    "2 AWG",
+    "8 AWG"
+   ],
+   "e": "La Tabla 250.66 daría 4 AWG de cobre para conductores de acometida de cobre 2/0, pero 250.66(A) dice que la parte del GEC que es la única conexión a electrodos de varilla no tiene que ser mayor de 6 AWG de cobre."
+  },
+  "RK56": {
+   "q": "En una casa, ¿cuál de estos se puede conectar en el lado de alimentación (línea) del medio de desconexión de la acometida?",
+   "o": [
+    "Un dispositivo de protección contra sobretensiones (SPD) Tipo 1",
+    "El circuito ramal del condensador de A/C",
+    "Un circuito de 20 A para el alumbrado exterior",
+    "El alimentador al panel de un garaje separado"
+   ],
+   "e": "230.82 enumera el único equipo permitido antes del medio de desconexión de la acometida, como medidores, limitadores de cable y SPD Tipo 1. Los circuitos ramales y alimentadores comunes deben alimentarse desde el lado de carga."
+  },
+  "RK57": {
+   "q": "Un alimentador desde el panel principal de una casa hasta un taller separado está protegido por un breaker de 100 A. ¿Cuál es el calibre mínimo del conductor de puesta a tierra de equipos de cobre para este alimentador?",
+   "o": [
+    "8 AWG",
+    "10 AWG",
+    "6 AWG",
+    "4 AWG"
+   ],
+   "e": "La Tabla 250.122 se basa en la capacidad del dispositivo de sobrecorriente que está antes de los conductores. La fila de 100 A exige 8 AWG de cobre (la fila de 200 A es 6 AWG)."
+  },
+  "RK58": {
+   "q": "Al calcular la carga del neutro de una acometida o alimentador de vivienda, 120.61(B)(1) permite tomar el 70% de la demanda de ¿qué cargas?",
+   "o": [
+    "Estufas eléctricas y secadoras de ropa",
+    "Calentadores de agua, lavaplatos y trituradores de desperdicios",
+    "Aires acondicionados centrales y compresores de bombas de calor",
+    "Equipo de carga de vehículos eléctricos (EV) en el garaje"
+   ],
+   "e": "120.61(B)(1) permite calcular la carga del neutro de las estufas eléctricas y secadoras de ropa domésticas al 70% de su demanda (por ejemplo, una demanda de estufa de 8,000 W queda en 5,600 W en el neutro). Las otras cargas de la lista no están cubiertas por esta regla del 70%."
+  },
+  "RK59": {
+   "q": "Un alimentador de 200 A alimenta toda la carga de una unidad de departamento (120/240 V, monofásico). No aplican factores de ajuste ni de corrección. Usando la Tabla 310.12(A), ¿qué calibre mínimo de conductor de aluminio se puede usar?",
+   "o": [
+    "4/0 AWG",
+    "2/0 AWG",
+    "3/0 AWG",
+    "250 kcmil"
+   ],
+   "e": "310.12(B) permite dimensionar un alimentador que lleva toda la carga de una unidad de vivienda como una acometida de vivienda. Tabla 310.12(A): 200 A = 2/0 AWG de cobre o 4/0 AWG de aluminio."
+  },
+  "RK60": {
+   "q": "El vestíbulo (foyer) de una vivienda, que no es parte de un pasillo, mide 8 ft por 9 ft. ¿Dónde se exigen salidas de tomacorriente?",
+   "o": [
+    "En cada espacio de pared de 3 ft o más de ancho",
+    "En ninguna parte, porque los vestíbulos se tratan como pasillos",
+    "Un tomacorriente para todo el vestíbulo",
+    "Solo junto a la puerta de entrada"
+   ],
+   "e": "8 × 9 = 72 sq ft, que es más de 60 sq ft. 210.52 exige un tomacorriente en cada espacio de pared de por lo menos 3 ft de ancho en un vestíbulo de más de 60 sq ft que no es parte de un pasillo."
+  },
+  "RK61": {
+   "q": "El tomacorriente que se exige en cada espacio para vehículo del garaje de una vivienda se puede instalar a no más de ___ sobre el piso.",
+   "o": [
+    "5½ ft",
+    "6½ ft",
+    "4 ft",
+    "6 ft 7 in."
+   ],
+   "e": "210.52(G)(1) exige por lo menos un tomacorriente en cada espacio para vehículo, a no más de 5½ ft sobre el piso. 6½ ft es el límite de los tomacorrientes exteriores (210.52(E))."
+  },
+  "RK62": {
+   "q": "Un tomacorriente de baño instalado en el costado del gabinete del lavabo (vanity) puede estar a no más de ___ abajo de la parte de arriba del lavabo o de la encimera.",
+   "o": [
+    "12 in.",
+    "20 in.",
+    "18 in.",
+    "24 in."
+   ],
+   "e": "210.52(D)(2) limita el tomacorriente exigido del baño a no más de 12 in. abajo de la parte de arriba del lavabo o de la encimera. 20 in. es el límite de la cocina arriba de una encimera (210.52(C)(3))."
+  },
+  "RK63": {
+   "q": "Un propietario quiere que el cuarto de lavandería se ilumine solo con una lámpara conectada a un tomacorriente controlado por un interruptor de pared. Según 210.70(A)(1), ¿es aceptable?",
+   "o": [
+    "No, necesita una salida de iluminación controlada por un interruptor de pared",
+    "Sí, un tomacorriente controlado por interruptor puede reemplazar la salida de iluminación en cualquier cuarto",
+    "Sí, siempre que el tomacorriente controlado por interruptor tenga protección GFCI",
+    "Sí, si el tomacorriente se alimenta del circuito de lavandería de 20 A"
+   ],
+   "e": "210.70(A)(1) Excepción No. 1 permite que los tomacorrientes controlados por interruptor reemplacen la salida de iluminación solo en cuartos que no sean cocinas, áreas de lavandería ni baños. El área de lavandería necesita una salida de iluminación controlada por un interruptor de pared."
+  },
+  "RK64": {
+   "q": "Un cable NM pasa por un agujero perforado en un montante (stud) de madera, y el borde del agujero está a solo 1 in. de la cara del montante. El cable debe protegerse con una placa de acero de por lo menos ___ de espesor.",
+   "o": [
+    "1/16 in.",
+    "1/8 in.",
+    "0.030 in.",
+    "1/4 in."
+   ],
+   "e": "300.6(A)(1) (300.4(A)(1) antes de 2026) exige que el agujero esté a por lo menos 1¼ in. del borde de la estructura de madera. Aquí está a 1 in., así que se necesita una placa de acero de por lo menos 1/16 in. de espesor para proteger el cable de clavos y tornillos."
+  },
+  "RK65": {
+   "q": "Se instala una caja de salida en una pared terminada con paneles de madera. ¿Cómo se debe colocar el borde frontal de la caja?",
+   "o": [
+    "Al ras de la superficie o sobresaliendo de ella",
+    "Hundido no más de 1/4 in. de la superficie",
+    "Hundido no más de 1/2 in. de la superficie",
+    "A cualquier profundidad, siempre que la tapa cubra el espacio"
+   ],
+   "e": "314.20: en paredes combustibles, como la madera, las cajas deben quedar al ras de la superficie terminada o sobresalir de ella. El hundimiento de 1/4 in. se permite solo en superficies incombustibles, como concreto o azulejo."
+  },
+  "RK66": {
+   "q": "A una caja de empalme grande de una casa entran seis conductores de puesta a tierra de equipos (EGC), todos de 12 AWG. Para el llenado de caja, ¿cuántas asignaciones de volumen de conductor cuentan estos EGC?",
+   "o": [
+    "1½",
+    "1",
+    "6",
+    "2"
+   ],
+   "e": "314.16(B)(5): hasta cuatro EGC cuentan como una asignación de conductor; cada EGC después del cuarto agrega ¼. Seis EGC = 1 + 2 × ¼ = 1½ asignaciones (1.5 × 2.25 = 3.375 cu in. para 12 AWG)."
+  },
+  "RK67": {
+   "q": "Un tubo (conduit) que va a una luz del patio de atrás lleva solo dos conductores. ¿A qué porcentaje del área del tubo limita el llenado de conductores la Tabla 1 del Capítulo 9?",
+   "o": [
+    "31%",
+    "40%",
+    "53%",
+    "60%"
+   ],
+   "e": "Tabla 1 del Capítulo 9: un conductor 53%, dos conductores 31%, tres o más 40%. El límite para dos conductores es el más bajo."
+  },
+  "RK68": {
+   "q": "Una caja de dispositivo tiene dos abrazaderas internas de cable. En el cálculo de llenado de caja, las abrazaderas cuentan como:",
+   "o": [
+    "Una asignación de volumen de conductor en total",
+    "Una asignación de conductor por cada abrazadera",
+    "Nada, porque las abrazaderas son parte de la caja",
+    "Dos asignaciones de conductor por cada abrazadera"
+   ],
+   "e": "En el llenado de caja, una o más abrazaderas internas de cable juntas cuentan como una sola asignación de volumen de conductor, según el calibre del conductor en la caja (para 12 AWG son 2.25 cu in.). El número de abrazaderas no importa."
+  },
+  "RK69": {
+   "q": "Se planea alimentar el tomacorriente de 125 V que se exige para dar servicio al calefactor (furnace) del ático de una vivienda desde el lado de carga del medio de desconexión del calefactor. ¿Se permite?",
+   "o": [
+    "No, no puede estar en el lado de carga de ese medio de desconexión",
+    "Sí, es la forma preferida de conectarlo",
+    "Sí, si el tomacorriente está a no más de 25 ft del calefactor, en el mismo nivel",
+    "Sí, si el tomacorriente tiene protección GFCI"
+   ],
+   "e": "210.63(A) exige el tomacorriente de servicio a no más de 25 ft y en el mismo nivel, y no se puede conectar en el lado de carga del medio de desconexión del equipo. Si no, al apagar el calefactor para trabajar en él, también se quedaría sin energía el tomacorriente de servicio."
+  },
+  "RK70": {
+   "q": "Se va a instalar un tomacorriente boca arriba en la superficie de trabajo de una isla de cocina. Esto se permite solo si el conjunto del tomacorriente está:",
+   "o": [
+    "Listado para uso en encimeras",
+    "Protegido con GFCI e instalado en un circuito de 20 A",
+    "Resistente a la manipulación y resistente a la intemperie",
+    "Instalado en una caja con tapa para uso continuo (in-use)"
+   ],
+   "e": "406.14(G) no permite tomacorrientes boca arriba en encimeras o superficies de trabajo a menos que estén listados para ese uso. Otras características, como la resistencia a la manipulación, no hacen aceptable una instalación boca arriba."
+  },
+  "RK71": {
+   "q": "Un propietario quiere un ventilador de techo suspendido (paddle fan) arriba de una tina, a 2 ft horizontalmente del borde de la tina y a 7 ft arriba del borde. ¿Se permite?",
+   "o": [
+    "No, los ventiladores de techo suspendidos no se permiten en esa zona",
+    "Sí, si el ventilador está en un circuito con protección GFCI",
+    "Sí, porque está a más de 6 ft arriba del borde",
+    "Sí, si lo controla un interruptor de pared"
+   ],
+   "e": "410.10(D) prohíbe las luminarias conectadas con cordón, las colgantes, los rieles de iluminación y los ventiladores de techo suspendidos (paddle fans) dentro de 3 ft horizontalmente y 8 ft verticalmente de la parte de arriba del borde de la tina. 2 ft y 7 ft quedan los dos dentro de esa zona."
+  },
+  "RK72": {
+   "q": "Un propietario pide una luminaria colgante de cadena en medio de un clóset vestidor (walk-in). Según 410.16(C), esto:",
+   "o": [
+    "No se permite en un clóset de ropa",
+    "Se permite si usa una lámpara LED",
+    "Se permite si cuelga a por lo menos 12 in. de la repisa",
+    "Se permite si tiene un interruptor de pared en la puerta"
+   ],
+   "e": "410.16(C) (410.16(B) antes de 2026) prohíbe las luminarias colgantes, y las luminarias con lámparas abiertas o parcialmente encerradas, en los clósets de ropa, sin importar el tipo de lámpara ni cómo se controlen."
+  },
+  "RK73": {
+   "q": "Durante la reparación de un panel en una casa, el contratista quiere instalar un breaker de caja moldeada reacondicionado. Según 240.3, esto:",
+   "o": [
+    "No se permite",
+    "Se permite si es de la misma marca que el panel",
+    "Se permite si está marcado como reacondicionado",
+    "Se permite solo para circuitos de 15 A y 20 A"
+   ],
+   "e": "240.3 enumera el equipo reacondicionado que no se puede instalar, incluidos los breakers de caja moldeada, los GFCI y el equipo GFPE. Se debe usar un breaker nuevo."
+  },
+  "RK74": {
+   "q": "Un propietario usa un generador portátil de 9 kW. Sus salidas de tomacorriente de 125 V, 20 A deben tener:",
+   "o": [
+    "Protección GFCI",
+    "Solo protección AFCI",
+    "Solo tapas resistentes a la manipulación",
+    "Ninguna protección especial"
+   ],
+   "e": "445.20 exige protección GFCI para todas las salidas de tomacorriente de 125 V y 125/250 V, de 15 A y 20 A, en los generadores portátiles de 15 kW o menos."
+  },
+  "RK75": {
+   "q": "El medio de desconexión del condensador de A/C de una casa se puede montar en la misma unidad, pero NO:",
+   "o": [
+    "En un panel de acceso ni donde tape la placa de datos",
+    "A la vista del condensador y fácilmente accesible desde él",
+    "Donde se pueda alcanzar sin quitar ningún panel",
+    "En la parte de afuera del gabinete del condensador"
+   ],
+   "e": "440.14 exige que el medio de desconexión del A/C esté a la vista del equipo y sea fácilmente accesible desde él. Puede estar sobre o dentro de la unidad, pero no en paneles diseñados para dar acceso al equipo ni donde tape la placa de datos."
+  },
+  "RK76": {
+   "q": "Se instala una piscina nueva enterrada en una casa unifamiliar. ¿Qué ubicación cumple la regla de 680.22(A)(1) para el tomacorriente de uso general que se exige?",
+   "o": [
+    "A 12 ft de la pared interior de la piscina",
+    "A 4 ft de la pared interior de la piscina",
+    "A 24 ft de la pared interior de la piscina",
+    "En la pared de la casa, a 30 ft de la piscina"
+   ],
+   "e": "680.22(A)(1) exige por lo menos un tomacorriente de 125 V, 15 A o 20 A a no menos de 6 ft y no más de 20 ft de la pared interior de la piscina. Solo 12 ft queda dentro de ese rango."
+  },
+  "RK77": {
+   "q": "Una casa tiene un sistema PV en el techo con apagado rápido. Después de que se inicia el apagado rápido, los conductores controlados a más de 1 ft fuera del arreglo (array) deben bajar a 30 V o menos en:",
+   "o": [
+    "30 segundos",
+    "10 segundos",
+    "60 segundos",
+    "5 minutos"
+   ],
+   "e": "690.12(B)(1) exige que los conductores controlados ubicados a más de 1 ft fuera del límite del arreglo queden limitados a 30 V o menos dentro de 30 segundos después de iniciarse el apagado rápido."
+  },
+  "RC27": {
+   "q": "Una carga de 120 V, 12 A en un cobertizo separado se alimenta con cobre 12 AWG (6,530 circular mils). Para mantener la caída de voltaje en 3.6 V (3% de 120 V), ¿cuál es el largo máximo de ida permitido? Use K = 12.9.",
+   "o": [
+    "75.9 ft",
+    "151.9 ft",
+    "46.2 ft",
+    "87.7 ft"
+   ],
+   "e": "Despeje L de CV = 2 × K × I × L ÷ CM: L = CV × CM ÷ (2 × K × I) = 3.6 × 6,530 ÷ (2 × 12.9 × 12) = 75.9 ft. Si se omite el 2 da 151.9 ft; K = 21.2 es para aluminio; 1.732 es solo para trifásico."
+  },
+  "RC28": {
+   "q": "Un calefactor de zócalo (baseboard) de 3,840 W, 240 V se alimenta con cobre 12 AWG, cuya resistencia es de 1.98 ohms por 1,000 ft. El calefactor está a 80 ft (de ida) de un panel que mantiene 240 V. ¿Qué voltaje queda en las terminales del calefactor?",
+   "o": [
+    "234.93 V",
+    "237.47 V",
+    "229.86 V",
+    "239.68 V"
+   ],
+   "e": "I = 3,840 ÷ 240 = 16 A. Largo del alambre de ida y vuelta = 160 ft, así que R = 160 × 1.98 ÷ 1,000 = 0.3168 Ω. CV = 16 × 0.3168 = 5.07 V; 240 − 5.07 = 234.93 V. Usar solo 80 ft de alambre da 237.47 V; 239.68 V resta la resistencia en lugar de la caída de voltaje."
+  },
+  "RC29": {
+   "q": "Una secadora de pelo de 1,500 W tiene un valor nominal de 120 V. ¿Cuál es la resistencia de su elemento calefactor cuando está funcionando?",
+   "o": [
+    "9.6 Ω",
+    "12.5 Ω",
+    "0.104 Ω",
+    "19.2 Ω"
+   ],
+   "e": "R = E² ÷ P = 120² ÷ 1,500 = 14,400 ÷ 1,500 = 9.6 Ω. (Comprobación: I = 1,500 ÷ 120 = 12.5 A, y 120 ÷ 12.5 = 9.6 Ω.) 12.5 es la corriente en amperes, no la resistencia."
+  },
+  "RC30": {
+   "q": "Un departamento tiene una alimentación de 208 V. Un elemento de calentador de agua de 4,500 W a 240 V se conecta a 208 V. ¿Aproximadamente cuánta potencia produce el elemento?",
+   "o": [
+    "3,380 W",
+    "3,900 W",
+    "4,500 W",
+    "5,991 W"
+   ],
+   "e": "La resistencia del elemento no cambia, así que la potencia cambia con el cuadrado del voltaje: P = 4,500 × (208 ÷ 240)² = 4,500 × 0.751 = 3,380 W. Ajustar solo por el voltaje (sin elevar al cuadrado) da 3,900 W."
+  },
+  "RC31": {
+   "q": "Método estándar: una casa tiene tres circuitos ramales para pequeños artefactos y un circuito de lavandería. Después de la Tabla 120.45, la demanda de alumbrado general, pequeños artefactos y lavandería da 6,290 VA. ¿Cuál es el área de piso de la casa?",
+   "o": [
+    "3,200 sq ft",
+    "2,133 sq ft",
+    "3,950 sq ft",
+    "4,700 sq ft"
+   ],
+   "e": "Trabaje hacia atrás con la Tabla 120.45: 6,290 − 3,000 = 3,290 ÷ 0.35 = 9,400 + 3,000 = 12,400 VA conectados. Reste 3 × 1,500 de pequeños artefactos y 1,500 de lavandería (120.52): 12,400 − 6,000 = 6,400 VA. 120.41: 6,400 ÷ 2 VA = 3,200 sq ft. Dividir entre los 3 VA de antes da 2,133 sq ft."
+  },
+  "RC32": {
+   "q": "El cálculo de la acometida de una casa incluye estas cargas fijas en su lugar: calentador de agua de 5,000 W, lavaplatos de 1,400 W, triturador de desperdicios de 900 W, bomba de piscina de 1,500 W, secadora de ropa de 5,000 W y un cargador de EV de 7,200 W. ¿Qué carga da 120.53 para el grupo que cubre?",
+   "o": [
+    "6,600 VA",
+    "15,750 VA",
+    "8,800 VA",
+    "10,350 VA"
+   ],
+   "e": "120.53 cubre cuatro o más artefactos fijos en su lugar al 75%, pero no las secadoras ni el EVSE (tampoco el equipo de cocina, la calefacción de ambiente ni el A/C). Los que califican: 5,000 + 1,400 + 900 + 1,500 = 8,800 VA × 0.75 = 6,600 VA. La secadora y el cargador de EV se calculan por separado."
+  },
+  "RC33": {
+   "q": "Método estándar, casa de 2,600 sq ft: 2 circuitos para pequeños artefactos, 1 circuito de lavandería, estufa de 12 kW, secadora de 5.5 kW, calentador de agua de 4.5 kW, lavaplatos de 1.2 kW, triturador de 0.8 kW y un A/C de 5 kVA (sin calefacción eléctrica; use el A/C con su valor de placa). ¿Cuál es la carga de la acometida en amperes a 240 V?",
+   "o": [
+    "126.4 A",
+    "119.7 A",
+    "143.1 A",
+    "130.2 A"
+   ],
+   "e": "Alumbrado 2,600 × 2 = 5,200 + 3,000 + 1,500 = 9,700 VA → Tabla 120.45: 3,000 + 6,700 × 35% = 5,345 VA. Estufa 8,000 (Tabla 120.55, Col. C). Secadora 5,500 (el valor de placa es mayor de 5,000, 120.54). Solo tres artefactos fijos, así que al 100%: 6,500 (120.53). A/C 5,000. Total 30,345 VA ÷ 240 = 126.4 A. Tomar el 75% de los tres artefactos da 119.7 A."
+  },
+  "RC34": {
+   "q": "Método opcional (120.82): una casa de 2,400 sq ft tiene 2 circuitos para pequeños artefactos, 1 circuito de lavandería, estufa de 12 kW, secadora de 5 kW, calentador de agua de 4.5 kW, lavaplatos de 1.2 kW, un A/C de 4 kVA y un cargador de EV de 9.6 kW (sin calefacción eléctrica). ¿Cuál es la carga calculada en amperes a 240 V?",
+   "o": [
+    "130.0 A",
+    "106.0 A",
+    "135.0 A",
+    "134.0 A"
+   ],
+   "e": "Carga general: 2,400 × 2 = 4,800 + 3,000 + 1,500 + 12,000 + 5,000 + 4,500 + 1,200 = 32,000 VA → primeros 8,000 al 100% + 24,000 × 40% = 17,600 VA. A/C al 100% = 4,000; EVSE al 100% = 9,600. Total 31,200 VA ÷ 240 = 130.0 A. Poner el EVSE dentro del grupo del 40% da 106.0 A; los primeros 10 kVA de antes dan 135.0 A."
+  },
+  "RC35": {
+   "q": "Método opcional (120.82): una casa de 1,500 sq ft tiene 2 circuitos para pequeños artefactos, 1 circuito de lavandería, estufa de 9 kW, secadora de 5 kW y calentador de agua de 4.5 kW (sin A/C, sin calefacción eléctrica). ¿Cuál es la carga calculada a 240 V, y cuál es la capacidad mínima del medio de desconexión de la acometida?",
+   "o": [
+    "63.3 A; 100 A",
+    "63.3 A; 70 A",
+    "68.3 A; 100 A",
+    "65.8 A; 60 A"
+   ],
+   "e": "120.82: 1,500 × 2 = 3,000 + 3,000 + 1,500 + 9,000 + 5,000 + 4,500 = 26,000 VA → 8,000 + 18,000 × 40% = 15,200 VA ÷ 240 = 63.3 A. El medio de desconexión de la acometida de una vivienda unifamiliar de todos modos debe ser de por lo menos 100 A (230.79(C)). Los primeros 10 kVA de antes dan 68.3 A."
+  },
+  "RC36": {
+   "q": "Método estándar, casa de 2,200 sq ft: 2 circuitos para pequeños artefactos, 1 circuito de lavandería, estufa de 12 kW, secadora de 5 kW, calentador de agua de 4.5 kW, lavaplatos de 1.2 kW, triturador de 0.9 kW, bomba de pozo de 1.5 kW y un A/C de 6 kVA (A/C con su valor de placa). La acometida será la más pequeña de 100 A, 150 A o 200 A que no sea menor que la carga calculada. ¿Qué conductor de acometida de cobre permite la Tabla 310.12(A) (sin corrección ni ajuste)?",
+   "o": [
+    "1 AWG",
+    "2/0 AWG",
+    "4 AWG",
+    "2 AWG"
+   ],
+   "e": "Alumbrado 4,400 + 3,000 + 1,500 = 8,900 → 3,000 + 5,900 × 35% = 5,065 VA. Estufa 8,000; secadora 5,000; cuatro artefactos 8,100 × 75% = 6,075; A/C 6,000. Total 30,140 VA ÷ 240 = 125.6 A → acometida de 150 A. Tabla 310.12(A): 150 A = 1 AWG de cobre (2/0 de aluminio). 4 AWG de cobre es la fila de 100 A y 2/0 de cobre es la fila de 200 A."
+  },
+  "RC37": {
+   "q": "Un alimentador al subpanel de una casa alimenta solo una estufa de 12 kW (demanda de 8 kW según la Tabla 120.55) y una secadora de 5 kW. A 240 V, ¿qué corriente de neutro permite usar 120.61(B) para este alimentador?",
+   "o": [
+    "37.9 A",
+    "54.2 A",
+    "23.3 A",
+    "44.2 A"
+   ],
+   "e": "120.61(B)(1): la carga del neutro de las estufas y secadoras domésticas puede ser el 70% de su demanda. (8,000 + 5,000) × 0.70 = 9,100 VA ÷ 240 = 37.9 A. Los conductores no puestos a tierra llevan los 13,000 ÷ 240 = 54.2 A completos. Reducir solo la estufa da 44.2 A."
+  },
+  "RC38": {
+   "q": "Un alimentador a un garaje separado alimenta un cargador de EV de 32 A y 20 A de otra carga no continua. ¿Cuál es la ampacidad mínima de los conductores del alimentador?",
+   "o": [
+    "60 A",
+    "52 A",
+    "65 A",
+    "57 A"
+   ],
+   "e": "625.41: el EVSE es una carga continua. 215.4(A)(1) (215.2(A)(1) antes de 2026): 125% de la carga continua + 100% de la no continua = 32 × 1.25 + 20 = 60 A. Tomar el 125% de todo da 65 A; sin el 125% da 52 A."
+  },
+  "RC39": {
+   "q": "Un alimentador a un taller separado en una casa alimenta un cargador de EV de 48 A más 40 A de carga no continua, y está protegido con la capacidad estándar mínima. ¿Qué conductor de puesta a tierra de equipos de cobre mínimo debe ir con el alimentador?",
+   "o": [
+    "8 AWG",
+    "6 AWG",
+    "10 AWG",
+    "4 AWG"
+   ],
+   "e": "215.5 (215.3 antes de 2026): 48 × 1.25 + 40 = 100 A → un dispositivo de sobrecorriente de 100 A. Tabla 250.122: un dispositivo de hasta 100 A exige 8 AWG de cobre. 6 AWG de cobre es la fila de 200 A; 4 AWG es de aluminio para 200 A."
+  },
+  "RC40": {
+   "q": "Método estándar: un departamento de 1,000 sq ft (la lavandería está en un cuarto común, así que no hay circuito de lavandería) tiene 2 circuitos para pequeños artefactos, una estufa de 12 kW, un calentador de agua de 4.5 kW, un lavaplatos de 1.2 kW y un A/C de 3 kVA. Se instala un alimentador de 100 A a la unidad. ¿Cuál es el conductor de aluminio más pequeño para el alimentador que permite la Tabla 310.12(A) (sin corrección ni ajuste)?",
+   "o": [
+    "2 AWG",
+    "4 AWG",
+    "2/0 AWG",
+    "1 AWG"
+   ],
+   "e": "Alumbrado 2,000 + 3,000 = 5,000 → 3,000 + 2,000 × 35% = 3,700 VA. Estufa 8,000; dos artefactos 5,700 al 100%; A/C 3,000. Total 20,400 VA ÷ 240 = 85.0 A, así que 100 A es suficiente. Tabla 310.12(A) (310.12(B), alimentador a una unidad de vivienda): 100 A = 2 AWG de aluminio (4 AWG de cobre)."
+  },
+  "RC41": {
+   "q": "Para una casa de 2,800 sq ft ya se tienen planeados dos circuitos de alumbrado general de 15 A, 120 V. ¿Cuántos circuitos de alumbrado general de 20 A, 120 V se deben agregar para cumplir con 120.13?",
+   "o": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "e": "120.13: 2,800 × 3 VA = 8,400 VA. Los dos circuitos de 15 A llevan 2 × 1,800 = 3,600 VA. 8,400 − 3,600 = 4,800 VA ÷ 2,400 VA por circuito de 20 A = 2.0 → 2 circuitos. Usar 2 VA da 1; no tomar en cuenta los circuitos de 15 A da 4."
+  },
+  "RC42": {
+   "q": "Usando 3 VA por sq ft, ¿cuál es el área de piso más grande que puede servir un circuito ramal de alumbrado general de 20 A, 120 V?",
+   "o": [
+    "800 sq ft",
+    "600 sq ft",
+    "1,200 sq ft",
+    "640 sq ft"
+   ],
+   "e": "Un circuito de 20 A, 120 V = 2,400 VA. 120.13: 2,400 ÷ 3 VA = 800 sq ft. 600 sq ft es la respuesta para 15 A (1,800 ÷ 3); 1,200 sq ft usa por error 2 VA."
+  },
+  "RC43": {
+   "q": "Cuatro cables NM 12/2 (con tierra) pasan por el mismo agujero perforado sellado con espuma contra fuego, en un ático donde la temperatura ambiente es de 45°C. Partiendo de la ampacidad de 90°C de 12 AWG (30 A), con 0.87 para 41–45°C y 70% para 7–9 conductores que llevan corriente, ¿qué ampacidad se puede usar?",
+   "o": [
+    "18.27 A",
+    "20 A",
+    "21 A",
+    "26.1 A"
+   ],
+   "e": "334.80(B): el grupo de cables necesita ajuste (8 conductores que llevan corriente → 70%), y la temperatura ambiente de 45°C necesita corrección. 30 × 0.87 × 0.70 = 18.27 A. 334.80(A) limita el resultado al valor de 60°C (20 A), pero 18.27 A ya es menor, así que se usan 18.27 A."
+  },
+  "RC44": {
+   "q": "Un tubo EMT que pasa por el ático caliente de un garaje (45°C) lleva cuatro conductores de cobre THHN 12 AWG que llevan corriente. Usando la columna de 90°C (30 A), la corrección de 0.87 y el ajuste del 80%, ¿cuál es la ampacidad de cada conductor?",
+   "o": [
+    "20.88 A",
+    "24 A",
+    "17.4 A",
+    "26.1 A"
+   ],
+   "e": "Tabla 310.16 (90°C): 12 AWG = 30 A. Tabla 310.15(B)(1)(1), 41–45°C = 0.87. Tabla 310.15(C)(1), 4–6 conductores = 80%. 30 × 0.87 × 0.80 = 20.88 A. La protección contra sobrecorriente sigue limitada a 20 A por 240.4(D). Partir del valor de 75°C (25 A) da 17.4 A."
+  },
+  "RC45": {
+   "q": "Una canalización al subpanel de una casa llevará ocho conductores de cobre THHN que llevan corriente, a una temperatura ambiente de 30°C. Un circuito tiene una carga de 26 A. Usando la columna de 90°C (12 AWG = 30 A, 10 AWG = 40 A, 8 AWG = 55 A), ¿cuál es el conductor más pequeño cuya ampacidad ajustada lleva 26 A?",
+   "o": [
+    "10 AWG (28 A)",
+    "12 AWG (21 A)",
+    "12 AWG (24 A)",
+    "8 AWG (38.5 A)"
+   ],
+   "e": "Tabla 310.15(C)(1): 7–9 conductores que llevan corriente = 70%. 12 AWG: 30 × 0.70 = 21 A (muy pequeño). 10 AWG: 40 × 0.70 = 28 A (suficiente). 24 A usa por error el factor de 4–6 (80%). Después, 240.4(D) limita el cobre 10 AWG a una protección de 30 A."
+  },
+  "RC46": {
+   "q": "Una caja de empalme tiene cinco cables NM 14/2, cada uno con una tierra desnuda, empalmados entre sí. No hay dispositivos ni abrazaderas. ¿Qué volumen mínimo de caja se exige? (14 AWG = 2.00 cu in.)",
+   "o": [
+    "22.50 cu in.",
+    "30.00 cu in.",
+    "22.00 cu in.",
+    "20.00 cu in."
+   ],
+   "e": "10 conductores aislados de 14 AWG = 10 × 2.00 = 20.00. 314.16(B)(5): los primeros cuatro EGC cuentan como uno (2.00), y el quinto agrega ¼ (0.50). Total 22.50 cu in. Contar cada tierra como un conductor completo da 30.00; contar las cinco como uno da 22.00."
+  },
+  "RC47": {
+   "q": "Una caja de dos secciones (two-gang) tiene dos cables NM 12/2 y un cable NM 12/3, todos con tierra, más un tomacorriente doble y un interruptor sencillo en yugos separados, y abrazaderas internas de cable. ¿Qué volumen mínimo de caja se exige? (12 AWG = 2.25 cu in.)",
+   "o": [
+    "29.25 cu in.",
+    "27.00 cu in.",
+    "24.75 cu in.",
+    "33.75 cu in."
+   ],
+   "e": "7 conductores aislados × 2.25 = 15.75. Las tres tierras cuentan como una = 2.25. Dos yugos × 2 × 2.25 = 9.00. Las abrazaderas cuentan como una = 2.25. Total 29.25 cu in. Omitir las abrazaderas da 27.00; contar cada yugo como un conductor da 24.75."
+  },
+  "RC48": {
+   "q": "Una caja de dispositivo está marcada con 18.0 cu in. Va a tener un tomacorriente doble y cables NM 12 AWG con tierra. ¿Cuántos conductores aislados de 12 AWG pueden entrar a la caja? (12 AWG = 2.25 cu in.)",
+   "o": [
+    "5",
+    "8",
+    "6",
+    "7"
+   ],
+   "e": "18.0 ÷ 2.25 = 8 asignaciones de conductor. El yugo del tomacorriente usa 2 y todas las tierras (hasta cuatro) usan 1, así que quedan 8 − 3 = 5 conductores aislados. Restar solo el yugo da 6; no restar nada da 8."
+  },
+  "RC49": {
+   "q": "Un tubo EMT de 1/2 in. desde el panel de una casa hasta un garaje tiene un área interior total de 0.304 sq in. ¿Cuántos conductores THHN 12 AWG (0.0133 sq in. cada uno) puede llevar?",
+   "o": [
+    "9",
+    "12",
+    "7",
+    "10"
+   ],
+   "e": "Tabla 1 del Capítulo 9: tres o más conductores = 40% de llenado. 0.304 × 0.40 = 0.1216 sq in. ÷ 0.0133 = 9.14 → 9 conductores (se redondea hacia abajo). El 53% (un conductor) da 12; el 31% (dos conductores) da 7."
+  },
+  "RC50": {
+   "q": "Los calefactores eléctricos de zócalo (baseboard) fijos de una casa están en un circuito ramal de 20 A, 240 V. ¿Cuál es la potencia total máxima de calefactores que puede alimentar el circuito?",
+   "o": [
+    "3,840 W",
+    "4,800 W",
+    "3,072 W",
+    "1,920 W"
+   ],
+   "e": "424.5 (424.4(B) antes de 2026): la calefacción de ambiente fija se dimensiona al 125%, así que la carga no puede pasar de 20 ÷ 1.25 = 16 A. 16 × 240 = 3,840 W. 4,800 W olvida el 125%; 1,920 W usa 120 V."
+  },
+  "RC51": {
+   "q": "El condensador de A/C de una casa tiene un compresor con una corriente de carga nominal de 16 A. ¿Cuál es la ampacidad mínima de los conductores del circuito ramal, y el breaker máximo según 440.22(A) sin excepciones?",
+   "o": [
+    "20 A; 25 A",
+    "20 A; 30 A",
+    "16 A; 25 A",
+    "28 A; 30 A"
+   ],
+   "e": "440.32: 125% × 16 = 20 A de ampacidad del conductor. 440.22(A): no más del 175% × 16 = 28 A; \"sin pasar de\" → siguiente tamaño estándar más bajo, 25 A. Redondear hacia arriba a 30 A necesita una excepción."
+  },
+  "RC52": {
+   "q": "Un calentador de agua de almacenamiento de 3,800 W, 240 V y 40 galones. ¿Cuál es el breaker estándar mínimo del circuito ramal, y el conductor de cobre más pequeño que permite 240.4(D) con ese breaker?",
+   "o": [
+    "20 A; 12 AWG",
+    "15 A; 14 AWG",
+    "25 A; 10 AWG",
+    "20 A; 14 AWG"
+   ],
+   "e": "422.13: se trata como carga continua. 3,800 ÷ 240 = 15.83 A × 1.25 = 19.79 A → breaker de 20 A. 240.4(D): el cobre 14 AWG está limitado a 15 A, y el 12 AWG a 20 A, así que el mínimo es 12 AWG."
+  },
+  "RC53": {
+   "q": "Un propietario ya tiene un circuito de 40 A, 240 V en el garaje. ¿Cuál es la corriente continua máxima que se puede programar en un cargador de EV en ese circuito?",
+   "o": [
+    "32 A",
+    "40 A",
+    "30 A",
+    "36 A"
+   ],
+   "e": "625.41: el EVSE es una carga continua, así que el circuito debe ser de por lo menos el 125% de ella. 40 ÷ 1.25 = 32 A de corriente máxima del cargador."
+  },
+  "RC54": {
+   "q": "Un edificio de seis departamentos tiene una secadora eléctrica de 5.5 kW en cada unidad, todas en el mismo alimentador. Usando la Tabla 120.54 (2026), ¿cuál es la carga de demanda de las secadoras?",
+   "o": [
+    "24,750 VA",
+    "26,400 VA",
+    "33,000 VA",
+    "21,450 VA"
+   ],
+   "e": "6 × 5,500 = 33,000 VA (el valor de placa es mayor de 5,000 W, 120.54). Tabla 120.54 (2026): 6 secadoras = 75%. 33,000 × 0.75 = 24,750 VA. El 80% es el factor de 3–5 secadoras; el 65% es para 7 secadoras."
+  },
+  "RC55": {
+   "q": "Un sistema PV en el techo de una casa tiene una sola cadena (string) (sin cadenas en paralelo). La corriente de cortocircuito del módulo es de 11.2 A. ¿Qué ampacidad mínima del conductor exige 690.8 antes de cualquier corrección o ajuste?",
+   "o": [
+    "17.5 A",
+    "14.0 A",
+    "11.2 A",
+    "22.4 A"
+   ],
+   "e": "690.8(A)(1): corriente máxima del circuito = 125% × 11.2 = 14.0 A. 690.8(B): los conductores al 125% de eso = 17.5 A (aproximadamente el 156% de la Isc)."
+  },
+  "RC56": {
+   "q": "El arreglo PV de una casa tiene dos cadenas (strings) en paralelo, cada una con una corriente de cortocircuito del módulo de 9.8 A. ¿Cuál es la corriente máxima del circuito de la salida combinada?",
+   "o": [
+    "24.5 A",
+    "19.6 A",
+    "30.63 A",
+    "12.25 A"
+   ],
+   "e": "690.8(A)(1): el 125% de la suma de las corrientes de cortocircuito en paralelo = 1.25 × (2 × 9.8) = 24.5 A. 30.63 A aplica el segundo 125% (690.8(B)), que es para dimensionar los conductores, no para la corriente máxima en sí."
   }
  }
 }

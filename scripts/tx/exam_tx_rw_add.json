@@ -1,0 +1,902 @@
+[
+ {
+  "id": "RK48",
+  "p": "k",
+  "t": 1,
+  "q": "A 240 V water heater element is accidentally connected to 120 V. Its resistance does not change. How does its power output compare with its rating?",
+  "o": [
+   "One-fourth of the rated power",
+   "One-half of the rated power",
+   "The same power, but it heats more slowly",
+   "Twice the rated power"
+  ],
+  "e": "P = E² ÷ R. With the same resistance, half the voltage gives (½)² = ¼ of the power. Current also drops to half, so the element does not draw more current.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "RK49",
+  "p": "k",
+  "t": 1,
+  "q": "Three lamps in a dwelling are connected in parallel on one 120 V circuit. Which statement is true?",
+  "o": [
+   "Each lamp has the same 120 V across it",
+   "The current is the same in every lamp, whatever its wattage",
+   "The total resistance is the sum of the three lamp resistances",
+   "If one lamp burns out, the other two go dark"
+  ],
+  "e": "In a parallel circuit every branch gets the full source voltage. Branch currents add up to the total current, and the total resistance is lower than the smallest branch resistance. One open branch does not stop the others.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "RK50",
+  "p": "k",
+  "t": 1,
+  "q": "In a 120/240 V, single-phase, 3-wire dwelling service, a 240 V appliance such as a water heater is connected:",
+  "o": [
+   "Between the two ungrounded conductors",
+   "Between one ungrounded conductor and the neutral",
+   "Between the neutral and the equipment grounding conductor",
+   "Between one ungrounded conductor and the grounding electrode conductor"
+  ],
+  "e": "Each ungrounded (hot) conductor is 120 V to the neutral, and the two hot conductors are 240 V to each other. A straight 240 V load connects across the two hots; the equipment grounding conductor never carries load current.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "RK51",
+  "p": "k",
+  "t": 1,
+  "q": "Under the 2026 NEC, a residential wireman calculating the service load for a new house finds the dwelling load-calculation rules in:",
+  "o": [
+   "Article 120",
+   "Article 220",
+   "Article 230",
+   "Article 310"
+  ],
+  "e": "The 2026 NEC moved branch-circuit, feeder and service load calculations into new Article 120 (was Article 220 before 2026). Article 230 covers the service itself, and Article 310 covers conductors.",
+  "r": "Article 120 (was Article 220 before 2026)",
+  "v": "v"
+ },
+ {
+  "id": "RK52",
+  "p": "k",
+  "t": 2,
+  "q": "Without applying any exception, overhead service conductors passing over the roof of a house must have a vertical clearance above the roof of at least:",
+  "o": [
+   "8 ft 6 in.",
+   "3 ft",
+   "10 ft",
+   "18 in."
+  ],
+  "e": "230.24(A) requires 8 ft 6 in. above the roof surface. The 3 ft and 18 in. values come from exceptions (slope and overhang), which are used only when the question says so.",
+  "r": "230.24(A)",
+  "v": "v"
+ },
+ {
+  "id": "RK53",
+  "p": "k",
+  "t": 2,
+  "q": "The outdoor emergency disconnect for a one-family dwelling service (2026 NEC) must be marked:",
+  "o": [
+   "EMERGENCY DISCONNECT, white letters on red",
+   "MAIN DISCONNECT, in black letters on a yellow background",
+   "SERVICE DISCONNECT, in letters of any color on any background",
+   "With the utility meter number and the panel's ampere rating"
+  ],
+  "e": "230.70(A)(1) requires the outdoor emergency disconnect for one- and two-family dwellings, and 230.70(B)(2) requires it to be marked EMERGENCY DISCONNECT with white letters on a red background (letters at least ½ in. high).",
+  "r": "230.70(A)(1); 230.70(B)(2)",
+  "v": "v"
+ },
+ {
+  "id": "RK54",
+  "p": "k",
+  "t": 2,
+  "q": "The service load calculation for a small one-family house comes out to 58 A at 240 V. What is the smallest service disconnecting means rating permitted?",
+  "o": [
+   "100 A",
+   "60 A",
+   "70 A",
+   "125 A"
+  ],
+  "e": "230.79(C) sets a minimum of 100 A for the service disconnect of a one-family dwelling, even when the calculated load is lower. The 60 A minimum is for other installations.",
+  "r": "230.79(C)",
+  "v": "v"
+ },
+ {
+  "id": "RK55",
+  "p": "k",
+  "t": 2,
+  "q": "A house service uses 2/0 AWG copper service-entrance conductors. The grounding electrode conductor runs only to two ground rods and to no other electrode. What is the largest size this copper GEC is required to be?",
+  "o": [
+   "6 AWG",
+   "4 AWG",
+   "2 AWG",
+   "8 AWG"
+  ],
+  "e": "Table 250.66 would give 4 AWG copper for 2/0 copper service conductors, but 250.66(A) says the part of the GEC that is the only connection to rod electrodes need not be larger than 6 AWG copper.",
+  "r": "250.66(A); Table 250.66",
+  "v": "v"
+ },
+ {
+  "id": "RK56",
+  "p": "k",
+  "t": 2,
+  "q": "At a house, which of these may be connected on the supply (line) side of the service disconnecting means?",
+  "o": [
+   "A Type 1 surge-protective device",
+   "The branch circuit for the A/C condenser",
+   "A 20 A circuit for exterior lighting",
+   "The feeder to a detached-garage panel"
+  ],
+  "e": "230.82 lists the only equipment allowed ahead of the service disconnect, such as meters, cable limiters and Type 1 SPDs. Ordinary branch circuits and feeders must be supplied from the load side.",
+  "r": "230.82",
+  "v": "v"
+ },
+ {
+  "id": "RK57",
+  "p": "k",
+  "t": 3,
+  "q": "A feeder from a house's main panel to a detached shop is protected by a 100 A breaker. What is the minimum size copper equipment grounding conductor for this feeder?",
+  "o": [
+   "8 AWG",
+   "10 AWG",
+   "6 AWG",
+   "4 AWG"
+  ],
+  "e": "Table 250.122 is based on the rating of the overcurrent device ahead of the conductors. The 100 A row requires 8 AWG copper (the 200 A row is 6 AWG).",
+  "r": "Table 250.122",
+  "v": "v"
+ },
+ {
+  "id": "RK58",
+  "p": "k",
+  "t": 3,
+  "q": "When calculating the neutral load of a dwelling service or feeder, 120.61(B)(1) lets you take 70% of the demand for which loads?",
+  "o": [
+   "Electric ranges and clothes dryers",
+   "Water heaters, dishwashers and garbage disposals",
+   "Central air conditioners and heat pump compressors",
+   "EV charging equipment in the garage"
+  ],
+  "e": "120.61(B)(1) allows the neutral load for household electric ranges and clothes dryers to be figured at 70% of their demand (for example, an 8,000 W range demand becomes 5,600 W on the neutral). The other loads listed are not covered by this 70% rule.",
+  "r": "120.61(B)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RK59",
+  "p": "k",
+  "t": 3,
+  "q": "A 200 A feeder supplies the entire load of one apartment unit (120/240 V, single-phase). No adjustment or correction factors apply. Using Table 310.12(A), what minimum aluminum conductor size may be used?",
+  "o": [
+   "4/0 AWG",
+   "2/0 AWG",
+   "3/0 AWG",
+   "250 kcmil"
+  ],
+  "e": "310.12(B) lets a feeder that carries the whole load of a dwelling unit be sized like a dwelling service. Table 310.12(A): 200 A = 2/0 AWG copper or 4/0 AWG aluminum.",
+  "r": "310.12(B); Table 310.12(A)",
+  "v": "v"
+ },
+ {
+  "id": "RK60",
+  "p": "k",
+  "t": 4,
+  "q": "A dwelling foyer that is not part of a hallway measures 8 ft by 9 ft. Where are receptacle outlets required?",
+  "o": [
+   "In each wall space 3 ft or more wide",
+   "None, because foyers are treated like hallways",
+   "One receptacle for the whole foyer",
+   "Only next to the front door"
+  ],
+  "e": "8 × 9 = 72 sq ft, which is more than 60 sq ft. 210.52 requires a receptacle in each wall space at least 3 ft wide in a foyer over 60 sq ft that is not part of a hallway.",
+  "r": "210.52",
+  "v": "v"
+ },
+ {
+  "id": "RK61",
+  "p": "k",
+  "t": 4,
+  "q": "The receptacle required in each vehicle bay of a dwelling garage may be installed no higher than ___ above the floor.",
+  "o": [
+   "5½ ft",
+   "6½ ft",
+   "4 ft",
+   "6 ft 7 in."
+  ],
+  "e": "210.52(G)(1) requires at least one receptacle in each vehicle bay, not more than 5½ ft above the floor. 6½ ft is the outdoor receptacle limit (210.52(E)).",
+  "r": "210.52(G)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RK62",
+  "p": "k",
+  "t": 4,
+  "q": "A bathroom receptacle mounted on the side of a vanity cabinet may be no more than ___ below the top of the basin or countertop.",
+  "o": [
+   "12 in.",
+   "20 in.",
+   "18 in.",
+   "24 in."
+  ],
+  "e": "210.52(D)(2) limits the required bathroom receptacle to not more than 12 in. below the top of the basin or countertop. 20 in. is the kitchen limit above a countertop (210.52(C)(3)).",
+  "r": "210.52(D)(1), (D)(2)",
+  "v": "v"
+ },
+ {
+  "id": "RK63",
+  "p": "k",
+  "t": 4,
+  "q": "A homeowner wants the laundry room lit only by a lamp plugged into a wall-switched receptacle. Under 210.70(A)(1), is that acceptable?",
+  "o": [
+   "No, it needs a wall-switched lighting outlet",
+   "Yes, a switched receptacle may replace the lighting outlet in any room",
+   "Yes, as long as the switched receptacle is GFCI protected",
+   "Yes, if the receptacle is supplied by the 20 A laundry circuit"
+  ],
+  "e": "210.70(A)(1) Exception No. 1 lets switched receptacles replace the lighting outlet only in rooms other than kitchens, laundry areas and bathrooms. The laundry area needs a lighting outlet controlled by a wall switch.",
+  "r": "210.70(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RK64",
+  "p": "k",
+  "t": 5,
+  "q": "NM cable runs through a bored hole in a wood stud, and the edge of the hole is only 1 in. from the face of the stud. The cable must be protected by a steel plate at least ___ thick.",
+  "o": [
+   "1/16 in.",
+   "1/8 in.",
+   "0.030 in.",
+   "1/4 in."
+  ],
+  "e": "300.6(A)(1) (300.4(A)(1) before 2026) requires the hole to be at least 1¼ in. from the edge of the framing. Here it is 1 in., so a steel plate at least 1/16 in. thick is needed to protect the cable from nails and screws.",
+  "r": "300.6(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RK65",
+  "p": "k",
+  "t": 5,
+  "q": "An outlet box is installed in a wall finished with wood paneling. How must the front edge of the box be set?",
+  "o": [
+   "Flush with or projecting from the surface",
+   "Set back no more than 1/4 in. from the surface",
+   "Set back no more than 1/2 in. from the surface",
+   "At any depth, as long as the cover plate hides the gap"
+  ],
+  "e": "314.20: in combustible walls such as wood, boxes must be flush with the finished surface or project from it. The 1/4 in. setback is allowed only in noncombustible surfaces such as concrete or tile.",
+  "r": "314.20",
+  "v": "v"
+ },
+ {
+  "id": "RK66",
+  "p": "k",
+  "t": 5,
+  "q": "A large junction box in a house has six equipment grounding conductors entering it, all 12 AWG. For box fill, these EGCs count as how many conductor volume allowances?",
+  "o": [
+   "1½",
+   "1",
+   "6",
+   "2"
+  ],
+  "e": "314.16(B)(5): up to four EGCs count as one conductor allowance; each EGC beyond four adds ¼. Six EGCs = 1 + 2 × ¼ = 1½ allowances (1.5 × 2.25 = 3.375 cu in. for 12 AWG).",
+  "r": "314.16(B)(5); Table 314.16(B)(4)",
+  "v": "v"
+ },
+ {
+  "id": "RK67",
+  "p": "k",
+  "t": 5,
+  "q": "A conduit run to a backyard light carries only two conductors. Chapter 9, Table 1 limits the conductor fill to what percent of the conduit area?",
+  "o": [
+   "31%",
+   "40%",
+   "53%",
+   "60%"
+  ],
+  "e": "Chapter 9, Table 1: one conductor 53%, two conductors 31%, three or more 40%. The two-conductor limit is the lowest.",
+  "r": "Chapter 9, Table 1",
+  "v": "v"
+ },
+ {
+  "id": "RK68",
+  "p": "k",
+  "t": 5,
+  "q": "A device box has two internal cable clamps. In the box fill calculation, the clamps count as:",
+  "o": [
+   "One conductor volume allowance in total",
+   "One conductor allowance for each clamp",
+   "Nothing, because clamps are part of the box",
+   "Two conductor allowances for each clamp"
+  ],
+  "e": "In box fill, one or more internal cable clamps together count as a single conductor volume allowance, based on the conductor size in the box (for 12 AWG that is 2.25 cu in.). The number of clamps does not matter.",
+  "r": "314.16(B); Table 314.16(B)(4)",
+  "v": "v"
+ },
+ {
+  "id": "RK69",
+  "p": "k",
+  "t": 6,
+  "q": "The 125 V receptacle required for servicing a dwelling's attic furnace is planned to be fed from the load side of the furnace's disconnecting means. Is that permitted?",
+  "o": [
+   "No, it may not be on the load side of that disconnect",
+   "Yes, that is the preferred way to connect it",
+   "Yes, if the receptacle is within 25 ft of the furnace on the same level",
+   "Yes, if the receptacle is GFCI protected"
+  ],
+  "e": "210.63(A) requires the service receptacle within 25 ft and on the same level, and it may not be connected to the load side of the equipment's disconnecting means. Otherwise, turning off the furnace to work on it would also kill the service receptacle.",
+  "r": "210.63(A)",
+  "v": "v"
+ },
+ {
+  "id": "RK70",
+  "p": "k",
+  "t": 6,
+  "q": "A receptacle is to be installed face-up in the work surface of a kitchen island. This is permitted only if the receptacle assembly is:",
+  "o": [
+   "Listed for countertop use",
+   "GFCI protected and installed on a 20 A circuit",
+   "Tamper-resistant and weather-resistant",
+   "Installed in a box with an in-use cover"
+  ],
+  "e": "406.14(G) does not allow receptacles face-up in countertops or work surfaces unless they are listed for that use. Other features such as tamper-resistance do not make a face-up installation acceptable.",
+  "r": "406.14(G)",
+  "v": "v"
+ },
+ {
+  "id": "RK71",
+  "p": "k",
+  "t": 6,
+  "q": "A homeowner wants a ceiling-suspended paddle fan above a bathtub, 2 ft horizontally from the tub edge and 7 ft above the rim. Is this allowed?",
+  "o": [
+   "No, paddle fans are not allowed in that zone",
+   "Yes, if the fan is on a GFCI-protected circuit",
+   "Yes, because it is more than 6 ft above the rim",
+   "Yes, if a wall switch controls it"
+  ],
+  "e": "410.10(D) prohibits cord-connected luminaires, pendants, lighting track and ceiling-suspended (paddle) fans within 3 ft horizontally and 8 ft vertically of the top of the bathtub rim. 2 ft and 7 ft are both inside that zone.",
+  "r": "410.10(D)",
+  "v": "v"
+ },
+ {
+  "id": "RK72",
+  "p": "k",
+  "t": 6,
+  "q": "A homeowner asks for a chain-hung pendant light in the middle of a walk-in clothes closet. Under 410.16(C), this is:",
+  "o": [
+   "Not permitted in a clothes closet",
+   "Permitted if it uses an LED lamp",
+   "Permitted if it hangs at least 12 in. from the shelf",
+   "Permitted if it has a wall switch at the door"
+  ],
+  "e": "410.16(C) (410.16(B) before 2026) prohibits pendant luminaires, and luminaires with open or partially enclosed lamps, in clothes closets, whatever the lamp type or switching.",
+  "r": "410.16(C)",
+  "v": "v"
+ },
+ {
+  "id": "RK73",
+  "p": "k",
+  "t": 6,
+  "q": "During a panel repair at a house, the contractor wants to install a reconditioned molded-case circuit breaker. Under 240.3, this is:",
+  "o": [
+   "Not permitted",
+   "Permitted if it is the same brand as the panel",
+   "Permitted if it is marked reconditioned",
+   "Permitted for 15 A and 20 A circuits only"
+  ],
+  "e": "240.3 lists reconditioned equipment that may not be installed, including molded-case circuit breakers, GFCIs and GFPE equipment. A new breaker must be used.",
+  "r": "240.3",
+  "v": "v"
+ },
+ {
+  "id": "RK74",
+  "p": "k",
+  "t": 7,
+  "q": "A homeowner uses a 9 kW portable generator. Its 125 V, 20 A receptacle outlets must have:",
+  "o": [
+   "GFCI protection",
+   "AFCI protection only",
+   "Tamper-resistant covers only",
+   "No special protection"
+  ],
+  "e": "445.20 requires GFCI protection for all 125 V and 125/250 V, 15 A and 20 A receptacle outlets on portable generators rated 15 kW or less.",
+  "r": "445.20",
+  "v": "v"
+ },
+ {
+  "id": "RK75",
+  "p": "k",
+  "t": 8,
+  "q": "The disconnecting means for a house A/C condenser may be mounted on the unit itself, but NOT:",
+  "o": [
+   "On an access panel or where it hides the nameplate",
+   "Within sight of the condenser and readily accessible from it",
+   "Where it can be reached without removing any panel",
+   "On the outside of the condenser cabinet"
+  ],
+  "e": "440.14 requires the A/C disconnect within sight of and readily accessible from the equipment. It may be on or in the unit, but not on panels designed to allow access to the equipment and not where it hides the nameplate.",
+  "r": "440.14",
+  "v": "v"
+ },
+ {
+  "id": "RK76",
+  "p": "k",
+  "t": 9,
+  "q": "A new in-ground pool is installed at a one-family house. Which location meets the 680.22(A)(1) rule for the required general-purpose receptacle?",
+  "o": [
+   "12 ft from the pool's inside wall",
+   "4 ft from the inside wall of the pool",
+   "24 ft from the inside wall of the pool",
+   "On the house wall, 30 ft from the pool"
+  ],
+  "e": "680.22(A)(1) requires at least one 125 V, 15 A or 20 A receptacle not less than 6 ft and not more than 20 ft from the inside wall of the pool. Only 12 ft falls in that range.",
+  "r": "680.22(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RK77",
+  "p": "k",
+  "t": 10,
+  "q": "A house has rooftop PV with rapid shutdown. After rapid shutdown starts, controlled conductors more than 1 ft outside the array must drop to 30 V or less within:",
+  "o": [
+   "30 seconds",
+   "10 seconds",
+   "60 seconds",
+   "5 minutes"
+  ],
+  "e": "690.12(B)(1) requires controlled conductors located more than 1 ft outside the array boundary to be limited to 30 V or less within 30 seconds of rapid shutdown initiation.",
+  "r": "690.12(B)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RC27",
+  "p": "c",
+  "t": 1,
+  "q": "A 120 V, 12 A load in a detached shed is fed with 12 AWG copper (6,530 circular mils). To keep the voltage drop to 3.6 V (3% of 120 V), what is the longest one-way run allowed? Use K = 12.9.",
+  "o": [
+   "75.9 ft",
+   "151.9 ft",
+   "46.2 ft",
+   "87.7 ft"
+  ],
+  "e": "Solve VD = 2 × K × I × L ÷ CM for L: L = VD × CM ÷ (2 × K × I) = 3.6 × 6,530 ÷ (2 × 12.9 × 12) = 75.9 ft. Leaving out the 2 gives 151.9 ft; K = 21.2 is for aluminum; 1.732 is only for three-phase.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "RC28",
+  "p": "c",
+  "t": 1,
+  "q": "A 3,840 W, 240 V baseboard heater is fed with 12 AWG copper whose resistance is given as 1.98 ohms per 1,000 ft. The heater is 80 ft (one way) from a panel that holds 240 V. What voltage is left at the heater terminals?",
+  "o": [
+   "234.93 V",
+   "237.47 V",
+   "229.86 V",
+   "239.68 V"
+  ],
+  "e": "I = 3,840 ÷ 240 = 16 A. Wire length out and back = 160 ft, so R = 160 × 1.98 ÷ 1,000 = 0.3168 Ω. VD = 16 × 0.3168 = 5.07 V; 240 − 5.07 = 234.93 V. Using only 80 ft of wire gives 237.47 V; 239.68 V subtracts the resistance instead of the voltage drop.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "RC29",
+  "p": "c",
+  "t": 1,
+  "q": "A 1,500 W hair dryer is rated 120 V. What is the resistance of its heating element when running?",
+  "o": [
+   "9.6 Ω",
+   "12.5 Ω",
+   "0.104 Ω",
+   "19.2 Ω"
+  ],
+  "e": "R = E² ÷ P = 120² ÷ 1,500 = 14,400 ÷ 1,500 = 9.6 Ω. (Check: I = 1,500 ÷ 120 = 12.5 A, and 120 ÷ 12.5 = 9.6 Ω.) 12.5 is the current in amperes, not the resistance.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "RC30",
+  "p": "c",
+  "t": 1,
+  "q": "An apartment has a 208 V supply. A water heater element rated 4,500 W at 240 V is connected to 208 V. About how much power does the element produce?",
+  "o": [
+   "3,380 W",
+   "3,900 W",
+   "4,500 W",
+   "5,991 W"
+  ],
+  "e": "The element's resistance stays the same, so power changes with the square of the voltage: P = 4,500 × (208 ÷ 240)² = 4,500 × 0.751 = 3,380 W. Scaling by the voltage only (not squared) gives 3,900 W.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "RC31",
+  "p": "c",
+  "t": 2,
+  "q": "Standard method: a house has three small-appliance branch circuits and one laundry circuit. After Table 120.45, the demand for general lighting, small-appliance and laundry comes to 6,290 VA. What is the floor area of the house?",
+  "o": [
+   "3,200 sq ft",
+   "2,133 sq ft",
+   "3,950 sq ft",
+   "4,700 sq ft"
+  ],
+  "e": "Work backward through Table 120.45: 6,290 − 3,000 = 3,290 ÷ 0.35 = 9,400 + 3,000 = 12,400 VA connected. Subtract 3 × 1,500 small-appliance and 1,500 laundry (120.52): 12,400 − 6,000 = 6,400 VA. 120.41: 6,400 ÷ 2 VA = 3,200 sq ft. Dividing by the old 3 VA gives 2,133 sq ft.",
+  "r": "120.41; 120.52; Table 120.45",
+  "v": "v"
+ },
+ {
+  "id": "RC32",
+  "p": "c",
+  "t": 2,
+  "q": "A house service calculation lists these fastened-in-place loads: water heater 5,000 W, dishwasher 1,400 W, disposal 900 W, pool pump 1,500 W, clothes dryer 5,000 W and an EV charger 7,200 W. What load does 120.53 give for the group it covers?",
+  "o": [
+   "6,600 VA",
+   "15,750 VA",
+   "8,800 VA",
+   "10,350 VA"
+  ],
+  "e": "120.53 covers four or more fastened-in-place appliances at 75%, but not dryers or EVSE (also not cooking equipment, space heating or A/C). Qualifying: 5,000 + 1,400 + 900 + 1,500 = 8,800 VA × 0.75 = 6,600 VA. The dryer and EV charger are figured separately.",
+  "r": "120.53",
+  "v": "v"
+ },
+ {
+  "id": "RC33",
+  "p": "c",
+  "t": 2,
+  "q": "Standard method, 2,600 sq ft house: 2 small-appliance circuits, 1 laundry circuit, 12 kW range, 5.5 kW dryer, water heater 4.5 kW, dishwasher 1.2 kW, disposal 0.8 kW and a 5 kVA A/C (no electric heat; use the A/C at its nameplate). What is the service load in amperes at 240 V?",
+  "o": [
+   "126.4 A",
+   "119.7 A",
+   "143.1 A",
+   "130.2 A"
+  ],
+  "e": "Lighting 2,600 × 2 = 5,200 + 3,000 + 1,500 = 9,700 VA → Table 120.45: 3,000 + 6,700 × 35% = 5,345 VA. Range 8,000 (Table 120.55, Col. C). Dryer 5,500 (nameplate is larger than 5,000, 120.54). Only three fastened appliances, so 100%: 6,500 (120.53). A/C 5,000. Total 30,345 VA ÷ 240 = 126.4 A. Taking 75% of the three appliances gives 119.7 A.",
+  "r": "120.41; Table 120.45; Table 120.55; 120.54; 120.53",
+  "v": "v"
+ },
+ {
+  "id": "RC34",
+  "p": "c",
+  "t": 2,
+  "q": "Optional method (120.82): a 2,400 sq ft house has 2 small-appliance circuits, 1 laundry circuit, 12 kW range, 5 kW dryer, 4.5 kW water heater, 1.2 kW dishwasher, a 4 kVA A/C and a 9.6 kW EV charger (no electric heat). What is the calculated load in amperes at 240 V?",
+  "o": [
+   "130.0 A",
+   "106.0 A",
+   "135.0 A",
+   "134.0 A"
+  ],
+  "e": "General load: 2,400 × 2 = 4,800 + 3,000 + 1,500 + 12,000 + 5,000 + 4,500 + 1,200 = 32,000 VA → first 8,000 at 100% + 24,000 × 40% = 17,600 VA. A/C at 100% = 4,000; EVSE at 100% = 9,600. Total 31,200 VA ÷ 240 = 130.0 A. Putting the EVSE inside the 40% group gives 106.0 A; the old first 10 kVA gives 135.0 A.",
+  "r": "120.82; 120.57",
+  "v": "v"
+ },
+ {
+  "id": "RC35",
+  "p": "c",
+  "t": 2,
+  "q": "Optional method (120.82): a 1,500 sq ft house has 2 small-appliance circuits, 1 laundry circuit, a 9 kW range, 5 kW dryer and 4.5 kW water heater (no A/C, no electric heat). What is the calculated load at 240 V, and what is the minimum rating of the service disconnecting means?",
+  "o": [
+   "63.3 A; 100 A",
+   "63.3 A; 70 A",
+   "68.3 A; 100 A",
+   "65.8 A; 60 A"
+  ],
+  "e": "120.82: 1,500 × 2 = 3,000 + 3,000 + 1,500 + 9,000 + 5,000 + 4,500 = 26,000 VA → 8,000 + 18,000 × 40% = 15,200 VA ÷ 240 = 63.3 A. A one-family dwelling service disconnect must still be rated at least 100 A (230.79(C)). The old first 10 kVA gives 68.3 A.",
+  "r": "120.82; 230.79(C)",
+  "v": "v"
+ },
+ {
+  "id": "RC36",
+  "p": "c",
+  "t": 2,
+  "q": "Standard method, 2,200 sq ft house: 2 small-appliance circuits, 1 laundry circuit, 12 kW range, 5 kW dryer, water heater 4.5 kW, dishwasher 1.2 kW, disposal 0.9 kW, well pump 1.5 kW and a 6 kVA A/C (A/C at nameplate). The service will be the smallest of 100 A, 150 A or 200 A that is not less than the calculated load. What copper service conductor does Table 310.12(A) allow (no correction or adjustment)?",
+  "o": [
+   "1 AWG",
+   "2/0 AWG",
+   "4 AWG",
+   "2 AWG"
+  ],
+  "e": "Lighting 4,400 + 3,000 + 1,500 = 8,900 → 3,000 + 5,900 × 35% = 5,065 VA. Range 8,000; dryer 5,000; four appliances 8,100 × 75% = 6,075; A/C 6,000. Total 30,140 VA ÷ 240 = 125.6 A → 150 A service. Table 310.12(A): 150 A = 1 AWG copper (2/0 aluminum). 4 AWG copper is the 100 A row and 2/0 copper is the 200 A row.",
+  "r": "120.41; Table 120.45; Table 120.55; 120.53; 120.54; Table 310.12(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC37",
+  "p": "c",
+  "t": 3,
+  "q": "A feeder to a house subpanel supplies only a 12 kW range (demand 8 kW from Table 120.55) and a 5 kW dryer. At 240 V, what neutral current does 120.61(B) allow you to use for this feeder?",
+  "o": [
+   "37.9 A",
+   "54.2 A",
+   "23.3 A",
+   "44.2 A"
+  ],
+  "e": "120.61(B)(1): the neutral load for household ranges and dryers may be 70% of their demand. (8,000 + 5,000) × 0.70 = 9,100 VA ÷ 240 = 37.9 A. The ungrounded conductors carry the full 13,000 ÷ 240 = 54.2 A. Reducing only the range gives 44.2 A.",
+  "r": "120.61(B)(1); Table 120.55; 120.54",
+  "v": "v"
+ },
+ {
+  "id": "RC38",
+  "p": "c",
+  "t": 3,
+  "q": "A feeder to a detached garage supplies a 32 A EV charger and 20 A of other noncontinuous load. What is the minimum feeder conductor ampacity?",
+  "o": [
+   "60 A",
+   "52 A",
+   "65 A",
+   "57 A"
+  ],
+  "e": "625.41: EVSE is a continuous load. 215.4(A)(1) (215.2(A)(1) before 2026): 125% of continuous + 100% of noncontinuous = 32 × 1.25 + 20 = 60 A. Taking 125% of everything gives 65 A; no 125% gives 52 A.",
+  "r": "215.4(A)(1); 625.41",
+  "v": "v"
+ },
+ {
+  "id": "RC39",
+  "p": "c",
+  "t": 3,
+  "q": "A feeder to a detached shop at a house supplies a 48 A EV charger plus 40 A of noncontinuous load, and it is protected at the minimum standard rating. What minimum copper equipment grounding conductor must run with the feeder?",
+  "o": [
+   "8 AWG",
+   "6 AWG",
+   "10 AWG",
+   "4 AWG"
+  ],
+  "e": "215.5 (215.3 before 2026): 48 × 1.25 + 40 = 100 A → a 100 A overcurrent device. Table 250.122: a device up to 100 A requires 8 AWG copper. 6 AWG copper is the 200 A row; 4 AWG is aluminum for 200 A.",
+  "r": "215.5; 625.41; Table 250.122",
+  "v": "v"
+ },
+ {
+  "id": "RC40",
+  "p": "c",
+  "t": 3,
+  "q": "Standard method: a 1,000 sq ft apartment (laundry is in a common room, so no laundry circuit) has 2 small-appliance circuits, a 12 kW range, a 4.5 kW water heater, a 1.2 kW dishwasher and a 3 kVA A/C. A 100 A feeder is installed to the unit. What is the smallest aluminum feeder conductor allowed by Table 310.12(A) (no correction or adjustment)?",
+  "o": [
+   "2 AWG",
+   "4 AWG",
+   "2/0 AWG",
+   "1 AWG"
+  ],
+  "e": "Lighting 2,000 + 3,000 = 5,000 → 3,000 + 2,000 × 35% = 3,700 VA. Range 8,000; two appliances 5,700 at 100%; A/C 3,000. Total 20,400 VA ÷ 240 = 85.0 A, so 100 A is enough. Table 310.12(A) (310.12(B) feeder to a dwelling unit): 100 A = 2 AWG aluminum (4 AWG copper).",
+  "r": "120.41; Table 120.45; Table 120.55; 310.12(B); Table 310.12(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC41",
+  "p": "c",
+  "t": 4,
+  "q": "A 2,800 sq ft house already has two 15 A, 120 V general lighting circuits planned. How many 20 A, 120 V general lighting circuits must be added to meet 120.13?",
+  "o": [
+   "2",
+   "1",
+   "4",
+   "3"
+  ],
+  "e": "120.13: 2,800 × 3 VA = 8,400 VA. The two 15 A circuits carry 2 × 1,800 = 3,600 VA. 8,400 − 3,600 = 4,800 VA ÷ 2,400 VA per 20 A circuit = 2.0 → 2 circuits. Using 2 VA gives 1; ignoring the 15 A circuits gives 4.",
+  "r": "120.13",
+  "v": "v"
+ },
+ {
+  "id": "RC42",
+  "p": "c",
+  "t": 4,
+  "q": "Using 3 VA per sq ft, what is the largest floor area one 20 A, 120 V general lighting branch circuit can serve?",
+  "o": [
+   "800 sq ft",
+   "600 sq ft",
+   "1,200 sq ft",
+   "640 sq ft"
+  ],
+  "e": "One 20 A, 120 V circuit = 2,400 VA. 120.13: 2,400 ÷ 3 VA = 800 sq ft. 600 sq ft is the 15 A answer (1,800 ÷ 3); 1,200 sq ft wrongly uses 2 VA.",
+  "r": "120.13",
+  "v": "v"
+ },
+ {
+  "id": "RC43",
+  "p": "c",
+  "t": 4,
+  "q": "Four 12/2 NM cables (with ground) pass through the same bored hole sealed with fire foam, in an attic where the ambient is 45°C. Starting from the 90°C ampacity of 12 AWG (30 A), with 0.87 for 41–45°C and 70% for 7–9 current-carrying conductors, what ampacity may be used?",
+  "o": [
+   "18.27 A",
+   "20 A",
+   "21 A",
+   "26.1 A"
+  ],
+  "e": "334.80(B): the bundle needs adjustment (8 current-carrying conductors → 70%), and the 45°C ambient needs correction. 30 × 0.87 × 0.70 = 18.27 A. 334.80(A) limits the result to the 60°C value (20 A), but 18.27 A is already lower, so 18.27 A is used.",
+  "r": "334.80; Table 310.16; Table 310.15(B)(1)(1); Table 310.15(C)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RC44",
+  "p": "c",
+  "t": 4,
+  "q": "EMT run through a hot garage attic (45°C) holds four current-carrying 12 AWG THHN copper conductors. Using the 90°C column (30 A), 0.87 correction and 80% adjustment, what is the ampacity of each conductor?",
+  "o": [
+   "20.88 A",
+   "24 A",
+   "17.4 A",
+   "26.1 A"
+  ],
+  "e": "Table 310.16 (90°C): 12 AWG = 30 A. Table 310.15(B)(1)(1), 41–45°C = 0.87. Table 310.15(C)(1), 4–6 conductors = 80%. 30 × 0.87 × 0.80 = 20.88 A. Overcurrent protection is still limited to 20 A by 240.4(D). Starting from the 75°C value (25 A) gives 17.4 A.",
+  "r": "Table 310.16; Table 310.15(B)(1)(1); Table 310.15(C)(1); 240.4(D)",
+  "v": "v"
+ },
+ {
+  "id": "RC45",
+  "p": "c",
+  "t": 4,
+  "q": "A raceway to a house subpanel will hold eight current-carrying THHN copper conductors at 30°C ambient. One circuit has a 26 A load. Using the 90°C column (12 AWG = 30 A, 10 AWG = 40 A, 8 AWG = 55 A), what is the smallest conductor whose adjusted ampacity carries 26 A?",
+  "o": [
+   "10 AWG (28 A)",
+   "12 AWG (21 A)",
+   "12 AWG (24 A)",
+   "8 AWG (38.5 A)"
+  ],
+  "e": "Table 310.15(C)(1): 7–9 current-carrying conductors = 70%. 12 AWG: 30 × 0.70 = 21 A (too small). 10 AWG: 40 × 0.70 = 28 A (enough). 24 A wrongly uses the 4–6 factor (80%). 240.4(D) then limits 10 AWG copper to 30 A protection.",
+  "r": "Table 310.16; Table 310.15(C)(1); 240.4(D)",
+  "v": "v"
+ },
+ {
+  "id": "RC46",
+  "p": "c",
+  "t": 5,
+  "q": "A junction box has five 14/2 NM cables, each with a bare ground, spliced together. There are no devices or clamps. What minimum box volume is required? (14 AWG = 2.00 cu in.)",
+  "o": [
+   "22.50 cu in.",
+   "30.00 cu in.",
+   "22.00 cu in.",
+   "20.00 cu in."
+  ],
+  "e": "10 insulated 14 AWG = 10 × 2.00 = 20.00. 314.16(B)(5): the first four EGCs count as one (2.00), and the fifth adds ¼ (0.50). Total 22.50 cu in. Counting every ground as a full conductor gives 30.00; counting all five as one gives 22.00.",
+  "r": "314.16(B)(5); Table 314.16(B)(4)",
+  "v": "v"
+ },
+ {
+  "id": "RC47",
+  "p": "c",
+  "t": 5,
+  "q": "A two-gang box has two 12/2 NM cables and one 12/3 NM cable, all with grounds, plus a duplex receptacle and a single-pole switch on separate yokes, and internal cable clamps. What minimum box volume is required? (12 AWG = 2.25 cu in.)",
+  "o": [
+   "29.25 cu in.",
+   "27.00 cu in.",
+   "24.75 cu in.",
+   "33.75 cu in."
+  ],
+  "e": "7 insulated conductors × 2.25 = 15.75. Three grounds count as one = 2.25. Two yokes × 2 × 2.25 = 9.00. Clamps count as one = 2.25. Total 29.25 cu in. Leaving out the clamps gives 27.00; counting each yoke as one conductor gives 24.75.",
+  "r": "314.16(B); 314.16(B)(4), (5); Table 314.16(B)(4)",
+  "v": "v"
+ },
+ {
+  "id": "RC48",
+  "p": "c",
+  "t": 5,
+  "q": "A device box is marked 18.0 cu in. It will hold one duplex receptacle and 12 AWG NM cables with grounds. How many insulated 12 AWG conductors may enter the box? (12 AWG = 2.25 cu in.)",
+  "o": [
+   "5",
+   "8",
+   "6",
+   "7"
+  ],
+  "e": "18.0 ÷ 2.25 = 8 conductor allowances. The receptacle yoke uses 2 and all grounds (up to four) use 1, leaving 8 − 3 = 5 insulated conductors. Subtracting only the yoke gives 6; nothing subtracted gives 8.",
+  "r": "314.16(B)(4), (5); Table 314.16(B)(4)",
+  "v": "v"
+ },
+ {
+  "id": "RC49",
+  "p": "c",
+  "t": 5,
+  "q": "A 1/2 in. EMT from a house panel to a garage has a total internal area given as 0.304 sq in. How many 12 AWG THHN conductors (0.0133 sq in. each) may it hold?",
+  "o": [
+   "9",
+   "12",
+   "7",
+   "10"
+  ],
+  "e": "Chapter 9, Table 1: three or more conductors = 40% fill. 0.304 × 0.40 = 0.1216 sq in. ÷ 0.0133 = 9.14 → 9 conductors (round down). 53% (one conductor) gives 12; 31% (two conductors) gives 7.",
+  "r": "Chapter 9, Tables 1 and 5",
+  "v": "v"
+ },
+ {
+  "id": "RC50",
+  "p": "c",
+  "t": 6,
+  "q": "Fixed electric baseboard heaters in a house are on one 20 A, 240 V branch circuit. What is the most total heater wattage the circuit may supply?",
+  "o": [
+   "3,840 W",
+   "4,800 W",
+   "3,072 W",
+   "1,920 W"
+  ],
+  "e": "424.5 (424.4(B) before 2026): fixed space heating is sized at 125%, so the load may be no more than 20 ÷ 1.25 = 16 A. 16 × 240 = 3,840 W. 4,800 W forgets the 125%; 1,920 W uses 120 V.",
+  "r": "424.5",
+  "v": "v"
+ },
+ {
+  "id": "RC51",
+  "p": "c",
+  "t": 6,
+  "q": "A house A/C condenser has a compressor rated-load current of 16 A. What is the minimum branch-circuit conductor ampacity, and the maximum breaker under 440.22(A) with no exceptions?",
+  "o": [
+   "20 A; 25 A",
+   "20 A; 30 A",
+   "16 A; 25 A",
+   "28 A; 30 A"
+  ],
+  "e": "440.32: 125% × 16 = 20 A conductor ampacity. 440.22(A): not more than 175% × 16 = 28 A; \"not exceeding\" → next lower standard size, 25 A. Rounding up to 30 A needs an exception.",
+  "r": "440.32; 440.22(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC52",
+  "p": "c",
+  "t": 6,
+  "q": "A 3,800 W, 240 V, 40-gallon storage water heater. What is the minimum standard branch-circuit breaker, and the smallest copper conductor 240.4(D) allows on it?",
+  "o": [
+   "20 A; 12 AWG",
+   "15 A; 14 AWG",
+   "25 A; 10 AWG",
+   "20 A; 14 AWG"
+  ],
+  "e": "422.13: treat as continuous. 3,800 ÷ 240 = 15.83 A × 1.25 = 19.79 A → 20 A breaker. 240.4(D): 14 AWG copper is limited to 15 A, 12 AWG to 20 A, so 12 AWG is the minimum.",
+  "r": "422.13; 240.4(D); Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC53",
+  "p": "c",
+  "t": 9,
+  "q": "A homeowner already has a 40 A, 240 V circuit in the garage. What is the largest continuous current an EV charger may be set to draw on it?",
+  "o": [
+   "32 A",
+   "40 A",
+   "30 A",
+   "36 A"
+  ],
+  "e": "625.41: EVSE is a continuous load, so the circuit must be at least 125% of it. 40 ÷ 1.25 = 32 A maximum charger current.",
+  "r": "625.41; 210.20(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC54",
+  "p": "c",
+  "t": 9,
+  "q": "A six-unit apartment building has one 5.5 kW electric dryer in each unit, all on the same feeder. Using Table 120.54 (2026), what is the dryer demand load?",
+  "o": [
+   "24,750 VA",
+   "26,400 VA",
+   "33,000 VA",
+   "21,450 VA"
+  ],
+  "e": "6 × 5,500 = 33,000 VA (nameplate is above 5,000 W, 120.54). Table 120.54 (2026): 6 dryers = 75%. 33,000 × 0.75 = 24,750 VA. 80% is the 3–5 dryer factor; 65% is for 7 dryers.",
+  "r": "120.54; Table 120.54",
+  "v": "v"
+ },
+ {
+  "id": "RC55",
+  "p": "c",
+  "t": 10,
+  "q": "A rooftop PV system on a house has one string (no parallel strings). The module short-circuit current is 11.2 A. What minimum conductor ampacity does 690.8 require before any correction or adjustment?",
+  "o": [
+   "17.5 A",
+   "14.0 A",
+   "11.2 A",
+   "22.4 A"
+  ],
+  "e": "690.8(A)(1): maximum circuit current = 125% × 11.2 = 14.0 A. 690.8(B): conductors at 125% of that = 17.5 A (about 156% of Isc).",
+  "r": "690.8(A)(1); 690.8(B)",
+  "v": "v"
+ },
+ {
+  "id": "RC56",
+  "p": "c",
+  "t": 10,
+  "q": "A house PV array has two strings in parallel, each with a module short-circuit current of 9.8 A. What is the maximum circuit current of the combined output?",
+  "o": [
+   "24.5 A",
+   "19.6 A",
+   "30.63 A",
+   "12.25 A"
+  ],
+  "e": "690.8(A)(1): 125% of the sum of the parallel short-circuit currents = 1.25 × (2 × 9.8) = 24.5 A. 30.63 A applies the second 125% (690.8(B)), which is for sizing conductors, not for the maximum current itself.",
+  "r": "690.8(A)(1)",
+  "v": "v"
+ }
+]

@@ -1,0 +1,902 @@
+[
+ {
+  "id": "K85",
+  "p": "k",
+  "t": 1,
+  "q": "Three lamps are connected in parallel across a 120 V source. Which statement about this circuit is true?",
+  "o": [
+   "Each lamp has the same 120 V across it",
+   "Each lamp carries the same current",
+   "The 120 V divides equally among the lamps",
+   "Total resistance equals the sum of the lamp resistances"
+  ],
+  "e": "In a parallel circuit every branch is connected across the same two points, so each branch gets the full source voltage. Branch currents add up to the total current, and total resistance is less than the smallest branch.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "K86",
+  "p": "k",
+  "t": 1,
+  "q": "A resistive heater is moved from a 240 V circuit to a 120 V circuit. Its resistance stays the same. Its power output will be:",
+  "o": [
+   "1/4 of the original",
+   "1/2 of the original",
+   "Unchanged",
+   "Twice as much"
+  ],
+  "e": "P = E² ÷ R. Halving the voltage makes E² one-fourth as large, so the power drops to 1/4. For example, 2,880 W at 240 V becomes 720 W at 120 V.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "K87",
+  "p": "k",
+  "t": 2,
+  "q": "A new overhead service must pass over a freight railroad spur behind a warehouse. The minimum clearance above the rails is:",
+  "o": [
+   "24 1/2 ft",
+   "18 ft",
+   "12 ft",
+   "22 1/2 ft"
+  ],
+  "e": "230.24(B) sets 24 1/2 ft over railroad tracks. 18 ft applies over public streets, alleys and roads, and 12 ft over residential property and driveways.",
+  "r": "230.24(B)",
+  "v": "v"
+ },
+ {
+  "id": "K88",
+  "p": "k",
+  "t": 2,
+  "q": "The outdoor emergency disconnect for a one-family dwelling service must be marked:",
+  "o": [
+   "EMERGENCY DISCONNECT, white letters on red, at least 1/2 in. high",
+   "SERVICE DISCONNECT, red letters on white, at least 1/4 in. high",
+   "MAIN DISCONNECT, black letters on yellow",
+   "EMERGENCY DISCONNECT, red letters on a white background, at least 1 in. high"
+  ],
+  "e": "230.70(B)(2) requires the marking EMERGENCY DISCONNECT in white letters on a red background, at least 1/2 in. high. Before 2026 these rules were in 230.85.",
+  "r": "230.70(A)(1), (B)(2)",
+  "v": "v"
+ },
+ {
+  "id": "K89",
+  "p": "k",
+  "t": 2,
+  "q": "A copper grounding electrode conductor runs only to a ground rod. Regardless of the service conductor size, it is not required to be larger than:",
+  "o": [
+   "6 AWG",
+   "4 AWG",
+   "2 AWG",
+   "8 AWG"
+  ],
+  "e": "250.66(A) says the part of a grounding electrode conductor that connects only to a ground rod need not be larger than 6 AWG copper, whatever the service size. When the GEC is not limited this way, it is sized from Table 250.66.",
+  "r": "250.66(A)",
+  "v": "v"
+ },
+ {
+  "id": "K90",
+  "p": "k",
+  "t": 2,
+  "q": "A concrete-encased electrode made of steel reinforcing bar must be at least 20 ft long and not smaller than:",
+  "o": [
+   "1/2 in. rebar",
+   "3/8 in. rebar",
+   "3/4 in. rebar",
+   "1 in. rebar"
+  ],
+  "e": "250.52(A)(3) allows 20 ft or more of 1/2 in. or larger reinforcing bar, or 20 ft of bare copper not smaller than 4 AWG, encased in concrete near the bottom of the footing.",
+  "r": "250.52(A)(3)",
+  "v": "v"
+ },
+ {
+  "id": "K91",
+  "p": "k",
+  "t": 3,
+  "q": "A 100 A breaker in the main panel protects a feeder to a subpanel in a detached shop. The smallest copper equipment grounding conductor allowed in that feeder is:",
+  "o": [
+   "8 AWG",
+   "10 AWG",
+   "6 AWG",
+   "4 AWG"
+  ],
+  "e": "Table 250.122 gives 8 AWG copper for an overcurrent device rated 100 A. The 200 A row requires 6 AWG.",
+  "r": "Table 250.122",
+  "v": "v"
+ },
+ {
+  "id": "K92",
+  "p": "k",
+  "t": 3,
+  "q": "When figuring the neutral load of a dwelling feeder or service, the demand load for household electric clothes dryers may be taken at:",
+  "o": [
+   "70%",
+   "50%",
+   "80%",
+   "100%"
+  ],
+  "e": "120.61(B)(1) lets the feeder or service neutral load for household electric ranges and dryers be taken at 70% of their demand load. Example: a 5,000 VA dryer demand counts as 3,500 VA on the neutral.",
+  "r": "120.61(B)(1)",
+  "v": "v"
+ },
+ {
+  "id": "K93",
+  "p": "k",
+  "t": 3,
+  "q": "Feeder tap conductors installed under the 25-ft tap rule must end in:",
+  "o": [
+   "One breaker or set of fuses limiting load to the tap ampacity",
+   "Any panelboard, with or without a main",
+   "A splice box or junction box sized for all of the tap conductors",
+   "An unfused disconnect switch"
+  ],
+  "e": "240.21(B)(2) requires the 25-ft tap to be at least 1/3 of the feeder overcurrent device rating and to terminate in a single circuit breaker or single set of fuses that limits the load to the tap ampacity.",
+  "r": "240.21(B)(2)",
+  "v": "v"
+ },
+ {
+  "id": "K94",
+  "p": "k",
+  "t": 4,
+  "q": "A 240 V baseboard heater circuit is wired with 10 AWG copper THHN. Its 90°C ampacity is 40 A, but under the general small-conductor rule the largest overcurrent device allowed is:",
+  "o": [
+   "30 A",
+   "35 A",
+   "40 A",
+   "25 A"
+  ],
+  "e": "240.4(D) limits 10 AWG copper to 30 A, even though Table 310.16 shows a higher ampacity in the 90°C column (40 A). 14 AWG is limited to 15 A and 12 AWG to 20 A.",
+  "r": "240.4(D); Table 310.16",
+  "v": "v"
+ },
+ {
+  "id": "K95",
+  "p": "k",
+  "t": 4,
+  "q": "Copper 1/0 AWG THWN conductors land on lugs rated 75°C. The ampacity to use from Table 310.16 is:",
+  "o": [
+   "150 A",
+   "130 A",
+   "125 A",
+   "175 A"
+  ],
+  "e": "Table 310.16 (75°C copper) gives 1/0 AWG = 150 A. The next smaller size, 1 AWG, is 130 A, and 2/0 AWG is 175 A.",
+  "r": "Table 310.16",
+  "v": "v"
+ },
+ {
+  "id": "K96",
+  "p": "k",
+  "t": 4,
+  "q": "An outlet branch-circuit AFCI is installed at the first outlet of a bedroom circuit, with a supplemental arc protection breaker at the panel. If the home run is 14 AWG copper, its maximum length is:",
+  "o": [
+   "50 ft",
+   "70 ft",
+   "25 ft",
+   "100 ft"
+  ],
+  "e": "210.12(A)(3) and (A)(4) limit the continuous home run to 50 ft of 14 AWG or 70 ft of 12 AWG, and the first outlet box must be marked.",
+  "r": "210.12(A)(3), (4)",
+  "v": "v"
+ },
+ {
+  "id": "K97",
+  "p": "k",
+  "t": 4,
+  "q": "A required receptacle outlet in a dwelling garage vehicle bay must be installed not more than how far above the floor?",
+  "o": [
+   "5 1/2 ft",
+   "6 1/2 ft",
+   "4 ft",
+   "6 ft 7 in."
+  ],
+  "e": "210.52(G)(1) requires at least one receptacle in each vehicle bay, not more than 5 1/2 ft above the floor. The 6 1/2 ft limit is for outdoor receptacles above grade.",
+  "r": "210.52(G)(1)",
+  "v": "v"
+ },
+ {
+  "id": "K98",
+  "p": "k",
+  "t": 4,
+  "q": "A required dwelling bathroom receptacle is installed below the vanity countertop. It may not be more than ___ below the top of the countertop.",
+  "o": [
+   "12 in.",
+   "18 in.",
+   "20 in.",
+   "24 in."
+  ],
+  "e": "210.52(D)(2) allows the bathroom receptacle to be located not more than 12 in. below the top of the basin or countertop. It must still be within 3 ft of the outside edge of each basin (210.52(D)(1)).",
+  "r": "210.52(D)(1), (2)",
+  "v": "v"
+ },
+ {
+  "id": "K99",
+  "p": "k",
+  "t": 5,
+  "q": "A cable runs through a bored hole whose edge is only 1 in. from the face of a wood stud. The steel plate installed to protect it must be at least:",
+  "o": [
+   "1/16 in. thick",
+   "1/8 in. thick",
+   "1/32 in. thick",
+   "1/4 in. thick"
+  ],
+  "e": "300.6(A)(1) requires a 1 1/4 in. distance from the edge of the framing member. If the hole is closer, a steel plate at least 1/16 in. thick must cover the area. Before 2026 this was 300.4(A)(1).",
+  "r": "300.6(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "K100",
+  "p": "k",
+  "t": 5,
+  "q": "Two conductors are installed in a conduit (not a nipple). The maximum percent of the conduit area they may fill is:",
+  "o": [
+   "31%",
+   "40%",
+   "53%",
+   "60%"
+  ],
+  "e": "Chapter 9, Table 1 allows 53% fill for one conductor, 31% for two conductors, and 40% for three or more.",
+  "r": "Chapter 9, Table 1",
+  "v": "v"
+ },
+ {
+  "id": "K101",
+  "p": "k",
+  "t": 5,
+  "q": "You are sizing a junction box for a 30 A circuit wired entirely with 10 AWG copper. Each 10 AWG conductor counted in the box requires:",
+  "o": [
+   "2.50 cu in.",
+   "2.25 cu in.",
+   "3.00 cu in.",
+   "2.00 cu in."
+  ],
+  "e": "Table 314.16(B)(4) gives 2.00 cu in. for 14 AWG, 2.25 for 12 AWG, 2.50 for 10 AWG and 3.00 for 8 AWG.",
+  "r": "Table 314.16(B)(4)",
+  "v": "v"
+ },
+ {
+  "id": "K102",
+  "p": "k",
+  "t": 5,
+  "q": "A device box is installed in a wall finished with wood paneling (combustible material). The front edge of the box must be:",
+  "o": [
+   "Flush with or projecting from the finished surface",
+   "Set back no more than 1/4 in. from the finished surface",
+   "Set back no more than 1/2 in.",
+   "Set back no more than 1/8 in."
+  ],
+  "e": "314.20(A) allows up to a 1/4 in. setback only in noncombustible walls. In walls of wood or other combustible material, the box must be flush with the finished surface or project from it.",
+  "r": "314.20(A)",
+  "v": "v"
+ },
+ {
+  "id": "K103",
+  "p": "k",
+  "t": 5,
+  "q": "A box has internal cable clamps. In the box fill calculation, the clamps are counted as:",
+  "o": [
+   "One conductor volume in total",
+   "Two conductor volumes in total",
+   "One conductor volume for each clamp",
+   "Nothing, because clamps are part of the box"
+  ],
+  "e": "Under 314.16(B), one or more internal cable clamps together count as a single conductor volume. Example: in a box with only 12 AWG conductors, the clamps add 2.25 cu in.",
+  "r": "314.16(B); Table 314.16(B)(4)",
+  "v": "v"
+ },
+ {
+  "id": "K104",
+  "p": "k",
+  "t": 6,
+  "q": "A 208Y/120 V panelboard faces another panelboard across a narrow aisle, so there are exposed live parts on both sides of the working space (Condition 3). The minimum working-space depth is:",
+  "o": [
+   "3 ft",
+   "4 ft",
+   "3 1/2 ft",
+   "5 ft"
+  ],
+  "e": "Table 110.26(A)(1) requires 3 ft for 0–150 V to ground in Conditions 1, 2 and 3. Larger depths apply only at higher voltages to ground.",
+  "r": "Table 110.26(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "K105",
+  "p": "k",
+  "t": 6,
+  "q": "Branch circuits supplying fixed electric space-heating equipment are sized as:",
+  "o": [
+   "A continuous load, sized at 125%",
+   "A noncontinuous load, sized at 100% of the nameplate",
+   "80% of the heating load",
+   "150% of the heating load"
+  ],
+  "e": "424.5 (424.4(B) before 2026) treats fixed electric space-heating equipment as a continuous load, so the conductors and overcurrent device are sized at not less than 125% of the total load.",
+  "r": "424.5",
+  "v": "v"
+ },
+ {
+  "id": "K106",
+  "p": "k",
+  "t": 6,
+  "q": "An owner wants brass (nonferrous metal) receptacle cover plates in a hotel lobby. The minimum plate thickness is:",
+  "o": [
+   "0.040 in.",
+   "0.030 in.",
+   "0.10 in.",
+   "0.020 in."
+  ],
+  "e": "406.16 requires ferrous metal plates to be at least 0.030 in. thick and nonferrous metal plates at least 0.040 in. Insulating plates must be at least 0.10 in.",
+  "r": "406.16",
+  "v": "v"
+ },
+ {
+  "id": "K107",
+  "p": "k",
+  "t": 6,
+  "q": "A switchboard in a commercial building is 7 ft 6 in. tall. The minimum headroom required in its working space is:",
+  "o": [
+   "7 ft 6 in.",
+   "6 ft 6 in.",
+   "7 ft",
+   "8 ft"
+  ],
+  "e": "110.26(A)(3) requires headroom of 6 1/2 ft, but where the equipment is taller than that, the working space must be as high as the equipment.",
+  "r": "110.26(A)(3)",
+  "v": "v"
+ },
+ {
+  "id": "K108",
+  "p": "k",
+  "t": 6,
+  "q": "A calculated load needs an overcurrent device of at least 104 A. Which of these ratings is a standard size in Table 240.6(A)?",
+  "o": [
+   "110 A",
+   "105 A",
+   "108 A",
+   "104 A"
+  ],
+  "e": "Table 240.6(A) goes from 100 A to 110 A, so 110 A is the next standard size. 104 A, 105 A and 108 A are not standard ratings.",
+  "r": "Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "K109",
+  "p": "k",
+  "t": 7,
+  "q": "A continuous-duty motor has a marked service factor of 1.0. Its separate overload device may be rated at no more than ___ of the nameplate full-load current.",
+  "o": [
+   "115%",
+   "125%",
+   "100%",
+   "140%"
+  ],
+  "e": "430.32(A)(1) allows 125% for motors with a service factor of 1.15 or more. Other motors, such as one with a service factor of 1.0, are limited to 115% of nameplate current.",
+  "r": "430.32(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "K110",
+  "p": "k",
+  "t": 7,
+  "q": "The separate overload protection for a motor is sized from:",
+  "o": [
+   "The full-load current on the motor nameplate",
+   "The full-load current listed in Table 430.250",
+   "The locked-rotor current",
+   "The rating of the branch-circuit breaker"
+  ],
+  "e": "430.6(A)(1) requires the table full-load current for conductors, short-circuit protection and disconnects, but motor overload protection is based on the nameplate current (430.32).",
+  "r": "430.6(A)(1); 430.32(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "K111",
+  "p": "k",
+  "t": 8,
+  "q": "A motor disconnecting means must have an ampere rating of at least:",
+  "o": [
+   "115% of the motor full-load current",
+   "100% of the motor full-load current",
+   "125% of the motor full-load current",
+   "250% of the motor full-load current"
+  ],
+  "e": "430.110(A) requires the disconnecting means to be rated at least 115% of the motor's full-load current (from the tables, per 430.6(A)(1)).",
+  "r": "430.110(A)",
+  "v": "v"
+ },
+ {
+  "id": "K112",
+  "p": "k",
+  "t": 9,
+  "q": "A grain elevator where combustible dust is present in the air is classified as a:",
+  "o": [
+   "Class II location",
+   "Class I location",
+   "Class III location",
+   "Unclassified location"
+  ],
+  "e": "500.5 classifies locations by the type of hazard: Class I for flammable gases and vapors, Class II for combustible dust, and Class III for ignitible fibers and flyings.",
+  "r": "500.5",
+  "v": "v"
+ },
+ {
+  "id": "K113",
+  "p": "k",
+  "t": 9,
+  "q": "A shopping-center parking lot gets six EV chargers. The emergency disconnect that the 2026 NEC requires for them must carry which marking?",
+  "o": [
+   "EVSE EMERGENCY DISCONNECT",
+   "EMERGENCY DISCONNECT",
+   "EV SERVICE DISCONNECT",
+   "CHARGER SHUTOFF - DO NOT RESET"
+  ],
+  "e": "New 625.43(D)(1) requires a readily accessible emergency disconnect 20 ft to 100 ft from the equipment and in sight of it. It must disconnect all EVSE in sight, need a manual reset, and be marked EVSE EMERGENCY DISCONNECT.",
+  "r": "625.43(D)(1)",
+  "v": "v"
+ },
+ {
+  "id": "K114",
+  "p": "k",
+  "t": 10,
+  "q": "PV rapid shutdown: the 30 V limit for conductors \"outside the array boundary\" applies to controlled conductors located more than ___ from the array.",
+  "o": [
+   "1 ft",
+   "3 ft",
+   "10 ft",
+   "6 ft"
+  ],
+  "e": "690.12(B)(1) requires controlled conductors located more than 1 ft outside the array to be reduced to 30 V or less within 30 seconds of starting rapid shutdown.",
+  "r": "690.12(B)(1)",
+  "v": "v"
+ },
+ {
+  "id": "C37",
+  "p": "c",
+  "t": 1,
+  "q": "Three resistors of 10, 20 and 30 ohms are connected in series across 120 V. What is the voltage across the 30-ohm resistor?",
+  "o": [
+   "60 V",
+   "20 V",
+   "120 V",
+   "40 V"
+  ],
+  "e": "Series: R total = 10 + 20 + 30 = 60 Ω, so I = 120 ÷ 60 = 2 A everywhere in the circuit. Voltage across the 30 Ω resistor = 2 × 30 = 60 V. (Each resistor does not get the full 120 V; that only happens in parallel.)",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "C38",
+  "p": "c",
+  "t": 1,
+  "q": "Resistors of 12, 6 and 4 ohms are connected in parallel. What is the total resistance?",
+  "o": [
+   "2 Ω",
+   "22 Ω",
+   "7.33 Ω",
+   "4 Ω"
+  ],
+  "e": "Parallel: 1/Rt = 1/12 + 1/6 + 1/4 = 0.0833 + 0.1667 + 0.25 = 0.5, so Rt = 2 Ω. The total is always less than the smallest branch (4 Ω). Adding them (22 Ω) is the series formula.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "C39",
+  "p": "c",
+  "t": 1,
+  "q": "A 240 V, single-phase, 2-wire copper circuit carries 40 A with a one-way length of 150 ft. Using K = 12.9, what minimum conductor size in circular mils keeps the voltage drop at 3%?",
+  "o": [
+   "21,500 CM",
+   "10,750 CM",
+   "18,619 CM",
+   "12,900 CM"
+  ],
+  "e": "Allowed drop = 3% × 240 = 7.2 V. Single-phase: CM = 2 × K × I × L ÷ VD = 2 × 12.9 × 40 × 150 ÷ 7.2 = 21,500 CM. Leaving out the 2 gives 10,750; using 1.732 is the 3-phase formula; 12,900 CM is the 5% answer.",
+  "r": "Electrical theory",
+  "v": "v"
+ },
+ {
+  "id": "C40",
+  "p": "c",
+  "t": 2,
+  "q": "Standard method: a 3,200 sq ft dwelling has three 20 A small-appliance branch circuits and one laundry circuit. What is the demand load for general lighting, small-appliance and laundry loads after Table 120.45?",
+  "o": [
+   "6,290 VA",
+   "5,765 VA",
+   "7,410 VA",
+   "12,400 VA"
+  ],
+  "e": "120.41: 3,200 × 2 VA = 6,400 VA. 120.52: 3 small-appliance circuits × 1,500 = 4,500 VA, plus laundry 1,500 VA. Total 12,400 VA. Table 120.45: 3,000 at 100% + 9,400 × 35% = 6,290 VA. Counting only two small-appliance circuits gives 5,765 VA; the old 3 VA per sq ft gives 7,410 VA.",
+  "r": "120.41; 120.52; Table 120.45",
+  "v": "v"
+ },
+ {
+  "id": "C41",
+  "p": "c",
+  "t": 2,
+  "q": "Standard method: a dwelling has one 16 kW household range. How many amperes does the range add to the service calculation at 240 V (Table 120.55, Column C)?",
+  "o": [
+   "40.0 A",
+   "33.3 A",
+   "66.7 A",
+   "28.0 A"
+  ],
+  "e": "Column C: one range = 8 kW. Note 1: over 12 kW, increase Column C by 5% for each kW over 12. 16 − 12 = 4 kW → 20%. 8 × 1.20 = 9.6 kW. 9,600 ÷ 240 = 40.0 A. (33.3 A forgets Note 1; 66.7 A uses the nameplate; 28.0 A is the 70% neutral value.)",
+  "r": "Table 120.55, Note 1",
+  "v": "v"
+ },
+ {
+  "id": "C42",
+  "p": "c",
+  "t": 2,
+  "q": "Standard method: a dwelling has a 1,200 W dishwasher, 800 W disposal, 4,500 W water heater, 1,000 W trash compactor (all fastened in place) and a 5,500 W clothes dryer. What load is used for the fastened-in-place appliance group under 120.53?",
+  "o": [
+   "5,625 VA",
+   "9,750 VA",
+   "7,500 VA",
+   "13,000 VA"
+  ],
+  "e": "120.53: four or more fastened-in-place appliances are taken at 75%, but dryers are not part of this group (the dryer is figured separately under 120.54). 1,200 + 800 + 4,500 + 1,000 = 7,500 VA × 75% = 5,625 VA. Including the dryer gives 9,750 VA.",
+  "r": "120.53; 120.54",
+  "v": "v"
+ },
+ {
+  "id": "C43",
+  "p": "c",
+  "t": 2,
+  "q": "A dwelling clothes dryer has a 5,500 W nameplate rating. What neutral load is used for it in the service calculation (120.61(B)(1))?",
+  "o": [
+   "3,850 W",
+   "3,500 W",
+   "5,500 W",
+   "4,125 W"
+  ],
+  "e": "120.54: dryer load = nameplate or 5,000 W, whichever is larger → 5,500 W. 120.61(B)(1): the neutral load for household dryers may be taken at 70%: 5,500 × 0.70 = 3,850 W. Using 5,000 W instead of the larger nameplate gives 3,500 W.",
+  "r": "120.54; 120.61(B)(1)",
+  "v": "v"
+ },
+ {
+  "id": "C44",
+  "p": "c",
+  "t": 2,
+  "q": "Standard method, 1,600 sq ft dwelling: two small-appliance circuits, one laundry circuit, a 12 kW range, 5 kW dryer, 4.5 kW water heater, 1.2 kW dishwasher, 0.8 kW disposal, and a 3 kVA A/C (no electric heat; use the A/C at nameplate, no motor adder). What is the service load in amperes at 240 V?",
+  "o": [
+   "113.1 A",
+   "106.3 A",
+   "115.4 A",
+   "129.8 A"
+  ],
+  "e": "Lighting 1,600 × 2 = 3,200 + 3,000 + 1,500 = 7,700 VA → Table 120.45: 3,000 + 35% × 4,700 = 4,645 VA. Range 8,000 (Column C). Dryer 5,000 (120.54). Only three fastened-in-place appliances, so 100%: 6,500 (120.53). A/C 3,000. Total 27,145 VA ÷ 240 = 113.1 A. Taking 75% of three appliances gives 106.3 A.",
+  "r": "120.41; 120.52; Table 120.45; Table 120.55; 120.53; 120.54",
+  "v": "v"
+ },
+ {
+  "id": "C45",
+  "p": "c",
+  "t": 3,
+  "q": "A feeder supplies 80 A of continuous load and 30 A of noncontinuous load. Using the 75°C column of Table 310.16, what is the smallest copper conductor permitted?",
+  "o": [
+   "1 AWG",
+   "1/0 AWG",
+   "2/0 AWG",
+   "2 AWG"
+  ],
+  "e": "215.4(A)(1) (215.2(A)(1) before 2026): 125% × 80 + 30 = 130 A. Table 310.16, 75°C copper: 1 AWG = 130 A, which meets 130 A. 1/0 (150 A) and 2/0 (175 A) are larger than needed; a 2 AWG conductor is below 130 A.",
+  "r": "215.4(A)(1); Table 310.16",
+  "v": "v"
+ },
+ {
+  "id": "C46",
+  "p": "c",
+  "t": 3,
+  "q": "A feeder supplies 120 A of continuous load and 50 A of noncontinuous load. What is the minimum standard feeder overcurrent device rating?",
+  "o": [
+   "200 A",
+   "175 A",
+   "225 A",
+   "150 A"
+  ],
+  "e": "215.5 (was 215.3 before 2026): 125% × 120 + 50 = 200 A, and 200 A is a standard size in Table 240.6(A). Without the 125% the load is 170 A, which leads to the wrong 175 A; taking 125% of the whole 170 A gives 212.5 A and a 225 A device, which is more than required.",
+  "r": "215.5; Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "C47",
+  "p": "c",
+  "t": 3,
+  "q": "A 240 V, single-phase feeder uses 4/0 AWG aluminum conductors (211,600 circular mils). It carries 150 A over a one-way length of 200 ft. Using K = 21.2 for aluminum, what is the voltage drop?",
+  "o": [
+   "6.01 V",
+   "3.66 V",
+   "3.01 V",
+   "5.21 V"
+  ],
+  "e": "Single-phase VD = 2 × K × I × L ÷ CM = 2 × 21.2 × 150 × 200 ÷ 211,600 = 6.01 V (about 2.5%, under the 3% feeder recommendation in 215.4(A)(2) IN No. 2). 3.66 V uses the copper K; 5.21 V uses the 3-phase 1.732.",
+  "r": "Electrical theory; Chapter 9, Table 8",
+  "v": "v"
+ },
+ {
+  "id": "C48",
+  "p": "c",
+  "t": 3,
+  "q": "A 480 V, 3-phase feeder supplies a 60 kVA load that runs continuously. What is the minimum standard feeder overcurrent device rating?",
+  "o": [
+   "100 A",
+   "90 A",
+   "80 A",
+   "175 A"
+  ],
+  "e": "I = 60,000 ÷ (1.732 × 480) = 72.2 A. 215.5: continuous load at 125% → 90.2 A. 90 A is below that, so the next standard size is 100 A. Using the single-phase formula (60,000 ÷ 480 = 125 A) leads to 175 A.",
+  "r": "215.5; Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "C49",
+  "p": "c",
+  "t": 4,
+  "q": "Four current-carrying 12 AWG THHN copper conductors are in one raceway where the ambient temperature is 43°C. Using the 90°C column, what is the ampacity after correction and adjustment?",
+  "o": [
+   "20.88 A",
+   "24.0 A",
+   "26.1 A",
+   "17.4 A"
+  ],
+  "e": "Table 310.16 (90°C): 12 AWG = 30 A. Table 310.15(B)(1)(1), 41–45°C = 0.87. Table 310.15(C)(1), 4–6 conductors = 80%. 30 × 0.87 × 0.80 = 20.88 A. (240.4(D) still limits the overcurrent device to 20 A.)",
+  "r": "Table 310.16; Table 310.15(B)(1)(1); Table 310.15(C)(1); 240.4(D)",
+  "v": "v"
+ },
+ {
+  "id": "C50",
+  "p": "c",
+  "t": 4,
+  "q": "Eight current-carrying 10 AWG THHN copper conductors share a raceway in a 38°C ambient. Using the 90°C column, what is the ampacity of each conductor after correction and adjustment?",
+  "o": [
+   "25.48 A",
+   "28.0 A",
+   "36.4 A",
+   "29.12 A"
+  ],
+  "e": "Table 310.16 (90°C): 10 AWG = 40 A. Correction 36–40°C = 0.91. Adjustment 7–9 conductors = 70%. 40 × 0.91 × 0.70 = 25.48 A. 29.12 A uses the 4–6 conductor factor (80%) by mistake.",
+  "r": "Table 310.16; Table 310.15(B)(1)(1); Table 310.15(C)(1)",
+  "v": "v"
+ },
+ {
+  "id": "C51",
+  "p": "c",
+  "t": 4,
+  "q": "A branch circuit supplies 20 A of continuous load plus 5 A of noncontinuous load. What is the minimum standard overcurrent device rating?",
+  "o": [
+   "30 A",
+   "25 A",
+   "35 A",
+   "40 A"
+  ],
+  "e": "210.20(A): 125% of the continuous load plus 100% of the noncontinuous load: 20 × 1.25 + 5 = 30 A, a standard size. Adding the loads without the 125% gives 25 A; taking 125% of the whole 25 A gives 31.25 A and a 35 A device, which is more than required.",
+  "r": "210.20(A); Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "C52",
+  "p": "c",
+  "t": 4,
+  "q": "What is the maximum continuous load, in volt-amperes, that may be placed on a 20 A, 120 V branch circuit protected by a 20 A breaker?",
+  "o": [
+   "1,920 VA",
+   "2,400 VA",
+   "1,440 VA",
+   "3,000 VA"
+  ],
+  "e": "210.20(A): the device must be at least 125% of the continuous load, so the continuous load may be at most 20 ÷ 1.25 = 16 A. 16 A × 120 V = 1,920 VA. 2,400 VA is the full circuit rating; 1,440 VA is the 15 A answer.",
+  "r": "210.20(A)",
+  "v": "v"
+ },
+ {
+  "id": "C53",
+  "p": "c",
+  "t": 4,
+  "q": "An office (non-dwelling) has 10 duplex receptacles, each on its own strap, and 5 quad receptacles with all four on a single strap. What receptacle load is used in the calculation?",
+  "o": [
+   "3,600 VA",
+   "7,200 VA",
+   "2,700 VA",
+   "5,400 VA"
+  ],
+  "e": "120.14(I): a single or multiple receptacle on one strap counts 180 VA; four or more receptacles on one strap count 90 VA per receptacle. Duplex: 10 × 180 = 1,800 VA. Quad: 5 × 4 × 90 = 1,800 VA. Total 3,600 VA. Counting 180 VA for every receptacle gives 7,200 VA.",
+  "r": "120.14(I)",
+  "v": "v"
+ },
+ {
+  "id": "C54",
+  "p": "c",
+  "t": 5,
+  "q": "A 3/4 in. EMT already contains ten 12 AWG THHN conductors. How many more 12 AWG THHN conductors may be added? (40% fill area = 0.213 sq in.; one 12 AWG THHN = 0.0133 sq in.)",
+  "o": [
+   "6",
+   "16",
+   "5",
+   "7"
+  ],
+  "e": "Chapter 9 Table 1: 40% for three or more conductors. Used: 10 × 0.0133 = 0.133 sq in. Left: 0.213 − 0.133 = 0.080 sq in. 0.080 ÷ 0.0133 = 6.02 → 6 more (16 total). 16 is the total for an empty conduit, not the number to add.",
+  "r": "Chapter 9, Tables 1, 4, 5",
+  "v": "v"
+ },
+ {
+  "id": "C55",
+  "p": "c",
+  "t": 5,
+  "q": "A metal device box contains six 12 AWG insulated conductors, five 12 AWG equipment grounding conductors, one receptacle, and internal cable clamps. What minimum box volume is required?",
+  "o": [
+   "23.06 cu in.",
+   "31.50 cu in.",
+   "22.50 cu in.",
+   "20.81 cu in."
+  ],
+  "e": "Count in 12 AWG units (2.25 cu in. each): 6 conductors; EGCs: the first four count as one, the fifth adds 1/4 → 1.25; receptacle yoke = 2; internal clamps = 1. Total 10.25 × 2.25 = 23.06 cu in. Counting all EGCs as one gives 22.50; counting each EGC fully gives 31.50.",
+  "r": "314.16(B), (B)(4), (B)(5); Table 314.16(B)(4)",
+  "v": "v"
+ },
+ {
+  "id": "C56",
+  "p": "c",
+  "t": 5,
+  "q": "A raceway has a total internal cross-sectional area of 0.533 sq in. It will hold exactly two conductors. What is the maximum combined conductor area allowed?",
+  "o": [
+   "0.165 sq in.",
+   "0.213 sq in.",
+   "0.282 sq in.",
+   "0.083 sq in."
+  ],
+  "e": "Chapter 9 Table 1: two conductors may fill 31% of the raceway area. 0.533 × 0.31 = 0.165 sq in. 40% (0.213) is for three or more conductors and 53% (0.282) is for one conductor.",
+  "r": "Chapter 9, Table 1",
+  "v": "v"
+ },
+ {
+  "id": "C57",
+  "p": "c",
+  "t": 6,
+  "q": "A 12 kW, 208 V, 3-phase fixed electric space heater. What is the minimum standard branch-circuit overcurrent device rating?",
+  "o": [
+   "45 A",
+   "35 A",
+   "40 A",
+   "80 A"
+  ],
+  "e": "I = 12,000 ÷ (1.732 × 208) = 33.3 A. 424.5 (424.4(B) before 2026): size at 125% → 41.6 A. 40 A is too small, so the next standard size is 45 A. The single-phase formula (12,000 ÷ 208 = 57.7 A × 1.25 = 72.1 A) gives the wrong 80 A.",
+  "r": "424.5; Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "C58",
+  "p": "c",
+  "t": 6,
+  "q": "A hermetic refrigerant motor-compressor has a rated-load current of 26 A. Applying 440.22(A) with no exceptions, what is the maximum standard inverse-time breaker for its branch-circuit short-circuit and ground-fault protection?",
+  "o": [
+   "45 A",
+   "50 A",
+   "35 A",
+   "70 A"
+  ],
+  "e": "440.22(A): not more than 175% of the rated-load current. 26 × 1.75 = 45.5 A. Because the rule says \"not exceeding,\" without an exception you go down to the standard 45 A. 50 A would need an exception; 35 A comes from 125%, and 70 A from the 250% motor breaker value.",
+  "r": "440.22(A); Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "C59",
+  "p": "c",
+  "t": 7,
+  "q": "A motor with a service factor of 1.0 has a nameplate full-load current of 20 A. What is the maximum rating of its separate overload device?",
+  "o": [
+   "23 A",
+   "25 A",
+   "20 A",
+   "28 A"
+  ],
+  "e": "430.32(A)(1): motors with a marked service factor of 1.15 or more get 125% of nameplate; all other motors get 115%. 20 × 1.15 = 23 A. Overloads use the nameplate current, not the table value. 25 A would be the 1.15 service-factor answer.",
+  "r": "430.32(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "C60",
+  "p": "c",
+  "t": 7,
+  "q": "A feeder supplies three 460 V, 3-phase motors: 25 hp, 10 hp and 5 hp. Using Table 430.250, what is the minimum feeder conductor ampacity?",
+  "o": [
+   "64.1 A",
+   "55.6 A",
+   "69.5 A",
+   "57.5 A"
+  ],
+  "e": "Table 430.250 at 460 V: 25 hp = 34 A, 10 hp = 14 A, 5 hp = 7.6 A. 430.24: 125% of the largest (34 × 1.25 = 42.5) + 14 + 7.6 = 64.1 A. 55.6 A has no 125%; 69.5 A applies 125% to every motor; 57.5 A puts the 125% on the smallest motor.",
+  "r": "430.24; Table 430.250",
+  "v": "v"
+ },
+ {
+  "id": "C61",
+  "p": "c",
+  "t": 7,
+  "q": "A 30 hp, 460 V, 3-phase squirrel-cage motor (Table 430.250 FLC 40 A) is protected by an inverse-time breaker. What is the maximum breaker rating using the Table 430.52(C)(1) percentage, without exceptions?",
+  "o": [
+   "100 A",
+   "70 A",
+   "125 A",
+   "50 A"
+  ],
+  "e": "Table 430.52(C)(1): inverse-time breaker = 250% of the table FLC. 40 × 2.5 = 100 A, which is a standard size, so no rounding is needed. 70 A is the 175% dual-element fuse value; 50 A is the 125% conductor value.",
+  "r": "Table 430.250; Table 430.52(C)(1)",
+  "v": "v"
+ },
+ {
+  "id": "C62",
+  "p": "c",
+  "t": 8,
+  "q": "What is the minimum ampere rating of the disconnecting means for a 25 hp, 460 V, 3-phase motor?",
+  "o": [
+   "39.1 A",
+   "42.5 A",
+   "34.0 A",
+   "29.6 A"
+  ],
+  "e": "Table 430.250: 25 hp at 460 V = 34 A. 430.110(A): the disconnect must be rated at least 115% of the full-load current: 34 × 1.15 = 39.1 A. 42.5 A uses 125% (the conductor rule), not 115%.",
+  "r": "430.110(A); Table 430.250",
+  "v": "v"
+ },
+ {
+  "id": "C63",
+  "p": "c",
+  "t": 9,
+  "q": "Seven 5.5 kW household electric dryers are in a multifamily building. Using the 2026 dryer demand factor table, what is the demand load?",
+  "o": [
+   "25,025 VA",
+   "28,875 VA",
+   "30,800 VA",
+   "38,500 VA"
+  ],
+  "e": "7 × 5,500 = 38,500 VA (each is over 5,000 W, so nameplate is used, 120.54). Table 120.54 (2026): 7 dryers = 65%. 38,500 × 0.65 = 25,025 VA. 28,875 VA uses the 6-dryer 75% factor; 30,800 VA uses 80% (3 to 5 dryers).",
+  "r": "120.54; Table 120.54",
+  "v": "v"
+ },
+ {
+  "id": "C64",
+  "p": "c",
+  "t": 9,
+  "q": "An EV charger (EVSE) is rated 7.2 kW at 240 V. What is the minimum standard branch-circuit overcurrent device rating?",
+  "o": [
+   "40 A",
+   "30 A",
+   "35 A",
+   "50 A"
+  ],
+  "e": "I = 7,200 ÷ 240 = 30 A. 625.41: EV charging is a continuous load, so the circuit is sized at 125%: 30 × 1.25 = 37.5 A. The next standard size is 40 A. 30 A forgets the 125%.",
+  "r": "625.41; Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "C65",
+  "p": "c",
+  "t": 9,
+  "q": "A marina feeder supplies 10 shore-power receptacles rated 30 A (one per slip). What is the demand in amperes using Table 120.120?",
+  "o": [
+   "240 A",
+   "300 A",
+   "270 A",
+   "225 A"
+  ],
+  "e": "Sum of receptacle ratings: 10 × 30 = 300 A. Table 120.120 (Table 555.6 before 2026): 9–14 receptacles = 80%. 300 × 0.80 = 240 A. When this table is used, the 120.61(B) neutral reduction does not apply.",
+  "r": "120.120; Table 120.120",
+  "v": "v"
+ },
+ {
+  "id": "C66",
+  "p": "c",
+  "t": 10,
+  "q": "Five PV source circuits are connected in parallel; each has a module short-circuit current (Isc) of 9.2 A. What is the minimum ampacity of the combined output circuit conductors before any correction or adjustment?",
+  "o": [
+   "71.9 A",
+   "57.5 A",
+   "46.0 A",
+   "14.4 A"
+  ],
+  "e": "690.8(A)(1): maximum current = 125% × 9.2 × 5 = 57.5 A. 690.8(B): conductors at 125% of the maximum current = 57.5 × 1.25 = 71.9 A (1.56 × total Isc). 57.5 A applies only one 125%; 14.4 A is for one string only.",
+  "r": "690.8(A)(1); 690.8(B)",
+  "v": "v"
+ }
+]

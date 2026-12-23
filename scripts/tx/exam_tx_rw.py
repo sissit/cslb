@@ -288,6 +288,10 @@ c("RC26", 9, "A house EV charger is rated 40 A. What is the minimum branch-circu
   ["50 A", "40 A", "60 A", "45 A"],
   "625.41: EVSE is a continuous load. 40 × 1.25 = 50 A → a 50 A breaker.", "625.41; 210.20(A)")
 
+# 2026-12-22 additions: written from facts already verified against the 2026 NEC (see learning notes), blind-reviewed
+import json as _json, os as _os
+Q += [dict(id=_x["id"], p=_x["p"], t=_x["t"], q=_x["q"], o=_x["o"], e=_x["e"], r=_x["r"], v=_x.get("v", "v"))
+      for _x in _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "exam_tx_rw_add.json"), encoding="utf-8"))]
 assert len({x['id'] for x in Q}) == len(Q)
 for x in Q:
     assert len(x['o']) == 4 and len(set(x['o'])) == 4, x['id']
