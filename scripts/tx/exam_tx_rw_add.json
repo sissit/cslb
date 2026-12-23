@@ -1783,5 +1783,275 @@
   "e": "Per unit: 1,800 + 3,000 + 1,500 + 10,000 + 4,500 + 5,000 + 1,200 + larger of heat or A/C 6,000 = 33,000 VA. × 6 = 198,000 VA × 44% (Table 120.84(C), 6–7 units) = 87,120. House loads added at their Part III value: + 7,500 = 94,620 VA ÷ 240 = 394.3 A. Leaving out the house load gives 363.0 A; adding both heat and A/C gives 432.8 A.",
   "r": "120.84(A); 120.84(B); 120.84(C); Table 120.84(C)",
   "v": "v"
+ },
+ {
+  "id": "RK110",
+  "p": "k",
+  "t": 6,
+  "q": "A homeowner wants the new main panelboard for a house remodel placed on the wall of the master bathroom. Under 240.24(E) in the 2026 NEC, branch-circuit and feeder overcurrent devices in that panel:",
+  "o": [
+   "May not be located in the bathroom",
+   "May be located there if the panel is at least 6 ft from the tub",
+   "May be located there if every breaker in it is GFCI type",
+   "May be located there if the handle is not over 6 ft 7 in. above the floor"
+  ],
+  "e": "240.24(E) keeps overcurrent devices other than supplementary ones out of bathrooms, and the 2026 text also adds showering facilities and locker rooms with showers. GFCI breakers or a distance from the tub do not change this. The 6 ft 7 in. handle height is a separate rule in 240.24(A).",
+  "r": "240.24(E)",
+  "v": "v"
+ },
+ {
+  "id": "RK111",
+  "p": "k",
+  "t": 6,
+  "q": "Which location for a panelboard in a new one-family house is prohibited by 240.24(D) because of nearby easily ignitible material?",
+  "o": [
+   "Inside a clothes closet",
+   "On the garage wall",
+   "In the utility room next to the water heater",
+   "On an exterior wall near the meter"
+  ],
+  "e": "240.24(D) says overcurrent devices may not be placed near easily ignitible material, and it names clothes closets as the example. The other locations are not prohibited by this rule.",
+  "r": "240.24(D)",
+  "v": "v"
+ },
+ {
+  "id": "RK113",
+  "p": "k",
+  "t": 2,
+  "q": "The old service panel at an existing one-family house is being replaced with new service equipment. Under 230.70(E) in the 2026 NEC:",
+  "o": [
+   "The new service equipment must meet the outdoor disconnect and marking rules of 230.70(A), (B) and (C)",
+   "The rules for an outdoor disconnect apply only to new houses",
+   "Only the meter socket and the service-entrance conductors must be relocated to the outside wall of the house",
+   "An outdoor disconnect is needed only if the panel is in a bathroom"
+  ],
+  "e": "230.70(E) says that when service equipment at a one- or two-family dwelling is replaced, the work must comply with 230.70(A), (B) and (C), including the outdoor location and the EMERGENCY DISCONNECT marking. The exception covers jobs where only the meter socket, service-entrance conductors or raceways are replaced.",
+  "r": "230.70(E); 230.70(A)(1); 230.70(B)(2)",
+  "v": "v"
+ },
+ {
+  "id": "RK114",
+  "p": "k",
+  "t": 2,
+  "q": "A small building is supplied by a service that serves not more than two 2-wire branch circuits. Under 230.79, the service disconnecting means must be rated at least:",
+  "o": [
+   "30 A",
+   "15 A",
+   "60 A",
+   "100 A"
+  ],
+  "e": "230.79(B) sets a 30 A minimum for installations with no more than two 2-wire branch circuits. 15 A is the one-circuit minimum, 100 A is for one-family dwellings, and 60 A is for all other cases. The rating also may not be less than the calculated load.",
+  "r": "230.79(B)",
+  "v": "v"
+ },
+ {
+  "id": "RK115",
+  "p": "k",
+  "t": 2,
+  "q": "An 8 ft ground rod at a house hits rock and cannot be driven straight down. Under 250.53(A)(4), which installation is permitted?",
+  "o": [
+   "Drive it at an angle not more than 45° from vertical, or bury it in a trench at least 30 in. deep",
+   "Cut the rod so that 6 ft of it is in the soil",
+   "Drive it at any angle at all, as long as at least 8 ft of the rod is in contact with soil",
+   "Lay it horizontally in a trench at least 18 in. deep, measured to the top of the rod"
+  ],
+  "e": "250.53(A)(4) requires at least 8 ft of the rod in contact with soil. If rock stops vertical driving, the rod may be driven at an angle up to 45°, or laid in a trench at least 30 in. deep. Cutting the rod shorter is not allowed.",
+  "r": "250.53(A)(4)",
+  "v": "v"
+ },
+ {
+  "id": "RK116",
+  "p": "k",
+  "t": 2,
+  "q": "A bonding jumper is the only connection to a supplemental ground rod at a dwelling service. Under 250.53(E), this copper jumper need not be larger than:",
+  "o": [
+   "6 AWG",
+   "8 AWG",
+   "4 AWG",
+   "2 AWG"
+  ],
+  "e": "250.53(E) says a bonding jumper that is the sole connection to a rod, pipe or plate electrode need not be larger than 6 AWG copper (or 4 AWG aluminum or copper-clad aluminum). 4 AWG is the aluminum value, not the copper value.",
+  "r": "250.53(E)",
+  "v": "v"
+ },
+ {
+  "id": "RK118",
+  "p": "k",
+  "t": 6,
+  "q": "A surface-mounted LED luminaire with a completely enclosed light source is installed on the ceiling of a clothes closet. Under 410.16(D), it must be at least ___ from the closet storage space.",
+  "o": [
+   "12 in.",
+   "6 in.",
+   "18 in.",
+   "24 in."
+  ],
+  "e": "410.16(D) requires 12 in. for surface-mounted incandescent or LED luminaires with an enclosed light source on the wall above the door or on the ceiling. 6 in. is the value for surface fluorescent and for recessed units.",
+  "r": "410.16(D)",
+  "v": "v"
+ },
+ {
+  "id": "RK119",
+  "p": "k",
+  "t": 9,
+  "q": "An 8 AWG solid copper equipotential bonding grid is installed around a backyard pool. Under 680.26(B)(1), this bonding conductor:",
+  "o": [
+   "Need not be run back to the panelboard, service equipment or grounding electrode",
+   "Must be connected to the service grounding electrode",
+   "Must be extended to and connected at the panelboard that supplies the pool pump motor circuit",
+   "Must be insulated if it encircles the pool"
+  ],
+  "e": "680.26(B)(1) allows the bonding conductor to be insulated, covered or bare, solid copper not smaller than 8 AWG. It does not have to be extended to remote panelboards, service equipment or electrodes. Its job is to reduce voltage differences around the pool.",
+  "r": "680.26(A); 680.26(B)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RK120",
+  "p": "k",
+  "t": 9,
+  "q": "A wall-mounted EVSE (not portable) is installed inside a residential garage and is not listed for a lower location. Under 625.50, its coupling means (connector) must be stored at least ___ above the floor.",
+  "o": [
+   "18 in.",
+   "24 in.",
+   "12 in.",
+   "36 in."
+  ],
+  "e": "625.50 requires the coupling means to be stored or located at least 18 in. above the floor indoors and at least 24 in. above grade outdoors, unless the EVSE is listed for the location. Portable EVSE under 625.44(A) is not covered by this rule.",
+  "r": "625.50",
+  "v": "v"
+ },
+ {
+  "id": "RK121",
+  "p": "k",
+  "t": 10,
+  "q": "For a rooftop PV system on a one-family dwelling, the rapid shutdown initiation device must be located:",
+  "o": [
+   "At a readily accessible outdoor location",
+   "Inside the house next to the main panel",
+   "On the roof within the array boundary",
+   "Anywhere, if it is within 3 ft of the inverter"
+  ],
+  "e": "690.12(C) allows the service disconnect, the PV system disconnect or a listed switch to act as the initiation device. At one- and two-family dwellings it must be at a readily accessible outdoor location, and placing it in the off position starts rapid shutdown.",
+  "r": "690.12(C)",
+  "v": "v"
+ },
+ {
+  "id": "RK122",
+  "p": "k",
+  "t": 5,
+  "q": "In an accessible attic ceiling of a one-family house, Type NM cable runs from its last support to a luminaire connection. Under 334.30(B), the cable may be unsupported for not more than:",
+  "o": [
+   "4½ ft",
+   "12 in.",
+   "18 in.",
+   "6 ft"
+  ],
+  "e": "334.30(B) permits NM cable to be unsupported where it runs not more than 4½ ft from the last support to the luminaire or equipment connection in an accessible ceiling of a dwelling. The 12 in. and 18 in. values belong to securing the cable near a box entry under 334.30, and 4½ ft is also the normal support interval.",
+  "r": "334.30(B)",
+  "v": "v"
+ },
+ {
+  "id": "RK123",
+  "p": "k",
+  "t": 5,
+  "q": "NM cable enters a single-gang nonmetallic box (not larger than 2¼ x 4 in.) with no cable clamp. Under the exception to 314.17(B)(2), the cable need not be secured to the box if it is fastened within ___ of the box and its sheath extends at least 1/4 in. through the knockout.",
+  "o": [
+   "8 in.",
+   "12 in.",
+   "6 in.",
+   "18 in."
+  ],
+  "e": "The 314.17(B)(2) exception covers single-gang nonmetallic boxes not larger than 2¼ x 4 in. If the cable is fastened within 8 in. of the box and the sheath extends at least 1/4 in. inside, securing the cable to the box is not required. The 12 in. value is the general NM securing distance in 334.30.",
+  "r": "314.17(B)(2)",
+  "v": "v"
+ },
+ {
+  "id": "RC89",
+  "p": "c",
+  "t": 5,
+  "q": "A ceiling outlet box has two 14/2 NM cables with ground, internal cable clamps, one luminaire stud and one hickey. Do not count the luminaire's own fixture wires. What minimum box volume is required? (14 AWG = 2.00 cu in.)",
+  "o": [
+   "16.0 cu in.",
+   "14.0 cu in.",
+   "12.0 cu in.",
+   "18.0 cu in."
+  ],
+  "e": "Count: 4 insulated conductors + 1 for both EGCs + 1 for the clamps + 1 for the stud + 1 for the hickey = 8 volumes (314.16(B)(1), (B)(2), (B)(3), (B)(5)). A stud and a hickey are different types, so each gets its own allowance. 8 x 2.00 = 16.0 cu in.",
+  "r": "314.16(B)(1), (B)(2), (B)(3), (B)(5); Table 314.16(B)(4)",
+  "v": "v"
+ },
+ {
+  "id": "RC90",
+  "p": "c",
+  "t": 10,
+  "q": "A rooftop PV string on a house has 10 crystalline modules in series, each with Voc = 49.5 V. The lowest expected ambient temperature is −8°C. Using Table 690.7(A), what is the maximum PV source circuit voltage?",
+  "o": [
+   "564.3 V",
+   "544.5 V",
+   "554.4 V",
+   "495.0 V"
+  ],
+  "e": "The −6°C to −10°C row of Table 690.7(A) gives 1.14. 10 x 49.5 V = 495 V; 495 x 1.14 = 564.3 V (690.7(A)). This is under the 600 V limit for one- and two-family dwellings in 690.7.",
+  "r": "690.7; 690.7(A); Table 690.7(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC91",
+  "p": "c",
+  "t": 9,
+  "q": "An EVSE that can deliver 80 A is installed in a home garage and set to 32 A maximum using a restricted-access adjustment, with the field label changed to 32 A. What is the minimum standard branch-circuit overcurrent device rating?",
+  "o": [
+   "40 A",
+   "35 A",
+   "80 A",
+   "100 A"
+  ],
+  "e": "Under 625.42(B), the EVSE rating is the adjusted setting, 32 A, not the 80 A it can deliver. EVSE is a continuous load (625.41), so the device must be at least 32 x 1.25 = 40 A (210.20(A)). 40 A is a standard rating in Table 240.6(A); 35 A forgets the 125%, and 100 A is 125% of the unadjusted 80 A.",
+  "r": "625.41; 625.42(B); 210.20(A); Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC92",
+  "p": "c",
+  "t": 9,
+  "q": "A cord-and-plug EVSE with a maximum rating of 32 A plugs into a nonlocking 2-pole, 3-wire, 250 V receptacle listed for EVSE (available sizes 15, 20, 30 or 50 A). What is the minimum branch-circuit rating for this receptacle?",
+  "o": [
+   "50 A",
+   "40 A",
+   "30 A",
+   "60 A"
+  ],
+  "e": "625.44 requires the plug rated at least 125% of the EVSE rating: 32 x 1.25 = 40 A, so a 30 A plug is too small and a 50 A plug and receptacle are needed. 625.44 also does not allow a 50 A receptacle on a 40 A branch circuit, as 210.24 would otherwise permit. The circuit must therefore be 50 A.",
+  "r": "625.44; 625.44(A)(1); 625.41",
+  "v": "v"
+ },
+ {
+  "id": "RC93",
+  "p": "c",
+  "t": 2,
+  "q": "The calculated service load for a large one-family house is 26,400 VA at 120/240 V, single-phase. What is the minimum rating of the service disconnecting means?",
+  "o": [
+   "110 A",
+   "100 A",
+   "125 A",
+   "150 A"
+  ],
+  "e": "26,400 VA / 240 V = 110 A. 230.79 requires the rating to be not less than the calculated load, and not less than 100 A for a one-family dwelling. 110 A is larger than 100 A and is a standard rating in Table 240.6(A).",
+  "r": "230.79; 230.79(C); Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC94",
+  "p": "c",
+  "t": 2,
+  "q": "A one-family house has a calculated load of 84 A and uses two service disconnects. One is a 60 A breaker. What is the minimum standard rating of the second disconnect?",
+  "o": [
+   "40 A",
+   "25 A",
+   "60 A",
+   "100 A"
+  ],
+  "e": "230.80 requires the combined rating of the disconnects to be not less than the 230.79 rating. For a one-family dwelling that is 100 A, which is more than the 84 A load. 100 − 60 = 40 A, a standard rating in Table 240.6(A).",
+  "r": "230.79(C); 230.80; Table 240.6(A)",
+  "v": "v"
  }
 ]

@@ -943,5 +943,335 @@
   "e": "Lighting 3,000 × 1.3 = 3,900 VA. Receptacles 30 × 180 = 5,400 (under 10 kVA, 100%); larger than 1 VA/sq ft = 3,000, so use 5,400 (120.43). Heat 15,000 at 100%; the A/C is dropped as a noncoincident load. Total 24,300 VA ÷ (1.732 × 208) = 67.5 A. Adding both heat and A/C gives 92.4 A.",
   "r": "Table 120.42(A); 120.43; Table 120.47; 120.51; 120.6",
   "v": "v"
+ },
+ {
+  "id": "K115",
+  "p": "k",
+  "t": 3,
+  "q": "Under the 2026 NEC, a feeder may be protected by a listed GFCI instead of providing the GFCI protection that 210.8 requires at each receptacle, provided that feeder GFCI is:",
+  "o": [
+   "Installed in a readily accessible location",
+   "Installed within 6 ft of the first receptacle served",
+   "Rated not more than 30 mA trip level and 60 A",
+   "Installed only on feeders in one-family dwellings"
+  ],
+  "e": "215.9 lets a listed GFCI on the feeder replace the protection required by 210.8 and 590.7(A). The feeder GFCI must be in a readily accessible location. The section has no distance, ampere or occupancy limit like the other choices.",
+  "r": "215.9",
+  "v": "v"
+ },
+ {
+  "id": "K116",
+  "p": "k",
+  "t": 4,
+  "q": "A circuit breaker of a type listed in 240.7 is marked with an interrupting rating of 2,500 A. The available fault current where it will be installed is only 1,800 A. May it be used?",
+  "o": [
+   "No, 240.16 requires an interrupting rating of at least 5,000 A",
+   "Yes, because its rating is higher than the available fault current",
+   "Yes, if the next higher standard size is selected",
+   "No, the interrupting rating must be at least 10,000 A"
+  ],
+  "e": "240.16 sets a minimum interrupting rating of 5,000 A for the overcurrent devices listed in 240.7. A 2,500 A rating is below that floor, even though it exceeds the available fault current here.",
+  "r": "240.16, 240.7",
+  "v": "v"
+ },
+ {
+  "id": "K117",
+  "p": "k",
+  "t": 6,
+  "q": "Which of these devices is on the 240.7 list of overcurrent devices permitted to protect branch-circuit, feeder and service conductors (without being separately labeled as suitable for the application)?",
+  "o": [
+   "A Class CF fuse",
+   "A supplementary overcurrent protective device",
+   "A motor overload relay",
+   "A GFCI receptacle"
+  ],
+  "e": "240.7 lists molded-case breakers, low-voltage power breakers, solid-state and hybrid breakers, Class C, CA, CB, CC, CF, G, H, J, K, L, R and T fuses, and Edison-base, Type C and Type S fuses. Supplementary devices (240.10), overload relays and GFCI receptacles are not on that list.",
+  "r": "240.7",
+  "v": "v"
+ },
+ {
+  "id": "K118",
+  "p": "k",
+  "t": 4,
+  "q": "In the 2026 NEC, what is the smallest standard ampere rating listed in Table 240.6(A) for inverse-time circuit breakers?",
+  "o": [
+   "10 A",
+   "15 A",
+   "6 A",
+   "1 A"
+  ],
+  "e": "The 2026 Table 240.6(A) list of standard ratings for fuses and inverse-time breakers starts at 10 A. The 1, 3 and 6 A ratings are additional standard ratings for fuses only. 15 A was the lowest value in older editions.",
+  "r": "240.6(A), Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "K119",
+  "p": "k",
+  "t": 6,
+  "q": "A contractor wants to install a panelboard containing branch-circuit breakers inside a commercial locker room that has showering facilities. Under 240.24(E), this location is:",
+  "o": [
+   "Not permitted, except for supplementary devices",
+   "Permitted if the panelboard is at least 6 ft from the showers",
+   "Permitted if the breakers are GFCI type",
+   "Permitted only for the main breaker of the building"
+  ],
+  "e": "240.24(E) keeps overcurrent devices (other than supplementary ones) out of bathrooms, showering facilities and locker rooms with showering facilities. No distance or GFCI rule makes such a location acceptable for a new installation.",
+  "r": "240.24(E)",
+  "v": "v"
+ },
+ {
+  "id": "K120",
+  "p": "k",
+  "t": 2,
+  "q": "A service has 500 kcmil copper service-entrance conductors. The copper grounding electrode conductor runs ONLY to a concrete-encased electrode and does not extend to any other electrode. What is the largest size the NEC requires for this conductor?",
+  "o": [
+   "4 AWG",
+   "1/0 AWG",
+   "6 AWG",
+   "2 AWG"
+  ],
+  "e": "250.66(B) says a GEC that connects only to concrete-encased electrode(s) need not be larger than 4 AWG copper. Table 250.66 would call for 1/0 copper for 500 kcmil, but (B) caps it. 6 AWG is the cap for rod, pipe or plate electrodes under 250.66(A).",
+  "r": "250.66(B), Table 250.66",
+  "v": "v"
+ },
+ {
+  "id": "K121",
+  "p": "k",
+  "t": 2,
+  "q": "A large service uses 2,000 kcmil of copper per phase (parallel sets). The bonding jumper for the interior metal water piping is copper. Under 250.104(A)(1), this jumper never has to be larger than:",
+  "o": [
+   "3/0 AWG copper",
+   "2/0 AWG copper",
+   "4/0 AWG copper",
+   "12.5% of 2,000 kcmil (250 kcmil)"
+  ],
+  "e": "250.104(A)(1) sizes the water piping bonding jumper from Table 250.102(C)(1). It also says the jumper need not be larger than 3/0 copper (or 250 kcmil aluminum). So the 12.5% rule for very large services does not push it above 3/0 copper.",
+  "r": "250.104(A)(1), Table 250.102(C)(1)",
+  "v": "v"
+ },
+ {
+  "id": "K122",
+  "p": "k",
+  "t": 5,
+  "q": "Copper conductors of 3/0 AWG run in a vertical raceway. Per Table 300.21(A), they must be supported at intervals not greater than:",
+  "o": [
+   "80 ft",
+   "100 ft",
+   "180 ft",
+   "60 ft"
+  ],
+  "e": "Table 300.21(A) gives 80 ft for 2/0 through 4/0 AWG copper. 180 ft is the aluminum value for the same sizes. 100 ft is for smaller conductors, and 60 ft is for copper over 4/0 through 350 kcmil.",
+  "r": "300.21, Table 300.21(A)",
+  "v": "v"
+ },
+ {
+  "id": "K123",
+  "p": "k",
+  "t": 5,
+  "q": "EMT must normally be secured within 3 ft of each box. Where structural members do not readily permit fastening within 3 ft, the exception in 358.30(A) allows fastening within:",
+  "o": [
+   "5 ft",
+   "4 ft 6 in.",
+   "6 ft",
+   "10 ft"
+  ],
+  "e": "358.30(A) requires EMT to be secured within 3 ft of each box or termination and at least every 10 ft. Exception No. 1 allows up to 5 ft where structural members do not permit 3 ft.",
+  "r": "358.30(A) Exc. 1",
+  "v": "v"
+ },
+ {
+  "id": "K124",
+  "p": "k",
+  "t": 7,
+  "q": "A motor nameplate shows locked-rotor code letter J. Under Table 430.7(B), the locked-rotor kVA per horsepower for this motor falls in the range:",
+  "o": [
+   "7.1 to 7.99",
+   "6.3 to 7.09",
+   "8.0 to 8.99",
+   "5.6 to 6.29"
+  ],
+  "e": "Table 430.7(B) assigns code letter J to 7.1 through 7.99 kVA per hp. H is 6.3 to 7.09, K is 8.0 to 8.99, and G is 5.6 to 6.29.",
+  "r": "430.7(B), Table 430.7(B)",
+  "v": "v"
+ },
+ {
+  "id": "K125",
+  "p": "k",
+  "t": 6,
+  "q": "In a dwelling garage, a 125 V, 15 A receptacle for the garage door opener is mounted on the ceiling, about 9 ft above the floor. Using the exceptions in 406.26, must it be a listed tamper-resistant receptacle?",
+  "o": [
+   "No, receptacles more than 5½ ft above the floor are excepted",
+   "Yes, all dwelling and garage receptacles must be tamper-resistant",
+   "No, only receptacles inside living spaces must be tamper-resistant",
+   "Yes, unless it is a single receptacle on a 20 A circuit"
+  ],
+  "e": "406.26 requires tamper-resistant 15 and 20 A, 125 V and 250 V nonlocking receptacles in dwellings, including garages. One exception removes the rule for receptacles located more than 5½ ft above the floor, so this ceiling receptacle is excepted.",
+  "r": "406.26",
+  "v": "v"
+ },
+ {
+  "id": "K126",
+  "p": "k",
+  "t": 8,
+  "q": "A portable motor rated 1/4 hp is cord-and-plug connected. Under 430.81(B), what may serve as its controller?",
+  "o": [
+   "The attachment plug and receptacle",
+   "Only a horsepower-rated motor starter",
+   "The branch-circuit breaker, but only if it is within sight",
+   "A general-use snap switch rated at least 3 times the motor current"
+  ],
+  "e": "430.81(B) allows an attachment plug and receptacle (or cord connector) to be the controller for a portable motor of 1/3 hp or less. A 1/4 hp portable motor qualifies.",
+  "r": "430.81(B)",
+  "v": "v"
+ },
+ {
+  "id": "K127",
+  "p": "k",
+  "t": 10,
+  "q": "A PV system on a building has dc circuits operating at 120 V dc between conductors, run in open cable on the roof (not in metal raceway or metal-clad cable). What does 690.11 require?",
+  "o": [
+   "A listed PV arc-fault circuit interrupter or equivalent protection",
+   "A ground-fault circuit interrupter on each source circuit",
+   "Rapid shutdown to 80 V within 10 seconds",
+   "No arc-fault protection, because it applies only above 600 V dc"
+  ],
+  "e": "690.11 requires a listed PV arc-fault circuit interrupter, or equivalent, for PV dc circuits at 80 V dc or more between any two conductors. The exceptions cover circuits in metal raceways, metal-clad cable, enclosed metal trays or underground, which this run is not.",
+  "r": "690.11",
+  "v": "v"
+ },
+ {
+  "id": "K128",
+  "p": "k",
+  "t": 9,
+  "q": "In the 2026 NEC, the conductors and equipment that connect an electric forklift (an electric self-propelled industrial vehicle) to premises wiring for charging are covered by:",
+  "o": [
+   "Article 624",
+   "Article 625",
+   "Article 620",
+   "Article 690"
+  ],
+  "e": "The 2026 NEC places electric self-propelled vehicle (ESV) power transfer, such as industrial trucks, in Article 624. Article 625 covers electric vehicle power transfer systems, and Article 620 covers elevators.",
+  "r": "624.1",
+  "v": "v"
+ },
+ {
+  "id": "K129",
+  "p": "k",
+  "t": 9,
+  "q": "An EVSE that is not listed for a lower position is installed outdoors (not a portable unit). Its coupling means must be stored or located at least how high above grade?",
+  "o": [
+   "24 in.",
+   "18 in.",
+   "36 in.",
+   "12 in."
+  ],
+  "e": "625.50 requires the coupling means, unless the EVSE is listed for the location, to be stored at least 18 in. above the floor indoors and 24 in. above grade outdoors. This unit is outdoors, so 24 in. applies.",
+  "r": "625.50",
+  "v": "v"
+ },
+ {
+  "id": "C70",
+  "p": "c",
+  "t": 3,
+  "q": "A transformer has a 480 V primary protected by a 125 A breaker and a 208 V secondary. The secondary conductors are 20 ft long, in raceway, and end in a single breaker (240.21(C)(6)). Using 75°C copper (Table 310.16) and 75°C terminals, what is the smallest secondary conductor permitted?",
+  "o": [
+   "3 AWG",
+   "8 AWG",
+   "4 AWG",
+   "10 AWG"
+  ],
+  "e": "240.21(C)(6): ampacity at least (480 ÷ 208) × (125 ÷ 3) = 2.308 × 41.67 = 96.2 A. Table 310.16 75°C copper: 4 AWG = 85 A (too small), 3 AWG = 100 A. 8 AWG comes from forgetting the voltage ratio; 10 AWG from using the 1/10 rule.",
+  "r": "240.21(C)(6), Table 310.16",
+  "v": "v"
+ },
+ {
+  "id": "C71",
+  "p": "c",
+  "t": 5,
+  "q": "An EMT run will hold three 4 AWG THHN and one 8 AWG THHN conductor (Chapter 9 Table 5: 4 AWG = 0.0824 sq in., 8 AWG = 0.0366 sq in.). The run is longer than 24 in. Using Chapter 9 Table 4 (40% fill: 3/4 in. = 0.213, 1 in. = 0.346, 1¼ in. = 0.598 sq in.), what is the smallest trade size?",
+  "o": [
+   "1 in.",
+   "3/4 in.",
+   "1¼ in.",
+   "1/2 in."
+  ],
+  "e": "Total area = 3 × 0.0824 + 0.0366 = 0.2838 sq in. More than two conductors → 40% fill (Chapter 9 Table 1). 3/4 in. allows 0.213 (too small); 1 in. allows 0.346, so 1 in. works. 3/4 in. only fits if you wrongly use the 60% nipple value (0.320).",
+  "r": "Chapter 9 Table 1, Table 4, Table 5",
+  "v": "v"
+ },
+ {
+  "id": "C72",
+  "p": "c",
+  "t": 7,
+  "q": "A 50 hp, 460 V, 3-phase motor (Table 430.250 FLC 65 A) is started wye-start, delta-run. What minimum ampacity is required for the conductors between the controller and the motor?",
+  "o": [
+   "46.8 A",
+   "81.3 A",
+   "65 A",
+   "37.7 A"
+  ],
+  "e": "430.22(C): controller-to-motor conductors for wye-start delta-run must be at least 72% of FLC (58% × 1.25). 0.72 × 65 = 46.8 A. 81.3 A (125%) is the line-side requirement. 37.7 A uses 58% without the 125%.",
+  "r": "430.22(C), Table 430.250",
+  "v": "v"
+ },
+ {
+  "id": "C73",
+  "p": "c",
+  "t": 8,
+  "q": "A stationary 2 hp, 230 V, single-phase motor (Table 430.248 FLC 12 A) will use a general-use switch (not a snap switch) as its disconnecting means. What is the minimum ampere rating of the switch?",
+  "o": [
+   "24 A",
+   "15 A",
+   "13.8 A",
+   "12 A"
+  ],
+  "e": "430.109(C) allows a general-use switch for a stationary motor of 2 hp or less at 300 V or less if the switch is rated at least twice the motor FLC. 2 × 12 = 24 A. 13.8 A is the 115% rule for hp-rated disconnects; 15 A is 125%.",
+  "r": "430.109(C), 430.83(C), Table 430.248",
+  "v": "v"
+ },
+ {
+  "id": "C74",
+  "p": "c",
+  "t": 10,
+  "q": "A PV source circuit on a one-family dwelling has 14 crystalline modules in series, each with Voc of 38.4 V. The lowest expected ambient temperature is −12°C. Using Table 690.7(A), what is the maximum PV source circuit voltage, and is it within the limit for a one-family dwelling?",
+  "o": [
+   "623.6 V, over the 600 V limit",
+   "537.6 V, within the limit",
+   "591.4 V, within the limit",
+   "645.1 V, over the 1000 V limit"
+  ],
+  "e": "690.7(A): 14 × 38.4 = 537.6 V. Table 690.7(A) factor for −11 to −15°C is 1.16. 537.6 × 1.16 = 623.6 V. 690.7 limits one- and two-family dwellings to 600 V, so this string is too long.",
+  "r": "690.7, Table 690.7(A)",
+  "v": "v"
+ },
+ {
+  "id": "C75",
+  "p": "c",
+  "t": 4,
+  "q": "A 240 V, single-phase, 2-wire circuit uses 10 AWG uncoated stranded copper (Chapter 9 Table 8: 1.24 ohms per 1,000 ft). The load is 24 A and the one-way length is 150 ft. What is the voltage drop?",
+  "o": [
+   "8.9 V",
+   "4.5 V",
+   "8.7 V",
+   "14.3 V"
+  ],
+  "e": "VD = 2 × length × R × I ÷ 1,000 = 2 × 150 × 1.24 × 24 ÷ 1,000 = 8.93 V (about 3.7% of 240 V). 4.5 V counts only one conductor. 8.7 V uses the solid-wire value (1.21), and 14.3 V uses 12 AWG (1.98).",
+  "r": "Chapter 9 Table 8",
+  "v": "v"
+ },
+ {
+  "id": "C76",
+  "p": "c",
+  "t": 6,
+  "q": "A 3 kVA, single-phase dry-type transformer has a 480 V primary and is protected on the primary side only (Table 450.5(B)). What is the maximum standard rating of the primary overcurrent device?",
+  "o": [
+   "10 A",
+   "15 A",
+   "20 A",
+   "6 A"
+  ],
+  "e": "Primary current = 3,000 ÷ 480 = 6.25 A, which is less than 9 A, so the limit is 167%: 6.25 × 1.67 = 10.4 A. The next-higher-size note applies only to the 9 A or more column, so use 10 A, now a standard size in Table 240.6(A). 15 A wrongly rounds up.",
+  "r": "450.5(B), Table 450.5(B), Table 240.6(A)",
+  "v": "v"
  }
 ]

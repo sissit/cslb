@@ -1721,6 +1721,186 @@
     "103.7 A"
    ],
    "e": "Alumbrado 4,000 × 1.7 = 6,800 VA. Riel: 30 ft ÷ 2 = 15 × 150 = 2,250. Tomacorrientes 70 × 180 = 12,600 → 10,000 + 50% × 2,600 = 11,300. Suma 20,350 VA ÷ (1.732 × 208) = 56.5 A. Motores: 125% × 30 + 16 = 53.5 A. Alimentador 110.0 A. Sin el 125% del motor más grande: 102.5 A; sin el riel: 103.7 A."
+  },
+  "MK101": {
+   "q": "Según 240.7 y 240.9, ¿cuál dispositivo NO se puede usar como el dispositivo de sobrecorriente que protege los conductores de un alimentador contra cortocircuitos?",
+   "o": [
+    "Un relé térmico de sobrecarga",
+    "Un fusible Clase J",
+    "Un breaker de estado sólido",
+    "Un breaker de potencia de bajo voltaje"
+   ],
+   "e": "240.7 lista los dispositivos permitidos para proteger conductores de circuitos ramales, alimentadores y acometidas: breakers de caja moldeada y de potencia de bajo voltaje, breakers de estado sólido y clases de fusibles listados como la Clase J. 240.9 dice que los relés térmicos no se deben usar para protección contra cortocircuitos ni fallas a tierra."
+  },
+  "MK102": {
+   "q": "¿Qué secundario de transformador puede protegerse solo con el dispositivo de sobrecorriente del primario, si el dispositivo del primario no es mayor que la ampacidad del secundario multiplicada por la relación de voltaje secundario a primario?",
+   "o": [
+    "Un secundario trifásico delta-delta, de 3 hilos y un solo voltaje",
+    "Un secundario trifásico de 208Y/120 V, 4 hilos",
+    "Un secundario monofásico de 120/240 V, 3 hilos",
+    "Un secundario trifásico en delta de 4 hilos con una fase alta (high leg) de 208 V a tierra"
+   ],
+   "e": "240.21(C)(1) permite la protección solo del primario únicamente para un secundario monofásico de 2 hilos o un secundario trifásico delta-delta de 3 hilos, cada uno de un solo voltaje. Los demás secundarios monofásicos y polifásicos no se consideran protegidos por el dispositivo del primario."
+  },
+  "MK103": {
+   "q": "Los conductores puestos a tierra (neutros) de una acometida van en paralelo en cuatro canalizaciones. En cada canalización el conductor puesto a tierra se dimensiona con la Tabla 250.102(C)(1), pero nunca puede ser menor de:",
+   "o": [
+    "1/0 AWG",
+    "2 AWG",
+    "4 AWG",
+    "3/0 AWG"
+   ],
+   "e": "250.24(D)(2) exige un conductor puesto a tierra en cada canalización en paralelo, dimensionado con la Tabla 250.102(C)(1) según los conductores no puestos a tierra de esa canalización. También fija un mínimo de 1/0 AWG, que coincide con el mínimo de 1/0 AWG para conductores en paralelo de 310.10(G)(1)."
+  },
+  "MK104": {
+   "q": "En un edificio de manufactura de techo alto, se instala una derivación (tap) de alimentador de más de 25 ft según 240.21(B)(4). El punto donde se hace la derivación debe estar por lo menos a ___ sobre el piso.",
+   "o": [
+    "30 ft",
+    "35 ft",
+    "25 ft",
+    "20 ft"
+   ],
+   "e": "240.21(B)(4) aplica solo donde las paredes miden más de 35 ft de alto y personas calificadas hacen el mantenimiento. La derivación puede ir hasta 25 ft horizontalmente y 100 ft en total, y debe hacerse a no menos de 30 ft del piso."
+  },
+  "MK105": {
+   "q": "Para un motor Design B de eficiencia premium, ¿hasta qué porcentaje de la corriente a plena carga permite la Tabla 430.52(C)(1) el ajuste de un breaker de disparo instantáneo?",
+   "o": [
+    "1100%",
+    "800%",
+    "1300%",
+    "1700%"
+   ],
+   "e": "La Tabla 430.52(C)(1) da 1100% en la columna de disparo instantáneo para motores Design B de eficiencia energética, Design B de eficiencia premium, Design BE y Design CE. La mayoría de los demás motores de ca tienen 800%. Los valores de 1300% y 1700% son los límites aumentados de 430.52(C)(3), no el valor de la tabla."
+  },
+  "MK106": {
+   "q": "Una derivación (tap) de alimentador de motor instalada en campo, de no más de 10 ft de largo, se permite según 430.28(1) cuando el dispositivo de sobrecorriente de su lado de línea tiene una capacidad de no más de qué porcentaje de la ampacidad del conductor de derivación?",
+   "o": [
+    "1000%",
+    "300%",
+    "400%",
+    "125%"
+   ],
+   "e": "430.28(1) permite una derivación de 10 ft o menos. Si se instala en campo, el dispositivo de sobrecorriente del lado de línea no puede pasar del 1000% de la ampacidad del conductor de derivación."
+  },
+  "MK107": {
+   "q": "Un transformador se instala solo para alimentar una bomba contra incendios. ¿Qué dice 695.6(B) sobre la protección contra sobrecorriente en su secundario?",
+   "o": [
+    "No se permite",
+    "Debe ajustarse al 125% de la corriente del secundario",
+    "Debe llevar la corriente de rotor bloqueado durante 10 minutos",
+    "Debe ser un conjunto de potencia para bomba contra incendios listado"
+   ],
+   "e": "695.6(B) dimensiona el dispositivo de sobrecorriente del primario para llevar indefinidamente las corrientes de rotor bloqueado de los motores de la bomba contra incendios y de la bomba de mantenimiento de presión más la corriente de los accesorios. No permite ninguna protección contra sobrecorriente en el secundario."
+  },
+  "MK108": {
+   "q": "¿Dónde debe ubicarse el controlador de una bomba contra incendios eléctrica con respecto al motor de la bomba que controla?",
+   "o": [
+    "Tan cerca del motor como sea práctico y a la vista de él",
+    "En el cuarto eléctrico principal, agrupado con los medios de desconexión de la acometida y de las otras fuentes",
+    "A no más de 100 ft del motor, esté o no a la vista",
+    "En cualquier lugar, si un letrero remoto muestra su ubicación"
+   ],
+   "e": "695.12(A) pone los controladores de bombas contra incendios eléctricas y los interruptores de transferencia de energía tan cerca como sea práctico de los motores que controlan, y a la vista de ellos. 110.29 define a la vista como visible y a no más de 50 ft."
+  },
+  "MK109": {
+   "q": "Un generador con motor de combustión es la fuente de un sistema de emergencia. El suministro de combustible en el sitio debe alcanzar para hacerlo funcionar a plena carga de demanda durante por lo menos:",
+   "o": [
+    "2 horas",
+    "1-1/2 horas",
+    "1 hora",
+    "8 horas"
+   ],
+   "e": "700.12(B)(1) exige combustible en el sitio para no menos de 2 horas de funcionamiento a plena demanda. La cifra de 1-1/2 horas corresponde a las baterías y unidades UPS para alumbrado de emergencia según 700.12(B)(4)."
+  },
+  "MK110": {
+   "q": "El medio de desconexión de una fuente de producción de energía tiene sus terminales de línea y de carga, ambas, con posibilidad de estar energizadas cuando está abierto. ¿Qué exige 705.20(F)?",
+   "o": [
+    "Una marca de advertencia que diga que las terminales de línea y de carga pueden estar energizadas en la posición abierta",
+    "Un segundo medio de desconexión a no más de 10 ft",
+    "Un medio para bloquear el medio de desconexión en la posición cerrada, más un letrero en la acometida que muestre dónde está el medio de desconexión",
+    "Protección contra fallas a tierra en el lado de carga"
+   ],
+   "e": "705.20(F) exige en ese medio de desconexión una marca de advertencia que diga que hay peligro de choque eléctrico porque las terminales del lado de línea y del lado de carga pueden estar energizadas mientras está abierto."
+  },
+  "MK111": {
+   "q": "Según 705.25(B), ¿qué color de aislamiento se permite para el conductor positivo de una fuente de energía de cd pero NO para el conductor negativo?",
+   "o": [
+    "Rojo",
+    "Negro",
+    "Gris",
+    "Verde"
+   ],
+   "e": "705.25(B) prohíbe el verde, el blanco y el gris para el conductor positivo. El conductor negativo no puede ser verde, blanco, gris ni rojo. Así que el rojo es el color permitido solo en el lado positivo."
+  },
+  "MC73": {
+   "q": "Un motor trifásico de jaula de ardilla de 15 hp, 208 V (no Design B de eficiencia energética) está protegido con fusibles de doble elemento con retardo de tiempo. Usando la Tabla 430.52(C)(1) y 430.52(C)(1)(a), ¿cuál es la capacidad máxima del fusible?",
+   "o": [
+    "90 A",
+    "80 A",
+    "100 A",
+    "81 A"
+   ],
+   "e": "Tabla 430.250: 15 hp a 208 V = 46.2 A. Fusible con retardo de tiempo: 46.2 × 175% = 80.85 A. 80.85 A no es un tamaño estándar, así que 430.52(C)(1)(a) permite la siguiente capacidad estándar mayor de la Tabla 240.6(A), que es 90 A."
+  },
+  "MC74": {
+   "q": "Un motor trifásico de jaula de ardilla de 150 hp, 460 V está protegido con un breaker de tiempo inverso. El valor de la Tabla 430.52(C)(1) no aguanta la corriente de arranque. Según 430.52(C)(1)(b), ¿cuál es el breaker estándar más grande permitido?",
+   "o": [
+    "500 A",
+    "450 A",
+    "600 A",
+    "700 A"
+   ],
+   "e": "Tabla 430.250: 150 hp a 460 V = 180 A. El valor de la tabla es 180 × 250% = 450 A, que no arranca el motor. Para una FLC de más de 100 A, 430.52(C)(1)(b) permite hasta 300%: 180 × 300% = 540 A. Esto es un límite máximo, así que se escoge el tamaño estándar igual o menor: 500 A (Tabla 240.6(A))."
+  },
+  "MC76": {
+   "q": "Un transformador de 480 V a 208Y/120 V tiene un dispositivo de sobrecorriente en el primario de 125 A. Sus conductores del secundario van 20 ft hasta un solo breaker principal según 240.21(C)(6). ¿Cuál es su ampacidad mínima?",
+   "o": [
+    "96.2 A",
+    "41.7 A",
+    "28.8 A",
+    "288.5 A"
+   ],
+   "e": "240.21(C)(6): ampacidad del secundario no menor que (relación de voltaje primario a secundario) × 1/3 del OCPD del primario. Relación = 480 ÷ 208 = 2.308. 2.308 × 125 ÷ 3 = 96.2 A."
+  },
+  "MC77": {
+   "q": "Una acometida tiene tres juegos en paralelo de conductores no puestos a tierra de cobre de 350 kcmil. ¿Qué conductor del electrodo de puesta a tierra de cobre mínimo exige la Tabla 250.66 (el GEC no va solamente a varillas, electrodos empotrados en concreto ni a un anillo de tierra)?",
+   "o": [
+    "2/0 AWG",
+    "2 AWG",
+    "3/0 AWG",
+    "1/0 AWG"
+   ],
+   "e": "Tabla 250.66 Nota 1: para juegos en paralelo, use el área total de los conductores de cada fase. 3 × 350 = 1050 kcmil. La fila de más de 600 hasta 1100 kcmil de cobre pide un GEC de cobre de 2/0 AWG."
+  },
+  "MC79": {
+   "q": "Un EVSE capaz de entregar 80 A tiene su ajuste de corriente en 48 A, con el acceso al ajuste restringido como exige 625.42(B). ¿Cuál es el dispositivo de sobrecorriente estándar mínimo del circuito ramal?",
+   "o": [
+    "60 A",
+    "100 A",
+    "50 A",
+    "80 A"
+   ],
+   "e": "625.42(B) permite tomar como capacidad del EVSE el ajuste hecho, 48 A. 625.41 hace del EVSE una carga continua, así que el OCPD se dimensiona al 125% (210.20(A)): 48 × 1.25 = 60 A, un tamaño estándar de la Tabla 240.6(A)."
+  },
+  "MC80": {
+   "q": "Un transformador trifásico de 460 V alimenta solo el cuarto de una bomba contra incendios: un motor de bomba contra incendios de 100 hp (124 A), una bomba de mantenimiento de presión de 3 hp (4.8 A) y 2 A de equipo accesorio (corrientes de tabla). ¿Cuál es el tamaño mínimo del transformador según 695.6(A)?",
+   "o": [
+    "129.9 kVA",
+    "104.2 kVA",
+    "123.5 kVA",
+    "75.0 kVA"
+   ],
+   "e": "695.6(A): 125% de las cargas de los motores de la bomba contra incendios y de la bomba de mantenimiento de presión más el 100% de la carga de los accesorios. 1.25 × (124 + 4.8) + 2 = 163 A. kVA = 163 × 460 × 1.732 ÷ 1000 = 129.9 kVA."
+  },
+  "MC81": {
+   "q": "Un motor trifásico de jaula de ardilla de 50 hp, 460 V (no Design B de eficiencia energética) está protegido con un breaker de tiempo inverso al valor de la Tabla 430.52(C)(1), usando 430.52(C)(1)(a). ¿Cuál es el conductor de puesta a tierra de equipos de cobre mínimo para su circuito ramal?",
+   "o": [
+    "6 AWG",
+    "8 AWG",
+    "4 AWG",
+    "10 AWG"
+   ],
+   "e": "Tabla 430.250: 50 hp a 460 V = 65 A. Breaker: 65 × 250% = 162.5 A, así que el siguiente tamaño estándar mayor es 175 A. 250.122(F) dimensiona el EGC de un circuito de motor según la capacidad del dispositivo de protección contra cortocircuitos y fallas a tierra del circuito ramal. En la Tabla 250.122, un dispositivo de 175 A cae en la fila de 200 A, así que el EGC es de 6 AWG de cobre."
   }
  }
 }

@@ -1841,6 +1841,226 @@
     "101.3 A"
    ],
    "e": "Alumbrado 3,000 × 1.3 = 3,900 VA. Tomacorrientes 30 × 180 = 5,400 (menos de 10 kVA, al 100%); mayor que 1 VA/sq ft = 3,000, así que se usa 5,400 (120.43). Calefacción 15,000 al 100%; el A/C se omite por ser una carga no coincidente. Total 24,300 VA ÷ (1.732 × 208) = 67.5 A. Sumar la calefacción y el A/C da 92.4 A."
+  },
+  "K115": {
+   "q": "Según el NEC 2026, un alimentador puede protegerse con un GFCI listado en lugar de dar en cada tomacorriente la protección GFCI que exige 210.8, siempre que ese GFCI del alimentador esté:",
+   "o": [
+    "Instalado en un lugar fácilmente accesible",
+    "Instalado a no más de 6 ft del primer tomacorriente que alimenta",
+    "Con un nivel de disparo de no más de 30 mA y una capacidad de no más de 60 A",
+    "Instalado solo en alimentadores de viviendas unifamiliares"
+   ],
+   "e": "215.9 permite que un GFCI listado en el alimentador reemplace la protección exigida por 210.8 y 590.7(A). El GFCI del alimentador debe estar en un lugar fácilmente accesible. La sección no tiene un límite de distancia, de amperes ni de tipo de ocupación como las otras opciones."
+  },
+  "K116": {
+   "q": "Un breaker de un tipo listado en 240.7 está marcado con una capacidad de interrupción de 2,500 A. La corriente de falla disponible donde se va a instalar es solo de 1,800 A. ¿Se puede usar?",
+   "o": [
+    "No, 240.16 exige una capacidad de interrupción de por lo menos 5,000 A",
+    "Sí, porque su capacidad es mayor que la corriente de falla disponible",
+    "Sí, si se selecciona el siguiente tamaño estándar mayor",
+    "No, la capacidad de interrupción debe ser de por lo menos 10,000 A"
+   ],
+   "e": "240.16 fija una capacidad de interrupción mínima de 5,000 A para los dispositivos de sobrecorriente listados en 240.7. Una capacidad de 2,500 A está por debajo de ese mínimo, aunque sea mayor que la corriente de falla disponible en este caso."
+  },
+  "K117": {
+   "q": "¿Cuál de estos dispositivos está en la lista de 240.7 de dispositivos de sobrecorriente permitidos para proteger conductores de circuitos ramales, alimentadores y acometidas (sin estar marcados por separado como adecuados para esa aplicación)?",
+   "o": [
+    "Un fusible Clase CF",
+    "Un dispositivo suplementario de protección contra sobrecorriente",
+    "Un relé de sobrecarga de motor",
+    "Un tomacorriente GFCI"
+   ],
+   "e": "240.7 lista los breakers de caja moldeada, los breakers de potencia de bajo voltaje, los breakers de estado sólido e híbridos, los fusibles Clase C, CA, CB, CC, CF, G, H, J, K, L, R y T, y los fusibles de base Edison, Tipo C y Tipo S. Los dispositivos suplementarios (240.10), los relés de sobrecarga y los tomacorrientes GFCI no están en esa lista."
+  },
+  "K118": {
+   "q": "En el NEC 2026, ¿cuál es la capacidad estándar en amperes más pequeña de la Tabla 240.6(A) para breakers de tiempo inverso?",
+   "o": [
+    "10 A",
+    "15 A",
+    "6 A",
+    "1 A"
+   ],
+   "e": "La lista de capacidades estándar de la Tabla 240.6(A) de 2026 para fusibles y breakers de tiempo inverso empieza en 10 A. Las capacidades de 1, 3 y 6 A son capacidades estándar adicionales solo para fusibles. 15 A era el valor más bajo en las ediciones anteriores."
+  },
+  "K119": {
+   "q": "Un contratista quiere instalar un panel de distribución con breakers de circuitos ramales dentro de un vestidor comercial que tiene regaderas. Según 240.24(E), este lugar:",
+   "o": [
+    "No se permite, excepto para dispositivos suplementarios",
+    "Se permite si el panel está por lo menos a 6 ft de las regaderas",
+    "Se permite si los breakers son de tipo GFCI",
+    "Se permite solo para el breaker principal del edificio"
+   ],
+   "e": "240.24(E) prohíbe los dispositivos de sobrecorriente (excepto los suplementarios) en baños, instalaciones con regaderas y vestidores con regaderas. Ninguna regla de distancia o de GFCI hace aceptable ese lugar para una instalación nueva."
+  },
+  "K120": {
+   "q": "Una acometida tiene conductores de entrada de acometida de cobre de 500 kcmil. El conductor del electrodo de puesta a tierra de cobre va SOLAMENTE a un electrodo empotrado en concreto y no se extiende a ningún otro electrodo. ¿Cuál es el calibre más grande que exige el NEC para este conductor?",
+   "o": [
+    "4 AWG",
+    "1/0 AWG",
+    "6 AWG",
+    "2 AWG"
+   ],
+   "e": "250.66(B) dice que un GEC que se conecta solamente a electrodo(s) empotrado(s) en concreto no necesita ser mayor de 4 AWG de cobre. La Tabla 250.66 pediría 1/0 de cobre para 500 kcmil, pero (B) pone un tope. 6 AWG es el tope para electrodos de varilla, tubo o placa según 250.66(A)."
+  },
+  "K121": {
+   "q": "Una acometida grande usa 2,000 kcmil de cobre por fase (juegos en paralelo). El puente de unión de la tubería metálica interior de agua es de cobre. Según 250.104(A)(1), este puente nunca tiene que ser mayor de:",
+   "o": [
+    "3/0 AWG de cobre",
+    "2/0 AWG de cobre",
+    "4/0 AWG de cobre",
+    "12.5% de 2,000 kcmil (250 kcmil)"
+   ],
+   "e": "250.104(A)(1) dimensiona el puente de unión de la tubería de agua con la Tabla 250.102(C)(1). También dice que el puente no necesita ser mayor de 3/0 de cobre (o 250 kcmil de aluminio). Así que la regla del 12.5% para acometidas muy grandes no lo hace mayor de 3/0 de cobre."
+  },
+  "K122": {
+   "q": "Conductores de cobre de 3/0 AWG van en una canalización vertical. Según la Tabla 300.21(A), deben soportarse a intervalos no mayores de:",
+   "o": [
+    "80 ft",
+    "100 ft",
+    "180 ft",
+    "60 ft"
+   ],
+   "e": "La Tabla 300.21(A) da 80 ft para cobre de 2/0 a 4/0 AWG. 180 ft es el valor del aluminio para los mismos calibres. 100 ft es para conductores más pequeños, y 60 ft es para cobre de más de 4/0 hasta 350 kcmil."
+  },
+  "K123": {
+   "q": "Normalmente el EMT debe sujetarse a no más de 3 ft de cada caja. Donde los miembros estructurales no permiten fácilmente sujetarlo a no más de 3 ft, la excepción de 358.30(A) permite sujetarlo a no más de:",
+   "o": [
+    "5 ft",
+    "4 ft 6 in.",
+    "6 ft",
+    "10 ft"
+   ],
+   "e": "358.30(A) exige que el EMT se sujete a no más de 3 ft de cada caja o terminación y por lo menos cada 10 ft. La Excepción No. 1 permite hasta 5 ft donde los miembros estructurales no permiten los 3 ft."
+  },
+  "K124": {
+   "q": "La placa de datos de un motor muestra la letra de código de rotor bloqueado J. Según la Tabla 430.7(B), los kVA de rotor bloqueado por caballo de fuerza (hp) de este motor están en el rango de:",
+   "o": [
+    "7.1 a 7.99",
+    "6.3 a 7.09",
+    "8.0 a 8.99",
+    "5.6 a 6.29"
+   ],
+   "e": "La Tabla 430.7(B) asigna la letra de código J a 7.1 hasta 7.99 kVA por hp. H es 6.3 a 7.09, K es 8.0 a 8.99 y G es 5.6 a 6.29."
+  },
+  "K125": {
+   "q": "En el garaje de una vivienda, un tomacorriente de 125 V, 15 A para el abridor de la puerta del garaje está montado en el techo, a unos 9 ft sobre el piso. Usando las excepciones de 406.26, ¿tiene que ser un tomacorriente listado resistente a la manipulación (tamper-resistant)?",
+   "o": [
+    "No, los tomacorrientes a más de 5½ ft sobre el piso están exceptuados",
+    "Sí, todos los tomacorrientes de la vivienda y del garaje deben ser resistentes a la manipulación",
+    "No, solo los tomacorrientes dentro de los espacios habitables deben ser resistentes a la manipulación",
+    "Sí, a menos que sea un tomacorriente sencillo en un circuito de 20 A"
+   ],
+   "e": "406.26 exige tomacorrientes resistentes a la manipulación sin seguro (nonlocking) de 15 y 20 A, 125 V y 250 V en las viviendas, incluyendo los garajes. Una excepción quita la regla para los tomacorrientes ubicados a más de 5½ ft sobre el piso, así que este tomacorriente del techo está exceptuado."
+  },
+  "K126": {
+   "q": "Un motor portátil de 1/4 hp se conecta con cordón y clavija. Según 430.81(B), ¿qué puede servir como su controlador?",
+   "o": [
+    "La clavija y el tomacorriente",
+    "Solo un arrancador de motor con capacidad nominal en hp",
+    "El breaker del circuito ramal, pero solo si está a la vista",
+    "Un interruptor de palanca (snap switch) de uso general con capacidad de por lo menos 3 veces la corriente del motor"
+   ],
+   "e": "430.81(B) permite que una clavija y un tomacorriente (o un conector de cordón) sean el controlador de un motor portátil de 1/3 hp o menos. Un motor portátil de 1/4 hp cumple."
+  },
+  "K127": {
+   "q": "Un sistema PV en un edificio tiene circuitos de cd que funcionan a 120 V cd entre conductores, instalados con cable expuesto en el techo (no en canalización metálica ni en cable con armadura metálica). ¿Qué exige 690.11?",
+   "o": [
+    "Un interruptor de circuito por falla de arco PV listado o una protección equivalente",
+    "Un interruptor de circuito por falla a tierra en cada circuito de fuente",
+    "Apagado rápido a 80 V dentro de 10 segundos",
+    "Ninguna protección contra fallas de arco, porque solo aplica arriba de 600 V cd"
+   ],
+   "e": "690.11 exige un interruptor de circuito por falla de arco PV listado, o equivalente, para los circuitos de cd PV de 80 V cd o más entre dos conductores cualesquiera. Las excepciones cubren los circuitos en canalizaciones metálicas, cable con armadura metálica, charolas metálicas cerradas o bajo tierra, y este tramo no es ninguno de esos."
+  },
+  "K128": {
+   "q": "En el NEC 2026, los conductores y equipos que conectan un montacargas eléctrico (un vehículo industrial eléctrico autopropulsado) al alambrado del inmueble para cargarlo están cubiertos por:",
+   "o": [
+    "Artículo 624",
+    "Artículo 625",
+    "Artículo 620",
+    "Artículo 690"
+   ],
+   "e": "El NEC 2026 pone la transferencia de energía de vehículos eléctricos autopropulsados (ESV), como los camiones industriales, en el Artículo 624. El Artículo 625 cubre los sistemas de transferencia de energía de vehículos eléctricos, y el Artículo 620 cubre los elevadores."
+  },
+  "K129": {
+   "q": "Un EVSE que no está listado para una posición más baja se instala en exteriores (no es una unidad portátil). ¿A qué altura mínima sobre el nivel del suelo debe guardarse o ubicarse su medio de acoplamiento?",
+   "o": [
+    "24 in.",
+    "18 in.",
+    "36 in.",
+    "12 in."
+   ],
+   "e": "625.50 exige que el medio de acoplamiento, a menos que el EVSE esté listado para el lugar, se guarde por lo menos a 18 in. sobre el piso en interiores y a 24 in. sobre el nivel del suelo en exteriores. Esta unidad está en exteriores, así que aplican 24 in."
+  },
+  "C70": {
+   "q": "Un transformador tiene un primario de 480 V protegido por un breaker de 125 A y un secundario de 208 V. Los conductores del secundario miden 20 ft, van en canalización y terminan en un solo breaker (240.21(C)(6)). Usando cobre de 75°C (Tabla 310.16) y terminales de 75°C, ¿cuál es el conductor de secundario más pequeño permitido?",
+   "o": [
+    "3 AWG",
+    "8 AWG",
+    "4 AWG",
+    "10 AWG"
+   ],
+   "e": "240.21(C)(6): ampacidad de por lo menos (480 ÷ 208) × (125 ÷ 3) = 2.308 × 41.67 = 96.2 A. Tabla 310.16, cobre de 75°C: 4 AWG = 85 A (muy pequeño), 3 AWG = 100 A. 8 AWG sale de olvidar la relación de voltajes; 10 AWG sale de usar la regla de 1/10."
+  },
+  "C71": {
+   "q": "Un tramo de EMT llevará tres conductores THHN de 4 AWG y un conductor THHN de 8 AWG (Capítulo 9 Tabla 5: 4 AWG = 0.0824 sq in., 8 AWG = 0.0366 sq in.). El tramo mide más de 24 in. Usando el Capítulo 9 Tabla 4 (40% de ocupación: 3/4 in. = 0.213, 1 in. = 0.346, 1¼ in. = 0.598 sq in.), ¿cuál es el tamaño comercial más pequeño?",
+   "o": [
+    "1 in.",
+    "3/4 in.",
+    "1¼ in.",
+    "1/2 in."
+   ],
+   "e": "Área total = 3 × 0.0824 + 0.0366 = 0.2838 sq in. Más de dos conductores → 40% de ocupación (Capítulo 9 Tabla 1). 3/4 in. permite 0.213 (muy pequeño); 1 in. permite 0.346, así que 1 in. sirve. 3/4 in. solo cabe si se usa por error el valor de 60% para niples (0.320)."
+  },
+  "C72": {
+   "q": "Un motor trifásico de 50 hp, 460 V (FLC de la Tabla 430.250 = 65 A) arranca en estrella y funciona en delta (wye-start, delta-run). ¿Qué ampacidad mínima se exige para los conductores entre el controlador y el motor?",
+   "o": [
+    "46.8 A",
+    "81.3 A",
+    "65 A",
+    "37.7 A"
+   ],
+   "e": "430.22(C): los conductores del controlador al motor para arranque en estrella y funcionamiento en delta deben ser de por lo menos el 72% de la FLC (58% × 1.25). 0.72 × 65 = 46.8 A. 81.3 A (125%) es el requisito del lado de línea. 37.7 A usa el 58% sin el 125%."
+  },
+  "C73": {
+   "q": "Un motor estacionario monofásico de 2 hp, 230 V (FLC de la Tabla 430.248 = 12 A) usará un interruptor de uso general (no un interruptor de palanca) como medio de desconexión. ¿Cuál es la capacidad mínima en amperes del interruptor?",
+   "o": [
+    "24 A",
+    "15 A",
+    "13.8 A",
+    "12 A"
+   ],
+   "e": "430.109(C) permite un interruptor de uso general para un motor estacionario de 2 hp o menos a 300 V o menos si el interruptor tiene una capacidad de por lo menos el doble de la FLC del motor. 2 × 12 = 24 A. 13.8 A es la regla del 115% para medios de desconexión con capacidad en hp; 15 A es el 125%."
+  },
+  "C74": {
+   "q": "Un circuito de fuente PV en una vivienda unifamiliar tiene 14 módulos cristalinos en serie, cada uno con un Voc de 38.4 V. La temperatura ambiente más baja esperada es de −12°C. Usando la Tabla 690.7(A), ¿cuál es el voltaje máximo del circuito de fuente PV y está dentro del límite para una vivienda unifamiliar?",
+   "o": [
+    "623.6 V, por encima del límite de 600 V",
+    "537.6 V, dentro del límite",
+    "591.4 V, dentro del límite",
+    "645.1 V, por encima del límite de 1000 V"
+   ],
+   "e": "690.7(A): 14 × 38.4 = 537.6 V. El factor de la Tabla 690.7(A) para −11 a −15°C es 1.16. 537.6 × 1.16 = 623.6 V. 690.7 limita las viviendas unifamiliares y bifamiliares a 600 V, así que esta cadena es demasiado larga."
+  },
+  "C75": {
+   "q": "Un circuito monofásico de 240 V, 2 hilos, usa cobre trenzado sin recubrimiento de 10 AWG (Capítulo 9 Tabla 8: 1.24 ohms por 1,000 ft). La carga es de 24 A y el largo de ida es de 150 ft. ¿Cuál es la caída de voltaje?",
+   "o": [
+    "8.9 V",
+    "4.5 V",
+    "8.7 V",
+    "14.3 V"
+   ],
+   "e": "VD = 2 × largo × R × I ÷ 1,000 = 2 × 150 × 1.24 × 24 ÷ 1,000 = 8.93 V (aproximadamente 3.7% de 240 V). 4.5 V cuenta solo un conductor. 8.7 V usa el valor del alambre sólido (1.21), y 14.3 V usa 12 AWG (1.98)."
+  },
+  "C76": {
+   "q": "Un transformador monofásico tipo seco de 3 kVA tiene un primario de 480 V y está protegido solo en el lado primario (Tabla 450.5(B)). ¿Cuál es la capacidad estándar máxima del dispositivo de sobrecorriente del primario?",
+   "o": [
+    "10 A",
+    "15 A",
+    "20 A",
+    "6 A"
+   ],
+   "e": "Corriente del primario = 3,000 ÷ 480 = 6.25 A, que es menos de 9 A, así que el límite es 167%: 6.25 × 1.67 = 10.4 A. La nota del siguiente tamaño mayor aplica solo a la columna de 9 A o más, así que se usa 10 A, que ahora es un tamaño estándar en la Tabla 240.6(A). 15 A redondea hacia arriba por error."
   }
  }
 }

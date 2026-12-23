@@ -266,16 +266,80 @@
   "en": {
    "TX03": {
     "e": "A registered technician must be at least 16; no experience and no exam are needed. A CERTIFIED technician must be at least 18, must have completed a certification training program or 24 months of supervised ACR work, and must pass a competency exam administered, recognized or accepted by TDLR."
+   },
+   "HS03": {
+    "q": "Condensate drains from several air conditioning units are manifolded together. The units total 30 tons. Under IMC Table 307.2.2, what is the minimum size of the manifolded drain pipe?",
+    "e": "IMC 307.2.2 sizes manifolded condensate drains (drains from more than one unit joined together) by Table 307.2.2: 3/4 in up to 20 tons, 1 in over 20 up to 40 tons. 30 tons falls in the 1 in row. A drain serving one unit only needs the 3/4 in minimum and may not get smaller along the run."
+   },
+   "HS04": {
+    "e": "IMC 307.2.1.1 does not allow a condensate drain to connect directly to any plumbing drain, waste or vent pipe. It may discharge only into certain fixtures, such as a floor sink, floor drain, trench drain, mop sink, hub drain, standpipe, utility sink or laundry sink."
+   },
+   "HS20": {
+    "e": "IMC 1102.2.1 allows refrigerants with different designations to be mixed only when both conditions are met: the equipment manufacturer allows adding the second refrigerant, following its written instructions, and the resulting mixture does not change the refrigerant safety group."
+   },
+   "PI01": {
+    "q": "Condensate drains from several cooling units totaling 100 tons are manifolded together. Under IMC Table 307.2.2, what is the minimum size of the manifolded drain pipe?",
+    "e": "IMC 307.2.2 uses Table 307.2.2 where drains from more than one unit are manifolded: over 40 to 90 tons = 1-1/4 in; over 90 to 125 tons = 1-1/2 in; over 125 to 250 tons = 2 in. 100 tons falls in the over 90 to 125 tons row."
+   },
+   "PI03": {
+    "e": "IMC 307.2.2 sets a 3/4 in minimum and does not allow the drain to decrease in size from the drain pan connection to the place of disposal. Where drains from more than one unit are manifolded together, the shared pipe is sized by Table 307.2.2."
+   },
+   "PI07": {
+    "q": "Underground plastic gas pipe needs a tracer wire. Under IFGC 404.17.3, what is the minimum tracer wire?",
+    "r": "IFGC 2024 404.17.3",
+    "e": "IFGC 404.17.3 requires a yellow insulated copper tracer wire (or other approved conductor or product) next to underground nonmetallic pipe, not smaller than 18 AWG, with insulation suitable for direct burial. IFGC 404.17.1 allows plastic gas pipe outdoors underground only."
    }
   },
   "zh": {
    "TX03": {
     "e": "注册技工只要年满 16 岁；不要求经验，也不用考试。「认证」（CERTIFIED）技工必须年满 18 岁，完成认证培训课程或有 24 个月受监督的 ACR 工作经验，并通过由 TDLR 主办、认可或接受的能力考试。"
+   },
+   "HS03": {
+    "q": "几台空调机组的冷凝水排水管汇合（manifold）在一起，机组合计 30 冷吨。按 IMC 表 307.2.2，汇合后的排水管最小管径是多少？",
+    "e": "IMC 307.2.2 规定：几台机组的冷凝水排水管汇合在一起时，按表 307.2.2 确定管径：20 冷吨及以下用 3/4 in，超过 20 到 40 冷吨用 1 in。30 冷吨落在 1 in 这一档。只服务一台机组的排水管，最小 3/4 in 就可以，并且沿途不得缩小管径。"
+   },
+   "HS04": {
+    "e": "IMC 307.2.1.1 不允许冷凝水排水管直接接到任何排水、污水或通气管（drain, waste or vent pipe）。它只能排到某些卫生器具里，例如地面水槽（floor sink）、地漏（floor drain）、排水沟（trench drain）、拖把池（mop sink）、承插口排水（hub drain）、立管（standpipe）、杂用水池（utility sink）或洗衣池（laundry sink）。"
+   },
+   "HS20": {
+    "e": "IMC 1102.2.1 只在同时满足两个条件时才允许混用不同编号的冷媒：设备厂家允许加入第二种冷媒，并按厂家书面说明操作；混合后不改变冷媒的安全分组（safety group）。"
+   },
+   "PI01": {
+    "q": "几台制冷机组的冷凝水排水管汇合（manifold）在一起，机组合计 100 冷吨。按 IMC 表 307.2.2，汇合后的排水管最小管径是多少？",
+    "e": "几台机组的排水管汇合在一起时，IMC 307.2.2 按表 307.2.2 确定管径：超过 40 到 90 冷吨 = 1-1/4 in；超过 90 到 125 冷吨 = 1-1/2 in；超过 125 到 250 冷吨 = 2 in。100 冷吨属于超过 90 到 125 冷吨这一行。"
+   },
+   "PI03": {
+    "e": "IMC 307.2.2 规定最小 3/4 in，并且从接水盘接口到排放点不允许缩小管径。几台机组的排水管汇合在一起时，共用的管子按表 307.2.2 确定管径。"
+   },
+   "PI07": {
+    "q": "埋地塑料燃气管需要装示踪线（tracer wire）。按 IFGC 404.17.3，示踪线最低要求是什么？",
+    "e": "IFGC 404.17.3 要求在埋地非金属管旁边敷设黄色绝缘铜示踪线（或其他认可的导体或产品），不小于 18 AWG，绝缘层适合直埋。IFGC 404.17.1 只允许塑料燃气管用在室外埋地。"
    }
   },
   "es": {
    "TX03": {
     "e": "Un técnico registrado debe tener por lo menos 16 años; no se necesita experiencia ni examen. Un técnico CERTIFICADO (certified) debe tener por lo menos 18 años, debe haber completado un programa de capacitación para la certificación o 24 meses de trabajo de ACR supervisado, y debe aprobar un examen de competencia aplicado, reconocido o aceptado por TDLR."
+   },
+   "HS03": {
+    "q": "Los drenajes de condensado de varias unidades de aire acondicionado se unen en un colector común (manifold). Las unidades suman 30 toneladas. Según la Tabla 307.2.2 del IMC, ¿cuál es el tamaño mínimo de la tubería de drenaje común?",
+    "e": "El IMC 307.2.2 dimensiona los drenajes de condensado unidos en un colector (drenajes de más de una unidad conectados entre sí) según la Tabla 307.2.2: 3/4 in hasta 20 toneladas, 1 in para más de 20 hasta 40 toneladas. 30 toneladas cae en la fila de 1 in. Un drenaje que sirve a una sola unidad solo necesita el mínimo de 3/4 in y no puede reducir su tamaño a lo largo del tramo."
+   },
+   "HS04": {
+    "e": "El IMC 307.2.1.1 no permite que un drenaje de condensado se conecte directamente a ninguna tubería de drenaje, desechos o ventilación de plomería. Solo puede descargar en ciertos aparatos, como un fregadero de piso (floor sink), una coladera de piso (floor drain), un drenaje de trinchera (trench drain), un fregadero para trapeador (mop sink), un drenaje con boca (hub drain), un tubo vertical (standpipe), un fregadero de servicio (utility sink) o un fregadero de lavandería (laundry sink)."
+   },
+   "HS20": {
+    "e": "El IMC 1102.2.1 permite mezclar refrigerantes de designaciones diferentes solo cuando se cumplen ambas condiciones: el fabricante del equipo permite agregar el segundo refrigerante, siguiendo sus instrucciones escritas, y la mezcla resultante no cambia el grupo de seguridad del refrigerante."
+   },
+   "PI01": {
+    "q": "Los drenajes de condensado de varias unidades de enfriamiento que suman 100 toneladas se unen en un colector común (manifold). Según la Tabla 307.2.2 del IMC, ¿cuál es el tamaño mínimo de la tubería de drenaje común?",
+    "e": "El IMC 307.2.2 usa la Tabla 307.2.2 cuando los drenajes de más de una unidad se unen en un colector: más de 40 hasta 90 toneladas = 1-1/4 in; más de 90 hasta 125 toneladas = 1-1/2 in; más de 125 hasta 250 toneladas = 2 in. 100 toneladas cae en la fila de más de 90 hasta 125 toneladas."
+   },
+   "PI03": {
+    "e": "El IMC 307.2.2 fija un mínimo de 3/4 in y no permite que el drenaje reduzca su tamaño desde la conexión de la charola de drenaje hasta el punto de descarga. Cuando los drenajes de más de una unidad se unen en un colector, la tubería común se dimensiona según la Tabla 307.2.2."
+   },
+   "PI07": {
+    "q": "La tubería plástica de gas enterrada necesita un alambre trazador (tracer wire). Según el IFGC 404.17.3, ¿cuál es el alambre trazador mínimo?",
+    "e": "El IFGC 404.17.3 exige un alambre trazador de cobre con aislamiento amarillo (u otro conductor o producto aprobado) junto a la tubería no metálica enterrada, no menor de 18 AWG, con aislamiento adecuado para enterramiento directo. El IFGC 404.17.1 permite la tubería plástica de gas solo en exteriores y enterrada."
    }
   }
  },
@@ -388,6 +452,74 @@
    },
    "TD20": {
     "e": "Grupo de baño completo 5 + grupo de cocina 2 + grupo de lavandería 3 + fregadero de bar 1 + coladera de piso 0 = 11 dfu. Darle a la coladera de piso su propia carga (2 dfu) da 13, pero según el IRC una coladera de piso por sí misma no agrega carga."
+   }
+  }
+ },
+ "exam_tx_upc": {
+  "en": {
+   "UD27": {
+    "q": "A stack serves suds-producing fixtures (washers, sinks, tubs) in a building of three or more stories that is not a single-family residence. No drain connections may be made within what distance of the stack's vertical-to-horizontal change of direction?",
+    "e": "711.1: no drainage connections within 8 ft of a vertical-to-horizontal change of direction of a stack containing suds-producing fixtures. Exceptions: single-family residences, and stacks receiving discharge from less than three stories."
+   },
+   "UT13": {
+    "q": "A building trap is installed on a 6 in. building drain. Its relieving vent (fresh-air intake) on the inlet side need not be larger than what size?",
+    "o": [
+     "3 in.",
+     "2 in.",
+     "1-1/2 in.",
+     "6 in."
+    ],
+    "e": "Under 1008.1 the relieving vent or fresh-air intake of a building trap need not be larger than one-half the diameter of the drain it connects to: 6 in. / 2 = 3 in. This is the most the code requires, not a minimum. Building traps are installed only where the AHJ requires them."
+   },
+   "UFG02": {
+    "e": "Normal cover is at least 12 in. It increases to 18 in. where external damage to the pipe is likely. Where even the 12 in. minimum cannot be provided, the pipe must be installed in conduit or bridged (shielded)."
+   },
+   "UFG18": {
+    "e": "Plastic gas pipe is installed outdoors underground (exceptions let it end aboveground at an anodeless riser or wall head adapter). A tracer must be buried with it: a product made for the purpose, or insulated copper wire of at least 14 AWG."
+   }
+  },
+  "zh": {
+   "UD27": {
+    "q": "一根立管（stack）接有产生泡沫的器具（洗衣机、水槽、浴缸），所在建筑为三层或以上，且不是独户住宅。在立管由竖向转为水平的转向处（change of direction）多少距离以内不得接入排水管？",
+    "e": "711.1：含产生泡沫器具的立管，在其竖向转水平的转向处 8 ft 以内不得接入任何排水管。例外：独户住宅，以及只接收不到三层楼排水的立管。"
+   },
+   "UT13": {
+    "q": "在 6 in. 排水干管（building drain）上装了一个建筑存水弯（building trap）。其进水侧的泄压通气管（relieving vent，即新风进口 fresh-air intake）不必大于多大尺寸？",
+    "o": [
+     "3 in.",
+     "2 in.",
+     "1-1/2 in.",
+     "6 in."
+    ],
+    "e": "按 1008.1，建筑存水弯的泄压通气管或新风进口不必大于所连接排水管直径的一半：6 in. / 2 = 3 in.。这是规范要求的上限，不是最小值。只有在主管部门（AHJ）要求时才安装建筑存水弯。"
+   },
+   "UFG02": {
+    "e": "正常覆土至少 12 in.；在管道容易受外部损坏的地方增加到 18 in.。如果连 12 in. 的最小覆土都做不到，管道必须装在套管内或做跨越保护（屏蔽）。"
+   },
+   "UFG18": {
+    "e": "塑料燃气管在室外埋地敷设（有例外允许其在无阳极立管（anodeless riser）或墙头转接头（wall head adapter）处出地面终止）。必须随管埋设示踪物：专用的示踪产品，或至少 14 AWG 的绝缘铜线。"
+   }
+  },
+  "es": {
+   "UD27": {
+    "q": "Un bajante (stack) recibe aparatos que producen espuma (lavadoras, fregaderos, tinas) en un edificio de tres o más pisos que no es una vivienda unifamiliar. ¿A menos de qué distancia del cambio de dirección de vertical a horizontal del bajante no se pueden hacer conexiones de drenaje?",
+    "e": "711.1: no se permiten conexiones de drenaje a menos de 8 ft de un cambio de dirección de vertical a horizontal de un bajante que contiene aparatos que producen espuma. Excepciones: viviendas unifamiliares y bajantes que reciben la descarga de menos de tres pisos."
+   },
+   "UT13": {
+    "q": "Se instala una trampa del edificio (building trap) en un drenaje principal del edificio (building drain) de 6 in. ¿De qué tamaño no necesita ser mayor su ventilación de alivio (relieving vent), o entrada de aire fresco (fresh-air intake), en el lado de entrada?",
+    "o": [
+     "3 in.",
+     "2 in.",
+     "1-1/2 in.",
+     "6 in."
+    ],
+    "e": "Según 1008.1, la ventilación de alivio o entrada de aire fresco de una trampa del edificio no necesita ser mayor que la mitad del diámetro del drenaje al que se conecta: 6 in. / 2 = 3 in. Este es el máximo que exige el código, no un mínimo. Las trampas del edificio solo se instalan donde la autoridad competente (AHJ) las exige."
+   },
+   "UFG02": {
+    "e": "La cubierta normal es de por lo menos 12 in. Aumenta a 18 in. donde es probable el daño externo al tubo. Donde ni siquiera se puede dar la cubierta mínima de 12 in., el tubo debe instalarse en conducto o con puenteo (blindaje)."
+   },
+   "UFG18": {
+    "e": "La tubería de plástico para gas se instala afuera, bajo tierra (hay excepciones que permiten que termine sobre el suelo en un elevador sin ánodo (anodeless riser) o un adaptador de cabezal de pared (wall head adapter)). Se debe enterrar un rastreador junto con ella: un producto hecho para ese fin, o alambre de cobre aislado de por lo menos 14 AWG."
    }
   }
  }

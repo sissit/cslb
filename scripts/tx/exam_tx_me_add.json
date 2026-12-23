@@ -943,5 +943,330 @@
   "e": "Lighting 4,000 × 1.7 = 6,800 VA. Track: 30 ft ÷ 2 = 15 × 150 = 2,250. Receptacles 70 × 180 = 12,600 → 10,000 + 50% × 2,600 = 11,300. Sum 20,350 VA ÷ (1.732 × 208) = 56.5 A. Motors: 125% × 30 + 16 = 53.5 A. Feeder 110.0 A. Without the 125% on the largest motor: 102.5 A; without the track: 103.7 A.",
   "r": "Table 120.42(A); 120.46(B); Table 120.47; 120.50(A); 120.11(A)",
   "v": "v"
+ },
+ {
+  "id": "MK101",
+  "p": "k",
+  "t": 6,
+  "q": "Under 240.7 and 240.9, which device may NOT be used as the overcurrent device that protects feeder conductors against short circuits?",
+  "o": [
+   "A thermal overload relay",
+   "A Class J fuse",
+   "A solid-state circuit breaker",
+   "A low-voltage power circuit breaker"
+  ],
+  "e": "240.7 lists the devices allowed to protect branch-circuit, feeder and service conductors: molded-case and low-voltage power breakers, solid-state breakers, and listed fuse classes such as Class J. 240.9 says thermal relays are not to be used for short-circuit or ground-fault protection.",
+  "r": [
+   "240.7",
+   "240.9"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MK102",
+  "p": "k",
+  "t": 3,
+  "q": "Which transformer secondary may be protected by the primary overcurrent device alone, if the primary device is not larger than the secondary ampacity times the secondary-to-primary voltage ratio?",
+  "o": [
+   "A 3-phase delta-delta, 3-wire, single-voltage secondary",
+   "A 3-phase 208Y/120 V, 4-wire secondary",
+   "A single-phase 120/240 V, 3-wire secondary",
+   "A 3-phase, 4-wire delta secondary that has a 208 V high leg to ground"
+  ],
+  "e": "240.21(C)(1) allows primary protection only for a single-phase 2-wire secondary or a 3-phase delta-delta 3-wire secondary, each single-voltage. Other single-phase and multiphase secondaries are not considered protected by the primary device.",
+  "r": [
+   "240.21(C)(1)",
+   "240.4(F)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MK103",
+  "p": "k",
+  "t": 2,
+  "q": "Service grounded (neutral) conductors are run in parallel in four raceways. In each raceway the grounded conductor is sized from Table 250.102(C)(1), but it may never be smaller than:",
+  "o": [
+   "1/0 AWG",
+   "2 AWG",
+   "4 AWG",
+   "3/0 AWG"
+  ],
+  "e": "250.24(D)(2) requires a grounded conductor in each parallel raceway, sized by Table 250.102(C)(1) for the ungrounded conductors in that raceway. It also sets a floor of 1/0 AWG, which matches the 1/0 AWG minimum for parallel conductors in 310.10(G)(1).",
+  "r": [
+   "250.24(D)(2)",
+   "310.10(G)(1)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MK104",
+  "p": "k",
+  "t": 3,
+  "q": "In a high-bay manufacturing building, a feeder tap longer than 25 ft is installed under 240.21(B)(4). The point where the tap is made must be at least ___ above the floor.",
+  "o": [
+   "30 ft",
+   "35 ft",
+   "25 ft",
+   "20 ft"
+  ],
+  "e": "240.21(B)(4) applies only where the walls are over 35 ft high and qualified persons do the maintenance. The tap may run up to 25 ft horizontally and 100 ft total, and it must be made not less than 30 ft from the floor.",
+  "r": [
+   "240.21(B)(4)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MK105",
+  "p": "k",
+  "t": 7,
+  "q": "For a Design B premium-efficiency motor, Table 430.52(C)(1) allows an instantaneous-trip breaker setting of up to what percent of full-load current?",
+  "o": [
+   "1100%",
+   "800%",
+   "1300%",
+   "1700%"
+  ],
+  "e": "Table 430.52(C)(1) gives 1100% in the instantaneous-trip column for Design B energy-efficient, Design B premium-efficiency, Design BE and Design CE motors. Most other ac motors get 800%. The 1300% and 1700% values are the raised limits of 430.52(C)(3), not the table value.",
+  "r": [
+   "Table 430.52(C)(1)",
+   "430.52(C)(3)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MK106",
+  "p": "k",
+  "t": 7,
+  "q": "A field-installed motor feeder tap not over 10 ft long is allowed under 430.28(1) when the overcurrent device on its line side is rated not more than what percent of the tap conductor ampacity?",
+  "o": [
+   "1000%",
+   "300%",
+   "400%",
+   "125%"
+  ],
+  "e": "430.28(1) allows a tap of 10 ft or less. If it is field installed, the line-side overcurrent device may not exceed 1000% of the tap conductor ampacity.",
+  "r": [
+   "430.28"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MK107",
+  "p": "k",
+  "t": 9,
+  "q": "A transformer is installed only to supply a fire pump. What does 695.6(B) say about overcurrent protection on its secondary?",
+  "o": [
+   "It is not permitted",
+   "It must be set at 125% of secondary current",
+   "It must carry locked-rotor current for 10 minutes",
+   "It must be a listed fire pump power assembly"
+  ],
+  "e": "695.6(B) sizes the primary overcurrent device to carry the locked-rotor currents of the fire pump and pressure maintenance motors plus accessory current indefinitely. It does not permit any overcurrent protection on the secondary.",
+  "r": [
+   "695.6(B)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MK108",
+  "p": "k",
+  "t": 9,
+  "q": "Where must an electric fire pump controller be located in relation to the fire pump motor it controls?",
+  "o": [
+   "As close as practicable to the motor and within sight of it",
+   "In the main electrical room, grouped with the service disconnects and the other source disconnects",
+   "Within 100 ft of the motor, in sight or not",
+   "Anywhere, if a remote placard shows its location"
+  ],
+  "e": "695.12(A) puts electric fire pump controllers and power transfer switches as close as practicable to the motors they control, and within sight of them. 110.29 defines within sight as visible and not more than 50 ft away.",
+  "r": [
+   "695.12(A)",
+   "110.29"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MK109",
+  "p": "k",
+  "t": 9,
+  "q": "An engine generator is the source for an emergency system. The on-site fuel supply must be enough to run it at full demand load for at least:",
+  "o": [
+   "2 hours",
+   "1-1/2 hours",
+   "1 hour",
+   "8 hours"
+  ],
+  "e": "700.12(B)(1) requires on-site fuel for not less than 2 hours of full-demand operation. The 1-1/2 hour figure belongs to batteries and UPS units for emergency illumination under 700.12(B)(4).",
+  "r": [
+   "700.12(B)(1)",
+   "700.12(B)(4)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MK110",
+  "p": "k",
+  "t": 10,
+  "q": "A power-production source disconnect has its line and load terminals both able to be energized when it is open. What does 705.20(F) require?",
+  "o": [
+   "A warning marking that line and load terminals may be energized in the open position",
+   "A second disconnect within 10 ft",
+   "A means to lock the disconnect in the closed position, plus a placard at the service showing where the disconnect is located",
+   "Ground-fault protection on the load side"
+  ],
+  "e": "705.20(F) requires a warning marking at such a disconnect that says there is a shock hazard because terminals on both the line and load sides may be energized while it is open.",
+  "r": [
+   "705.20(F)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MK111",
+  "p": "k",
+  "t": 10,
+  "q": "Under 705.25(B), which insulation color is allowed for the positive conductor of a dc power source but NOT for the negative conductor?",
+  "o": [
+   "Red",
+   "Black",
+   "Gray",
+   "Green"
+  ],
+  "e": "705.25(B) bars green, white and gray for the positive conductor. The negative conductor may not be green, white, gray or red. So red is the color allowed only on the positive side.",
+  "r": [
+   "705.25(B)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MC73",
+  "p": "c",
+  "t": 7,
+  "q": "A 15 hp, 208 V, 3-phase squirrel-cage motor (not Design B energy-efficient) is protected by dual-element time-delay fuses. Using Table 430.52(C)(1) and 430.52(C)(1)(a), what is the maximum fuse rating?",
+  "o": [
+   "90 A",
+   "80 A",
+   "100 A",
+   "81 A"
+  ],
+  "e": "Table 430.250: 15 hp at 208 V = 46.2 A. Time-delay fuse: 46.2 × 175% = 80.85 A. 80.85 A is not a standard size, so 430.52(C)(1)(a) allows the next higher standard rating in Table 240.6(A), which is 90 A.",
+  "r": [
+   "Table 430.250",
+   "Table 430.52(C)(1)",
+   "430.52(C)(1)(a)",
+   "Table 240.6(A)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MC74",
+  "p": "c",
+  "t": 7,
+  "q": "A 150 hp, 460 V, 3-phase squirrel-cage motor is protected by an inverse-time breaker. The Table 430.52(C)(1) value will not carry the starting current. Under 430.52(C)(1)(b), what is the largest standard breaker permitted?",
+  "o": [
+   "500 A",
+   "450 A",
+   "600 A",
+   "700 A"
+  ],
+  "e": "Table 430.250: 150 hp at 460 V = 180 A. The table value is 180 × 250% = 450 A, which will not start the motor. For FLC over 100 A, 430.52(C)(1)(b) allows up to 300%: 180 × 300% = 540 A. This is a ceiling, so you pick the standard size at or below it: 500 A (Table 240.6(A)).",
+  "r": [
+   "Table 430.250",
+   "430.52(C)(1)(b)",
+   "Table 240.6(A)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MC76",
+  "p": "c",
+  "t": 3,
+  "q": "A 480 V to 208Y/120 V transformer has a 125 A primary overcurrent device. Its secondary conductors run 20 ft to a single main breaker under 240.21(C)(6). What is their minimum ampacity?",
+  "o": [
+   "96.2 A",
+   "41.7 A",
+   "28.8 A",
+   "288.5 A"
+  ],
+  "e": "240.21(C)(6): secondary ampacity not less than (primary-to-secondary voltage ratio) × 1/3 of the primary OCPD. Ratio = 480 ÷ 208 = 2.308. 2.308 × 125 ÷ 3 = 96.2 A.",
+  "r": [
+   "240.21(C)(6)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MC77",
+  "p": "c",
+  "t": 2,
+  "q": "A service has three parallel sets of 350 kcmil copper ungrounded conductors. What minimum copper grounding electrode conductor does Table 250.66 require (the GEC does not go only to rods, concrete-encased electrodes or a ground ring)?",
+  "o": [
+   "2/0 AWG",
+   "2 AWG",
+   "3/0 AWG",
+   "1/0 AWG"
+  ],
+  "e": "Table 250.66 Note 1: for parallel sets, use the total area of the conductors in each phase. 3 × 350 = 1050 kcmil. The row for over 600 through 1100 kcmil copper calls for a 2/0 AWG copper GEC.",
+  "r": [
+   "Table 250.66",
+   "250.66"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MC79",
+  "p": "c",
+  "t": 9,
+  "q": "An EVSE able to deliver 80 A has its current setting set to 48 A, with access to the setting restricted as 625.42(B) requires. What is the minimum standard branch-circuit overcurrent device?",
+  "o": [
+   "60 A",
+   "100 A",
+   "50 A",
+   "80 A"
+  ],
+  "e": "625.42(B) lets the EVSE rating be taken as the adjusted setting, 48 A. 625.41 makes EVSE a continuous load, so the OCPD is sized at 125% (210.20(A)): 48 × 1.25 = 60 A, a standard size in Table 240.6(A).",
+  "r": [
+   "625.42(B)",
+   "625.41",
+   "210.20(A)",
+   "Table 240.6(A)"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MC80",
+  "p": "c",
+  "t": 9,
+  "q": "A 460 V, 3-phase transformer supplies only a fire pump room: a 100 hp fire pump motor (124 A), a 3 hp pressure maintenance pump (4.8 A) and 2 A of accessory equipment (table currents). What is the minimum transformer size under 695.6(A)?",
+  "o": [
+   "129.9 kVA",
+   "104.2 kVA",
+   "123.5 kVA",
+   "75.0 kVA"
+  ],
+  "e": "695.6(A): 125% of the fire pump and pressure maintenance motor loads plus 100% of accessory load. 1.25 × (124 + 4.8) + 2 = 163 A. kVA = 163 × 460 × 1.732 ÷ 1000 = 129.9 kVA.",
+  "r": [
+   "695.6(A)",
+   "Table 430.250"
+  ],
+  "v": "v"
+ },
+ {
+  "id": "MC81",
+  "p": "c",
+  "t": 2,
+  "q": "A 50 hp, 460 V, 3-phase squirrel-cage motor (not Design B energy-efficient) is protected by an inverse-time breaker at the Table 430.52(C)(1) value, using 430.52(C)(1)(a). What is the minimum copper equipment grounding conductor for its branch circuit?",
+  "o": [
+   "6 AWG",
+   "8 AWG",
+   "4 AWG",
+   "10 AWG"
+  ],
+  "e": "Table 430.250: 50 hp at 460 V = 65 A. Breaker: 65 × 250% = 162.5 A, so the next higher standard size is 175 A. 250.122(F) sizes a motor circuit EGC from the branch-circuit short-circuit and ground-fault device rating. In Table 250.122, a 175 A device falls in the 200 A row, so the EGC is 6 AWG copper.",
+  "r": [
+   "250.122(F)",
+   "Table 250.122",
+   "Table 430.52(C)(1)",
+   "Table 430.250"
+  ],
+  "v": "v"
  }
 ]

@@ -1931,6 +1931,186 @@
     "402.5 A"
    ],
    "e": "Por unidad: 1,800 + 3,000 + 1,500 + 10,000 + 4,500 + 5,000 + 1,200 + lo mayor entre calefacción o A/C 6,000 = 33,000 VA. × 6 = 198,000 VA × 44% (Tabla 120.84(C), 6–7 unidades) = 87,120. Las cargas del edificio se suman con su valor de la Parte III: + 7,500 = 94,620 VA ÷ 240 = 394.3 A. Omitir la carga del edificio da 363.0 A; sumar la calefacción y el A/C da 432.8 A."
+  },
+  "RK110": {
+   "q": "Un dueño de casa quiere poner el nuevo panel de distribución principal de la remodelación de su casa en la pared del baño principal. Según 240.24(E) del NEC 2026, los dispositivos de sobrecorriente de circuitos ramales y alimentadores de ese panel:",
+   "o": [
+    "No pueden ubicarse en el baño",
+    "Pueden ubicarse ahí si el panel está por lo menos a 6 ft de la tina",
+    "Pueden ubicarse ahí si todos sus breakers son de tipo GFCI",
+    "Pueden ubicarse ahí si la manija no está a más de 6 ft 7 in. sobre el piso"
+   ],
+   "e": "240.24(E) prohíbe los dispositivos de sobrecorriente que no sean suplementarios en los baños, y el texto de 2026 también agrega las instalaciones con regaderas y los vestidores con regaderas. Los breakers GFCI o una distancia de la tina no cambian esto. La altura de manija de 6 ft 7 in. es una regla aparte de 240.24(A)."
+  },
+  "RK111": {
+   "q": "¿Qué lugar para un panel de distribución en una casa unifamiliar nueva está prohibido por 240.24(D) por estar cerca de material fácilmente inflamable?",
+   "o": [
+    "Dentro de un clóset de ropa",
+    "En la pared del garaje",
+    "En el cuarto de servicio junto al calentador de agua",
+    "En una pared exterior cerca del medidor"
+   ],
+   "e": "240.24(D) dice que los dispositivos de sobrecorriente no se pueden colocar cerca de material fácilmente inflamable, y da los clósets de ropa como ejemplo. Los otros lugares no están prohibidos por esta regla."
+  },
+  "RK113": {
+   "q": "Se está reemplazando el panel de acometida viejo de una casa unifamiliar existente con un equipo de acometida nuevo. Según 230.70(E) del NEC 2026:",
+   "o": [
+    "El equipo de acometida nuevo debe cumplir las reglas de medio de desconexión exterior y de marcado de 230.70(A), (B) y (C)",
+    "Las reglas de medio de desconexión exterior aplican solo a casas nuevas",
+    "Solo la base del medidor y los conductores de entrada de acometida deben reubicarse en la pared exterior de la casa",
+    "Solo se necesita un medio de desconexión exterior si el panel está en un baño"
+   ],
+   "e": "230.70(E) dice que cuando se reemplaza el equipo de acometida en una vivienda unifamiliar o bifamiliar, el trabajo debe cumplir con 230.70(A), (B) y (C), incluyendo la ubicación exterior y la marca EMERGENCY DISCONNECT. La excepción cubre los trabajos donde solo se reemplazan la base del medidor, los conductores de entrada de acometida o las canalizaciones."
+  },
+  "RK114": {
+   "q": "Un edificio pequeño se alimenta con una acometida que sirve a no más de dos circuitos ramales de 2 hilos. Según 230.79, el medio de desconexión de la acometida debe tener una capacidad de por lo menos:",
+   "o": [
+    "30 A",
+    "15 A",
+    "60 A",
+    "100 A"
+   ],
+   "e": "230.79(B) fija un mínimo de 30 A para instalaciones de no más de dos circuitos ramales de 2 hilos. 15 A es el mínimo para un solo circuito, 100 A es para viviendas unifamiliares y 60 A es para todos los demás casos. La capacidad tampoco puede ser menor que la carga calculada."
+  },
+  "RK115": {
+   "q": "Una varilla de tierra de 8 ft en una casa topa con roca y no se puede clavar derecha hacia abajo. Según 250.53(A)(4), ¿qué instalación se permite?",
+   "o": [
+    "Clavarla en ángulo de no más de 45° de la vertical, o enterrarla en una zanja de por lo menos 30 in. de profundidad",
+    "Cortar la varilla para que queden 6 ft en el suelo",
+    "Clavarla en cualquier ángulo, siempre que por lo menos 8 ft de la varilla estén en contacto con el suelo",
+    "Acostarla en una zanja de por lo menos 18 in. de profundidad, medida hasta la parte de arriba de la varilla"
+   ],
+   "e": "250.53(A)(4) exige que por lo menos 8 ft de la varilla estén en contacto con el suelo. Si la roca impide clavarla verticalmente, la varilla se puede clavar en ángulo de hasta 45°, o acostar en una zanja de por lo menos 30 in. de profundidad. No se permite cortar la varilla más corta."
+  },
+  "RK116": {
+   "q": "Un puente de unión es la única conexión a una varilla de tierra suplementaria en la acometida de una vivienda. Según 250.53(E), este puente de cobre no necesita ser mayor de:",
+   "o": [
+    "6 AWG",
+    "8 AWG",
+    "4 AWG",
+    "2 AWG"
+   ],
+   "e": "250.53(E) dice que un puente de unión que es la única conexión a un electrodo de varilla, tubo o placa no necesita ser mayor de 6 AWG de cobre (o 4 AWG de aluminio o de aluminio revestido de cobre). 4 AWG es el valor del aluminio, no el del cobre."
+  },
+  "RK118": {
+   "q": "Una luminaria LED de montaje superficial con una fuente de luz completamente cerrada se instala en el techo de un clóset de ropa. Según 410.16(D), debe estar por lo menos a ___ del espacio de almacenamiento del clóset.",
+   "o": [
+    "12 in.",
+    "6 in.",
+    "18 in.",
+    "24 in."
+   ],
+   "e": "410.16(D) exige 12 in. para las luminarias incandescentes o LED de montaje superficial con una fuente de luz cerrada en la pared arriba de la puerta o en el techo. 6 in. es el valor para las fluorescentes de superficie y para las unidades empotradas."
+  },
+  "RK119": {
+   "q": "Se instala una rejilla de unión equipotencial de cobre sólido de 8 AWG alrededor de una piscina en el patio de una casa. Según 680.26(B)(1), este conductor de unión:",
+   "o": [
+    "No necesita llevarse de regreso al panel de distribución, al equipo de acometida ni al electrodo de puesta a tierra",
+    "Debe conectarse al electrodo de puesta a tierra de la acometida",
+    "Debe extenderse y conectarse en el panel de distribución que alimenta el circuito del motor de la bomba de la piscina",
+    "Debe estar aislado si rodea la piscina"
+   ],
+   "e": "680.26(B)(1) permite que el conductor de unión sea aislado, cubierto o desnudo, de cobre sólido no menor de 8 AWG. No tiene que extenderse a paneles de distribución remotos, al equipo de acometida ni a los electrodos. Su función es reducir las diferencias de voltaje alrededor de la piscina."
+  },
+  "RK120": {
+   "q": "Un EVSE montado en la pared (no portátil) se instala dentro del garaje de una casa y no está listado para una ubicación más baja. Según 625.50, su medio de acoplamiento (conector) debe guardarse por lo menos a ___ sobre el piso.",
+   "o": [
+    "18 in.",
+    "24 in.",
+    "12 in.",
+    "36 in."
+   ],
+   "e": "625.50 exige que el medio de acoplamiento se guarde o ubique por lo menos a 18 in. sobre el piso en interiores y por lo menos a 24 in. sobre el nivel del suelo en exteriores, a menos que el EVSE esté listado para el lugar. El EVSE portátil de 625.44(A) no está cubierto por esta regla."
+  },
+  "RK121": {
+   "q": "Para un sistema PV en el techo de una vivienda unifamiliar, el dispositivo de iniciación del apagado rápido debe ubicarse:",
+   "o": [
+    "En un lugar exterior fácilmente accesible",
+    "Dentro de la casa junto al panel principal",
+    "En el techo, dentro del límite del arreglo",
+    "En cualquier lugar, si está a no más de 3 ft del inversor"
+   ],
+   "e": "690.12(C) permite que el medio de desconexión de la acometida, el medio de desconexión del sistema PV o un interruptor listado sirvan como dispositivo de iniciación. En las viviendas unifamiliares y bifamiliares debe estar en un lugar exterior fácilmente accesible, y ponerlo en la posición de apagado inicia el apagado rápido."
+  },
+  "RK122": {
+   "q": "En el techo accesible del ático de una casa unifamiliar, un cable Tipo NM va desde su último soporte hasta la conexión de una luminaria. Según 334.30(B), el cable puede quedar sin soporte por no más de:",
+   "o": [
+    "4½ ft",
+    "12 in.",
+    "18 in.",
+    "6 ft"
+   ],
+   "e": "334.30(B) permite que el cable NM quede sin soporte donde va no más de 4½ ft desde el último soporte hasta la conexión de la luminaria o del equipo en un techo accesible de una vivienda. Los valores de 12 in. y 18 in. corresponden a la sujeción del cable cerca de la entrada a una caja según 334.30, y 4½ ft también es el intervalo normal de soporte."
+  },
+  "RK123": {
+   "q": "Un cable NM entra a una caja no metálica de un solo dispositivo (no mayor de 2¼ x 4 in.) sin abrazadera para cable. Según la excepción de 314.17(B)(2), no es necesario sujetar el cable a la caja si está sujeto a no más de ___ de la caja y su cubierta entra por lo menos 1/4 in. a través del agujero (knockout).",
+   "o": [
+    "8 in.",
+    "12 in.",
+    "6 in.",
+    "18 in."
+   ],
+   "e": "La excepción de 314.17(B)(2) cubre las cajas no metálicas de un solo dispositivo no mayores de 2¼ x 4 in. Si el cable está sujeto a no más de 8 in. de la caja y la cubierta entra por lo menos 1/4 in., no se exige sujetar el cable a la caja. El valor de 12 in. es la distancia general de sujeción del cable NM de 334.30."
+  },
+  "RC89": {
+   "q": "Una caja de salida de techo tiene dos cables NM 14/2 con tierra, abrazaderas internas para cables, un perno para luminaria (luminaire stud) y un niple de suspensión (hickey). No cuente los alambres propios de la luminaria. ¿Qué volumen mínimo de caja se exige? (14 AWG = 2.00 cu in.)",
+   "o": [
+    "16.0 cu in.",
+    "14.0 cu in.",
+    "12.0 cu in.",
+    "18.0 cu in."
+   ],
+   "e": "Cuenta: 4 conductores aislados + 1 por ambos EGC + 1 por las abrazaderas + 1 por el perno + 1 por el niple de suspensión = 8 volúmenes (314.16(B)(1), (B)(2), (B)(3), (B)(5)). Un perno y un niple de suspensión son de tipos diferentes, así que cada uno lleva su propio volumen. 8 x 2.00 = 16.0 cu in."
+  },
+  "RC90": {
+   "q": "Una cadena (string) PV en el techo de una casa tiene 10 módulos cristalinos en serie, cada uno con Voc = 49.5 V. La temperatura ambiente más baja esperada es de −8°C. Usando la Tabla 690.7(A), ¿cuál es el voltaje máximo del circuito de fuente PV?",
+   "o": [
+    "564.3 V",
+    "544.5 V",
+    "554.4 V",
+    "495.0 V"
+   ],
+   "e": "La fila de −6°C a −10°C de la Tabla 690.7(A) da 1.14. 10 x 49.5 V = 495 V; 495 x 1.14 = 564.3 V (690.7(A)). Esto está por debajo del límite de 600 V para viviendas unifamiliares y bifamiliares de 690.7."
+  },
+  "RC91": {
+   "q": "Un EVSE que puede entregar 80 A se instala en el garaje de una casa y se ajusta a un máximo de 32 A con un ajuste de acceso restringido, con la etiqueta de campo cambiada a 32 A. ¿Cuál es la capacidad estándar mínima del dispositivo de sobrecorriente del circuito ramal?",
+   "o": [
+    "40 A",
+    "35 A",
+    "80 A",
+    "100 A"
+   ],
+   "e": "Según 625.42(B), la capacidad del EVSE es el ajuste hecho, 32 A, no los 80 A que puede entregar. El EVSE es una carga continua (625.41), así que el dispositivo debe ser de por lo menos 32 x 1.25 = 40 A (210.20(A)). 40 A es una capacidad estándar de la Tabla 240.6(A); 35 A olvida el 125%, y 100 A es el 125% de los 80 A sin ajustar."
+  },
+  "RC92": {
+   "q": "Un EVSE de cordón y clavija con una capacidad máxima de 32 A se conecta a un tomacorriente sin seguro de 2 polos, 3 hilos, 250 V, listado para EVSE (tamaños disponibles de 15, 20, 30 o 50 A). ¿Cuál es la capacidad mínima del circuito ramal para este tomacorriente?",
+   "o": [
+    "50 A",
+    "40 A",
+    "30 A",
+    "60 A"
+   ],
+   "e": "625.44 exige que la clavija tenga una capacidad de por lo menos el 125% de la capacidad del EVSE: 32 x 1.25 = 40 A, así que una clavija de 30 A es muy pequeña y se necesitan una clavija y un tomacorriente de 50 A. 625.44 tampoco permite un tomacorriente de 50 A en un circuito ramal de 40 A, como lo permitiría 210.24. Por lo tanto, el circuito debe ser de 50 A."
+  },
+  "RC93": {
+   "q": "La carga de acometida calculada de una casa unifamiliar grande es de 26,400 VA a 120/240 V, monofásica. ¿Cuál es la capacidad mínima del medio de desconexión de la acometida?",
+   "o": [
+    "110 A",
+    "100 A",
+    "125 A",
+    "150 A"
+   ],
+   "e": "26,400 VA / 240 V = 110 A. 230.79 exige que la capacidad no sea menor que la carga calculada, ni menor de 100 A para una vivienda unifamiliar. 110 A es mayor que 100 A y es una capacidad estándar de la Tabla 240.6(A)."
+  },
+  "RC94": {
+   "q": "Una casa unifamiliar tiene una carga calculada de 84 A y usa dos medios de desconexión de acometida. Uno es un breaker de 60 A. ¿Cuál es la capacidad estándar mínima del segundo medio de desconexión?",
+   "o": [
+    "40 A",
+    "25 A",
+    "60 A",
+    "100 A"
+   ],
+   "e": "230.80 exige que la suma de las capacidades de los medios de desconexión no sea menor que la capacidad de 230.79. Para una vivienda unifamiliar esa es 100 A, que es más que la carga de 84 A. 100 − 60 = 40 A, una capacidad estándar de la Tabla 240.6(A)."
   }
  }
 }
