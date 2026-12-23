@@ -18,6 +18,7 @@ EXAMS = [
     ("nv", "nv-bank.js", None, {"en": "Nevada · Business and Law (CMS)", "zh": "Nevada · 商务与法律（CMS）", "es": "Nevada · Negocios y Leyes (CMS)"}, "nv/business-law.html"),
     ("az", "az-bank.js", None, {"en": "Arizona · Statutes and Rules (SRE)", "zh": "Arizona · 法规考试（SRE）", "es": "Arizona · Estatutos y Reglamentos (SRE)"}, "az/statutes-rules.html"),
     ("ga", "ga-bank.js", None, {"en": "Georgia · Business and Law", "zh": "Georgia · 商务与法律", "es": "Georgia · Negocios y Leyes"}, "ga/business-law.html"),
+    ("nc", "nc-bank.js", None, {"en": "North Carolina · Business and Law", "zh": "North Carolina · 商务与法律", "es": "Carolina del Norte · Negocios y Leyes"}, "nc/business-law.html"),
     ("tx-je", "tx-je-bank.js", None, {"en": "Texas · Journeyman Electrician", "zh": "德州 · 学徒电工", "es": "Texas · Journeyman Electrician"}, "tx/journeyman-electrician.html"),
     ("tx-me", "tx-me-bank.js", None, {"en": "Texas · Master Electrician", "zh": "德州 · 电工师傅", "es": "Texas · Master Electrician"}, "tx/master-electrician.html"),
     ("tx-plumb", "tx-plumb-bank.js", None, {"en": "Texas · Journeyman Plumber", "zh": "德州 · 水管工", "es": "Texas · Journeyman Plumber"}, "tx/journeyman-plumber.html"),

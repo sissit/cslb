@@ -9,7 +9,7 @@ import os, runpy, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-BUILDERS = ["examprep", "examprep_me", "examprep_rw", "examprep_epa", "examprep_nascla", "examprep_nv", "examprep_az", "examprep_ga", "examprep_acr",
+BUILDERS = ["examprep", "examprep_me", "examprep_rw", "examprep_epa", "examprep_nascla", "examprep_nv", "examprep_az", "examprep_ga", "examprep_nc", "examprep_acr",
             "examprep_plumb", "examprep_trd", "examprep_upc", "examprep_index"]
 
 

@@ -1,0 +1,471 @@
+{
+ "areas": {
+  "1": "Licencias",
+  "2": "Gravámenes y fianzas",
+  "3": "One Call (811)",
+  "4": "Control de erosión y sedimentación",
+  "5": "Pago a subcontratistas"
+ },
+ "q": {
+  "NCL01": {
+   "q": "Según la ley actual de Carolina del Norte, una persona que presenta ofertas o construye un proyecto necesita licencia de contratista general (general contractor license) cuando el costo de la obra llega a ¿qué monto?",
+   "o": [
+    "$40,000 o más",
+    "$30,000 o más",
+    "$25,000 o más",
+    "$50,000 o más, contando el terreno"
+   ],
+   "e": "La G.S. 87-1(a) define como contratista general a quien presenta ofertas o se encarga de un proyecto que cuesta $40,000 o más. El umbral subió de $30,000 a partir del 1 de octubre de 2023."
+  },
+  "NCL02": {
+   "q": "¿Cuál de las siguientes personas está exenta del requisito de licencia de contratista general de la G.S. 87-1?",
+   "o": [
+    "Una empresa que suministra e instala equipo industrial en una planta",
+    "Una empresa que construye un garaje independiente de $60,000 para un cliente",
+    "Un constructor que hace el armazón de una ampliación de vivienda de $45,000 para un vecino",
+    "Una compañía que supervisa la remodelación de una tienda de $90,000 por una tarifa fija"
+   ],
+   "e": "La G.S. 87-1(b) exime a quienes suministran o instalan equipo industrial, equipo de plantas de energía, chimeneas radiales de ladrillo y monumentos, así como a los dueños que construyen para sí mismos (owner-builders) y a los agricultores en su propio terreno, si cumplen los requisitos. Los otros trabajos son construcción para terceros de $40,000 o más y requieren licencia."
+  },
+  "NCL03": {
+   "q": "A un contratista con licencia Limitada (Limited) le ofrecen un solo proyecto con un precio total de $900,000, de los cuales $200,000 son el costo del terreno. ¿Puede el contratista aceptar el proyecto?",
+   "o": [
+    "Sí, porque el valor del proyecto sin el terreno, $700,000, está dentro del límite de $750,000",
+    "No, porque el precio total de $900,000 pasa el límite de $750,000",
+    "No, porque una licencia Limitada tiene un tope de $500,000 por proyecto",
+    "Sí, porque una licencia Limitada no tiene tope por proyecto una vez que se ha tenido la licencia por un año"
+   ],
+   "e": "Según la G.S. 87-10, una licencia Limitada cubre un solo proyecto de hasta $750,000, y el valor no incluye el costo del terreno. $900,000 - $200,000 = $700,000, que está dentro del límite."
+  },
+  "NCL04": {
+   "q": "Un contratista de Carolina del Norte con licencia Intermedia (Intermediate) quiere presentar una oferta para un solo proyecto de edificación con un valor de $1,650,000, sin contar el terreno. ¿Qué se requiere?",
+   "o": [
+    "Una licencia Ilimitada (Unlimited), porque el límite de la Intermedia es $1,500,000 por proyecto",
+    "Nada más, porque el límite de la Intermedia es $2,000,000 por proyecto",
+    "Un acuerdo de cheque conjunto (joint check agreement) con el dueño, porque los titulares de licencia Intermedia pueden pasar el límite hasta en un 10%",
+    "Que la Junta apruebe una dispensa única para el proyecto, porque el límite de la Intermedia aplica solo a obra pública"
+   ],
+   "e": "La G.S. 87-10 limita al titular de una licencia Intermedia a un solo proyecto de hasta $1,500,000 (sin contar el terreno). Un proyecto de $1,650,000 requiere una licencia Ilimitada, que no tiene límite por proyecto."
+  },
+  "NCL05": {
+   "q": "Un solicitante de licencia Limitada (Limited) muestra activos corrientes de $95,000, pasivos corrientes de $80,000 y un patrimonio neto (net worth) de $85,000. ¿Cumple el solicitante el requisito financiero de los reglamentos de la Junta?",
+   "o": [
+    "Sí, porque su patrimonio neto de $85,000 cumple la alternativa de patrimonio neto de $80,000",
+    "No, porque el capital de trabajo de $15,000 está por debajo del mínimo de $17,000 para todo solicitante",
+    "No, porque una licencia Limitada requiere un capital de trabajo de al menos $75,000",
+    "Sí, porque los activos corrientes de $95,000 pasan el mínimo de $50,000 para una licencia Limitada"
+   ],
+   "e": "La regla 21 NCAC 12A .0204(b)(2) permite que un solicitante de licencia Limitada califique con un capital de trabajo (working capital: activos corrientes menos pasivos corrientes) de al menos $17,000 o con un patrimonio neto de al menos $80,000. El capital de trabajo es $95,000 - $80,000 = $15,000, que no alcanza, pero el patrimonio neto de $85,000 cumple la prueba alternativa."
+  },
+  "NCL06": {
+   "q": "El balance general de una compañía muestra activos corrientes de $410,000 y pasivos corrientes de $300,000. Según la regla de capital de trabajo (working capital) de la Junta, ¿cuál es la limitación de licencia más alta para la que califica solo por su capital de trabajo?",
+   "o": [
+    "Intermedia",
+    "Ilimitada",
+    "Solo Limitada",
+    "Ninguna, porque el capital de trabajo debe ser de al menos $200,000 para cualquier licencia"
+   ],
+   "e": "Capital de trabajo = $410,000 - $300,000 = $110,000. Según la regla 21 NCAC 12A .0204, la licencia Intermedia requiere un capital de trabajo de al menos $75,000 y la Ilimitada de al menos $150,000, así que la compañía califica para la Intermedia."
+  },
+  "NCL07": {
+   "q": "Un solicitante de licencia Ilimitada (Unlimited) no puede cumplir el requisito de capital de trabajo y decide presentar una fianza (surety bond) en su lugar. ¿Qué monto de fianza exige la regla de la Junta?",
+   "o": [
+    "$1,000,000",
+    "$500,000",
+    "$175,000",
+    "$2,000,000, con una compañía de fianzas con calificación A+ o más alta"
+   ],
+   "e": "La regla 21 NCAC 12A .0204(e) permite una fianza en lugar de la prueba financiera: $175,000 para la Limitada, $500,000 para la Intermedia y $1,000,000 para la Ilimitada (montos reducidos a partir del 9/1/2019; materiales más antiguos muestran cifras más altas)."
+  },
+  "NCL08": {
+   "q": "¿Cuál de las siguientes NO es una de las clasificaciones de licencia que enumera la G.S. 87-10?",
+   "o": [
+    "Comercial (Commercial)",
+    "Edificación (Building)",
+    "Servicios Públicos (Public Utilities)",
+    "Especialidad (Specialty)"
+   ],
+   "e": "La G.S. 87-10 enumera cinco clasificaciones: Edificación (Building), Residencial (Residential), Carreteras (Highway), Servicios Públicos (Public Utilities) y Especialidad (Specialty). El trabajo comercial cae dentro de la clasificación de Edificación; no existe una clasificación Comercial aparte."
+  },
+  "NCL09": {
+   "q": "Según los reglamentos de la Junta, una persona que aprobó el examen puede servir como parte calificadora (qualifier) de ¿cuántas licencias al mismo tiempo?",
+   "o": [
+    "No más de dos",
+    "Solo una",
+    "No más de tres",
+    "Cualquier número, siempre que todos los titulares de licencia estén en la misma clasificación"
+   ],
+   "e": "La regla 21 NCAC 12A .0205(a) dispone que una persona puede servir como parte calificadora de no más de dos licencias."
+  },
+  "NCL10": {
+   "q": "La única parte calificadora (qualifier) de una compañía con licencia en Carolina del Norte renuncia. ¿Qué dispone la G.S. 87-10 sobre la licencia de la compañía durante el periodo siguiente?",
+   "o": [
+    "Sigue vigente por 90 días, pero la compañía no puede presentar ofertas ni aceptar contratos nuevos hasta que tenga una parte calificadora",
+    "Queda anulada de inmediato, y todo el trabajo en curso debe pararse hasta que una nueva parte calificadora apruebe el examen",
+    "Sigue vigente por un año, y la compañía puede seguir presentando ofertas siempre que se avise al dueño",
+    "Sigue vigente hasta la fecha de renovación del 1 de enero, y mientras tanto cualquier empleado calificado puede firmar contratos nuevos"
+   ],
+   "e": "La G.S. 87-10 mantiene la licencia en pleno vigor por 90 días después de que se va la parte calificadora; después queda inválida, a menos que se apruebe una nueva parte calificadora. Durante ese periodo, el titular de la licencia no puede presentar ofertas ni encargarse de contratos nuevos."
+  },
+  "NCL11": {
+   "q": "¿Cuándo vence una licencia de contratista general de Carolina del Norte, y cuándo queda inválida si no se renueva?",
+   "o": [
+    "Vence el 1 de enero y queda inválida 60 días después si no se renueva",
+    "Vence el 31 de diciembre y queda inválida 30 días después si no se renueva",
+    "Vence cada año en la fecha de emisión de la licencia y queda inválida 90 días después",
+    "Vence el 30 de junio y queda inválida de inmediato si no se ha pagado la cuota de renovación"
+   ],
+   "e": "Según la G.S. 87-10, las licencias vencen el 1 de enero siguiente a su emisión o renovación y quedan inválidas el día 60 después del vencimiento, a menos que se renueven. Una licencia que lleva cuatro años inválida se archiva y no se puede renovar."
+  },
+  "NCL12": {
+   "q": "La Junta recibe la renovación de un titular de licencia el 10 de febrero. La regla de cuotas de la Junta cobra un recargo por pago tardío de $10 por cada mes o fracción de mes después del primer día de enero. ¿Qué recargo aplica?",
+   "o": [
+    "$20",
+    "$10",
+    "$30",
+    "$40"
+   ],
+   "e": "La regla 21 NCAC 12A .0304(a)(5) cobra $10 por cada mes o fracción de mes después del primer día de enero (la G.S. 87-10(e) aplica el pago tardío a las renovaciones recibidas el 1 de enero o después). Contando desde el 1 de enero: enero es un mes completo y del 1 al 10 de febrero es parte de un segundo mes, así que 2 x $10 = $20."
+  },
+  "NCL13": {
+   "q": "¿Cuántas horas de educación continua (continuing education) aprobada por la Junta debe completar cada año al menos una parte calificadora (qualifier) de un titular de licencia de edificación, residencial o sin clasificación (unclassified), como condición para renovar?",
+   "o": [
+    "8 horas, incluido un curso obligatorio de 2 horas",
+    "6 horas, que pueden ser todas optativas",
+    "12 horas, incluido un curso obligatorio de 4 horas",
+    "8 horas, que pueden tomarse todas por lectura de autoestudio"
+   ],
+   "e": "La G.S. 87-10.2 exige 8 horas al año para al menos una parte calificadora de un titular de licencia de edificación, residencial o sin clasificación: un curso obligatorio de 2 horas más 6 horas optativas, con instrucción en vivo (que puede incluir entrega aprobada por video o por internet)."
+  },
+  "NCL14": {
+   "q": "¿Para qué fecha debe completarse el requisito anual de educación continua (continuing education) de una parte calificadora (qualifier) de contratista general de Carolina del Norte?",
+   "o": [
+    "El 30 de noviembre, seguido de un periodo de gracia de 90 días",
+    "El 31 de diciembre de cada año, seguido de un periodo de gracia de 30 días",
+    "El 1 de enero, sin periodo de gracia",
+    "El 30 de junio, seguido de un periodo de gracia de 60 días"
+   ],
+   "e": "Según la G.S. 87-10.2, los requisitos de educación continua van del 1 de enero al 30 de noviembre, seguidos de un periodo de gracia de 90 días. Si no se cumplen, la licencia queda inválida hasta que se cumplan."
+  },
+  "NCL15": {
+   "q": "Una parte calificadora (qualifier) completa este año 11 horas de educación continua aprobada, incluido el curso obligatorio de 2 horas. ¿Cuántas horas optativas puede pasar al año siguiente?",
+   "o": [
+    "3 horas",
+    "4 horas",
+    "1 hora",
+    "5 horas"
+   ],
+   "e": "La G.S. 87-10.2 exige 8 horas (2 obligatorias + 6 optativas) y permite pasar al año siguiente hasta 4 horas optativas. Horas extra = 11 - 8 = 3, todas optativas, y 3 está dentro del tope de 4 horas."
+  },
+  "NCL16": {
+   "q": "Una persona sin licencia hace un contrato para construir un edificio comercial de $120,000 en Carolina del Norte. ¿Qué delito ha cometido según la G.S. 87-13?",
+   "o": [
+    "Un delito menor de Clase 2 (Class 2 misdemeanor)",
+    "Un delito menor de Clase 1 (Class 1 misdemeanor)",
+    "Un delito menor de Clase 3 con multa de $50",
+    "Un delito grave de Clase I (Class I felony)"
+   ],
+   "e": "La G.S. 87-13 hace delito menor de Clase 2 contratar o presentar ofertas para trabajos que cubre el Artículo sin tener licencia. Lo mismo aplica a usar la licencia de otra persona o a decir falsamente que se tiene licencia."
+  },
+  "NCL17": {
+   "q": "Un arquitecto recomienda que el dueño adjudique un contrato de $500,000 a un constructor que no tiene licencia de Carolina del Norte. A menos que el arquitecto se haya basado en información escrita y actual de la Junta que mostraba por error que el constructor tenía licencia, ¿cuál es la situación del arquitecto según la G.S. 87-13?",
+   "o": [
+    "El arquitecto también es culpable de un delito menor (misdemeanor)",
+    "El arquitecto no tiene responsabilidad porque solo el constructor firma el contrato",
+    "Al arquitecto solo lo puede multar la junta de arquitectura; no se le puede procesar",
+    "El arquitecto es responsable solo si el dueño sufre una pérdida económica por el trabajo"
+   ],
+   "e": "La G.S. 87-13 dispone que el arquitecto o ingeniero que recomienda adjudicar un contrato a un contratista sin licencia también es culpable de un delito menor, salvo cuando se basó en información escrita y actual de la Junta que mostraba por error que el contratista tenía licencia."
+  },
+  "NCL18": {
+   "q": "¿Qué reclamo se puede considerar para pago del Fondo de Recuperación para Dueños de Vivienda (Homeowners Recovery Fund)?",
+   "o": [
+    "La pérdida de un dueño de vivienda por el trabajo incompetente de un contratista general en una casa unifamiliar, que ninguna fianza ni seguro cubre",
+    "Las ganancias perdidas de un desarrollador por el retraso de un contratista en un proyecto de apartamentos de 40 unidades",
+    "La factura impagada de un subcontratista en una casa unifamiliar después de que el contratista general cerró su negocio",
+    "La pérdida de un dueño de vivienda en una casa unifamiliar que la aseguradora de responsabilidad civil del contratista ya pagó por completo"
+   ],
+   "e": "Según la G.S. 87-15.5, una pérdida reembolsable debe resultar de la conducta deshonesta o incompetente de un contratista general al construir o modificar una vivienda residencial unifamiliar, y no debe haberla pagado el contratista ni estar cubierta por una fianza, una compañía de fianzas o un seguro."
+  },
+  "NCL19": {
+   "q": "Antes de que se le pueda pagar a un dueño de vivienda del Fondo de Recuperación para Dueños de Vivienda (Homeowners Recovery Fund), ¿qué debe haber hecho por lo general el dueño?",
+   "o": [
+    "Agotar los recursos civiles contra el contratista y obtener una sentencia que sigue sin pagarse",
+    "Presentar una queja ante el inspector de construcción local dentro de 30 días después de emitido el certificado de ocupación",
+    "Sacar el permiso de construcción a nombre propio antes de empezar el trabajo",
+    "Contratar a un segundo contratista con licencia para terminar el trabajo y presentar las facturas pagadas"
+   ],
+   "e": "La G.S. 87-15.8 exige que el solicitante agote los recursos civiles contra el contratista y tenga una sentencia sin pagar (requisito que se dispensa si una suspensión por quiebra impide demandar), y que el solicitante no haya sacado el permiso personalmente. El pago es un privilegio, no un derecho."
+  },
+  "NCL20": {
+   "q": "Un dueño de vivienda quiere que la Junta sancione a un contratista con licencia por mala conducta. Según la G.S. 87-11, ¿cómo deben presentarse los cargos?",
+   "o": [
+    "Por escrito, bajo juramento del denunciante, y entregados a la Junta",
+    "De forma verbal en cualquier reunión ordinaria de la Junta, durante el periodo de comentarios del público",
+    "Por medio del inspector de construcción local, que los presenta en nombre del dueño",
+    "Presentando una demanda en el tribunal superior antes de que la Junta pueda actuar sobre la queja"
+   ],
+   "e": "La G.S. 87-11 permite que cualquier persona presente cargos de fraude, engaño, negligencia o mala conducta, pero deben ser por escrito, bajo juramento del denunciante, y entregados a la Junta. La Junta también puede cobrar hasta $5,000 en costos administrativos a un titular de licencia que resulte en violación."
+  },
+  "NCL21": {
+   "q": "Según los reglamentos de la Junta, ¿dónde debe mostrar el titular de licencia su número de licencia de Carolina del Norte?",
+   "o": [
+    "En todos sus contratos y ofertas",
+    "Solo en el certificado de licencia exhibido en la oficina principal",
+    "Solo en los contratos con un valor de $40,000 o más",
+    "Solo en las solicitudes de permiso de construcción"
+   ],
+   "e": "La regla 21 NCAC 12A .0501(a) dice: \"Los números de licencia deben incluirse en todos los contratos y ofertas\" ('License numbers shall be included on all contracts and bids.'). La regla no se limita a los contratos grandes ni a las solicitudes de permiso."
+  },
+  "NCL22": {
+   "q": "Un contratista solicita un permiso de construcción para una renovación comercial de $250,000. Según la G.S. 87-14, ¿qué debe entregar el solicitante?",
+   "o": [
+    "Prueba de licencia (o de exención), prueba de seguro de compensación al trabajador (workers' compensation) y el nombre y los datos de contacto del agente de gravámenes (lien agent)",
+    "Solo prueba de licencia, porque los asuntos de seguro y de gravámenes los maneja el dueño",
+    "Una fianza de cumplimiento (performance bond) por el 100% del contrato y una copia del contrato de construcción firmado",
+    "Prueba de licencia, un certificado de seguro de responsabilidad civil general, una lista de todos los subcontratistas y una copia del contrato firmado"
+   ],
+   "e": "Para trabajos que cuestan $40,000 o más, la G.S. 87-14 exige que quien solicita el permiso muestre una licencia o una exención (el dueño que construye para sí mismo firma una declaración jurada verificada), prueba de cobertura de compensación al trabajador según el Capítulo 97, y el nombre y los datos de contacto del agente de gravámenes designado según la G.S. 44A-11.1. El inspector que emite un permiso sin que se cumpla esto comete un delito menor de Clase 3."
+  },
+  "NCL23": {
+   "q": "Carolina del Norte acepta el examen de construcción comercial de NASCLA para obtener licencia en su clasificación de Edificación (Building). Según NASCLA, ¿hace cuánto tiempo como máximo debe haberlo aprobado el candidato?",
+   "o": [
+    "Dentro de los últimos 2 años",
+    "Dentro de los últimos 5 años",
+    "Dentro de los últimos 12 meses",
+    "En cualquier momento, siempre que la calificación haya sido de 80% o más"
+   ],
+   "e": "NASCLA indica que Carolina del Norte acepta el examen de NASCLA para las clasificaciones de Construcción de Edificios Comerciales (Commercial Building Construction) y de Edificación Residencial (Residential Building) si se aprobó dentro de los últimos 2 años. Aprobar NASCLA no basta por sí solo: la regla 21 NCAC 12A .0402(b) exige que todos los solicitantes sean examinados sobre las leyes y reglamentos de la Junta, y la regla 21 NCAC 12A .0303(c) (vigente desde el 9/1/2025) exige que los solicitantes que usan un examen de NASCLA aprueben el examen de leyes, reglamentos y código de construcción de Carolina del Norte de la Junta antes de obtener la licencia."
+  },
+  "NCN01": {
+   "q": "Según la ley de agentes de gravámenes de Carolina del Norte, ¿cuál de los siguientes proyectos requiere que el dueño designe un agente de gravámenes (lien agent)?",
+   "o": [
+    "Una adecuación para inquilino (tenant build-out) de $45,000 en un edificio de oficinas existente",
+    "Una ampliación de $60,000 a una casa unifamiliar existente en la que vive el dueño",
+    "Una remodelación de $35,000 del comedor de un restaurante",
+    "Un reemplazo de techo de $38,000 en una bodega pequeña"
+   ],
+   "e": "La G.S. 44A-11.1 exige un agente de gravámenes cuando los costos de la obra son de $40,000 o más. Las mejoras a una vivienda unifamiliar existente que el dueño ocupa como residencia están exceptuadas, y los trabajos de $35,000 y $38,000 están por debajo del umbral."
+  },
+  "NCN02": {
+   "q": "Un subcontratista de tablaroca (drywall) entrega materiales por primera vez el lunes 2 de marzo de 2026 a un proyecto comercial de Carolina del Norte que tiene agente de gravámenes (lien agent). Para proteger la prioridad de su gravamen, ¿cuál es el último día en que el agente de gravámenes debe recibir el Aviso al Agente de Gravámenes (Notice to Lien Agent) del subcontratista según la regla de 15 días?",
+   "o": [
+    "El martes 17 de marzo de 2026",
+    "El lunes 23 de marzo de 2026",
+    "El jueves 12 de marzo de 2026",
+    "El miércoles 1 de abril de 2026"
+   ],
+   "e": "La G.S. 44A-11.2(l) permite perfeccionar el gravamen cuando el agente de gravámenes recibe el aviso a más tardar 15 días después del primer suministro de mano de obra o materiales. 2 de marzo + 15 días calendario = 17 de marzo de 2026 (un martes). El 23 de marzo serían 15 días hábiles, que la ley no usa."
+  },
+  "NCN03": {
+   "q": "Un contratista de Carolina del Norte suministró mano de obra por última vez en el sitio de un proyecto el lunes 13 de abril de 2026, y no le han pagado. ¿Cuál es el último día en que puede presentar su reclamo de gravamen sobre bienes inmuebles (claim of lien on real property)?",
+   "o": [
+    "El martes 11 de agosto de 2026",
+    "El domingo 12 de julio de 2026",
+    "El jueves 10 de septiembre de 2026",
+    "El sábado 10 de octubre de 2026"
+   ],
+   "e": "La G.S. 44A-12(b) exige presentar el reclamo de gravamen a más tardar 120 días después del último suministro de mano de obra o materiales en el sitio. 13 de abril + 120 días = 11 de agosto de 2026 (un martes). Se presenta ante el secretario del tribunal superior (clerk of superior court) de cada condado donde está la propiedad."
+  },
+  "NCN04": {
+   "q": "Un contratista de Carolina del Norte presentó un reclamo de gravamen (claim of lien) válido sobre bienes inmuebles. Según la G.S. 44A-13, ¿a más tardar cuánto tiempo después del último suministro de mano de obra o materiales debe iniciarse la demanda para hacer cumplir ese gravamen?",
+   "o": [
+    "180 días",
+    "120 días",
+    "90 días",
+    "1 año después de presentado el reclamo de gravamen"
+   ],
+   "e": "La G.S. 44A-13(a) dispone que no puede iniciarse ninguna demanda de ejecución más de 180 días después del último suministro de mano de obra o materiales. El plazo de 120 días es la fecha límite para presentar el reclamo de gravamen en sí, no para demandar con base en él."
+  },
+  "NCN05": {
+   "q": "Después de presentar un reclamo de gravamen sobre bienes inmuebles (claim of lien on real property) en Carolina del Norte, un subcontratista descubre que anotó un monto equivocado. ¿Qué le permite hacer la G.S. 44A-12?",
+   "o": [
+    "Cancelar el reclamo y presentar uno nuevo dentro del plazo original de presentación",
+    "Presentar una enmienda al reclamo en cualquier momento antes de demandar",
+    "Corregir el monto entregándole una carta al dueño",
+    "Corregir el monto más adelante en la demanda que presente ante el tribunal para hacer cumplir el gravamen"
+   ],
+   "e": "La G.S. 44A-12(d) dice que un reclamo de gravamen sobre bienes inmuebles no puede enmendarse. El reclamante puede cancelarlo y presentar un reclamo sustituto, pero solo dentro del plazo permitido para la presentación original (120 días después del último suministro)."
+  },
+  "NCN06": {
+   "q": "Para ganar un subcontrato en Carolina del Norte, un subcontratista firma, antes de empezar el trabajo, una cláusula en la que acepta no presentar nunca un reclamo de gravamen (claim of lien) sobre el proyecto. ¿Cómo trata esa cláusula la G.S. 44A-12?",
+   "o": [
+    "Es contraria al orden público y no se puede hacer cumplir",
+    "Se puede hacer cumplir si está firmada y notariada",
+    "Se puede hacer cumplir solo en proyectos comerciales privados",
+    "Es válida una vez que el subcontratista recibe su primer pago"
+   ],
+   "e": "La G.S. 44A-12(f) hace contrario al orden público, y no exigible, un acuerdo de renunciar al derecho de presentar o entregar un reclamo de gravamen, hecho en previsión de la adjudicación de un contrato y a cambio de ella. Sigue permitido subordinar o liberar un gravamen después de que nacen los derechos."
+  },
+  "NCN07": {
+   "q": "Un proyecto de edificación de un condado de Carolina del Norte tiene contratos de construcción por un total de $900,000. El contrato principal de trabajos del sitio (site work) es de $250,000. ¿Qué fianzas de cumplimiento y de pago debe entregar el contratista de trabajos del sitio?",
+   "o": [
+    "Una fianza de cumplimiento (performance bond) y una fianza de pago (payment bond), cada una por $250,000",
+    "Una sola fianza combinada de cumplimiento y pago por $250,000 en total",
+    "Una fianza de cumplimiento y una fianza de pago, cada una por $125,000",
+    "Solo una fianza de pago, por $900,000"
+   ],
+   "e": "La G.S. 44A-26(a) exige que, cuando los contratos de construcción de un proyecto público pasan de $300,000, cada contratista principal con un contrato de más de $50,000 entregue una fianza de cumplimiento y una fianza de pago separada, cada una por un monto igual al 100% del monto de su contrato: $250,000 cada una."
+  },
+  "NCN08": {
+   "q": "En un proyecto público de Carolina del Norte con fianza, un proveedor le vendió materiales solo a un subcontratista e hizo su última entrega el miércoles 6 de mayo de 2026. ¿Para qué fecha debe el proveedor darle aviso por escrito de su reclamo al contratista principal (prime contractor) para conservar un reclamo contra la fianza de pago?",
+   "o": [
+    "El jueves 3 de septiembre de 2026",
+    "El martes 4 de agosto de 2026",
+    "El lunes 2 de noviembre de 2026",
+    "El viernes 5 de junio de 2026"
+   ],
+   "e": "Un reclamante remoto (remote claimant: sin contrato con el contratista principal) debe darle al contratista aviso por escrito dentro de 120 días después del último suministro de mano de obra o materiales (G.S. 44A-27(b)). 6 de mayo + 120 días = 3 de septiembre de 2026 (un jueves). El aviso debe indicar el monto reclamado y para quién se suministró el material."
+  },
+  "NCN09": {
+   "q": "En un proyecto público de Carolina del Norte, un reclamante suministró materiales por última vez el 9 de marzo de 2026. El dueño hizo la liquidación final (final settlement) con el contratista principal el 15 de septiembre de 2026. ¿Cuál es la última fecha en que el reclamante puede demandar con base en la fianza de pago?",
+   "o": [
+    "El 15 de septiembre de 2027",
+    "El 9 de marzo de 2027",
+    "El 15 de marzo de 2027",
+    "El 5 de septiembre de 2026"
+   ],
+   "e": "La G.S. 44A-28(b) exige demandar dentro del plazo más largo entre un año desde el último suministro (9 de marzo de 2027) o un año desde la liquidación final con el contratista (15 de septiembre de 2027). El plazo más largo da el 15 de septiembre de 2027. La demanda se presenta en un condado donde se hizo el trabajo."
+  },
+  "NCO01": {
+   "q": "Un excavador de Carolina del Norte planea empezar a excavar el lunes 16 de marzo de 2026. No hay días festivos estatales en ese periodo. Según el requisito de dar aviso con al menos 3 días hábiles completos de anticipación a la fecha de inicio, ¿cuál es el último día en que el excavador puede presentar el aviso de localización (locate notice)?",
+   "o": [
+    "El martes 10 de marzo de 2026",
+    "El miércoles 11 de marzo de 2026",
+    "El jueves 12 de marzo de 2026",
+    "El viernes 6 de marzo de 2026"
+   ],
+   "e": "La G.S. 87-122 exige dar aviso con no menos de tres días hábiles completos antes de la fecha propuesta de inicio, y un día hábil excluye sábado, domingo y días festivos estatales (G.S. 87-117). El día en que se da el aviso no es un día hábil completo y no cuenta (NC811 cuenta los 3 días sin incluir el día del aviso). Un aviso el martes 10 de marzo deja miércoles, jueves y viernes (11 a 13 de marzo) como tres días hábiles completos antes del inicio del lunes; un aviso el miércoles dejaría solo dos."
+  },
+  "NCO02": {
+   "q": "Un excavador en Carolina del Norte no puede identificar con claridad el área de excavación dentro del área descrita en el aviso de localización (locate notice). ¿Qué debe hacer el excavador antes de que los operadores localicen las instalaciones?",
+   "o": [
+    "Premarcar la ruta o el área con pintura blanca soluble, banderas blancas o estacas blancas",
+    "Marcar el área con pintura naranja para que coincida con las líneas de comunicación",
+    "Pedirle al dueño de la propiedad que esté presente en el sitio durante la localización",
+    "Ampliar el ticket de localización para que cubra toda la parcela, sin poner premarcas"
+   ],
+   "e": "La G.S. 87-122(c)(1) exige premarcar (white lining) cuando el área de excavación no se puede identificar de forma clara y adecuada, usando pintura blanca soluble, banderas blancas o estacas blancas."
+  },
+  "NCO03": {
+   "q": "Un operador marca una tubería principal de gas de 12 pulgadas de diámetro y muestra su diámetro en la marca. Según la definición de zona de tolerancia (tolerance zone) de Carolina del Norte, ¿hasta qué distancia llega la zona de tolerancia a cada lado de la línea central designada?",
+   "o": [
+    "30 pulgadas",
+    "24 pulgadas",
+    "36 pulgadas",
+    "18 pulgadas"
+   ],
+   "e": "La G.S. 87-117 define la zona de tolerancia como la mitad del diámetro conocido más 24 pulgadas a cada lado de la línea central: 12 / 2 + 24 = 6 + 24 = 30 pulgadas. Si no se conoce el diámetro, es de 24 pulgadas desde el borde exterior de la marca."
+  },
+  "NCO04": {
+   "q": "Un excavador en Carolina del Norte necesita excavar dentro de la zona de tolerancia (tolerance zone) marcada de una línea de agua. ¿Cuándo se puede usar ahí equipo mecanizado (invasivo)?",
+   "o": [
+    "Después de que la instalación se localice visualmente o se confirme que no está hasta la profundidad de excavación",
+    "En cuanto las marcas del operador lleven al menos 24 horas puestas y el ticket muestre una respuesta positiva",
+    "Siempre que el operador del equipo tenga un observador (spotter) vigilando el cucharón",
+    "Después de que el excavador llame a NC811 por segunda vez para el mismo ticket"
+   ],
+   "e": "La G.S. 87-122(c) prohíbe el equipo mecanizado, salvo el equipo no invasivo, en la zona de tolerancia hasta que se haya identificado visualmente la ubicación precisa de la instalación o se haya confirmado que no está, hasta la profundidad de la excavación."
+  },
+  "NCO05": {
+   "q": "Mientras abre una zanja en Carolina del Norte, una cuadrilla golpea una línea de servicio de gas y el gas se está escapando. Según la G.S. 87-126, ¿qué debe hacer el excavador?",
+   "o": [
+    "Llamar al 911 y avisar a NC811 y al operador de inmediato; no rellenar hasta que el operador lo permita",
+    "Rellenar de inmediato la sección dañada para reducir la fuga, y luego avisar al operador y a NC811 antes de que termine el turno",
+    "Avisar al operador dentro de 24 horas y seguir trabajando lejos de la línea dañada",
+    "Reportar el daño a NC811 a más tardar el siguiente día hábil y esperar a que vuelvan a marcar"
+   ],
+   "e": "La G.S. 87-126(a) exige que el excavador avise al Centro de Notificación (NC811) y al operador de la instalación de inmediato al descubrir el daño, y que no rellene el área inmediata hasta que el operador lo autorice. Cuando el daño causa una descarga de electricidad, un escape de gas o de líquido peligroso, o pone vidas en peligro, la G.S. 87-126(b) también exige avisar de inmediato a los servicios de emergencia, incluido el 911."
+  },
+  "NCO06": {
+   "q": "La rotura de una tubería principal de agua amenaza a un hospital de Carolina del Norte, y una cuadrilla debe excavar de inmediato. ¿Qué exige la G.S. 87-125 sobre el aviso de localización (locate notice)?",
+   "o": [
+    "No se requiere aviso previo, pero hay que avisar a NC811 tan pronto como sea posible",
+    "Sigue aplicando el aviso normal de al menos 3 días hábiles completos antes de empezar a excavar",
+    "Se requiere aviso solo si la cuadrilla usa equipo mecanizado",
+    "Hay que dar aviso dentro de 10 días hábiles después de terminar el trabajo"
+   ],
+   "e": "Según la G.S. 87-125, una excavación de emergencia no requiere aviso previo, pero el excavador debe avisar al Centro de Notificación tan pronto como sea posible y describir la emergencia. Alegar falsamente una emergencia es un delito."
+  },
+  "NCE01": {
+   "q": "Un desarrollador de Carolina del Norte va a desmontar y nivelar 1.6 acres de un terreno para un edificio de oficinas nuevo, fuera de cualquier programa de permiso exprés (express permit program). ¿Qué exige la Ley de Control de la Contaminación por Sedimentos (Sedimentation Pollution Control Act) antes de empezar el trabajo?",
+   "o": [
+    "Un plan de control de erosión y sedimentación presentado y aprobado al menos 30 días antes de empezar",
+    "Un plan de control de erosión y sedimentación presentado ante el inspector de construcción local al menos 7 días antes de empezar",
+    "Solo una cerca de sedimentos (silt fence) instalada a lo largo del lindero cuesta abajo",
+    "Un plan solo si el área alterada es de 5 acres o más"
+   ],
+   "e": "La G.S. 113A-57(4) exige un plan aprobado de control de erosión y sedimentación para una actividad que altera más de un acre de terreno en una parcela, presentado y aprobado 30 días o más antes de que empiece la actividad (un plazo más corto solo bajo un programa de permiso exprés)."
+  },
+  "NCE02": {
+   "q": "Un contratista presenta un borrador de plan de control de erosión y sedimentación a la Comisión de Control de Sedimentación de Carolina del Norte (Sedimentation Control Commission). Si la Comisión no aprueba, aprueba con modificaciones ni desaprueba el plan dentro de 30 días después de recibirlo, ¿cuál es el resultado?",
+   "o": [
+    "El plan se considera aprobado",
+    "El plan se considera desaprobado",
+    "El plazo de revisión se extiende automáticamente 30 días",
+    "El contratista debe volver a presentar el plan"
+   ],
+   "e": "La G.S. 113A-54.1(a) exige que la Comisión resuelva sobre un borrador de plan dentro de 30 días después de recibirlo (15 días para un plan revisado); si no resuelve dentro de ese plazo, el plan se considera aprobado."
+  },
+  "NCE03": {
+   "q": "En un sitio de Carolina del Norte se acaba de terminar una fase de nivelación que dejó taludes expuestos. ¿Dentro de qué plazo deben sembrarse los taludes o recibir de otro modo una cubierta vegetal temporal o permanente?",
+   "o": [
+    "21 días calendario",
+    "14 días hábiles",
+    "30 días calendario",
+    "45 días calendario"
+   ],
+   "e": "La G.S. 113A-57(2) exige que los taludes que quedan expuestos se siembren o reciban de otro modo una cubierta vegetal temporal o permanente dentro de 21 días calendario después de terminar cualquier fase de nivelación."
+  },
+  "NCE04": {
+   "q": "Un contratista de Carolina del Norte que ya tiene una multa civil previa en su historial deja que una violación de sedimentación continúe por 4 días. Según la G.S. 113A-64(a), ¿cuál es la multa civil máxima que se puede imponer?",
+   "o": [
+    "$20,000",
+    "$5,000",
+    "$10,000",
+    "$25,000"
+   ],
+   "e": "La G.S. 113A-64(a)(1) permite una multa civil de hasta $5,000 por violación, y cada día de una violación continua es una violación aparte: 4 días x $5,000 = $20,000. El tope acumulado de $25,000 aplica solo a quienes cometen la violación por primera vez y la corrigen dentro de 180 días, y de todos modos no reduciría este monto."
+  },
+  "NCP01": {
+   "q": "Un subcontrato comercial de Carolina del Norte dice que al subcontratista se le pagará solo si el dueño le paga al contratista general y cuando lo haga. El subcontratista ya cumplió, pero el dueño no ha pagado. ¿Cómo trata la cláusula el Capítulo 22C de los G.S.?",
+   "o": [
+    "No se puede hacer cumplir, porque el pago del dueño no es condición previa (condition precedent) para pagarle al subcontratista",
+    "Se puede hacer cumplir, porque el subcontratista la aceptó por escrito",
+    "Se puede hacer cumplir, porque una cláusula escrita de pago si le pagan (pay-if-paid) pasa al subcontratista el riesgo de que el dueño no pague",
+    "No se puede hacer cumplir solo si el subcontrato es de menos de $40,000"
+   ],
+   "e": "La G.S. 22C-2 dispone que el pago del dueño a un contratista no es condición previa para el pago a un subcontratista, y un acuerdo en contrario no se puede hacer cumplir."
+  },
+  "NCP02": {
+   "q": "Un contratista de Carolina del Norte le debe $40,000 a un subcontratista que cumplió, de un pago que el contratista recibió, y le paga tarde. El interés corre al 1% por mes o fracción de mes, y el periodo de atraso después de que empieza a correr el interés es de 1 mes y 10 días. ¿Cuánto interés se debe?",
+   "o": [
+    "$800",
+    "$400",
+    "$533",
+    "$1,200"
+   ],
+   "e": "La G.S. 22C-5 (obras privadas) y la G.S. 143-134.1(b) (obras públicas) fijan el interés en 1% por mes o fracción de mes una vez que pasa el plazo de pago de 7 días. 1 mes y 10 días cuenta como 2 meses: $40,000 x 1% x 2 = $800."
+  },
+  "NCP03": {
+   "q": "Un pueblo de Carolina del Norte adjudica un proyecto de construcción pública de $140,000 (costo total del proyecto). ¿Cuánta retención (retainage) puede retener el pueblo de los pagos periódicos al contratista principal?",
+   "o": [
+    "Ninguna",
+    "Hasta 2.5%",
+    "Hasta 5%",
+    "Hasta 10%"
+   ],
+   "e": "La G.S. 143-134.1(b1) prohíbe la retención en proyectos públicos cuyo costo total sea de menos de $150,000. En los proyectos más grandes, la retención se limita al 5% de cada pago periódico."
+  },
+  "NCP04": {
+   "q": "En un proyecto público de Carolina del Norte de $2,000,000 que está 30% terminado, el contratista principal presenta una solicitud de pago periódico de $96,000. ¿Cuál es la retención (retainage) máxima que el dueño puede retener de este pago?",
+   "o": [
+    "$4,800",
+    "$2,400",
+    "$9,600",
+    "$0"
+   ],
+   "e": "La G.S. 143-134.1(b1) limita la retención al 5% de cualquier pago periódico en proyectos públicos de $150,000 o más: $96,000 x 0.05 = $4,800. La reducción a cero retención adicional aplica solo al llegar al 50% de avance, con el consentimiento de la compañía de fianzas y un desempeño satisfactorio."
+  }
+ }
+}
