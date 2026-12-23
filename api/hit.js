@@ -14,7 +14,7 @@ export default async function handler(req, res) {
   const b = body(req);
   const type = ['view', 'exam', 'ev', 'leave'].includes(b.type) ? b.type : 'view';
   const page = String(b.page || '').replace(/\.html$/, '') || 'index';
-  if (!PAGES.includes(page) && !/^(hub|(tx|us)\/[a-z0-9-]{1,60})$/.test(page)) return res.status(204).end();
+  if (!PAGES.includes(page) && !/^(hub|(tx|us|nv|fl|az|nc|ga)\/[a-z0-9-]{1,60})$/.test(page)) return res.status(204).end();
   const sid = ID.test(b.sid) ? b.sid : null, pv = ID.test(b.pv) ? b.pv : null;
   const [{ day }] = await sql`SELECT to_char((now() AT TIME ZONE 'America/Chicago')::date,'YYYY-MM-DD') AS day`;
   let vid = ID.test(b.vid) ? b.vid : null;

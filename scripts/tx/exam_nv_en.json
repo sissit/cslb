@@ -1,0 +1,938 @@
+[
+ {
+  "id": "NVF01",
+  "t": 1,
+  "q": "A contractor has current assets of $500,000 and current liabilities of $250,000. It uses $50,000 of cash to pay suppliers' invoices that are due. What is the current ratio after the payment?",
+  "o": [
+   "2.25",
+   "2.00",
+   "1.80",
+   "2.50"
+  ],
+  "e": "Current ratio = current assets ÷ current liabilities. Before: $500,000 ÷ $250,000 = 2.00. Paying $50,000 of payables lowers both sides: $450,000 ÷ $200,000 = 2.25. Working capital stays $250,000, but the ratio rises because it was above 1.",
+  "r": "Common practice (financial ratios)"
+ },
+ {
+  "id": "NVF02",
+  "t": 1,
+  "q": "A contractor's balance sheet shows total assets of $1,500,000 and total liabilities of $900,000. What is its debt-to-equity ratio?",
+  "o": [
+   "1.5",
+   "0.6",
+   "0.4",
+   "2.5"
+  ],
+  "e": "Owners' equity = assets − liabilities = $1,500,000 − $900,000 = $600,000. Debt-to-equity = total liabilities ÷ equity = $900,000 ÷ $600,000 = 1.5. Lenders and sureties read a higher ratio as more reliance on borrowed money.",
+  "r": "Common practice (financial ratios)"
+ },
+ {
+  "id": "NVF03",
+  "t": 1,
+  "q": "On a contractor's balance sheet, where does the amount 'billings in excess of costs and estimated earnings' on uncompleted contracts normally appear?",
+  "o": [
+   "As a current liability",
+   "As a current asset",
+   "As revenue on the income statement",
+   "As part of owners' equity"
+  ],
+  "e": "Billings in excess (overbilling) means the contractor has billed more than it has earned to date, so it owes the owner work. It is reported as a current liability. The opposite, costs and estimated earnings in excess of billings (underbilling), is a current asset.",
+  "r": "Common practice (percentage-of-completion accounting)"
+ },
+ {
+  "id": "NVF04",
+  "t": 1,
+  "q": "A $1,200,000 fixed-price contract has estimated total costs of $900,000. Costs to date are $360,000. Using the cost-to-cost percentage-of-completion method, how much gross profit has been earned to date?",
+  "o": [
+   "$120,000",
+   "$300,000",
+   "$60,000",
+   "$144,000"
+  ],
+  "e": "Percent complete = $360,000 ÷ $900,000 = 40%. Estimated total gross profit = $1,200,000 − $900,000 = $300,000. Gross profit earned to date = 40% × $300,000 = $120,000 (earned revenue $480,000 − costs $360,000).",
+  "r": "Common practice (percentage-of-completion accounting)"
+ },
+ {
+  "id": "NVF05",
+  "t": 1,
+  "q": "Under the completed-contract method of accounting, when does a contractor recognize the revenue and profit from a long-term job?",
+  "o": [
+   "When the contract is completed or substantially completed",
+   "In equal monthly amounts over the scheduled duration",
+   "Each time a progress payment is received",
+   "In proportion to the costs incurred each period, measured against total estimated costs"
+  ],
+  "e": "The completed-contract method defers all revenue and profit (and the related costs) until the job is complete. Recognizing revenue in proportion to costs incurred is the percentage-of-completion method. Completed-contract can produce large swings in reported income from year to year.",
+  "r": "Common practice (contract accounting methods)"
+ },
+ {
+  "id": "NVF06",
+  "t": 1,
+  "q": "An estimator adds a 25% markup to the total cost of a job. What gross profit margin, as a percent of the selling price, does this produce?",
+  "o": [
+   "20%",
+   "25%",
+   "33%",
+   "18%"
+  ],
+  "e": "With cost = 100, price = 100 × 1.25 = 125. Margin = profit ÷ price = 25 ÷ 125 = 20%. Markup is based on cost; margin is based on price, so the same dollar profit is always a smaller percent of price.",
+  "r": "Common practice (markup vs. margin)"
+ },
+ {
+  "id": "NVF07",
+  "t": 1,
+  "q": "A contractor's annual overhead is $480,000 and the owner wants a net profit of $120,000 for the year. Its jobs average a 20% gross profit (revenue minus direct job costs). What annual revenue is needed?",
+  "o": [
+   "$3,000,000",
+   "$2,400,000",
+   "$720,000",
+   "$3,600,000"
+  ],
+  "e": "Gross profit must cover overhead plus desired profit: $480,000 + $120,000 = $600,000. Required revenue = $600,000 ÷ 0.20 = $3,000,000. Revenue of $2,400,000 would only break even ($480,000 ÷ 0.20).",
+  "r": "Common practice (break-even and profit planning)"
+ },
+ {
+  "id": "NVF08",
+  "t": 1,
+  "q": "A contractor buys a $60,000 skid steer with a 5-year life and uses the double-declining-balance method (salvage value ignored until the later years). What is the depreciation expense in year 2?",
+  "o": [
+   "$14,400",
+   "$12,000",
+   "$24,000",
+   "$9,600"
+  ],
+  "e": "Double-declining rate = 2 ÷ 5 = 40% of book value. Year 1: 40% × $60,000 = $24,000, leaving $36,000. Year 2: 40% × $36,000 = $14,400. Straight-line would be $12,000 every year.",
+  "r": "Common practice (depreciation methods)"
+ },
+ {
+  "id": "NVF09",
+  "t": 1,
+  "q": "For the year, a contractor reports net income of $80,000 and depreciation of $30,000. Accounts receivable increased by $50,000 and accounts payable increased by $10,000. Using the indirect method, what is cash flow from operating activities?",
+  "o": [
+   "$70,000",
+   "$110,000",
+   "$90,000",
+   "$50,000"
+  ],
+  "e": "Start with net income $80,000. Add back depreciation (non-cash) +$30,000. An increase in receivables uses cash −$50,000. An increase in payables keeps cash in the business +$10,000. $80,000 + $30,000 − $50,000 + $10,000 = $70,000.",
+  "r": "Common practice (statement of cash flows)"
+ },
+ {
+  "id": "NVF10",
+  "t": 1,
+  "q": "In a job cost accounting system, which cost should be charged directly to the job cost record of Job 18?",
+  "o": [
+   "Rental of a scissor lift delivered only to the Job 18 site",
+   "Monthly rent for the company's main office",
+   "Salary of the company's bookkeeper",
+   "Annual premium for the internet service used by the estimating and accounting office"
+  ],
+  "e": "A direct job cost is one that can be traced to a specific job, such as equipment rented for that site, job labor and job materials. Office rent, office staff salaries and office utilities are general overhead (indirect costs) recovered through markup or an overhead rate.",
+  "r": "Common practice (job costing)"
+ },
+ {
+  "id": "NVF11",
+  "t": 1,
+  "q": "A contractor set its overhead recovery rate at 10% of direct job costs, based on planned volume of $3,000,000 of direct costs and $300,000 of annual overhead. Actual direct costs for the year were only $2,400,000 and overhead stayed at $300,000. How much overhead went unrecovered?",
+  "o": [
+   "$60,000",
+   "$30,000",
+   "$240,000",
+   "$0"
+  ],
+  "e": "Overhead recovered = 10% × $2,400,000 = $240,000. Actual overhead = $300,000. Unrecovered = $300,000 − $240,000 = $60,000. Fixed overhead does not shrink when volume falls, so the rate must be reset when volume changes.",
+  "r": "Common practice (overhead recovery)"
+ },
+ {
+  "id": "NVF12",
+  "t": 1,
+  "q": "A contractor that uses the cash method of accounting finishes a job in December and bills the owner $40,000 that month. The owner pays in January of the next year. In which year does the contractor report the $40,000 as income?",
+  "o": [
+   "The year the payment is received, January",
+   "The year the bill is sent, December",
+   "Half in each year",
+   "The year the warranty period ends"
+  ],
+  "e": "Under the cash method, income is reported when cash (or its equivalent) is actually or constructively received, so the $40,000 is income in the January year. Under the accrual method it would be reported when earned and billed in December.",
+  "r": "IRS Pub. 538 (cash method)"
+ },
+ {
+  "id": "NVF13",
+  "t": 1,
+  "q": "On a contractor's income statement, what is subtracted from contract revenue to arrive at gross profit?",
+  "o": [
+   "Direct construction costs such as job labor, materials, subcontracts and equipment",
+   "General and administrative overhead such as office rent, office salaries and office utilities",
+   "Income taxes for the year",
+   "Owner withdrawals and dividends"
+  ],
+  "e": "Revenue − direct job costs (cost of revenue) = gross profit. Overhead (general and administrative expense) is then subtracted to reach operating or net profit before taxes. Owner draws and dividends are not expenses.",
+  "r": "Common practice (income statement)"
+ },
+ {
+  "id": "NVF14",
+  "t": 1,
+  "q": "Which transaction increases a contractor's working capital?",
+  "o": [
+   "Taking out a 5-year bank loan and depositing the cash",
+   "Collecting $20,000 of accounts receivable",
+   "Paying $20,000 of accounts payable",
+   "Buying $20,000 of materials for stock on 30-day open-account credit terms"
+  ],
+  "e": "Working capital = current assets − current liabilities. A long-term loan adds cash (a current asset) while the debt is mostly long-term, so working capital rises. Collecting receivables swaps one current asset for another; paying payables or buying on credit moves both sides by the same amount.",
+  "r": "Common practice (working capital)"
+ },
+ {
+  "id": "NVL01",
+  "t": 2,
+  "q": "Under Nevada law, a contractor whose principal business is buildings and whose work requires more than two unrelated building trades or crafts is in which branch of contracting?",
+  "o": [
+   "General building contracting",
+   "General engineering contracting",
+   "Specialty contracting",
+   "Construction management contracting"
+  ],
+  "e": "NRS 624.215 divides contracting into three branches: general engineering (A), general building (B) and specialty (C). A general building contractor's work on buildings requires more than two unrelated building trades or crafts.",
+  "r": "NRS 624.215(1), (3)"
+ },
+ {
+  "id": "NVL02",
+  "t": 2,
+  "q": "In Nevada, what does the monetary limit placed on a contractor's license represent?",
+  "o": [
+   "The maximum contract the licensee may undertake on one or more contracts on a single construction site or subdivision site for a single client",
+   "The total dollar amount of all construction work the licensee may perform anywhere in Nevada during one biennial license period",
+   "The largest bond claim the surety must pay for the licensee in a single year",
+   "The maximum amount the licensee may bid on public works projects in any one county"
+  ],
+  "e": "NRS 624.220 has the Board set a monetary limit on each license. It is the maximum contract the licensee may undertake on one or more construction contracts on a single construction site or subdivision site for a single client.",
+  "r": "NRS 624.220(2)"
+ },
+ {
+  "id": "NVL03",
+  "t": 2,
+  "q": "A Nevada licensee with a $500,000 monetary limit signs a $650,000 contract for one client on one site without first obtaining a limit increase. Under the Board's regulations, what is the status of that contract?",
+  "o": [
+   "It is void",
+   "It is valid but the licensee must pay a fine",
+   "It is valid up to $500,000 only",
+   "It is voidable only by the licensee"
+  ],
+  "e": "NAC 624.640(1) provides that a bid or contract is void if the licensee exceeds the scope of the license or the monetary limit on the license. The licensee should apply for a single-project limit increase before bidding.",
+  "r": "NAC 624.640(1)"
+ },
+ {
+  "id": "NVL04",
+  "t": 2,
+  "q": "Which items must a Nevada licensee include on every bid and construction contract it makes for work in Nevada?",
+  "o": [
+   "Its license number and any monetary limit on its license",
+   "Its federal employer identification number and bond number",
+   "Its workers' compensation policy number and insurer name",
+   "Its business license number from the county where the work is done"
+  ],
+  "e": "NAC 624.640(5) requires every bid and contract submitted or entered into by a licensee to include the license number and any monetary limit on the license.",
+  "r": "NAC 624.640(5)"
+ },
+ {
+  "id": "NVL05",
+  "t": 2,
+  "q": "When the Nevada State Contractors Board sets the amount of a contractor's license bond, the amount must fall within what range?",
+  "o": [
+   "Not less than $1,000 and not more than $500,000",
+   "Not less than $5,000 and not more than $100,000",
+   "Not less than $10,000 and not more than $1,000,000",
+   "Not less than $2,500 and not more than $250,000"
+  ],
+  "e": "NRS 624.270 requires a bond or cash deposit in an amount fixed by the Board, not less than $1,000 or more than $500,000, based on factors such as the license classification and monetary limit.",
+  "r": "NRS 624.270(4)"
+ },
+ {
+  "id": "NVL06",
+  "t": 2,
+  "q": "An unlicensed handyman in Nevada is asked to repair a fence. Labor and materials total $800, no building permit is needed, and the job is not part of a larger project. Is a contractor's license required?",
+  "o": [
+   "No, because repair or maintenance work under $1,000 that meets these conditions is exempt",
+   "Yes, because any work done for compensation requires a license",
+   "No, because fences are not considered construction under Nevada law",
+   "Yes, because the Nevada small-job exemption only applies to repair or maintenance work under $500 in total value"
+  ],
+  "e": "NRS 624.031(6) exempts repair or maintenance work valued under $1,000, including labor and materials, unless a building permit is required, the work is plumbing/electrical/refrigeration/heating/air-conditioning work, or it is part of a larger project valued at $500 or more (or split to evade the law).",
+  "r": "NRS 624.031(6)"
+ },
+ {
+  "id": "NVL07",
+  "t": 2,
+  "q": "A Nevada owner-builder obtained the exemption to build a home for personal occupancy and then lists it for sale four months after completion. What does Nevada law presume?",
+  "o": [
+   "A rebuttable presumption that the home was built for sale, so the exemption did not apply",
+   "A conclusive presumption that the owner committed a felony",
+   "Nothing, because owner-builders may sell at any time without consequence",
+   "A presumption that the buyer must hire a licensed contractor to inspect the entire home before closing"
+  ],
+  "e": "NRS 624.031(5) exempts an owner building a residence for his or her own occupancy, not intended for sale or lease. A sale or lease (or offer) within 1 year after completion creates a rebuttable presumption that the work was done for sale or lease.",
+  "r": "NRS 624.031(5)"
+ },
+ {
+  "id": "NVL08",
+  "t": 2,
+  "q": "Under Nevada's restricted contractor's license (NRS 624.244, added by SB 130 in 2025), unless the Board sets a higher amount, what is the maximum value of a project the holder may perform, including labor and materials?",
+  "o": [
+   "$7,000",
+   "$1,000",
+   "$25,000",
+   "$50,000"
+  ],
+  "e": "NRS 624.244 limits a restricted license holder to work of $7,000 including labor and materials, unless the Board sets a higher limit. The license also requires at least 2 years of trade experience and a bond of not less than $2,000, and is valid for 2 years.",
+  "r": "NRS 624.244(7)(a)"
+ },
+ {
+  "id": "NVL09",
+  "t": 2,
+  "q": "A person in Nevada is convicted for the first time of engaging in the business of a contractor without a license. What is the criminal classification and fine range?",
+  "o": [
+   "A misdemeanor with a fine of $1,000 to $4,000",
+   "A gross misdemeanor with a fine of $4,000 to $10,000",
+   "A category E felony with a fine of $10,000 to $20,000",
+   "A misdemeanor with a fine of $250 to $1,000"
+  ],
+  "e": "NRS 624.750 makes a first offense of unlicensed contracting a misdemeanor punishable by a fine of not less than $1,000 nor more than $4,000 (and up to 6 months in jail). Second offenses are gross misdemeanors and third offenses category E felonies. The unlicensed contract itself is void ab initio under NRS 624.700.",
+  "r": "NRS 624.750; NRS 624.700"
+ },
+ {
+  "id": "NVL10",
+  "t": 2,
+  "q": "For a licensee's violation of NRS Chapter 624 that is not one of the specially listed violations, what is the maximum administrative fine the Nevada State Contractors Board may impose?",
+  "o": [
+   "$10,000",
+   "$1,000",
+   "$50,000",
+   "$100,000"
+  ],
+  "e": "NRS 624.300(1)(d) allows the Board to impose an administrative fine of not more than $10,000. NRS 624.300(3) allows fines of up to $50,000 only for specifically listed violations.",
+  "r": "NRS 624.300(1)(d), (3)"
+ },
+ {
+  "id": "NVL11",
+  "t": 2,
+  "q": "What is the maximum amount a single claimant may recover from Nevada's Recovery Fund for residential construction damages?",
+  "o": [
+   "$40,000",
+   "$10,000",
+   "$100,000",
+   "$750,000"
+  ],
+  "e": "NRS 624.510 caps an award to a claimant at actual damages not to exceed $40,000. Total payments for one contractor may not exceed the lesser of $750,000 or 20 percent of the account balance.",
+  "r": "NRS 624.510(3), (7)"
+ },
+ {
+  "id": "NVL12",
+  "t": 2,
+  "q": "A Nevada contractor's license is not renewed by its expiration date. What happens to the license?",
+  "o": [
+   "It is automatically suspended and may be reinstated within 6 months",
+   "It stays active for a 90-day grace period with no penalty",
+   "It is immediately and permanently revoked",
+   "It converts automatically to inactive status for up to 8 years with no further action"
+  ],
+  "e": "Nevada licenses are renewed every 2 years. Under NRS 624.283(1), a license not renewed on or before the renewal date is automatically suspended. Under NRS 624.283(4), it may be reinstated if a renewal application and the reinstatement fee are filed within 6 months after the suspension; after that the Board may cancel it and a new application is required. Inactive status (NRS 624.282) is a separate status the licensee must request.",
+  "r": "NRS 624.283(1), (4); NAC 624.630"
+ },
+ {
+  "id": "NVE01",
+  "t": 3,
+  "q": "A continuous footing runs 120 linear feet and is 2 ft wide by 1 ft deep. Including a 5% waste allowance, how many cubic yards of concrete are needed, to the nearest tenth?",
+  "o": [
+   "9.3 cubic yards",
+   "8.9 cubic yards",
+   "12.6 cubic yards",
+   "10.0 cubic yards"
+  ],
+  "e": "Volume = 120 × 2 × 1 = 240 cu ft. 240 ÷ 27 = 8.89 cu yd. With 5% waste: 8.89 × 1.05 = 9.33, or 9.3 cu yd.",
+  "r": "Common practice (quantity takeoff)"
+ },
+ {
+  "id": "NVE02",
+  "t": 3,
+  "q": "A three-person tile crew costs $1,560 per day including wages and burden and installs 400 square feet per day. What is the labor unit cost per square foot?",
+  "o": [
+   "$3.90",
+   "$5.20",
+   "$1.30",
+   "$4.33"
+  ],
+  "e": "Labor unit cost = crew cost per day ÷ daily production = $1,560 ÷ 400 sq ft = $3.90 per sq ft. For a 6,000 sq ft floor this is 6,000 × $3.90 = $23,400 of labor.",
+  "r": "Common practice (unit pricing)"
+ },
+ {
+  "id": "NVE03",
+  "t": 3,
+  "q": "A carpenter earns a base wage of $32.00 per hour. The employer pays FICA of 7.65%, combined unemployment taxes of 3.35%, workers' compensation of 8% and liability insurance of 1%, all on wages. What is the burdened hourly labor cost?",
+  "o": [
+   "$38.40",
+   "$34.45",
+   "$40.32",
+   "$35.20"
+  ],
+  "e": "Total burden = 7.65% + 3.35% + 8% + 1% = 20%. Burdened rate = $32.00 × 1.20 = $38.40. Employer FICA is 6.2% Social Security + 1.45% Medicare = 7.65% (IRS Topic 751).",
+  "r": "IRS Tax Topic 751; common practice (labor burden)"
+ },
+ {
+  "id": "NVE04",
+  "t": 3,
+  "q": "A bid has direct costs of $400,000. The estimator adds a 5% contingency on direct cost, then 10% overhead on the subtotal, then 8% profit on everything above. What is the bid price?",
+  "o": [
+   "$498,960",
+   "$492,000",
+   "$484,000",
+   "$475,200"
+  ],
+  "e": "Step 1: $400,000 × 1.05 = $420,000. Step 2: $420,000 × 1.10 = $462,000. Step 3: $462,000 × 1.08 = $498,960. Adding the percentages simply (23% × $400,000 = $492,000) understates the price because each markup is applied to a larger base.",
+  "r": "Common practice (bid markup)"
+ },
+ {
+  "id": "NVE05",
+  "t": 3,
+  "q": "On a federal construction contract that requires a bid guarantee, what amount must the guarantee be under the Federal Acquisition Regulation?",
+  "o": [
+   "At least 20% of the bid price, but not more than $3 million",
+   "Exactly 5% of the bid price",
+   "At least 10% of the bid price, with no dollar cap",
+   "100% of the bid price"
+  ],
+  "e": "48 CFR 28.101-2(b) states the bid guarantee amount shall be at least 20 percent of the bid price but shall not exceed $3 million. Many private and state owners use a lower percentage set in their bid documents.",
+  "r": "48 CFR (FAR) 28.101-2(b)"
+ },
+ {
+  "id": "NVE06",
+  "t": 3,
+  "q": "Right after bid opening, a low bidder finds that its electrical subtotal of $148,000 was entered on the summary sheet as $48,000. What is the generally accepted way to seek relief?",
+  "o": [
+   "Promptly notify the owner in writing, with original worksheets proving the clerical error",
+   "Quietly raise the price when the owner sends the contract",
+   "Sign the contract as written and then submit a change order for the missing $100,000",
+   "Refuse to sign and let the bid bond cover the owner's loss"
+  ],
+  "e": "Owners and courts generally allow withdrawal (and sometimes correction) only for a clear clerical or arithmetic mistake, not an error of judgment, and only if the bidder gives prompt notice with convincing evidence such as original worksheets. A change order cannot be used to fix a bid mistake, and refusing to sign without relief risks the bid bond.",
+  "r": "Common practice (bid mistakes)"
+ },
+ {
+  "id": "NVE07",
+  "t": 3,
+  "q": "A unit-price contract lists rock excavation at an estimated 5,000 cubic yards at $14.00 per cubic yard. The measured quantity actually excavated is 5,600 cubic yards, and the contract has no clause adjusting the unit price for quantity changes. How much is the contractor paid for this item?",
+  "o": [
+   "$78,400",
+   "$70,000",
+   "$8,400",
+   "$74,200"
+  ],
+  "e": "Under a unit-price contract, payment = actual measured quantity × unit price = 5,600 × $14.00 = $78,400. The 5,000 cu yd figure is only an estimate used to compare bids; in a lump-sum contract the price would stay fixed instead.",
+  "r": "Common practice (unit-price contracts)"
+ },
+ {
+  "id": "NVE08",
+  "t": 3,
+  "q": "Bid documents require bidders to acknowledge all addenda on the bid form. A bidder prices the work correctly but forgets to list Addendum No. 2 on its form. What is the main risk?",
+  "o": [
+   "The owner may reject the bid as nonresponsive",
+   "The addendum is automatically void for every bidder",
+   "The bidder may add the addendum cost after award",
+   "The owner must delay bid opening by one week"
+  ],
+  "e": "Acknowledging addenda shows the bidder agreed to the changed documents. A missing acknowledgment can make the bid nonresponsive, and many owners will reject it, especially if the addendum affected price, quantity or quality. Some owners may waive it only as a minor informality.",
+  "r": "Common practice (bidding procedures)"
+ },
+ {
+  "id": "NVC01",
+  "t": 4,
+  "q": "A Nevada residential contractor without a $100,000 consumer bond signs an $8,500 contract to remodel an owner-occupied single-family home. What is the largest down payment or deposit it may collect?",
+  "o": [
+   "$850",
+   "$1,000",
+   "$2,125",
+   "$4,250"
+  ],
+  "e": "NRS 624.970(2)(g) caps the down payment at $1,000 or 10 percent of the contract price, whichever is less. 10% x $8,500 = $850, which is less than $1,000, so $850 is the maximum.",
+  "r": "NRS 624.970(2)(g)"
+ },
+ {
+  "id": "NVC02",
+  "t": 4,
+  "q": "Under NRS 624.970, which item must appear in a Nevada contract for residential improvements to an existing single-family home?",
+  "o": [
+   "The contractor's license number and monetary limit",
+   "The contractor's annual gross revenue",
+   "The owner's Social Security number",
+   "The names of all suppliers the contractor has used in the past year"
+  ],
+  "e": "NRS 624.970(2) lists mandatory contents, including the contractor's name, address and license number with its monetary limit, the owner and property information, a description of the work, the total price and the down payment terms.",
+  "r": "NRS 624.970(2)(a)"
+ },
+ {
+  "id": "NVC03",
+  "t": 4,
+  "q": "On a Nevada private commercial project, the owner and prime contractor have only an oral agreement with no payment schedule. How soon after the prime contractor submits a payment request must the owner pay?",
+  "o": [
+   "Within 21 days",
+   "Within 10 days",
+   "Within 30 days",
+   "Within 45 days after the request"
+  ],
+  "e": "NRS 624.609 requires the owner to pay on the schedule in a written agreement, or, if there is no schedule or the agreement is oral, within 21 days after the prime contractor submits a request for payment.",
+  "r": "NRS 624.609"
+ },
+ {
+  "id": "NVC04",
+  "t": 4,
+  "q": "A Nevada prime contractor on a private commercial job submits a $60,000 progress payment request. What is the maximum retention the owner may withhold from this payment?",
+  "o": [
+   "$3,000",
+   "$6,000",
+   "$1,500",
+   "$9,000"
+  ],
+  "e": "NRS 624.609 limits retention to 5 percent of the amount of the payment. 5% x $60,000 = $3,000.",
+  "r": "NRS 624.609"
+ },
+ {
+  "id": "NVC05",
+  "t": 4,
+  "q": "A Nevada subcontract contains a payment schedule. The prime contractor receives the owner's payment covering the subcontractor's work. By when must the prime pay the subcontractor?",
+  "o": [
+   "On the scheduled date or within 10 days after receiving payment, whichever is earlier",
+   "Within 30 days after receiving payment from the owner",
+   "Within 45 days after the 25th day of the month",
+   "Only after the entire project is accepted by the owner and the final retention has been released"
+  ],
+  "e": "NRS 624.624 requires a higher-tiered contractor with a payment schedule to pay the lower-tiered subcontractor on the date in the schedule or within 10 days after the higher-tiered contractor receives payment, whichever is earlier.",
+  "r": "NRS 624.624"
+ },
+ {
+  "id": "NVC06",
+  "t": 4,
+  "q": "A Nevada prime contractor on a private commercial job is not paid as required by NRS 624.609. What must it do before it may stop work?",
+  "o": [
+   "Give the owner written notice at least 10 days before stopping work",
+   "Give the owner oral notice at least 24 hours before stopping work",
+   "Record a notice of lien and wait 30 days",
+   "Obtain a written order from the Contractors Board allowing it to stop work on the project"
+  ],
+  "e": "NRS 624.610 lets the prime contractor stop work for nonpayment after giving written notice at least 10 days before stopping. It may then terminate the agreement after giving written notice at least 15 days before terminating.",
+  "r": "NRS 624.610"
+ },
+ {
+  "id": "NVC07",
+  "t": 4,
+  "q": "A construction contract states that the contractor will pay the owner $500 for each calendar day the project finishes late. What is this clause called?",
+  "o": [
+   "A liquidated damages clause",
+   "A retainage clause",
+   "A no-damages-for-delay clause",
+   "An indemnification clause"
+  ],
+  "e": "Common practice/general contract law: liquidated damages are a sum agreed in advance as a reasonable estimate of the owner's loss for each day of delay. Courts generally enforce them when actual damages are hard to measure and the amount is not a penalty.",
+  "r": "Common practice (general contract principles)"
+ },
+ {
+  "id": "NVT01",
+  "t": 5,
+  "q": "For Nevada sales and use tax, how is a construction contractor treated when it buys materials that it installs to improve real property?",
+  "o": [
+   "As the consumer of the materials, so it pays tax on its purchases",
+   "As a retailer that must collect sales tax from the owner on the full contract price",
+   "As exempt, because real property improvements are not taxable",
+   "As a wholesaler that pays tax only on its labor charges"
+  ],
+  "e": "Under NAC 372.200, as explained in the Nevada Department of Taxation construction guide, a construction contractor is the consumer of the tangible personal property it uses to improve real property and must pay tax on those material purchases.",
+  "r": "NAC 372.200 (NV Dept. of Taxation construction guide)"
+ },
+ {
+  "id": "NVT02",
+  "t": 5,
+  "q": "A Nevada contractor buys materials in another state, pays that state's sales tax at a rate lower than Nevada's, and ships them to a Nevada job. What Nevada tax does it owe?",
+  "o": [
+   "Use tax equal to the difference between Nevada's rate and the rate paid",
+   "Nothing, because tax was already paid to another state",
+   "Full Nevada use tax with no credit for the other state's tax",
+   "Nevada sales tax on the entire contract price billed to the owner, including labor"
+  ],
+  "e": "Materials bought outside Nevada and used on a Nevada job are subject to Nevada use tax (NRS 372.185). NAC 372.055 allows a credit for sales tax legitimately paid to another state on the same purchase, so when that state's rate is lower, only the difference is owed to Nevada.",
+  "r": "NRS 372.185; NAC 372.055 (NV Dept. of Taxation construction guide)"
+ },
+ {
+  "id": "NVT03",
+  "t": 5,
+  "q": "A Nevada general business employer pays $182,000 in gross wages in a calendar quarter and $21,500 in employer-paid health care costs. Using the 1.17% Modified Business Tax rate and the $50,000 quarterly threshold, what MBT is due for the quarter?",
+  "o": [
+   "$1,292.85",
+   "$2,129.40",
+   "$1,877.85",
+   "$1,544.40"
+  ],
+  "e": "Per the MBT general business return: net wages = $182,000 - $21,500 = $160,500; taxable wages = $160,500 - $50,000 = $110,500; tax = $110,500 x 0.0117 = $1,292.85.",
+  "r": "NRS 363B.110, 363B.115; NRS 360.203; NV MBT General Business return (TAX F003)"
+ },
+ {
+  "id": "NVT04",
+  "t": 5,
+  "q": "Which business must file a Nevada Commerce Tax return?",
+  "o": [
+   "One whose Nevada gross revenue for the taxable year exceeds $4,000,000",
+   "Every business holding a Nevada contractor's license",
+   "One whose Nevada gross revenue for the taxable year exceeds $1,000,000",
+   "Only corporations with more than 50 employees working in Nevada during the taxable year"
+  ],
+  "e": "The Department of Taxation states that each business entity whose Nevada gross revenue in a taxable year (ending June 30) exceeds $4,000,000 must file the Commerce Tax return; there is no filing requirement at $4,000,000 or less. The return is generally due August 14.",
+  "r": "NV Dept. of Taxation Commerce Tax FAQ (NRS 363C)"
+ },
+ {
+  "id": "NVT05",
+  "t": 5,
+  "q": "An employee of a Nevada contractor earns $4,200 in gross wages for a pay period and has not reached the Social Security wage base. How much Social Security and Medicare tax must the employer withhold from the employee's pay?",
+  "o": [
+   "$321.30",
+   "$642.60",
+   "$260.40",
+   "$37.80"
+  ],
+  "e": "The employee share of FICA is 6.2% Social Security plus 1.45% Medicare = 7.65%. $4,200 x 0.0765 = $321.30. The employer pays a matching $321.30 separately.",
+  "r": "IRS Tax Topic 751"
+ },
+ {
+  "id": "NVT06",
+  "t": 5,
+  "q": "A contractor has 6 employees, each paid more than $7,000 during the year, and it qualifies for the full 5.4% credit for state unemployment tax. What is its annual federal unemployment (FUTA) tax?",
+  "o": [
+   "$252",
+   "$2,520",
+   "$42",
+   "$420"
+  ],
+  "e": "FUTA is 6.0% on the first $7,000 of each employee's wages; with the maximum 5.4% credit the net rate is 0.6%. 6 x $7,000 x 0.006 = $252. FUTA is paid by the employer, not withheld from employees.",
+  "r": "IRS Tax Topic 759"
+ },
+ {
+  "id": "NVW01",
+  "t": 6,
+  "q": "A Nevada employee is paid less than 1½ times the state minimum wage and has no agreement to work four 10-hour days. Under Nevada law, when is this employee owed overtime?",
+  "o": [
+   "For hours over 8 in a workday or over 40 in a scheduled week",
+   "Only for hours over 40 in a scheduled week",
+   "Only for hours over 10 in a workday",
+   "For hours over 8 in a workday only if the week exceeds 40 hours"
+  ],
+  "e": "NRS 608.018(1) requires 1½ times the regular rate for an employee paid less than 1½ times the minimum wage who works more than 40 hours in a scheduled week or more than 8 hours in a workday, unless by mutual agreement the employee works a scheduled 10 hours a day for 4 days. Federal FLSA has no daily overtime rule.",
+  "r": "NRS 608.018(1)"
+ },
+ {
+  "id": "NVW02",
+  "t": 6,
+  "q": "A Nevada laborer earns $16.00 per hour, which is less than 1½ times the state minimum wage, and has no 4x10 agreement. This week the laborer works 10, 10, 8, 6 and 6 hours (40 hours total). What are the gross wages for the week?",
+  "o": [
+   "$672.00",
+   "$640.00",
+   "$704.00",
+   "$656.00"
+  ],
+  "e": "Under NRS 608.018(1), hours over 8 in a day earn overtime: 2 + 2 = 4 overtime hours. Straight time 36 x $16 = $576; overtime 4 x $24 = $96; total $672. Under the FLSA alone the pay would be $640 because the week did not exceed 40 hours.",
+  "r": "NRS 608.018(1)"
+ },
+ {
+  "id": "NVW03",
+  "t": 6,
+  "q": "A Nevada contractor fires an employee on a Tuesday. When are the employee's earned and unpaid wages due?",
+  "o": [
+   "Immediately upon discharge",
+   "On the next regular payday",
+   "Within 7 days after discharge",
+   "Within 30 days after discharge"
+  ],
+  "e": "NRS 608.020 makes wages earned and unpaid at the time of discharge due and payable immediately. If not paid, NRS 608.040 continues the wages as a penalty until paid or for 30 days, whichever is less.",
+  "r": "NRS 608.020; NRS 608.040"
+ },
+ {
+  "id": "NVW04",
+  "t": 6,
+  "q": "A Nevada employee quits. When must the employer pay the employee's final wages?",
+  "o": [
+   "On the next regular payday or 7 days after quitting, whichever is earlier",
+   "Immediately at the time the employee quits",
+   "Within 30 days after the employee quits",
+   "On the next regular payday, however many days away that payday happens to be"
+  ],
+  "e": "NRS 608.030 requires wages of an employee who resigns or quits to be paid by the day the employee would regularly be paid or 7 days after the employee resigns or quits, whichever is earlier.",
+  "r": "NRS 608.030"
+ },
+ {
+  "id": "NVW05",
+  "t": 6,
+  "q": "Nevada's prevailing wage provisions in NRS 338.020 to 338.090 do not apply to a contract for a public work whose estimated cost is below what amount?",
+  "o": [
+   "$100,000",
+   "$25,000",
+   "$250,000",
+   "$1,000,000"
+  ],
+  "e": "NRS 338.080 states that NRS 338.020 to 338.090 do not apply to any contract for a public work whose estimated cost is less than $100,000, and a unit of a project may not be separated from the total project to get under that amount.",
+  "r": "NRS 338.080"
+ },
+ {
+  "id": "NVW06",
+  "t": 6,
+  "q": "A contractor hires a new worker who starts on Monday. Under federal rules, by when must the employer complete Section 2 of Form I-9?",
+  "o": [
+   "Within 3 business days after the employee's first day of work",
+   "By the end of the employee's first 30 days",
+   "Before the job offer is made",
+   "Within 90 days after the employee's first day of work"
+  ],
+  "e": "The employee completes Section 1 by the first day of employment. The employer must examine the documents and complete Section 2 within 3 business days after the first day of employment, so on or before Thursday for a Monday start.",
+  "r": "USCIS Handbook for Employers M-274, Section 4.0; 8 CFR 274a.2(b)(1)(ii)"
+ },
+ {
+  "id": "NVS01",
+  "t": 7,
+  "q": "A contractor learns on Monday that an employee's work-related injury is recordable. Under OSHA recordkeeping rules, how soon must the case be entered on the OSHA 300 Log and the 301 Incident Report?",
+  "o": [
+   "Within 7 calendar days",
+   "Within 24 hours",
+   "Within 30 calendar days",
+   "By February 1 of the next year"
+  ],
+  "e": "29 CFR 1904.29(b)(3) requires each recordable injury or illness to be entered on the OSHA 300 Log and 301 Incident Report within seven calendar days of receiving information that it occurred.",
+  "r": "29 CFR 1904.29(b)(3)"
+ },
+ {
+  "id": "NVS02",
+  "t": 7,
+  "q": "How long must an employer keep its OSHA 300 Logs, annual summaries and 301 Incident Reports?",
+  "o": [
+   "5 years after the end of the calendar year they cover",
+   "3 years from the date of each injury",
+   "1 year after the summary is posted",
+   "For as long as the injured employee continues to work for the same employer"
+  ],
+  "e": "29 CFR 1904.33(a) requires these records to be kept for five years following the end of the calendar year they cover. During that time the 300 Log must be updated for newly discovered cases and changes in classification.",
+  "r": "29 CFR 1904.33"
+ },
+ {
+  "id": "NVS03",
+  "t": 7,
+  "q": "A worker injured on a jobsite dies 45 days after the incident. The death results from the work-related injury. What does OSHA require of the employer?",
+  "o": [
+   "Record the death in its injury records, but it need not report it to OSHA",
+   "Report the death to OSHA within 8 hours of learning of it",
+   "Report the death to OSHA within 24 hours of learning of it",
+   "Report the death to OSHA within 7 days of learning of it"
+  ],
+  "e": "29 CFR 1904.39(b)(6) requires a fatality to be reported to OSHA only if it occurs within 30 days of the work-related incident. The event must still be recorded on the injury and illness records if the employer is required to keep them.",
+  "r": "29 CFR 1904.39(b)(6)"
+ },
+ {
+  "id": "NVS04",
+  "t": 7,
+  "q": "A small contractor had no more than 8 employees at any time during the last calendar year. OSHA has not asked it in writing to keep records. What are its OSHA injury recordkeeping and reporting duties?",
+  "o": [
+   "It need not keep OSHA injury logs, but it must still report fatalities and severe injuries",
+   "It must keep the OSHA 300 Log but need not post the 300A summary",
+   "It is fully exempt from both OSHA recordkeeping and OSHA reporting until it reaches 11 employees",
+   "It must keep all records only for injuries that cause lost workdays"
+  ],
+  "e": "Under 29 CFR 1904.1(a)(1), a company with 10 or fewer employees at all times during the last calendar year does not have to keep OSHA injury and illness records unless OSHA or BLS asks in writing. All employers covered by the OSH Act must still report fatalities, in-patient hospitalizations, amputations and losses of an eye under 1904.39.",
+  "r": "29 CFR 1904.1(a)(1); 1904.39"
+ },
+ {
+  "id": "NVS05",
+  "t": 7,
+  "q": "A drywall subcontractor begins using a new solvent-based adhesive that its crew has never been trained on. Under OSHA's Hazard Communication standard, when must the employer train the crew on this chemical's hazards?",
+  "o": [
+   "When the new chemical hazard is introduced into their work area",
+   "Within 90 days after the product first arrives on the site",
+   "Only after an employee reports a symptom",
+   "At the next annual safety meeting"
+  ],
+  "e": "29 CFR 1910.1200(h)(1), adopted for construction by 1926.59, requires effective information and training at the time of initial assignment and whenever a new chemical hazard the employees have not been trained on is introduced into their work area.",
+  "r": "29 CFR 1910.1200(h)(1); 1926.59"
+ },
+ {
+  "id": "NVS06",
+  "t": 7,
+  "q": "A contractor is paid to remodel a kitchen in a house built in 1968 and will remove about 30 square feet of painted wall. No lead testing has been done. Under EPA's Renovation, Repair and Painting rule, what applies?",
+  "o": [
+   "The work must be done by an EPA-certified firm using lead-safe work practices",
+   "The job is exempt as minor repair and maintenance",
+   "Lead rules apply only if a child under age 6 lives in the house or visits it regularly",
+   "Only an exterior job of this size would be covered"
+  ],
+  "e": "The RRP rule (40 CFR 745 Subpart E) covers renovations for compensation in target housing, which is housing built before 1978. 'Minor repair and maintenance' is limited to 6 sq ft or less of painted surface per room inside (20 sq ft outside), so removing 30 sq ft indoors is a covered renovation needing a certified firm and lead-safe practices.",
+  "r": "40 CFR 745.82(a), 745.83, 745.103"
+ },
+ {
+  "id": "NVR01",
+  "t": 8,
+  "q": "A contractor's own carpenter falls from a ladder and breaks an arm on the job. Which insurance coverage normally pays the carpenter's medical bills and part of the lost wages?",
+  "o": [
+   "Workers' compensation",
+   "Commercial general liability",
+   "Builder's risk",
+   "Commercial umbrella liability"
+  ],
+  "e": "Workers' compensation pays medical costs and wage-loss benefits to the employer's own employees for work-related injuries. Commercial general liability normally excludes injury to the insured's own employees; that exposure is handled by workers' compensation and employer's liability coverage.",
+  "r": "Common practice (insurance types)"
+ },
+ {
+  "id": "NVR02",
+  "t": 8,
+  "q": "A contractor's truck causes a crash, and the court awards $2,500,000 to the injured driver. The contractor carries business auto liability of $1,000,000 per accident and a $5,000,000 umbrella policy that sits over the auto policy. How much does the umbrella pay?",
+  "o": [
+   "$1,500,000",
+   "$2,500,000",
+   "$1,000,000",
+   "$0"
+  ],
+  "e": "An umbrella (or excess) policy pays above the limits of the underlying policies it lists, such as auto, general liability and employer's liability. The auto policy pays its $1,000,000 limit first; the umbrella pays the remaining $2,500,000 − $1,000,000 = $1,500,000.",
+  "r": "Common practice (umbrella/excess liability)"
+ },
+ {
+  "id": "NVR03",
+  "t": 8,
+  "q": "A subcontractor gives the GC a certificate of insurance showing a commercial general liability policy. What does the certificate by itself do?",
+  "o": [
+   "Shows the coverage in force on the date issued, without changing the policy",
+   "Adds the GC as an additional insured under the subcontractor's general liability policy",
+   "Guarantees the policy cannot be canceled before the job ends",
+   "Makes the insurer liable for any claim the GC suffers"
+  ],
+  "e": "A certificate of insurance is an information document: it summarizes coverages and limits as of its issue date and usually says it confers no rights and does not amend, extend or alter the policy. Only an endorsement to the policy, such as an additional insured endorsement, changes coverage.",
+  "r": "Common practice (certificates of insurance)"
+ },
+ {
+  "id": "NVR04",
+  "t": 8,
+  "q": "A surety pays $200,000 to finish a job after its contractor-principal defaults on a performance bond. What is the key difference from an insurance claim payment?",
+  "o": [
+   "The surety can recover the $200,000 from the contractor and its indemnitors",
+   "The surety has no right to be repaid by anyone",
+   "The owner must repay the surety after the job is complete",
+   "The contractor's general liability insurance carrier repays the surety automatically after closeout"
+  ],
+  "e": "A surety bond is a three-party credit guarantee: the surety backs the contractor's promise to the owner, and the contractor (and usually its owners, through a general indemnity agreement) must reimburse the surety for any loss. Insurance, by contrast, pools risk and the insurer does not expect to be repaid by its insured.",
+  "r": "Common practice (surety bonds vs. insurance)"
+ },
+ {
+  "id": "NVR05",
+  "t": 8,
+  "q": "A GC requires every subcontractor to carry specified insurance and to sign an indemnity clause covering claims from the sub's work. Which risk management technique is this?",
+  "o": [
+   "Risk transfer",
+   "Risk avoidance",
+   "Risk retention",
+   "Risk acceptance by self-insurance"
+  ],
+  "e": "Shifting the financial consequences of a risk to another party by contract (indemnity, insurance requirements, bonds) is risk transfer. Avoidance means not doing the risky activity at all; retention or self-insurance means the company keeps the loss itself, for example through deductibles.",
+  "r": "Common practice (risk management techniques)"
+ },
+ {
+  "id": "NVN01",
+  "t": 9,
+  "q": "A Nevada material supplier sells to a subcontractor and gives the owner a notice of right to lien on June 20. For which deliveries does the supplier keep lien rights?",
+  "o": [
+   "Materials furnished in the 31 days before June 20 and all materials after",
+   "Only materials furnished after June 20",
+   "All materials furnished since the start of the project",
+   "Materials furnished in the 90 days before June 20 and all materials furnished after"
+  ],
+  "e": "NRS 108.245 requires lien claimants other than labor-only claimants and those who contract directly with the owner to deliver a notice of right to lien. The lien covers materials or work furnished in the 31 days before the notice is given and everything furnished afterward.",
+  "r": "NRS 108.245(1), (5), (6)"
+ },
+ {
+  "id": "NVN02",
+  "t": 9,
+  "q": "On a Nevada commercial project, the owner records a valid notice of completion on March 4, 2026. A subcontractor that last worked on the project in February must record its notice of lien no later than what date?",
+  "o": [
+   "April 13, 2026",
+   "April 3, 2026",
+   "June 2, 2026",
+   "September 4, 2026"
+  ],
+  "e": "NRS 108.226(1)(b): when a valid notice of completion is recorded and served as NRS 108.228 requires, the lien claimant must record its notice of lien within 40 days after the notice of completion is recorded, instead of the usual 90 days. Count calendar days, starting the day after recording: March 5–31 = 27 days, April 1–13 = 13 days, 27 + 13 = 40, so the deadline is Monday, April 13, 2026. (On residential work, a 15-day notice of intent to lien must also be served first.)",
+  "r": "NRS 108.226(1)(b); NRS 108.228"
+ },
+ {
+  "id": "NVN03",
+  "t": 9,
+  "q": "A Nevada contractor records a notice of lien. How long does the lien bind the property if the contractor does not start an action to enforce it?",
+  "o": [
+   "6 months after the date of recording",
+   "90 days after the date of recording",
+   "1 year after the date of recording",
+   "2 years after the date of recording the lien"
+  ],
+  "e": "NRS 108.233(1) provides that a lien does not bind the property for longer than 6 months after the notice of lien is recorded unless proceedings to enforce it are commenced within that time. The lien must also be served on the owner within 30 days after recording (NRS 108.227).",
+  "r": "NRS 108.233(1)"
+ },
+ {
+  "id": "NVN04",
+  "t": 9,
+  "q": "A Nevada owner wants to release a recorded mechanic's lien with a lienable amount of $84,000 by recording a surety bond. What is the required bond amount?",
+  "o": [
+   "$126,000",
+   "$84,000",
+   "$168,000",
+   "$105,000"
+  ],
+  "e": "NRS 108.2415(1) requires a surety bond equal to 1.5 times the lienable amount in the notice of lien. $84,000 x 1.5 = $126,000.",
+  "r": "NRS 108.2415(1)"
+ },
+ {
+  "id": "NVP01",
+  "t": 10,
+  "q": "A schedule has these activities (duration in days; predecessors): A 3 (none), B 5 (A), C 2 (A), D 4 (B), E 3 (C), F 2 (D and E). What is the free float of activity C?",
+  "o": [
+   "0 days",
+   "4 days",
+   "2 days",
+   "3 days"
+  ],
+  "e": "Forward pass: A 0–3, B 3–8, C 3–5, D 8–12, E 5–8, F 12–14. Free float of C = early start of its successor E (day 5) − early finish of C (day 5) = 0. C has 4 days of total float (late start 7 − early start 3), but all of it is shared with E, so delaying C delays E's early start.",
+  "r": "Common practice (CPM scheduling)"
+ },
+ {
+  "id": "NVP02",
+  "t": 10,
+  "q": "In a contractor's schedule of values, early activities such as mobilization and site work are priced well above their real cost, and later finish items are priced low. What is this practice called, and how do owners usually respond?",
+  "o": [
+   "Front-loading; the architect or owner may reject the schedule of values",
+   "Value engineering; the owner must share the savings",
+   "Unit pricing; payment for each line item is then based on actual measured quantities",
+   "Fast-tracking; the owner must shorten the retainage period"
+  ],
+  "e": "The schedule of values divides the contract sum among parts of the work and is the basis for checking progress payment requests. Front-loading collects money ahead of the value of work done, which leaves the owner exposed if the contractor defaults, so the architect or owner may require the values to be corrected.",
+  "r": "Common practice (schedule of values)"
+ },
+ {
+  "id": "NVP03",
+  "t": 10,
+  "q": "The owner directs a change in the work, but the owner and contractor cannot agree on the price or time adjustment. Under AIA-style general conditions, which document lets the work proceed while the adjustment is decided later?",
+  "o": [
+   "A construction change directive",
+   "A change order signed by both parties",
+   "A request for information",
+   "An addendum"
+  ],
+  "e": "A change order requires agreement of owner, contractor and architect on scope, cost and time. When they cannot agree, a construction change directive (signed by owner and architect) orders the change so work continues, and the cost and time adjustment is determined later by the method stated in the contract.",
+  "r": "Common practice (AIA-style change procedures)"
+ },
+ {
+  "id": "NVP04",
+  "t": 10,
+  "q": "Under typical AIA-style contracts, which period usually begins on the date of substantial completion?",
+  "o": [
+   "The contractor's one-year correction period for defective work",
+   "The period for bidding the next phase",
+   "The period for submitting shop drawings",
+   "The builder's risk insurance coverage period"
+  ],
+  "e": "In commonly used AIA-style general conditions, the contractor's correction period (often called the one-year warranty) generally runs one year from the date of substantial completion, and the owner may begin occupancy then. Final completion follows once punch list items are done and closeout documents are delivered.",
+  "r": "Common practice (AIA-style closeout)"
+ }
+]

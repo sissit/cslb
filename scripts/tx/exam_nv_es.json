@@ -1,0 +1,736 @@
+{
+ "areas": {
+  "1": "Administración financiera",
+  "2": "Licencias",
+  "3": "Estimación y licitación",
+  "4": "Contratos",
+  "5": "Leyes fiscales",
+  "6": "Leyes laborales",
+  "7": "Medio ambiente y seguridad",
+  "8": "Gestión de riesgos",
+  "9": "Ley de gravámenes",
+  "10": "Gestión de proyectos"
+ },
+ "q": {
+  "NVF01": {
+   "q": "Un contratista tiene activos corrientes de $500,000 y pasivos corrientes de $250,000. Usa $50,000 en efectivo para pagar facturas vencidas de proveedores. ¿Cuál es la razón corriente (current ratio) después del pago?",
+   "o": [
+    "2.25",
+    "2.00",
+    "1.80",
+    "2.50"
+   ],
+   "e": "Razón corriente = activos corrientes ÷ pasivos corrientes. Antes: $500,000 ÷ $250,000 = 2.00. Pagar $50,000 de cuentas por pagar reduce los dos lados: $450,000 ÷ $200,000 = 2.25. El capital de trabajo sigue en $250,000, pero la razón sube porque estaba por encima de 1."
+  },
+  "NVF02": {
+   "q": "El balance general de un contratista muestra activos totales de $1,500,000 y pasivos totales de $900,000. ¿Cuál es su razón de deuda a capital (debt-to-equity)?",
+   "o": [
+    "1.5",
+    "0.6",
+    "0.4",
+    "2.5"
+   ],
+   "e": "Capital contable de los dueños = activos − pasivos = $1,500,000 − $900,000 = $600,000. Deuda a capital = pasivos totales ÷ capital contable = $900,000 ÷ $600,000 = 1.5. Los prestamistas y las afianzadoras ven una razón más alta como mayor dependencia del dinero prestado."
+  },
+  "NVF03": {
+   "q": "En el balance general de un contratista, ¿dónde aparece normalmente el monto de 'facturación en exceso de costos y ganancias estimadas' (billings in excess of costs and estimated earnings) de los contratos sin terminar?",
+   "o": [
+    "Como pasivo corriente",
+    "Como activo corriente",
+    "Como ingreso en el estado de resultados",
+    "Como parte del capital contable de los dueños"
+   ],
+   "e": "La facturación en exceso (sobrefacturación, overbilling) significa que el contratista ha facturado más de lo que ha ganado a la fecha, así que le debe trabajo al dueño. Se reporta como pasivo corriente. Lo contrario, costos y ganancias estimadas en exceso de la facturación (subfacturación, underbilling), es un activo corriente."
+  },
+  "NVF04": {
+   "q": "Un contrato a precio fijo de $1,200,000 tiene costos totales estimados de $900,000. Los costos a la fecha son $360,000. Usando el método de porcentaje de avance por costo a costo (cost-to-cost), ¿cuánta ganancia bruta se ha ganado a la fecha?",
+   "o": [
+    "$120,000",
+    "$300,000",
+    "$60,000",
+    "$144,000"
+   ],
+   "e": "Porcentaje de avance = $360,000 ÷ $900,000 = 40%. Ganancia bruta total estimada = $1,200,000 − $900,000 = $300,000. Ganancia bruta ganada a la fecha = 40% × $300,000 = $120,000 (ingreso ganado $480,000 − costos $360,000)."
+  },
+  "NVF05": {
+   "q": "Con el método contable de contrato terminado (completed-contract), ¿cuándo reconoce un contratista los ingresos y la ganancia de un trabajo de largo plazo?",
+   "o": [
+    "Cuando el contrato se termina o queda sustancialmente terminado",
+    "En montos mensuales iguales durante la duración programada",
+    "Cada vez que recibe un pago parcial",
+    "En proporción a los costos incurridos en cada período, medidos contra los costos totales estimados"
+   ],
+   "e": "El método de contrato terminado difiere todos los ingresos y la ganancia (y los costos relacionados) hasta que el trabajo se termina. Reconocer los ingresos en proporción a los costos incurridos es el método de porcentaje de avance. El método de contrato terminado puede producir grandes cambios en la renta reportada de un año a otro."
+  },
+  "NVF06": {
+   "q": "Un estimador agrega un recargo (markup) de 25% al costo total de un trabajo. ¿Qué margen de ganancia bruta, como porcentaje del precio de venta, produce esto?",
+   "o": [
+    "20%",
+    "25%",
+    "33%",
+    "18%"
+   ],
+   "e": "Con costo = 100, precio = 100 × 1.25 = 125. Margen = ganancia ÷ precio = 25 ÷ 125 = 20%. El recargo se basa en el costo; el margen se basa en el precio, así que la misma ganancia en dólares siempre es un porcentaje menor del precio."
+  },
+  "NVF07": {
+   "q": "Los gastos generales anuales de un contratista son de $480,000 y el dueño de la empresa quiere una ganancia neta de $120,000 en el año. Sus trabajos dejan en promedio una ganancia bruta de 20% (ingresos menos costos directos de obra). ¿Qué ingresos anuales necesita?",
+   "o": [
+    "$3,000,000",
+    "$2,400,000",
+    "$720,000",
+    "$3,600,000"
+   ],
+   "e": "La ganancia bruta debe cubrir los gastos generales más la ganancia deseada: $480,000 + $120,000 = $600,000. Ingresos necesarios = $600,000 ÷ 0.20 = $3,000,000. Con ingresos de $2,400,000 solo llegaría al punto de equilibrio ($480,000 ÷ 0.20)."
+  },
+  "NVF08": {
+   "q": "Un contratista compra un minicargador (skid steer) de $60,000 con una vida útil de 5 años y usa el método de saldo doblemente decreciente (double-declining-balance), sin tomar en cuenta el valor de rescate hasta los últimos años. ¿Cuál es el gasto por depreciación del año 2?",
+   "o": [
+    "$14,400",
+    "$12,000",
+    "$24,000",
+    "$9,600"
+   ],
+   "e": "Tasa de saldo doblemente decreciente = 2 ÷ 5 = 40% del valor en libros. Año 1: 40% × $60,000 = $24,000, quedan $36,000. Año 2: 40% × $36,000 = $14,400. En línea recta serían $12,000 cada año."
+  },
+  "NVF09": {
+   "q": "En el año, un contratista reporta una renta neta de $80,000 y depreciación de $30,000. Las cuentas por cobrar aumentaron $50,000 y las cuentas por pagar aumentaron $10,000. Usando el método indirecto, ¿cuál es el flujo de efectivo de las actividades de operación?",
+   "o": [
+    "$70,000",
+    "$110,000",
+    "$90,000",
+    "$50,000"
+   ],
+   "e": "Empiece con la renta neta de $80,000. Sume la depreciación (no es efectivo) +$30,000. Un aumento de las cuentas por cobrar usa efectivo −$50,000. Un aumento de las cuentas por pagar mantiene efectivo en la empresa +$10,000. $80,000 + $30,000 − $50,000 + $10,000 = $70,000."
+  },
+  "NVF10": {
+   "q": "En un sistema contable de costos por trabajo (job cost), ¿qué costo se debe cargar directamente al registro de costos del Trabajo 18?",
+   "o": [
+    "La renta de una plataforma de tijera (scissor lift) entregada solo en la obra del Trabajo 18",
+    "La renta mensual de la oficina principal de la empresa",
+    "El salario del tenedor de libros de la empresa",
+    "La prima anual del servicio de internet que usa la oficina de estimación y contabilidad"
+   ],
+   "e": "Un costo directo del trabajo es el que se puede asignar a un trabajo específico, como el equipo rentado para esa obra, la mano de obra del trabajo y los materiales del trabajo. La renta de la oficina, los salarios del personal de oficina y los servicios de la oficina son gastos generales (costos indirectos) que se recuperan con el recargo o con una tasa de gastos generales."
+  },
+  "NVF11": {
+   "q": "Un contratista fijó su tasa de recuperación de gastos generales en 10% de los costos directos de obra, con base en un volumen previsto de $3,000,000 de costos directos y $300,000 de gastos generales anuales. Los costos directos reales del año fueron solo $2,400,000 y los gastos generales se mantuvieron en $300,000. ¿Cuántos gastos generales no se recuperaron?",
+   "o": [
+    "$60,000",
+    "$30,000",
+    "$240,000",
+    "$0"
+   ],
+   "e": "Gastos generales recuperados = 10% × $2,400,000 = $240,000. Gastos generales reales = $300,000. No recuperado = $300,000 − $240,000 = $60,000. Los gastos generales fijos no bajan cuando baja el volumen, así que la tasa se debe ajustar cuando cambia el volumen."
+  },
+  "NVF12": {
+   "q": "Un contratista que usa el método contable de efectivo (cash) termina un trabajo en diciembre y le factura $40,000 al dueño ese mes. El dueño paga en enero del año siguiente. ¿En qué año reporta el contratista los $40,000 como ingreso?",
+   "o": [
+    "El año en que se recibe el pago, enero",
+    "El año en que se envía la factura, diciembre",
+    "La mitad en cada año",
+    "El año en que termina el período de garantía"
+   ],
+   "e": "Con el método de efectivo, el ingreso se reporta cuando el efectivo (o su equivalente) se recibe de hecho o de forma implícita (constructive receipt), así que los $40,000 son ingreso del año de enero. Con el método de acumulación (accrual) se reportaría cuando se gana y se factura, en diciembre."
+  },
+  "NVF13": {
+   "q": "En el estado de resultados de un contratista, ¿qué se resta de los ingresos del contrato para llegar a la ganancia bruta?",
+   "o": [
+    "Los costos directos de construcción, como mano de obra, materiales, subcontratos y equipo del trabajo",
+    "Los gastos generales y administrativos, como la renta, los salarios y los servicios de la oficina",
+    "Los impuestos sobre la renta del año",
+    "Los retiros de los dueños y los dividendos"
+   ],
+   "e": "Ingresos − costos directos de obra (costo de los ingresos) = ganancia bruta. Después se restan los gastos generales (gastos generales y administrativos) para llegar a la ganancia de operación o ganancia neta antes de impuestos. Los retiros de los dueños y los dividendos no son gastos."
+  },
+  "NVF14": {
+   "q": "¿Qué transacción aumenta el capital de trabajo de un contratista?",
+   "o": [
+    "Sacar un préstamo bancario a 5 años y depositar el efectivo",
+    "Cobrar $20,000 de cuentas por cobrar",
+    "Pagar $20,000 de cuentas por pagar",
+    "Comprar $20,000 de materiales para inventario a crédito en cuenta abierta a 30 días"
+   ],
+   "e": "Capital de trabajo = activos corrientes − pasivos corrientes. Un préstamo a largo plazo agrega efectivo (un activo corriente) mientras que la deuda es mayormente a largo plazo, así que el capital de trabajo sube. Cobrar cuentas por cobrar cambia un activo corriente por otro; pagar cuentas por pagar o comprar a crédito mueve los dos lados por el mismo monto."
+  },
+  "NVL01": {
+   "q": "Según la ley de Nevada, un contratista cuyo negocio principal son los edificios y cuyo trabajo requiere más de dos oficios o especialidades de construcción no relacionados, ¿en qué rama de la contratación está?",
+   "o": [
+    "Contratación de construcción general de edificios (general building)",
+    "Contratación de ingeniería general (general engineering)",
+    "Contratación de especialidad (specialty)",
+    "Contratación de administración de construcción (construction management)"
+   ],
+   "e": "La NRS 624.215 divide la contratación en tres ramas: ingeniería general (A), construcción general de edificios (B) y especialidad (C). El trabajo en edificios de un contratista de construcción general de edificios requiere más de dos oficios o especialidades de construcción no relacionados."
+  },
+  "NVL02": {
+   "q": "En Nevada, ¿qué representa el límite monetario (monetary limit) que se pone a la licencia de un contratista?",
+   "o": [
+    "El contrato máximo que el titular de la licencia puede tomar en uno o más contratos en una sola obra o un solo sitio de subdivisión para un solo cliente",
+    "El monto total en dólares de todo el trabajo de construcción que el titular de la licencia puede hacer en cualquier parte de Nevada durante un período bienal de la licencia",
+    "El reclamo más grande contra la fianza que la afianzadora debe pagar por el titular de la licencia en un solo año",
+    "El monto máximo que el titular de la licencia puede ofertar en proyectos de obra pública en cualquier condado"
+   ],
+   "e": "La NRS 624.220 pide que la Junta fije un límite monetario para cada licencia. Es el contrato máximo que el titular de la licencia puede tomar en uno o más contratos de construcción en una sola obra o un solo sitio de subdivisión para un solo cliente."
+  },
+  "NVL03": {
+   "q": "Un titular de licencia en Nevada con un límite monetario de $500,000 firma un contrato de $650,000 para un cliente en una sola obra sin obtener antes un aumento del límite. Según los reglamentos de la Junta, ¿cuál es la situación de ese contrato?",
+   "o": [
+    "Es nulo (void)",
+    "Es válido, pero el titular de la licencia debe pagar una multa",
+    "Es válido solo hasta $500,000",
+    "Es anulable solo por el titular de la licencia"
+   ],
+   "e": "La NAC 624.640(1) dispone que una oferta o un contrato es nulo si el titular de la licencia excede el alcance de la licencia o el límite monetario de la licencia. El titular de la licencia debe solicitar un aumento del límite para un solo proyecto antes de ofertar."
+  },
+  "NVL04": {
+   "q": "¿Qué datos debe incluir un titular de licencia de Nevada en cada oferta y cada contrato de construcción que haga para trabajos en Nevada?",
+   "o": [
+    "Su número de licencia y cualquier límite monetario de su licencia",
+    "Su número federal de identificación del empleador y su número de fianza",
+    "Su número de póliza de compensación al trabajador (workers' compensation) y el nombre de la aseguradora",
+    "Su número de licencia comercial del condado donde se hace el trabajo"
+   ],
+   "e": "La NAC 624.640(5) exige que cada oferta y cada contrato que el titular de la licencia presente o firme incluya el número de licencia y cualquier límite monetario de la licencia."
+  },
+  "NVL05": {
+   "q": "Cuando la Junta Estatal de Contratistas de Nevada (Nevada State Contractors Board) fija el monto de la fianza de licencia de un contratista, ¿dentro de qué rango debe estar el monto?",
+   "o": [
+    "No menos de $1,000 y no más de $500,000",
+    "No menos de $5,000 y no más de $100,000",
+    "No menos de $10,000 y no más de $1,000,000",
+    "No menos de $2,500 y no más de $250,000"
+   ],
+   "e": "La NRS 624.270 exige una fianza o un depósito en efectivo por un monto que fija la Junta, no menor de $1,000 ni mayor de $500,000, según factores como la clasificación de la licencia y el límite monetario."
+  },
+  "NVL06": {
+   "q": "A un trabajador de mantenimiento (handyman) sin licencia en Nevada le piden reparar una cerca. La mano de obra y los materiales suman $800, no se necesita permiso de construcción y el trabajo no es parte de un proyecto más grande. ¿Se requiere licencia de contratista?",
+   "o": [
+    "No, porque el trabajo de reparación o mantenimiento de menos de $1,000 que cumple estas condiciones está exento",
+    "Sí, porque cualquier trabajo que se hace por pago requiere licencia",
+    "No, porque las cercas no se consideran construcción según la ley de Nevada",
+    "Sí, porque la exención de Nevada para trabajos pequeños solo aplica a trabajos de reparación o mantenimiento de menos de $500 de valor total"
+   ],
+   "e": "La NRS 624.031(6) exenta el trabajo de reparación o mantenimiento con valor menor de $1,000, incluyendo mano de obra y materiales, a menos que se requiera permiso de construcción, que el trabajo sea de plomería, electricidad, refrigeración, calefacción o aire acondicionado, o que sea parte de un proyecto más grande con valor de $500 o más (o que se divida para evadir la ley)."
+  },
+  "NVL07": {
+   "q": "Un dueño-constructor (owner-builder) de Nevada obtuvo la exención para construir una casa para vivir en ella, y luego la pone a la venta cuatro meses después de terminarla. ¿Qué presume la ley de Nevada?",
+   "o": [
+    "Una presunción refutable de que la casa se construyó para venderla, así que la exención no aplicaba",
+    "Una presunción absoluta de que el dueño cometió un delito grave (felony)",
+    "Nada, porque los dueños-constructores pueden vender en cualquier momento sin consecuencias",
+    "Una presunción de que el comprador debe contratar a un contratista con licencia para inspeccionar toda la casa antes del cierre"
+   ],
+   "e": "La NRS 624.031(5) exenta al dueño que construye una residencia para vivir en ella, sin intención de venderla ni rentarla. Una venta o renta (o una oferta) dentro de 1 año después de terminarla crea una presunción refutable de que el trabajo se hizo para venta o renta."
+  },
+  "NVL08": {
+   "q": "Con la licencia restringida de contratista de Nevada (NRS 624.244, agregada por la SB 130 en 2025), a menos que la Junta fije un monto más alto, ¿cuál es el valor máximo de un proyecto que puede hacer el titular, incluyendo mano de obra y materiales?",
+   "o": [
+    "$7,000",
+    "$1,000",
+    "$25,000",
+    "$50,000"
+   ],
+   "e": "La NRS 624.244 limita al titular de una licencia restringida a trabajos de $7,000 incluyendo mano de obra y materiales, a menos que la Junta fije un límite más alto. La licencia también requiere por lo menos 2 años de experiencia en el oficio y una fianza de no menos de $2,000, y es válida por 2 años."
+  },
+  "NVL09": {
+   "q": "Una persona en Nevada es condenada por primera vez por dedicarse al negocio de contratista sin licencia. ¿Cuál es la clasificación penal y el rango de la multa?",
+   "o": [
+    "Un delito menor (misdemeanor) con multa de $1,000 a $4,000",
+    "Un delito menor agravado (gross misdemeanor) con multa de $4,000 a $10,000",
+    "Un delito grave de categoría E (category E felony) con multa de $10,000 a $20,000",
+    "Un delito menor (misdemeanor) con multa de $250 a $1,000"
+   ],
+   "e": "La NRS 624.750 hace que la primera infracción por contratar sin licencia sea un delito menor (misdemeanor) castigado con multa de no menos de $1,000 ni más de $4,000 (y hasta 6 meses de cárcel). La segunda infracción es delito menor agravado (gross misdemeanor) y la tercera es delito grave de categoría E. El contrato hecho sin licencia es nulo desde el principio (void ab initio) según la NRS 624.700."
+  },
+  "NVL10": {
+   "q": "Por una violación del Capítulo 624 de las NRS que no está entre las violaciones listadas de forma especial, ¿cuál es la multa administrativa máxima que puede imponer la Junta Estatal de Contratistas de Nevada a un titular de licencia?",
+   "o": [
+    "$10,000",
+    "$1,000",
+    "$50,000",
+    "$100,000"
+   ],
+   "e": "La NRS 624.300(1)(d) permite que la Junta imponga una multa administrativa de no más de $10,000. La NRS 624.300(3) permite multas de hasta $50,000 solo por las violaciones listadas de forma específica."
+  },
+  "NVL11": {
+   "q": "¿Cuál es el monto máximo que un solo reclamante puede recuperar del Fondo de Recuperación (Recovery Fund) de Nevada por daños en construcción residencial?",
+   "o": [
+    "$40,000",
+    "$10,000",
+    "$100,000",
+    "$750,000"
+   ],
+   "e": "La NRS 624.510 limita la indemnización a un reclamante a los daños reales, sin pasar de $40,000. El total de pagos por un mismo contratista no puede pasar de lo menor entre $750,000 o el 20 por ciento del saldo de la cuenta."
+  },
+  "NVL12": {
+   "q": "La licencia de un contratista de Nevada no se renueva para su fecha de vencimiento. ¿Qué pasa con la licencia?",
+   "o": [
+    "Se suspende automáticamente y se puede restablecer dentro de 6 meses",
+    "Sigue activa durante un período de gracia de 90 días sin penalidad",
+    "Se revoca de inmediato y para siempre",
+    "Pasa automáticamente a estado inactivo hasta por 8 años sin hacer nada más"
+   ],
+   "e": "Las licencias de Nevada se renuevan cada 2 años. Según la NRS 624.283(1), una licencia que no se renueva en o antes de la fecha de renovación se suspende automáticamente. Según la NRS 624.283(4), se puede restablecer si la solicitud de renovación y la cuota de restablecimiento se presentan dentro de 6 meses después de la suspensión; después de eso la Junta puede cancelarla y se requiere una solicitud nueva. El estado inactivo (NRS 624.282) es un estado aparte que el titular de la licencia debe solicitar."
+  },
+  "NVE01": {
+   "q": "Una zapata corrida mide 120 pies lineales y tiene 2 ft de ancho por 1 ft de profundidad. Incluyendo un margen de 5% por desperdicio, ¿cuántas yardas cúbicas de concreto se necesitan, redondeando a la décima?",
+   "o": [
+    "9.3 yardas cúbicas",
+    "8.9 yardas cúbicas",
+    "12.6 yardas cúbicas",
+    "10.0 yardas cúbicas"
+   ],
+   "e": "Volumen = 120 × 2 × 1 = 240 cu ft. 240 ÷ 27 = 8.89 cu yd. Con 5% de desperdicio: 8.89 × 1.05 = 9.33, o sea 9.3 cu yd."
+  },
+  "NVE02": {
+   "q": "Una cuadrilla de azulejo de tres personas cuesta $1,560 por día, incluyendo salarios y cargas (burden), e instala 400 pies cuadrados por día. ¿Cuál es el costo unitario de mano de obra por pie cuadrado?",
+   "o": [
+    "$3.90",
+    "$5.20",
+    "$1.30",
+    "$4.33"
+   ],
+   "e": "Costo unitario de mano de obra = costo de la cuadrilla por día ÷ producción diaria = $1,560 ÷ 400 sq ft = $3.90 por sq ft. Para un piso de 6,000 sq ft esto da 6,000 × $3.90 = $23,400 de mano de obra."
+  },
+  "NVE03": {
+   "q": "Un carpintero gana un salario base de $32.00 por hora. El empleador paga FICA de 7.65%, impuestos de desempleo combinados de 3.35%, compensación al trabajador (workers' compensation) de 8% y seguro de responsabilidad civil de 1%, todo sobre el salario. ¿Cuál es el costo por hora de mano de obra con cargas (burdened)?",
+   "o": [
+    "$38.40",
+    "$34.45",
+    "$40.32",
+    "$35.20"
+   ],
+   "e": "Cargas totales = 7.65% + 3.35% + 8% + 1% = 20%. Tarifa con cargas = $32.00 × 1.20 = $38.40. El FICA del empleador es 6.2% de Seguro Social + 1.45% de Medicare = 7.65% (IRS Topic 751)."
+  },
+  "NVE04": {
+   "q": "Una oferta tiene costos directos de $400,000. El estimador agrega una contingencia de 5% sobre el costo directo, luego 10% de gastos generales sobre el subtotal y luego 8% de ganancia sobre todo lo anterior. ¿Cuál es el precio de la oferta?",
+   "o": [
+    "$498,960",
+    "$492,000",
+    "$484,000",
+    "$475,200"
+   ],
+   "e": "Paso 1: $400,000 × 1.05 = $420,000. Paso 2: $420,000 × 1.10 = $462,000. Paso 3: $462,000 × 1.08 = $498,960. Sumar los porcentajes de forma simple (23% × $400,000 = $492,000) da un precio demasiado bajo, porque cada recargo se aplica sobre una base mayor."
+  },
+  "NVE05": {
+   "q": "En un contrato federal de construcción que exige una garantía de oferta (bid guarantee), ¿de qué monto debe ser la garantía según el Reglamento Federal de Adquisiciones (Federal Acquisition Regulation, FAR)?",
+   "o": [
+    "Al menos 20% del precio de la oferta, pero no más de $3 millones",
+    "Exactamente 5% del precio de la oferta",
+    "Al menos 10% del precio de la oferta, sin límite en dólares",
+    "100% del precio de la oferta"
+   ],
+   "e": "48 CFR 28.101-2(b) dice que el monto de la garantía de oferta debe ser al menos 20 por ciento del precio de la oferta, pero no debe pasar de $3 millones. Muchos dueños privados y estatales usan un porcentaje menor fijado en sus documentos de licitación."
+  },
+  "NVE06": {
+   "q": "Justo después de la apertura de ofertas, el postor más bajo descubre que su subtotal eléctrico de $148,000 se anotó en la hoja de resumen como $48,000. ¿Cuál es la forma generalmente aceptada de pedir alivio?",
+   "o": [
+    "Avisar de inmediato al dueño por escrito, con las hojas de trabajo originales que prueban el error de escritura",
+    "Subir el precio en silencio cuando el dueño mande el contrato",
+    "Firmar el contrato tal como está y luego presentar una orden de cambio por los $100,000 que faltan",
+    "Negarse a firmar y dejar que la fianza de licitación cubra la pérdida del dueño"
+   ],
+   "e": "Los dueños y los tribunales generalmente permiten retirar la oferta (y a veces corregirla) solo por un error claro de escritura o de aritmética, no por un error de juicio, y solo si el postor avisa de inmediato con pruebas convincentes, como las hojas de trabajo originales. No se puede usar una orden de cambio para corregir un error de la oferta, y negarse a firmar sin alivio pone en riesgo la fianza de licitación (bid bond)."
+  },
+  "NVE07": {
+   "q": "Un contrato a precios unitarios (unit price) indica excavación en roca con un estimado de 5,000 yardas cúbicas a $14.00 por yarda cúbica. La cantidad medida que realmente se excavó es de 5,600 yardas cúbicas, y el contrato no tiene ninguna cláusula que ajuste el precio unitario por cambios de cantidad. ¿Cuánto se le paga al contratista por esta partida?",
+   "o": [
+    "$78,400",
+    "$70,000",
+    "$8,400",
+    "$74,200"
+   ],
+   "e": "En un contrato a precios unitarios, pago = cantidad real medida × precio unitario = 5,600 × $14.00 = $78,400. La cifra de 5,000 cu yd es solo un estimado que se usa para comparar ofertas; en un contrato a suma global (lump sum) el precio se quedaría fijo."
+  },
+  "NVE08": {
+   "q": "Los documentos de licitación exigen que los postores acusen recibo de todas las adendas en el formulario de oferta. Un postor calcula bien el precio del trabajo, pero se le olvida anotar la Adenda n.º 2 en su formulario. ¿Cuál es el riesgo principal?",
+   "o": [
+    "El dueño puede rechazar la oferta por no cumplir con los requisitos (nonresponsive)",
+    "La adenda queda anulada automáticamente para todos los postores",
+    "El postor puede agregar el costo de la adenda después de la adjudicación",
+    "El dueño debe atrasar la apertura de ofertas una semana"
+   ],
+   "e": "Acusar recibo de las adendas demuestra que el postor aceptó los documentos modificados. Si falta el acuse de recibo, la oferta puede quedar como que no cumple con los requisitos, y muchos dueños la rechazan, sobre todo si la adenda afectaba el precio, la cantidad o la calidad. Algunos dueños pueden dispensarlo solo como una irregularidad menor."
+  },
+  "NVC01": {
+   "q": "Un contratista residencial de Nevada sin fianza al consumidor de $100,000 firma un contrato de $8,500 para remodelar una casa unifamiliar ocupada por su dueño. ¿Cuál es el mayor pago inicial o depósito (down payment) que puede cobrar?",
+   "o": [
+    "$850",
+    "$1,000",
+    "$2,125",
+    "$4,250"
+   ],
+   "e": "La NRS 624.970(2)(g) limita el pago inicial a $1,000 o al 10 por ciento del precio del contrato, lo que sea menor. 10% × $8,500 = $850, que es menos de $1,000, así que $850 es el máximo."
+  },
+  "NVC02": {
+   "q": "Según la NRS 624.970, ¿qué dato debe aparecer en un contrato de Nevada para mejoras residenciales a una casa unifamiliar existente?",
+   "o": [
+    "El número de licencia del contratista y su límite monetario",
+    "Los ingresos brutos anuales del contratista",
+    "El número de Seguro Social del dueño",
+    "Los nombres de todos los proveedores que el contratista usó el año pasado"
+   ],
+   "e": "La NRS 624.970(2) lista el contenido obligatorio, incluyendo el nombre, la dirección y el número de licencia del contratista con su límite monetario, los datos del dueño y de la propiedad, una descripción del trabajo, el precio total y las condiciones del pago inicial."
+  },
+  "NVC03": {
+   "q": "En un proyecto comercial privado en Nevada, el dueño y el contratista principal (prime contractor) solo tienen un acuerdo verbal sin calendario de pagos. ¿En cuánto tiempo después de que el contratista principal presenta una solicitud de pago debe pagar el dueño?",
+   "o": [
+    "Dentro de 21 días",
+    "Dentro de 10 días",
+    "Dentro de 30 días",
+    "Dentro de 45 días después de la solicitud"
+   ],
+   "e": "La NRS 624.609 exige que el dueño pague según el calendario de un acuerdo por escrito o, si no hay calendario o el acuerdo es verbal, dentro de 21 días después de que el contratista principal presenta una solicitud de pago."
+  },
+  "NVC04": {
+   "q": "Un contratista principal de Nevada en un trabajo comercial privado presenta una solicitud de pago parcial de $60,000. ¿Cuál es la retención (retention) máxima que el dueño puede retener de este pago?",
+   "o": [
+    "$3,000",
+    "$6,000",
+    "$1,500",
+    "$9,000"
+   ],
+   "e": "La NRS 624.609 limita la retención al 5 por ciento del monto del pago. 5% × $60,000 = $3,000."
+  },
+  "NVC05": {
+   "q": "Un subcontrato de Nevada tiene un calendario de pagos. El contratista principal recibe el pago del dueño que cubre el trabajo del subcontratista. ¿Para cuándo debe pagarle el contratista principal al subcontratista?",
+   "o": [
+    "En la fecha del calendario o dentro de 10 días después de recibir el pago, lo que ocurra primero",
+    "Dentro de 30 días después de recibir el pago del dueño",
+    "Dentro de 45 días después del día 25 del mes",
+    "Solo después de que el dueño acepte todo el proyecto y se libere la retención final"
+   ],
+   "e": "La NRS 624.624 exige que un contratista de nivel superior con calendario de pagos le pague al subcontratista de nivel inferior en la fecha del calendario o dentro de 10 días después de que el contratista de nivel superior recibe el pago, lo que ocurra primero."
+  },
+  "NVC06": {
+   "q": "A un contratista principal de Nevada en un trabajo comercial privado no le pagan como exige la NRS 624.609. ¿Qué debe hacer antes de poder parar el trabajo?",
+   "o": [
+    "Darle al dueño un aviso por escrito por lo menos 10 días antes de parar el trabajo",
+    "Darle al dueño un aviso verbal por lo menos 24 horas antes de parar el trabajo",
+    "Registrar un aviso de gravamen (notice of lien) y esperar 30 días",
+    "Obtener una orden por escrito de la Junta de Contratistas que le permita parar el trabajo en el proyecto"
+   ],
+   "e": "La NRS 624.610 permite que el contratista principal pare el trabajo por falta de pago después de dar un aviso por escrito por lo menos 10 días antes de parar. Después puede terminar el acuerdo dando un aviso por escrito por lo menos 15 días antes de terminarlo."
+  },
+  "NVC07": {
+   "q": "Un contrato de construcción dice que el contratista le pagará al dueño $500 por cada día calendario que el proyecto termine tarde. ¿Cómo se llama esta cláusula?",
+   "o": [
+    "Una cláusula de daños liquidados (liquidated damages)",
+    "Una cláusula de retención (retainage)",
+    "Una cláusula de no daños por demora (no-damages-for-delay)",
+    "Una cláusula de indemnización (indemnification)"
+   ],
+   "e": "Práctica común / derecho general de contratos: los daños liquidados son una cantidad acordada por adelantado como un cálculo razonable de la pérdida del dueño por cada día de demora. Los tribunales generalmente los hacen cumplir cuando los daños reales son difíciles de medir y el monto no es una penalidad."
+  },
+  "NVT01": {
+   "q": "Para el impuesto sobre las ventas y el uso (sales and use tax) de Nevada, ¿cómo se trata a un contratista de construcción cuando compra materiales que instala para mejorar un bien inmueble?",
+   "o": [
+    "Como el consumidor de los materiales, así que paga el impuesto sobre sus compras",
+    "Como un minorista que debe cobrarle al dueño el impuesto sobre las ventas sobre el precio total del contrato",
+    "Como exento, porque las mejoras a bienes inmuebles no pagan impuesto",
+    "Como un mayorista que paga impuesto solo sobre sus cargos de mano de obra"
+   ],
+   "e": "Según la NAC 372.200, como explica la guía de construcción del Departamento de Impuestos de Nevada (Nevada Department of Taxation), un contratista de construcción es el consumidor de los bienes muebles tangibles que usa para mejorar un bien inmueble y debe pagar el impuesto sobre esas compras de materiales."
+  },
+  "NVT02": {
+   "q": "Un contratista de Nevada compra materiales en otro estado, paga el impuesto sobre las ventas de ese estado a una tasa menor que la de Nevada y los envía a una obra en Nevada. ¿Qué impuesto de Nevada debe?",
+   "o": [
+    "Impuesto sobre el uso (use tax) igual a la diferencia entre la tasa de Nevada y la tasa que pagó",
+    "Nada, porque ya pagó el impuesto a otro estado",
+    "El impuesto sobre el uso completo de Nevada, sin crédito por el impuesto del otro estado",
+    "El impuesto sobre las ventas de Nevada sobre todo el precio del contrato que le factura al dueño, incluyendo la mano de obra"
+   ],
+   "e": "Los materiales comprados fuera de Nevada y usados en una obra en Nevada pagan el impuesto sobre el uso de Nevada (NRS 372.185). La NAC 372.055 permite un crédito por el impuesto sobre las ventas pagado legítimamente a otro estado por la misma compra, así que cuando la tasa de ese estado es menor, solo se le debe la diferencia a Nevada."
+  },
+  "NVT03": {
+   "q": "Un empleador de negocio general en Nevada paga $182,000 en salarios brutos en un trimestre calendario y $21,500 en costos de seguro médico pagados por el empleador. Usando la tasa de 1.17% del Impuesto Modificado a los Negocios (Modified Business Tax, MBT) y el umbral trimestral de $50,000, ¿cuánto MBT se debe por el trimestre?",
+   "o": [
+    "$1,292.85",
+    "$2,129.40",
+    "$1,877.85",
+    "$1,544.40"
+   ],
+   "e": "Según la declaración del MBT para negocios generales: salarios netos = $182,000 − $21,500 = $160,500; salarios gravables = $160,500 − $50,000 = $110,500; impuesto = $110,500 × 0.0117 = $1,292.85."
+  },
+  "NVT04": {
+   "q": "¿Qué negocio debe presentar una declaración del Impuesto al Comercio (Commerce Tax) de Nevada?",
+   "o": [
+    "Uno cuyos ingresos brutos en Nevada en el año gravable pasan de $4,000,000",
+    "Todo negocio que tiene una licencia de contratista de Nevada",
+    "Uno cuyos ingresos brutos en Nevada en el año gravable pasan de $1,000,000",
+    "Solo las corporaciones con más de 50 empleados trabajando en Nevada durante el año gravable"
+   ],
+   "e": "El Departamento de Impuestos dice que cada entidad comercial cuyos ingresos brutos en Nevada en un año gravable (que termina el 30 de junio) pasan de $4,000,000 debe presentar la declaración del Impuesto al Comercio; no hay obligación de presentarla con $4,000,000 o menos. La declaración generalmente vence el 14 de agosto."
+  },
+  "NVT05": {
+   "q": "Un empleado de un contratista de Nevada gana $4,200 en salario bruto en un período de pago y no ha llegado a la base salarial del Seguro Social. ¿Cuánto impuesto del Seguro Social y Medicare debe retener el empleador del pago del empleado?",
+   "o": [
+    "$321.30",
+    "$642.60",
+    "$260.40",
+    "$37.80"
+   ],
+   "e": "La parte del empleado del FICA es 6.2% de Seguro Social más 1.45% de Medicare = 7.65%. $4,200 × 0.0765 = $321.30. El empleador paga aparte una cantidad igual de $321.30."
+  },
+  "NVT06": {
+   "q": "Un contratista tiene 6 empleados, a cada uno le pagó más de $7,000 durante el año, y califica para el crédito completo de 5.4% por el impuesto estatal de desempleo. ¿Cuál es su impuesto federal de desempleo (FUTA) anual?",
+   "o": [
+    "$252",
+    "$2,520",
+    "$42",
+    "$420"
+   ],
+   "e": "El FUTA es 6.0% sobre los primeros $7,000 del salario de cada empleado; con el crédito máximo de 5.4%, la tasa neta es 0.6%. 6 × $7,000 × 0.006 = $252. El FUTA lo paga el empleador; no se retiene del pago de los empleados."
+  },
+  "NVW01": {
+   "q": "A un empleado de Nevada se le paga menos de 1½ veces el salario mínimo estatal y no tiene un acuerdo para trabajar cuatro días de 10 horas. Según la ley de Nevada, ¿cuándo se le debe tiempo extra (overtime) a este empleado?",
+   "o": [
+    "Por las horas de más de 8 en un día de trabajo o de más de 40 en una semana programada",
+    "Solo por las horas de más de 40 en una semana programada",
+    "Solo por las horas de más de 10 en un día de trabajo",
+    "Por las horas de más de 8 en un día de trabajo solo si la semana pasa de 40 horas"
+   ],
+   "e": "La NRS 608.018(1) exige 1½ veces la tarifa regular para un empleado al que se le paga menos de 1½ veces el salario mínimo y que trabaja más de 40 horas en una semana programada o más de 8 horas en un día de trabajo, a menos que, por mutuo acuerdo, el empleado trabaje un horario de 10 horas al día durante 4 días. La ley federal FLSA no tiene una regla de tiempo extra diario."
+  },
+  "NVW02": {
+   "q": "Un trabajador de Nevada gana $16.00 por hora, que es menos de 1½ veces el salario mínimo estatal, y no tiene acuerdo de 4x10. Esta semana trabaja 10, 10, 8, 6 y 6 horas (40 horas en total). ¿Cuál es el salario bruto de la semana?",
+   "o": [
+    "$672.00",
+    "$640.00",
+    "$704.00",
+    "$656.00"
+   ],
+   "e": "Según la NRS 608.018(1), las horas de más de 8 en un día ganan tiempo extra: 2 + 2 = 4 horas de tiempo extra. Tiempo regular 36 × $16 = $576; tiempo extra 4 × $24 = $96; total $672. Solo con la FLSA el pago sería $640, porque la semana no pasó de 40 horas."
+  },
+  "NVW03": {
+   "q": "Un contratista de Nevada despide a un empleado un martes. ¿Cuándo se le debe pagar al empleado el salario ganado y no pagado?",
+   "o": [
+    "De inmediato, al momento del despido",
+    "En el siguiente día de pago regular",
+    "Dentro de 7 días después del despido",
+    "Dentro de 30 días después del despido"
+   ],
+   "e": "La NRS 608.020 hace que el salario ganado y no pagado al momento del despido se deba y se pague de inmediato. Si no se paga, la NRS 608.040 hace que el salario siga corriendo como penalidad hasta que se pague o por 30 días, lo que sea menor."
+  },
+  "NVW04": {
+   "q": "Un empleado de Nevada renuncia. ¿Cuándo debe el empleador pagarle el salario final?",
+   "o": [
+    "En el siguiente día de pago regular o 7 días después de la renuncia, lo que ocurra primero",
+    "De inmediato, al momento en que el empleado renuncia",
+    "Dentro de 30 días después de que el empleado renuncia",
+    "En el siguiente día de pago regular, sin importar cuántos días falten para ese día de pago"
+   ],
+   "e": "La NRS 608.030 exige que el salario de un empleado que renuncia o deja el trabajo se pague para el día en que normalmente se le pagaría o 7 días después de que renuncia o deja el trabajo, lo que ocurra primero."
+  },
+  "NVW05": {
+   "q": "Las disposiciones de salario prevaleciente (prevailing wage) de Nevada en las NRS 338.020 a 338.090 no aplican a un contrato de obra pública cuyo costo estimado sea menor de ¿qué monto?",
+   "o": [
+    "$100,000",
+    "$25,000",
+    "$250,000",
+    "$1,000,000"
+   ],
+   "e": "La NRS 338.080 dice que las NRS 338.020 a 338.090 no aplican a ningún contrato de obra pública cuyo costo estimado sea menor de $100,000, y una unidad de un proyecto no se puede separar del proyecto total para quedar por debajo de ese monto."
+  },
+  "NVW06": {
+   "q": "Un contratista contrata a un trabajador nuevo que empieza el lunes. Según las reglas federales, ¿para cuándo debe el empleador llenar la Sección 2 del Formulario I-9 (Form I-9)?",
+   "o": [
+    "Dentro de 3 días hábiles después del primer día de trabajo del empleado",
+    "Para el final de los primeros 30 días del empleado",
+    "Antes de hacer la oferta de trabajo",
+    "Dentro de 90 días después del primer día de trabajo del empleado"
+   ],
+   "e": "El empleado llena la Sección 1 a más tardar el primer día de empleo. El empleador debe revisar los documentos y llenar la Sección 2 dentro de 3 días hábiles después del primer día de empleo; para alguien que empieza el lunes, a más tardar el jueves."
+  },
+  "NVS01": {
+   "q": "Un lunes, un contratista se entera de que la lesión de trabajo de un empleado es registrable. Según las reglas de registro de OSHA, ¿en cuánto tiempo se debe anotar el caso en el Registro OSHA 300 (OSHA 300 Log) y en el Informe de Incidente 301?",
+   "o": [
+    "Dentro de 7 días calendario",
+    "Dentro de 24 horas",
+    "Dentro de 30 días calendario",
+    "A más tardar el 1 de febrero del año siguiente"
+   ],
+   "e": "29 CFR 1904.29(b)(3) exige anotar cada lesión o enfermedad registrable en el Registro OSHA 300 y en el Informe de Incidente 301 dentro de siete días calendario después de recibir la información de que ocurrió."
+  },
+  "NVS02": {
+   "q": "¿Por cuánto tiempo debe un empleador guardar sus Registros OSHA 300, los resúmenes anuales y los Informes de Incidente 301?",
+   "o": [
+    "5 años después del final del año calendario que cubren",
+    "3 años desde la fecha de cada lesión",
+    "1 año después de que se publica el resumen",
+    "Mientras el empleado lesionado siga trabajando para el mismo empleador"
+   ],
+   "e": "29 CFR 1904.33(a) exige guardar estos registros durante cinco años después del final del año calendario que cubren. Durante ese tiempo se debe actualizar el Registro 300 con los casos nuevos que se descubran y con los cambios de clasificación."
+  },
+  "NVS03": {
+   "q": "Un trabajador que se lesionó en una obra muere 45 días después del incidente. La muerte es resultado de la lesión de trabajo. ¿Qué le exige OSHA al empleador?",
+   "o": [
+    "Anotar la muerte en sus registros de lesiones, pero no tiene que reportarla a OSHA",
+    "Reportar la muerte a OSHA dentro de 8 horas después de enterarse",
+    "Reportar la muerte a OSHA dentro de 24 horas después de enterarse",
+    "Reportar la muerte a OSHA dentro de 7 días después de enterarse"
+   ],
+   "e": "29 CFR 1904.39(b)(6) exige reportar una muerte a OSHA solo si ocurre dentro de 30 días después del incidente de trabajo. El caso de todos modos se debe anotar en los registros de lesiones y enfermedades si el empleador está obligado a llevarlos."
+  },
+  "NVS04": {
+   "q": "Un contratista pequeño no tuvo más de 8 empleados en ningún momento durante el año calendario pasado. OSHA no le ha pedido por escrito que lleve registros. ¿Cuáles son sus obligaciones de registro y reporte de lesiones ante OSHA?",
+   "o": [
+    "No tiene que llevar registros de lesiones de OSHA, pero aun así debe reportar las muertes y las lesiones graves",
+    "Debe llevar el Registro OSHA 300, pero no tiene que publicar el resumen 300A",
+    "Está totalmente exento del registro y del reporte ante OSHA hasta que llegue a 11 empleados",
+    "Debe llevar todos los registros solo de las lesiones que causan días de trabajo perdidos"
+   ],
+   "e": "Según 29 CFR 1904.1(a)(1), una empresa con 10 empleados o menos en todo momento durante el año calendario pasado no tiene que llevar registros de lesiones y enfermedades de OSHA, a menos que OSHA o la BLS se lo pidan por escrito. Todos los empleadores cubiertos por la Ley OSH aun así deben reportar las muertes, las hospitalizaciones como paciente internado, las amputaciones y la pérdida de un ojo según 1904.39."
+  },
+  "NVS05": {
+   "q": "Un subcontratista de tablaroca (drywall) empieza a usar un adhesivo nuevo a base de solvente sobre el que su cuadrilla nunca ha recibido capacitación. Según la norma de Comunicación de Peligros (Hazard Communication) de OSHA, ¿cuándo debe el empleador capacitar a la cuadrilla sobre los peligros de este químico?",
+   "o": [
+    "Cuando el nuevo peligro químico se introduce en su área de trabajo",
+    "Dentro de 90 días después de que el producto llega por primera vez a la obra",
+    "Solo después de que un empleado reporte un síntoma",
+    "En la próxima reunión anual de seguridad"
+   ],
+   "e": "29 CFR 1910.1200(h)(1), adoptado para la construcción por 1926.59, exige dar información y capacitación efectivas al momento de la asignación inicial y cada vez que se introduce en el área de trabajo un nuevo peligro químico sobre el que los empleados no han sido capacitados."
+  },
+  "NVS06": {
+   "q": "A un contratista le pagan por remodelar la cocina de una casa construida en 1968, y va a quitar unos 30 pies cuadrados de pared pintada. No se ha hecho ninguna prueba de plomo. Según la regla de Renovación, Reparación y Pintura (Renovation, Repair and Painting, RRP) de la EPA, ¿qué aplica?",
+   "o": [
+    "El trabajo lo debe hacer una empresa certificada por la EPA usando prácticas de trabajo seguras con el plomo",
+    "El trabajo está exento como reparación y mantenimiento menor",
+    "Las reglas de plomo aplican solo si en la casa vive o la visita con regularidad un niño menor de 6 años",
+    "Solo un trabajo exterior de este tamaño estaría cubierto"
+   ],
+   "e": "La regla RRP (40 CFR 745 Subpart E) cubre las renovaciones pagadas en vivienda objetivo (target housing), que es la vivienda construida antes de 1978. La 'reparación y mantenimiento menor' se limita a 6 sq ft o menos de superficie pintada por cuarto en el interior (20 sq ft en el exterior), así que quitar 30 sq ft en el interior es una renovación cubierta que necesita una empresa certificada y prácticas seguras con el plomo."
+  },
+  "NVR01": {
+   "q": "Un carpintero del propio contratista se cae de una escalera y se rompe un brazo en el trabajo. ¿Qué cobertura de seguro paga normalmente los gastos médicos del carpintero y parte del salario perdido?",
+   "o": [
+    "Compensación al trabajador (workers' compensation)",
+    "Responsabilidad civil general comercial (CGL)",
+    "Riesgo del constructor (builder's risk)",
+    "Responsabilidad civil paraguas comercial (umbrella)"
+   ],
+   "e": "La compensación al trabajador paga los gastos médicos y los beneficios por salario perdido a los propios empleados del empleador por lesiones de trabajo. La responsabilidad civil general comercial normalmente excluye las lesiones a los propios empleados del asegurado; ese riesgo lo cubren la compensación al trabajador y la responsabilidad civil del empleador (employer's liability)."
+  },
+  "NVR02": {
+   "q": "Un camión del contratista causa un choque, y el tribunal le otorga $2,500,000 al conductor lesionado. El contratista tiene responsabilidad civil de autos comerciales de $1,000,000 por accidente y una póliza paraguas (umbrella) de $5,000,000 que va por encima de la póliza de autos. ¿Cuánto paga la póliza paraguas?",
+   "o": [
+    "$1,500,000",
+    "$2,500,000",
+    "$1,000,000",
+    "$0"
+   ],
+   "e": "Una póliza paraguas (o de exceso) paga por encima de los límites de las pólizas subyacentes que indica, como autos, responsabilidad civil general y responsabilidad civil del empleador. La póliza de autos paga primero su límite de $1,000,000; la póliza paraguas paga lo que falta: $2,500,000 − $1,000,000 = $1,500,000."
+  },
+  "NVR03": {
+   "q": "Un subcontratista le da al GC un certificado de seguro (certificate of insurance) que muestra una póliza de responsabilidad civil general comercial. ¿Qué hace el certificado por sí solo?",
+   "o": [
+    "Muestra la cobertura vigente en la fecha en que se emitió, sin cambiar la póliza",
+    "Agrega al GC como asegurado adicional en la póliza de responsabilidad civil general del subcontratista",
+    "Garantiza que la póliza no se puede cancelar antes de que termine el trabajo",
+    "Hace que la aseguradora sea responsable de cualquier reclamo que sufra el GC"
+   ],
+   "e": "Un certificado de seguro es un documento informativo: resume las coberturas y los límites a la fecha en que se emite y normalmente dice que no otorga derechos y que no modifica, amplía ni altera la póliza. Solo un endoso a la póliza, como un endoso de asegurado adicional (additional insured), cambia la cobertura."
+  },
+  "NVR04": {
+   "q": "Una afianzadora (surety) paga $200,000 para terminar un trabajo después de que su contratista principal incumple una fianza de cumplimiento (performance bond). ¿Cuál es la diferencia clave con el pago de un reclamo de seguro?",
+   "o": [
+    "La afianzadora puede recuperar los $200,000 del contratista y de sus indemnizadores",
+    "La afianzadora no tiene derecho a que nadie le pague",
+    "El dueño debe pagarle a la afianzadora después de que se termine el trabajo",
+    "La aseguradora de responsabilidad civil general del contratista le paga automáticamente a la afianzadora después del cierre"
+   ],
+   "e": "Una fianza es una garantía de crédito entre tres partes: la afianzadora respalda la promesa del contratista al dueño, y el contratista (y normalmente sus dueños, mediante un acuerdo general de indemnización) debe reembolsarle a la afianzadora cualquier pérdida. El seguro, en cambio, reparte el riesgo entre muchos, y la aseguradora no espera que su asegurado le devuelva el dinero."
+  },
+  "NVR05": {
+   "q": "Un GC exige que cada subcontratista tenga el seguro especificado y firme una cláusula de indemnización que cubra los reclamos que surjan del trabajo del subcontratista. ¿Qué técnica de gestión de riesgos es esta?",
+   "o": [
+    "Transferencia del riesgo",
+    "Evitar el riesgo",
+    "Retención del riesgo",
+    "Aceptación del riesgo mediante autoseguro"
+   ],
+   "e": "Pasar por contrato las consecuencias económicas de un riesgo a otra parte (indemnización, requisitos de seguro, fianzas) es transferencia del riesgo. Evitar el riesgo significa no hacer la actividad riesgosa; la retención o el autoseguro significa que la empresa asume la pérdida, por ejemplo mediante deducibles."
+  },
+  "NVN01": {
+   "q": "Un proveedor de materiales de Nevada le vende a un subcontratista y le entrega al dueño un aviso de derecho de gravamen (notice of right to lien) el 20 de junio. ¿Por qué entregas conserva el proveedor su derecho de gravamen?",
+   "o": [
+    "Los materiales suministrados en los 31 días antes del 20 de junio y todos los materiales después",
+    "Solo los materiales suministrados después del 20 de junio",
+    "Todos los materiales suministrados desde el inicio del proyecto",
+    "Los materiales suministrados en los 90 días antes del 20 de junio y todos los materiales suministrados después"
+   ],
+   "e": "La NRS 108.245 exige que los reclamantes de gravamen, salvo los que solo aportan mano de obra y los que contratan directamente con el dueño, entreguen un aviso de derecho de gravamen. El gravamen cubre los materiales o el trabajo suministrados en los 31 días antes de dar el aviso y todo lo suministrado después."
+  },
+  "NVN02": {
+   "q": "En un proyecto comercial de Nevada, el dueño registra un aviso de terminación (notice of completion) válido el 4 de marzo de 2026. Un subcontratista que trabajó por última vez en el proyecto en febrero debe registrar su aviso de gravamen (notice of lien) a más tardar ¿en qué fecha?",
+   "o": [
+    "13 de abril de 2026",
+    "3 de abril de 2026",
+    "2 de junio de 2026",
+    "4 de septiembre de 2026"
+   ],
+   "e": "NRS 108.226(1)(b): cuando se registra y se entrega un aviso de terminación válido como exige la NRS 108.228, el reclamante del gravamen debe registrar su aviso de gravamen dentro de 40 días después de que se registra el aviso de terminación, en lugar de los 90 días normales. Cuente días calendario, empezando el día después del registro: del 5 al 31 de marzo = 27 días, del 1 al 13 de abril = 13 días, 27 + 13 = 40, así que la fecha límite es el lunes 13 de abril de 2026. (En trabajos residenciales, primero también se debe entregar un aviso de intención de gravamen (notice of intent to lien) de 15 días.)"
+  },
+  "NVN03": {
+   "q": "Un contratista de Nevada registra un aviso de gravamen. ¿Por cuánto tiempo grava el gravamen la propiedad si el contratista no inicia una acción para ejecutarlo?",
+   "o": [
+    "6 meses después de la fecha de registro",
+    "90 días después de la fecha de registro",
+    "1 año después de la fecha de registro",
+    "2 años después de la fecha de registro del gravamen"
+   ],
+   "e": "La NRS 108.233(1) dispone que un gravamen no grava la propiedad por más de 6 meses después de registrar el aviso de gravamen, a menos que se inicien procedimientos para ejecutarlo dentro de ese plazo. El gravamen también se le debe entregar al dueño dentro de 30 días después del registro (NRS 108.227)."
+  },
+  "NVN04": {
+   "q": "Un dueño de Nevada quiere liberar un gravamen de constructor (mechanic's lien) registrado, con un monto gravable de $84,000, registrando una fianza (surety bond). ¿Cuál es el monto requerido de la fianza?",
+   "o": [
+    "$126,000",
+    "$84,000",
+    "$168,000",
+    "$105,000"
+   ],
+   "e": "La NRS 108.2415(1) exige una fianza igual a 1.5 veces el monto gravable del aviso de gravamen. $84,000 × 1.5 = $126,000."
+  },
+  "NVP01": {
+   "q": "Un programa de obra tiene estas actividades (duración en días; predecesoras): A 3 (ninguna), B 5 (A), C 2 (A), D 4 (B), E 3 (C), F 2 (D y E). ¿Cuál es la holgura libre (free float) de la actividad C?",
+   "o": [
+    "0 días",
+    "4 días",
+    "2 días",
+    "3 días"
+   ],
+   "e": "Cálculo hacia adelante: A 0–3, B 3–8, C 3–5, D 8–12, E 5–8, F 12–14. Holgura libre de C = inicio temprano de su sucesora E (día 5) − terminación temprana de C (día 5) = 0. C tiene 4 días de holgura total (inicio tardío 7 − inicio temprano 3), pero toda la comparte con E, así que atrasar C atrasa el inicio temprano de E."
+  },
+  "NVP02": {
+   "q": "En el desglose de valores (schedule of values) de un contratista, las actividades iniciales, como la movilización y los trabajos del sitio, tienen precios muy por encima de su costo real, y las partidas de acabado posteriores tienen precios bajos. ¿Cómo se llama esta práctica y cómo responden normalmente los dueños?",
+   "o": [
+    "Cargar el frente (front-loading); el arquitecto o el dueño puede rechazar el desglose de valores",
+    "Ingeniería de valor (value engineering); el dueño debe compartir los ahorros",
+    "Precios unitarios; el pago de cada partida se basa entonces en las cantidades reales medidas",
+    "Vía rápida (fast-tracking); el dueño debe acortar el período de retención"
+   ],
+   "e": "El desglose de valores reparte la suma del contrato entre las partes del trabajo y es la base para revisar las solicitudes de pago parcial. Cargar el frente cobra dinero antes de que se haya hecho trabajo de ese valor, lo que deja al dueño expuesto si el contratista incumple, así que el arquitecto o el dueño puede exigir que se corrijan los valores."
+  },
+  "NVP03": {
+   "q": "El dueño ordena un cambio en el trabajo, pero el dueño y el contratista no se ponen de acuerdo en el ajuste de precio o de plazo. Según las condiciones generales tipo AIA, ¿qué documento permite que el trabajo siga mientras el ajuste se decide después?",
+   "o": [
+    "Una directiva de cambio de construcción (construction change directive)",
+    "Una orden de cambio firmada por las dos partes",
+    "Una solicitud de información (RFI)",
+    "Una adenda (addendum)"
+   ],
+   "e": "Una orden de cambio (change order) requiere el acuerdo del dueño, el contratista y el arquitecto sobre el alcance, el costo y el plazo. Cuando no se ponen de acuerdo, una directiva de cambio de construcción (firmada por el dueño y el arquitecto) ordena el cambio para que el trabajo siga, y el ajuste de costo y plazo se determina después con el método indicado en el contrato."
+  },
+  "NVP04": {
+   "q": "En los contratos típicos tipo AIA, ¿qué período empieza normalmente en la fecha de terminación sustancial (substantial completion)?",
+   "o": [
+    "El período de corrección de un año del contratista para el trabajo defectuoso",
+    "El período para licitar la siguiente fase",
+    "El período para entregar los planos de taller",
+    "El período de cobertura del seguro de riesgo del constructor"
+   ],
+   "e": "En las condiciones generales tipo AIA de uso común, el período de corrección del contratista (que a menudo se llama la garantía de un año) generalmente dura un año desde la fecha de terminación sustancial, y el dueño puede empezar a ocupar la obra en ese momento. La terminación final viene cuando se completan los pendientes de la lista de pendientes (punch list) y se entregan los documentos de cierre."
+  }
+ }
+}

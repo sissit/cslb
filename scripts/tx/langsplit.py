@@ -14,6 +14,7 @@ og tags and hreflang links. Links to other exam pages go to the same language; l
 worker guides, sign-up and referral pages go to americafirsttrades.com.
 Every page written is recorded in MANIFEST so scripts/build.py can add it to the sitemap."""
 import html as H, json, os, re
+STATE_PREFIX = {"nevada-": "nv", "florida-": "fl", "arizona-": "az", "north-carolina-": "nc", "georgia-": "ga"}
 
 SITE = "https://constructionexam.org"
 AFT = "https://americafirsttrades.com"
@@ -46,6 +47,9 @@ def new_path(path):
         return f"us/{name}.html"
     if name.startswith("nascla-commercial"):
         return f"us/{name}.html"
+    for pre, folder in STATE_PREFIX.items():          # state business & law exams: /nv/business-law.html etc.
+        if name.startswith(pre):
+            return f"{folder}/{name[len(pre):]}.html"
     if name.startswith("texas-"):
         return f"tx/{name[6:]}.html"
     raise ValueError("unmapped exam page: " + path)
@@ -133,7 +137,7 @@ def split(html, path, l, descs=None):
         s = s.replace(f'"{SITE}/"', f'"{SITE}{"" if l == "en" else "/" + l}/"')
         s = s.replace('"name": "Exam practice"', '"name": "' + {"en": "Texas", "es": "Texas", "zh": "德州"}[l] + '"')
         return f'<script type="application/ld+json">{s}</script>'
-    nascla = path.startswith("exam-prep/nascla")
+    nascla = path.startswith("exam-prep/nascla") or any(path.startswith("exam-prep/" + p) for p in STATE_PREFIX)
     if nascla:
         # multi-state exam: no "Texas" breadcrumb level, no trade-worker sign-up box
         out = re.sub(r'(<nav class="crumbs"[^>]*>.*?)<a href="(?:/(?:es|zh))?/exam-prep(?:#(?:en|es|zh))?">[^<]*</a><span>/</span>', r'\1', out, flags=re.S)
