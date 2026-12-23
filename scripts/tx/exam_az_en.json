@@ -1,0 +1,1263 @@
+[
+ {
+  "id": "AZL01",
+  "t": 1,
+  "q": "A consultant tells an Arizona homeowner, for a fee, that she will manage the owner's remodel by hiring the specialty contractors, scheduling the work and buying the materials. Under Arizona law, how is the consultant treated?",
+  "o": [
+   "As a contractor who needs an ROC license",
+   "As an exempt project advisor because she does no physical work",
+   "As a contractor only if she personally performs some of the work",
+   "As a design professional regulated by the Board of Technical Registration"
+  ],
+  "e": "A.R.S. 32-1101 defines \"contractor\" to include consultants who represent that they can supervise or manage a construction project for the owner's benefit, including hiring specialty contractors, scheduling work and buying materials. Such a consultant must be licensed.",
+  "r": "A.R.S. 32-1101(A)(3)(b)"
+ },
+ {
+  "id": "AZL02",
+  "t": 1,
+  "q": "An applicant's qualifying party passed the Arizona trade exam and the Statutes and Rules Exam. How long before the license application may those exams have been taken?",
+  "o": [
+   "No more than 2 years before the application",
+   "No more than 1 year before the application",
+   "No more than 3 years before the application",
+   "No more than 5 years before the date of the application"
+  ],
+  "e": "A.R.S. 32-1122(E)(2) requires the qualifying party to pass the required written examination taken no more than two years before the application.",
+  "r": "A.R.S. 32-1122(E)(2)"
+ },
+ {
+  "id": "AZL03",
+  "t": 1,
+  "q": "Under the Arizona contractor statutes, which person may serve as a licensee's qualifying party?",
+  "o": [
+   "A person who has an ownership interest in the licensee or is regularly employed by it",
+   "Any licensed contractor who agrees in writing to supervise all of the licensee's construction jobs",
+   "Only an owner holding at least 50% of the licensed business",
+   "Only a person who has held an Arizona license for at least five years"
+  ],
+  "e": "A.R.S. 32-1101 defines the qualifying party as a person responsible for the licensee's conduct under the license who has an ownership interest in the licensee or is regularly employed by the licensee.",
+  "r": "A.R.S. 32-1101(A)(8)"
+ },
+ {
+  "id": "AZL04",
+  "t": 1,
+  "q": "An unlicensed company pulls a building permit in Arizona and hires two laborers for a job. In a later proceeding about whether it was acting as a contractor, what is the legal effect of the permit and the hiring?",
+  "o": [
+   "They are prima facie evidence that a construction contract existed",
+   "They are conclusive proof that the company holds a valid license",
+   "They have no effect unless a written contract is also produced",
+   "They create an exemption because a public agency reviewed and approved the work"
+  ],
+  "e": "A.R.S. 32-1151 makes it unlawful to act as a contractor, or to bid or submit a response to a request for qualification or proposal, without a license. Evidence of securing a permit from a governmental agency or of employing any person on a construction project is accepted as prima facie evidence of a contract.",
+  "r": "A.R.S. 32-1151"
+ },
+ {
+  "id": "AZL05",
+  "t": 1,
+  "q": "An unlicensed handyman in Arizona wants to rely on the exemption for work of a casual or minor nature. What must the aggregate contract price of the entire project be?",
+  "o": [
+   "Less than $1,000 including labor and materials",
+   "Less than $2,500 including labor, materials and permit fees",
+   "Less than $5,000 for labor only",
+   "Less than $1,000 for labor only"
+  ],
+  "e": "A.R.S. 32-1121(A)(14) exempts casual or minor work only when the aggregate contract price for labor, materials and all other items is less than $1,000 for the whole project, the work is not part of a larger or split-up project, and no local building permit is required.",
+  "r": "A.R.S. 32-1121(A)(14)"
+ },
+ {
+  "id": "AZL06",
+  "t": 1,
+  "q": "An unlicensed handyman who qualifies for the Arizona minor-work exemption places a newspaper ad. What must the ad include to keep the exemption?",
+  "o": [
+   "The words \"not a licensed contractor\"",
+   "The handyman's ROC application number",
+   "A statement that all jobs are under $1,000",
+   "The phone number of the Registrar of Contractors"
+  ],
+  "e": "Under A.R.S. 32-1121(A)(14), the minor-work exemption does not apply to a person who advertises to the public without disclosing that he or she is not licensed by including the words \"not a licensed contractor\" in the advertisement.",
+  "r": "A.R.S. 32-1121(A)(14)(c)"
+ },
+ {
+  "id": "AZL07",
+  "t": 1,
+  "q": "An unlicensed person in Arizona offers to replace a hardwired smoke alarm for $150 total. Why can the person NOT rely on the under-$1,000 minor-work exemption?",
+  "o": [
+   "Fire safety work such as hardwired smoke alarms is excluded from that exemption",
+   "The exemption covers only work done on commercial property",
+   "The exemption requires a written contract for any job over $100",
+   "The exemption applies only when the work is performed under a licensed electrician's supervision"
+  ],
+  "e": "A.R.S. 32-1121(D) states that the exemptions in subsection A, paragraphs 4, 9 and 14 do not apply to fire safety work (including hardwired or interconnected smoke alarms and fire sprinklers) or to connecting to a natural gas, propane or other fuel-gas supply.",
+  "r": "A.R.S. 32-1121(D)"
+ },
+ {
+  "id": "AZL08",
+  "t": 1,
+  "q": "An Arizona owner builds a house on his own lot without a contractor's license, claiming the owner-builder exemption. Which fact is prima facie evidence that the house was actually built for sale or rent?",
+  "o": [
+   "He offers it for sale or rent within one year after completion",
+   "He hires licensed subcontractors for the plumbing and electrical work",
+   "He moves into the house before the final inspection",
+   "He finances the construction with a bank loan"
+  ],
+  "e": "A.R.S. 32-1121(A)(5) exempts owners building structures solely for their own occupancy, not for sale or rent. Selling, or offering to sell or rent, the structure within one year after completion or issuance of a certificate of occupancy is prima facie evidence the project was undertaken for sale or rent.",
+  "r": "A.R.S. 32-1121(A)(5)"
+ },
+ {
+  "id": "AZL09",
+  "t": 1,
+  "q": "An LLC applies for an Arizona contractor's license. Besides its managers or members, which owners must the application name?",
+  "o": [
+   "Every person owning 25% or more of the LLC",
+   "Every person owning 10% or more of the LLC",
+   "Only the person owning the largest share of the LLC",
+   "Only owners who will work on the jobsites"
+  ],
+  "e": "A.R.S. 32-1122(B)(1)(d) requires the verified application of a limited liability company to list its managers (if manager-managed) or members (if member-managed) and each person who owns 25% or more of the stock or beneficial interest. Paragraph (B)(1)(e) sets the same 25% threshold for corporations, along with officers and directors.",
+  "r": "A.R.S. 32-1122(B)(1)(d)"
+ },
+ {
+  "id": "AZL10",
+  "t": 1,
+  "q": "An Arizona company holds a B-1 General Commercial Contractor license and wins a contract for a new office building. Which part of the work must it subcontract to an appropriately licensed contractor?",
+  "o": [
+   "The electrical and plumbing work",
+   "The concrete foundation and slab",
+   "The framing and drywall work",
+   "The roofing and exterior finishes"
+  ],
+  "e": "Under R4-9-102, the B-1 General Commercial Contractor may build and repair all or part of a structure, but work related to electrical, plumbing, air conditioning systems, boilers, swimming pools, spas and water wells must be subcontracted to an appropriately licensed contractor.",
+  "r": "A.A.C. R4-9-102 (B-1)"
+ },
+ {
+  "id": "AZL11",
+  "t": 1,
+  "q": "Under the Arizona rules as codified, what is the project limit for a B-2 General Small Commercial Contractor?",
+  "o": [
+   "$2,000,000 or less including labor and materials",
+   "$1,000,000 or less per project including labor, materials and fees",
+   "$2,000,000 or less for labor only",
+   "$750,000 or less including labor and materials"
+  ],
+  "e": "R4-9-102 limits the B-2 General Small Commercial Contractor to projects of $2,000,000 or less including labor and materials, for new structures or additions. Electrical, plumbing, fire protection, air conditioning, boilers, pools, spas and water wells must be subcontracted.",
+  "r": "A.A.C. R4-9-102 (B-2)"
+ },
+ {
+  "id": "AZL12",
+  "t": 1,
+  "q": "Under the Arizona rules, which dual classification combines the scopes of the B-2 General Small Commercial license and the B General Residential license under one license?",
+  "o": [
+   "KB-2 Dual Residential and Small Commercial",
+   "KB-1 Dual Building Contractor",
+   "B-3 General Remodeling and Repair",
+   "B-4 General Residential Engineering"
+  ],
+  "e": "Under R4-9-104, KB-2 Dual Residential and Small Commercial combines the scopes of the B-2 General Small Commercial and B General Residential licenses. KB-1 combines B-1 General Commercial with B General Residential.",
+  "r": "A.A.C. R4-9-104(B) (KB-2)"
+ },
+ {
+  "id": "AZL13",
+  "t": 1,
+  "q": "An Arizona contractor holds an R-62 Minor Home Improvements license. Which job is within its dollar limit?",
+  "o": [
+   "A $4,800 job including labor and materials",
+   "A $6,500 job including labor and materials",
+   "A $9,000 job including labor and materials",
+   "A $12,000 job including labor and materials"
+  ],
+  "e": "R4-9-103 limits the R-62 Minor Home Improvements license to projects of $5,000 or less including labor and materials; structural work is excluded and electrical, plumbing, air conditioning and boilers must be subcontracted. Only $4,800 is at or below $5,000.",
+  "r": "A.A.C. R4-9-103 (R-62)"
+ },
+ {
+  "id": "AZL14",
+  "t": 1,
+  "q": "At renewal, an Arizona dual-licensed contractor designates its license as commercial only. What does the rule say about that choice?",
+  "o": [
+   "The designation is permanent",
+   "It may switch back to dual at the next renewal",
+   "It may switch back to dual within one year for a fee",
+   "It lasts only until the qualifying party changes"
+  ],
+  "e": "R4-9-111 lets a dual licensee, at renewal, keep the license dual or designate it as commercial or residential. Once the license is designated commercial or residential, the designation is permanent.",
+  "r": "A.A.C. R4-9-111"
+ },
+ {
+  "id": "AZL15",
+  "t": 1,
+  "q": "What minimum trade experience must an Arizona qualifying party normally show under the licensing statute?",
+  "o": [
+   "4 years, with at least 2 of them within the last 10 years",
+   "4 years, all within the last 5 years",
+   "2 years, with at least 1 of them within the last 10 years",
+   "5 years, with at least 3 of them within the last 10 years in Arizona"
+  ],
+  "e": "A.R.S. 32-1122(E)(1) requires at least four years of practical or management trade experience, at least two of which must have been within the last ten years. The registrar may reduce the requirement.",
+  "r": "A.R.S. 32-1122(E)(1)"
+ },
+ {
+  "id": "AZL16",
+  "t": 1,
+  "q": "A qualifying-party candidate in Arizona completed a three-year accredited technical training program in the trade. How much of that training may count toward the experience requirement?",
+  "o": [
+   "No more than 2 years",
+   "All 3 years",
+   "No more than 1 year",
+   "None, because only field work counts"
+  ],
+  "e": "A.R.S. 32-1122(E)(1) allows accredited technical training to substitute for part of the four-year experience requirement, but credited training may not exceed two years.",
+  "r": "A.R.S. 32-1122(E)(1)"
+ },
+ {
+  "id": "AZL17",
+  "t": 1,
+  "q": "A person is already the qualifying party for one Arizona licensee. When may the person also serve as qualifying party for one additional licensee?",
+  "o": [
+   "When there is common ownership of at least 25% of each licensed entity",
+   "When both licensees hold the same license classification",
+   "When the second licensee posts a bond twice the normal amount",
+   "When the registrar receives written consent from both licensees and their sureties"
+  ],
+  "e": "A.R.S. 32-1127(A) lets a qualifying party act for one additional licensee only if there is common ownership of at least 25% of each licensed entity, or if one licensee is a subsidiary (at least 25% owned) of the other. Same classification, a larger bond or written consent is not enough.",
+  "r": "A.R.S. 32-1127(A)(1)-(2)"
+ },
+ {
+  "id": "AZL18",
+  "t": 1,
+  "q": "While serving an Arizona licensee, for what is the qualifying party responsible under the statute?",
+  "o": [
+   "The licensee's violations of the chapter, for licensure regulatory purposes only",
+   "All of the licensee's debts to suppliers and subcontractors",
+   "Personal civil liability for every defect in the licensee's work on residential projects",
+   "Only violations the qualifying party personally committed"
+  ],
+  "e": "A.R.S. 32-1127(B) makes the qualifying party responsible for the licensee's violations of the chapter for licensure regulatory purposes. The statute states this does not impose personal liability for those violations.",
+  "r": "A.R.S. 32-1127(B)"
+ },
+ {
+  "id": "AZL19",
+  "t": 1,
+  "q": "An Arizona licensee's qualifying party quits. To avoid discipline, what notice and replacement deadlines must the licensee meet?",
+  "o": [
+   "Notify the registrar in writing within 15 days and qualify through another person within 60 days",
+   "Notify the registrar in writing within 30 days and qualify through another person within 90 days",
+   "Notify the registrar in writing within 10 days and qualify through another person within 30 days",
+   "Notify the registrar in writing within 15 days and qualify through another person by the next renewal date"
+  ],
+  "e": "A.R.S. 32-1154(A)(18) makes it a ground for discipline to fail to notify the registrar in writing within 15 days of any disassociation of the qualifying party. The licensee must qualify through another person within 60 days after the date of disassociation.",
+  "r": "A.R.S. 32-1154(A)(18)"
+ },
+ {
+  "id": "AZL20",
+  "t": 1,
+  "q": "An Arizona contractor's license number is 123456. How must the number appear on its written bids, letterhead and printed advertising?",
+  "o": [
+   "Preceded by the letters \"ROC\"",
+   "Followed by the license classification and expiration date",
+   "Preceded by the letters \"AZ\" and the county code",
+   "Printed only on contracts, not on bids or advertising"
+  ],
+  "e": "A.R.S. 32-1124 requires the license number, preceded by \"ROC\", on job sites, written bids and estimates, published advertising, business correspondence, and broadcast, internet or billboard ads. Internet and broadcast ads may omit it if they link to a website that prominently shows the licensee's name and number.",
+  "r": "A.R.S. 32-1124(B)"
+ },
+ {
+  "id": "AZL21",
+  "t": 1,
+  "q": "The sole proprietor who owns a licensed Arizona contracting business sells the business to another individual. What happens to the license?",
+  "o": [
+   "The buyer needs a new license because licenses are not transferable",
+   "The license transfers automatically once the bond is reissued",
+   "The license transfers if the buyer pays a $100 change fee",
+   "The buyer may keep using the license until its next scheduled renewal date"
+  ],
+  "e": "A.R.S. 32-1124 states a license is not transferable, and R4-9-110 requires a new license whenever the legal entity changes, including a change in ownership of a sole proprietorship.",
+  "r": "A.R.S. 32-1124(B); A.A.C. R4-9-110(A)(1)"
+ },
+ {
+  "id": "AZL22",
+  "t": 1,
+  "q": "An Arizona contractor with no pending discipline places its license on inactive status. Which statement about inactive status is correct?",
+  "o": [
+   "It may last up to 5 years at a time, and a license may be inactivated no more than twice",
+   "It may last up to 2 years at a time, and the contractor may finish any jobs already under contract",
+   "It may last up to 10 years, but reactivation requires retaking the trade exam",
+   "It may last indefinitely as long as the bond stays in force"
+  ],
+  "e": "A.R.S. 32-1125.01 allows inactive status for up to five years at one time, and a license may be inactivated no more than twice. An inactive licensee may not practice as a contractor; it reactivates by paying the current renewal fee with 30 days' written notice, without an examination.",
+  "r": "A.R.S. 32-1125.01(A)-(C)"
+ },
+ {
+  "id": "AZL23",
+  "t": 1,
+  "q": "An Arizona contractor missed its renewal date and its license was suspended by operation of law. Eight months later it wants the license back. What must it do?",
+  "o": [
+   "File the renewal application and pay the renewal fee plus $50",
+   "Apply for a new license and retake the Statutes and Rules Exam",
+   "Pay the renewal fee plus $500 and post a new bond",
+   "Wait until the original renewal date comes around again"
+  ],
+  "e": "Under A.R.S. 32-1125, a license not renewed is suspended by operation of law on the next business day after the renewal date. Within one year it may be reactivated by filing the application and paying the renewal fee plus $50; after more than one year a new license is required.",
+  "r": "A.R.S. 32-1125(A)-(B)"
+ },
+ {
+  "id": "AZL24",
+  "t": 1,
+  "q": "What is the normal renewal period for an Arizona contractor's license?",
+  "o": [
+   "Biennial, with annual renewal allowed on a hardship petition",
+   "Annual, with biennial renewal allowed for a higher fee",
+   "Every three years, staggered by license number",
+   "Every five years, timed to the qualifying party's birthday and exam date"
+  ],
+  "e": "A.R.S. 32-1123.01 directs the registrar to use a biennial (two-year) renewal cycle with staggered dates, but allows annual renewal if a contractor petitions in writing showing real and immediate hardship. A.R.S. 32-1126(B) sets the annual renewal fee at half the biennial fee.",
+  "r": "A.R.S. 32-1123.01(B)-(C); 32-1126(B)"
+ },
+ {
+  "id": "AZL25",
+  "t": 1,
+  "q": "To become an Arizona qualifying party, a candidate must pass which examinations and with what score?",
+  "o": [
+   "A statutes and rules exam and a trade exam, at least 70% on each",
+   "A statutes and rules exam only, at least 75% overall",
+   "A trade exam and a business management exam, at least 70% combined",
+   "A trade exam only, at least 80% on the first attempt"
+  ],
+  "e": "R4-9-106 requires both a statutes and rules examination and a trade examination, with a grade of at least 70% on each. After a failure the candidate waits 30 calendar days to retake (after the first and second failure) and 90 days after any later failure.",
+  "r": "A.A.C. R4-9-106(A),(C),(D)"
+ },
+ {
+  "id": "AZC01",
+  "t": 2,
+  "q": "Under Arizona law, a contract between a licensed contractor and a property owner must contain a list of specific items in writing when the contract amount is more than what?",
+  "o": [
+   "$1,000",
+   "$500",
+   "$2,500",
+   "$5,000"
+  ],
+  "e": "A.R.S. 32-1158(A) applies to every contract over $1,000 between a contractor and an owner. Such a contract must be in writing and include the listed items, such as names, license number, dates, work description, price and payment terms.",
+  "r": "A.R.S. 32-1158(A)"
+ },
+ {
+  "id": "AZC02",
+  "t": 2,
+  "q": "An Arizona contractor writes a $28,000 kitchen remodel contract with a homeowner. How must the contract state the total amount the owner will pay?",
+  "o": [
+   "As the total amount payable, including any applicable taxes",
+   "As the labor price only, with materials billed later at cost",
+   "As a price before taxes, with taxes added on the final invoice",
+   "As an estimated range that may change by up to 10 percent"
+  ],
+  "e": "A.R.S. 32-1158(A)(6) requires the written contract to state the total dollar amount payable by the owner, including any applicable taxes. Leaving taxes to be added later does not meet this requirement.",
+  "r": "A.R.S. 32-1158(A)(6)"
+ },
+ {
+  "id": "AZC03",
+  "t": 2,
+  "q": "The notice in an Arizona owner contract telling the owner that a written complaint may be filed with the Registrar of Contractors must be printed in what type?",
+  "o": [
+   "At least ten-point bold type",
+   "At least eight-point italic type",
+   "At least twelve-point capital letters",
+   "Any size, if it is on the first page"
+  ],
+  "e": "A.R.S. 32-1158(A)(9) requires the complaint-rights notice to be in at least ten-point bold type. The contract must also be signed by the owner and by the contractor or its designated representative.",
+  "r": "A.R.S. 32-1158(A)(9)"
+ },
+ {
+  "id": "AZC04",
+  "t": 2,
+  "q": "Besides telling the owner that a complaint may be filed with the Registrar of Contractors, what must the complaint notice in an Arizona owner contract also include?",
+  "o": [
+   "The Registrar's phone number and website, and the filing deadline set by law",
+   "The contractor's bond number and the name and address of the surety company that issued it",
+   "The home address of the contractor's qualifying party",
+   "The name of the city building inspector assigned to the job"
+  ],
+  "e": "A.R.S. 32-1158(A)(9) requires the notice to give the Registrar's telephone number and website address and to state that a complaint must be filed within the period in A.R.S. 32-1162(A).",
+  "r": "A.R.S. 32-1158(A)(9)"
+ },
+ {
+  "id": "AZC05",
+  "t": 2,
+  "q": "An Arizona contractor's $15,000 contract with an owner left out the estimated completion date. The owner refuses to pay for finished work and argues the contract is unenforceable for that reason. Under A.R.S. 32-1158, what is the effect of the missing item?",
+  "o": [
+   "It is not a defense to a contract claim; the contract can be enforced",
+   "It voids the contract, so the contractor can recover nothing",
+   "It lets the owner keep the work and pay only for materials",
+   "It makes the contract voidable by the owner at any time within 30 days after signing"
+  ],
+  "e": "A.R.S. 32-1158(C) says the written-contract requirements are not a prerequisite to forming or enforcing a contract, and noncompliance is not a defense by either party to a claim based on the contract. The omission can still be a regulatory problem for the contractor.",
+  "r": "A.R.S. 32-1158(C)"
+ },
+ {
+  "id": "AZC06",
+  "t": 2,
+  "q": "A homeowner signs an Arizona remodeling contract and pays the deposit in cash. What does A.R.S. 32-1158 require the contractor to give the owner?",
+  "o": [
+   "A legible copy of all signed documents and a signed receipt for the cash",
+   "A copy of the contractor's bond and certificate of insurance",
+   "A notarized lien waiver for the deposit amount",
+   "A copy of the license, plus a receipt only for cash deposits of more than $5,000"
+  ],
+  "e": "A.R.S. 32-1158(B) requires the contractor to give the owner a legible copy of all documents signed by the owner and a signed receipt for any cash payment.",
+  "r": "A.R.S. 32-1158(B)"
+ },
+ {
+  "id": "AZC07",
+  "t": 2,
+  "q": "An Arizona owner contract over $1,000 provides for progress payments. What must the written contract state about them?",
+  "o": [
+   "Each payment's amount and the construction stage when it is due",
+   "Only the total of all progress payments, with the timing of each left open",
+   "The interest rate that applies if a progress payment is late",
+   "The name of the lender that will fund each progress payment"
+  ],
+  "e": "A.R.S. 32-1158(A)(8) requires the contract to state the amount of any progress payment and the stage of construction at which each payment is due. The advance deposit amount must also be stated (paragraph 7).",
+  "r": "A.R.S. 32-1158(A)(7)-(8)"
+ },
+ {
+  "id": "AZC09",
+  "t": 2,
+  "q": "An Arizona contractor runs a short internet video ad that does not show its license number. When is this allowed?",
+  "o": [
+   "When it links to a website that prominently shows its name and license number",
+   "When the contractor has been licensed for at least five years",
+   "When the ad runs for less than 30 days",
+   "When the ad gives the contractor's business phone number and full street address"
+  ],
+  "e": "A.R.S. 32-1124(B) lets internet and broadcast ads omit the number if they link to a website that prominently displays the licensee's name and license number.",
+  "r": "A.R.S. 32-1124(B)"
+ },
+ {
+  "id": "AZC10",
+  "t": 2,
+  "q": "An Arizona contractor forgot to put its license number on a signed bid. Under A.R.S. 32-1124, what is the effect?",
+  "o": [
+   "The Registrar may discipline it, but the omission alone does not void the contract",
+   "The contract is void, and the contractor may not collect anything for the completed work",
+   "The owner may cancel the contract at any time without paying",
+   "The contractor's license is suspended by operation of law"
+  ],
+  "e": "A.R.S. 32-1124(C) makes failure to post or place the license number a matter for discipline at the Registrar's discretion. It does not by itself void a contract or bar an award.",
+  "r": "A.R.S. 32-1124(C)"
+ },
+ {
+  "id": "AZC12",
+  "t": 2,
+  "q": "A person with no Arizona contractor's license, and no exemption, places ads offering to build patio covers for pay. What is the classification of this offense?",
+  "o": [
+   "Class 1 misdemeanor",
+   "Class 3 misdemeanor",
+   "Class 6 felony",
+   "Civil infraction only"
+  ],
+  "e": "A.R.S. 32-1165 makes it a class 1 misdemeanor to advertise that one can perform services or contract for compensation regulated by the Registrar without first being licensed, except advertising allowed by A.R.S. 32-1121(A).",
+  "r": "A.R.S. 32-1165"
+ },
+ {
+  "id": "AZC13",
+  "t": 2,
+  "q": "After signing a contract, an Arizona contractor stops showing up and refuses to finish the job, with no legal excuse. Under A.R.S. 32-1154, this act is called what?",
+  "o": [
+   "Abandonment of the contract, a ground for suspension or revocation",
+   "Substantial completion, which ends the contract",
+   "A differing site condition the owner must pay for",
+   "A permitted delay, if the contractor sends the owner written notice within 30 days"
+  ],
+  "e": "A.R.S. 32-1154(A)(1) lists abandonment of a contract, or refusal to perform after submitting a bid, without legal excuse, as a ground for suspending or revoking a license.",
+  "r": "A.R.S. 32-1154(A)(1)"
+ },
+ {
+  "id": "AZC14",
+  "t": 2,
+  "q": "Under the Arizona Registrar of Contractors rules, what standard applies to all work a contractor performs?",
+  "o": [
+   "Professional and workmanlike, meeting applicable codes and industry standards",
+   "It must follow the owner's written specifications in place of the building code",
+   "It must be inspected by an engineer before final payment",
+   "It must carry a written warranty of at least five years"
+  ],
+  "e": "A.A.C. R4-9-108(A)-(B) requires a contractor to perform all work in a professional and workmanlike manner and in accordance with applicable building codes and professional industry standards.",
+  "r": "A.A.C. R4-9-108(A)-(B)"
+ },
+ {
+  "id": "AZC15",
+  "t": 2,
+  "q": "An Arizona contractor works in a rural area whose county has not adopted a building code. Under the Registrar's workmanship rule, what standard must the work meet?",
+  "o": [
+   "Professional industry standards",
+   "No standard beyond the written contract terms",
+   "The owner's verbal instructions only",
+   "The code of the nearest city that has adopted one"
+  ],
+  "e": "A.A.C. R4-9-108(C) requires work in a county, city or town that has not adopted building codes, or whose codes do not cover that part of the work, to be performed according to professional industry standards.",
+  "r": "A.A.C. R4-9-108(C)"
+ },
+ {
+  "id": "AZC16",
+  "t": 2,
+  "q": "A company licensed in Arizona as \"Desert Ridge Builders LLC\" starts signing contracts as \"Sunbelt Home Pros,\" a name not on its license. Under Arizona law, what is the problem?",
+  "o": [
+   "Acting as a contractor under a name not on the license is a ground for discipline",
+   "Any trade name may be used as long as the ROC license number is shown next to it",
+   "It is allowed for up to 60 days while a name change is pending",
+   "It matters only if the new name is not registered with the city"
+  ],
+  "e": "A.R.S. 32-1154(A)(14) makes acting as a contractor under a name other than the name on the license a ground for discipline. A.A.C. R4-9-109 also requires licensees to do business under the name on the license.",
+  "r": "A.R.S. 32-1154(A)(14); A.A.C. R4-9-109"
+ },
+ {
+  "id": "AZC17",
+  "t": 2,
+  "q": "An Arizona contractor holding only a painting license wants to do business as \"Complete Home Remodeling.\" Why could the Registrar object to this name?",
+  "o": [
+   "Its name may not suggest a scope of work beyond what its license covers",
+   "Names may not contain the word \"Home\"",
+   "Trade names must include the owner's last name",
+   "Trade names must first be approved by the city or county where the contractor works most"
+  ],
+  "e": "A.A.C. R4-9-109 provides that a licensee's name may not suggest a scope of work outside the license (with limited exceptions), and the Registrar may deny a name that is misleading to the public.",
+  "r": "A.A.C. R4-9-109"
+ },
+ {
+  "id": "AZC18",
+  "t": 2,
+  "q": "A private Arizona construction contract requires the subcontractor to indemnify the general contractor for losses caused by the general contractor's sole negligence. How does Arizona law treat this clause?",
+  "o": [
+   "It is against public policy and void",
+   "It is valid if both parties initial the clause",
+   "It is valid only for contracts over $100,000",
+   "It is valid if the subcontractor carries umbrella insurance"
+  ],
+  "e": "A.R.S. 32-1159(A) makes void, as against public policy, any clause in a construction contract that indemnifies the promisee against liability for damage caused by the promisee's sole negligence. Subsection C applies this to contracts between private parties.",
+  "r": "A.R.S. 32-1159(A),(C)"
+ },
+ {
+  "id": "AZC19",
+  "t": 2,
+  "q": "An Arizona contractor sells a $64,000 in-ground pool to a homeowner who will live in the home. The buyer does not require payment and performance bonds. What is the largest down payment the contractor may collect when the contract is signed?",
+  "o": [
+   "$9,600",
+   "$6,400",
+   "$12,800",
+   "$16,000"
+  ],
+  "e": "A.R.S. 32-1158.01(A)(2)(a) limits the down payment on a residential pool or spa contract to 15% of the original contract price: 0.15 × $64,000 = $9,600. Later stages are limited to 25% each (plus approved change orders) unless the buyer requires bonds.",
+  "r": "A.R.S. 32-1158.01(A)(2)(a)"
+ },
+ {
+  "id": "AZC20",
+  "t": 2,
+  "q": "An Arizona licensed general contractor hires a framing crew for a job that requires a license, knowing the crew has no contractor's license. Under A.R.S. 32-1154, what is the result for the general contractor?",
+  "o": [
+   "Knowingly contracting with an unlicensed person is a ground for discipline",
+   "Only the unlicensed crew can be disciplined, not the general contractor",
+   "It is allowed as long as the general contractor supervises the unlicensed crew on site every day",
+   "It is allowed if the crew's work is less than half the contract"
+  ],
+  "e": "A.R.S. 32-1154(A)(13) lists knowingly contracting with an unlicensed person for work that requires a license as a ground for suspending or revoking the license.",
+  "r": "A.R.S. 32-1154(A)(13)"
+ },
+ {
+  "id": "AZD01",
+  "t": 3,
+  "q": "An Arizona contractor has been paid by the owner but does not pay a lumber supplier's $2,300 invoice when it is due. Under A.R.S. 32-1154, failing to pay for materials or services is a ground for discipline when the amount owed is more than what?",
+  "o": [
+   "$750",
+   "$500",
+   "$1,000",
+   "$2,500"
+  ],
+  "e": "A.R.S. 32-1154(A)(10) makes it a ground for discipline to fail to pay money of more than $750 when due for materials or services, unless the licensee lacks the capacity to pay and has not received sufficient payment for the work.",
+  "r": "A.R.S. 32-1154(A)(10)"
+ },
+ {
+  "id": "AZD03",
+  "t": 3,
+  "q": "An Arizona contractor finished a bathroom remodel on an existing home on March 1, 2025. Under A.R.S. 32-1162, the owner has until about when to file a written complaint with the Registrar?",
+  "o": [
+   "March 1, 2027, two years after completion",
+   "March 1, 2026, one year after completion",
+   "September 1, 2025, six months after completion",
+   "March 1, 2029, four years after completion"
+  ],
+  "e": "A.R.S. 32-1162(A)(2) requires a complaint on a project other than new construction to be filed within two years after completion of the project: March 1, 2025 + 2 years = March 1, 2027. For new home or other new building construction, the two years run from the earlier of close of escrow or actual occupancy.",
+  "r": "A.R.S. 32-1162(A)"
+ },
+ {
+  "id": "AZD04",
+  "t": 3,
+  "q": "An unlicensed person is building room additions in Arizona for pay. What may the Registrar of Contractors issue to make the person stop immediately?",
+  "o": [
+   "A cease and desist order, effective on receipt",
+   "A stop-work notice that takes effect after 30 days",
+   "A lien release requiring the owners to stop payment",
+   "A notice of completion recorded with the county"
+  ],
+  "e": "A.R.S. 32-1166(A)-(B) lets the Registrar issue a cease and desist order to an unlicensed person who is required to be licensed and is contracting in violation of the chapter; the order may require the person to stop immediately on receipt. Service is by personal delivery or certified mail (32-1166(C)).",
+  "r": "A.R.S. 32-1166(A)-(C)"
+ },
+ {
+  "id": "AZD05",
+  "t": 3,
+  "q": "The Arizona Registrar mails a citation and complaint to a licensee by certified mail. When is service complete, and how long does the licensee then have to file a written answer?",
+  "o": [
+   "Complete 5 days after mailing; answer within 10 days of service",
+   "Complete on the day of mailing; answer within 30 days",
+   "Complete 10 days after mailing; answer within 15 days of service",
+   "Complete when signed for; answer within 20 days"
+  ],
+  "e": "A.R.S. 32-1155(B) makes service by certified mail complete 5 days after mailing, and 32-1155(A) requires a written answer within 10 days after service. Under 32-1155(C), failure to answer may be treated as an admission of the charges.",
+  "r": "A.R.S. 32-1155(A)-(C)"
+ },
+ {
+  "id": "AZD06",
+  "t": 3,
+  "q": "A homeowner complains to the Arizona Registrar about poor workmanship. Before the Registrar may cite the contractor for that work, what must have happened?",
+  "o": [
+   "The contractor was offered a chance to inspect within 15 days of written notice",
+   "The owner hired a second contractor to repair the work",
+   "The owner obtained a court judgment against the contractor",
+   "The city building inspector issued a written failed inspection report on the same work"
+  ],
+  "e": "A.R.S. 32-1155(D) bars a workmanship citation if the contractor was not offered an opportunity to inspect the work within 15 days after written notice from the Registrar, or if the work was subject to neglect, modification or abnormal use.",
+  "r": "A.R.S. 32-1155(D)"
+ },
+ {
+  "id": "AZD07",
+  "t": 3,
+  "q": "After a hearing, the Arizona Registrar finds that a contractor committed 3 separate violations by failing to take corrective action required by written directives. What is the maximum total civil penalty the Registrar may assess for these violations?",
+  "o": [
+   "$1,500",
+   "$750",
+   "$3,000",
+   "$7,500"
+  ],
+  "e": "A.R.S. 32-1154(E) allows a civil penalty of up to $500 for each violation of paragraph 22 (failure to take corrective action): 3 × $500 = $1,500. The directive must give at least 15 days to comply, and no penalty applies until after a hearing (32-1154(A)(22)).",
+  "r": "A.R.S. 32-1154(A)(22),(E)"
+ },
+ {
+  "id": "AZD08",
+  "t": 3,
+  "q": "An Arizona contractor submits bids on 2 projects while its license is suspended. What is the maximum total civil penalty the Registrar may assess for these 2 violations?",
+  "o": [
+   "$2,000",
+   "$1,000",
+   "$5,000",
+   "$500"
+  ],
+  "e": "A.R.S. 32-1154(A)(17) makes bidding or contracting while a license is suspended or inactive a violation, and 32-1154(F) allows up to $1,000 per violation: 2 × $1,000 = $2,000. If the penalty is not paid, the license is permanently revoked 30 days after the order.",
+  "r": "A.R.S. 32-1154(A)(17),(F)"
+ },
+ {
+  "id": "AZD09",
+  "t": 3,
+  "q": "A person is convicted a second time in Arizona of acting as a contractor without a license. What is the classification of the offense and the minimum fine?",
+  "o": [
+   "Class 1 misdemeanor; fine of not less than $2,000",
+   "Class 1 misdemeanor; fine of not less than $1,000",
+   "Class 2 misdemeanor; fine of not less than $500",
+   "Class 6 felony; fine of not less than $5,000 per count"
+  ],
+  "e": "A.R.S. 32-1164(A) makes contracting without a license a class 1 misdemeanor. Under 32-1164(B) the fine is at least $1,000 for a first offense and at least $2,000 for a second or later offense. If placed on probation, the person must pay any unpaid transaction privilege or use tax from the work (32-1164(C)).",
+  "r": "A.R.S. 32-1164(A)-(C)"
+ },
+ {
+  "id": "AZD10",
+  "t": 3,
+  "q": "The Arizona Registrar issues a citation with a cease and desist order to a never-licensed person for 4 separate contracting violations on the same day. What is the maximum total civil penalty for that day's violations?",
+  "o": [
+   "$2,500",
+   "$10,000",
+   "$800",
+   "$5,000"
+  ],
+  "e": "A.R.S. 32-1166.01(C) allows a civil penalty of up to $2,500 per violation by an unlicensed person, but not more than $2,500 for all violations on the same day. So 4 violations on one day are capped at $2,500, not 4 × $2,500. If the person does not comply, an extra penalty of up to $2,500 per day may be assessed (32-1166.01(F)).",
+  "r": "A.R.S. 32-1166.01(B)-(C),(F)"
+ },
+ {
+  "id": "AZD11",
+  "t": 3,
+  "q": "An Arizona contractor's license is revoked under A.R.S. 32-1154. When can the license be renewed or reissued?",
+  "o": [
+   "After one year from the final decision, once all loss caused is shown satisfied",
+   "Immediately, once the contractor pays a reinstatement fee",
+   "After 30 days, if the contractor retakes and passes the Statutes and Rules Exam again",
+   "After five years, with no other condition"
+  ],
+  "e": "A.R.S. 32-1161(C) bars renewing or reissuing a revoked license for one year after the final determination of revocation, and then only on proof that all loss caused by the act or omission was fully satisfied (or that all reasonable means to remedy it were exhausted). By contrast, after a suspension the licensee may still do warranty or corrective work without pay (32-1161(B)).",
+  "r": "A.R.S. 32-1161(C)"
+ },
+ {
+  "id": "AZD12",
+  "t": 3,
+  "q": "An Arizona contractor sues an owner for an unpaid $40,000 balance. To bring and keep the lawsuit, what must the contractor allege and prove?",
+  "o": [
+   "It was licensed when the contract was made and when the cause of action arose",
+   "It was licensed when the work first started and when the lawsuit was filed",
+   "It was licensed when the contract was made and when final payment came due",
+   "It held a license at any time during the project"
+  ],
+  "e": "A.R.S. 32-1153 bars a contractor from bringing or maintaining a state-court action to collect pay for work requiring a license unless it alleges and proves it was duly licensed when the contract was entered into and when the cause of action arose.",
+  "r": "A.R.S. 32-1153"
+ },
+ {
+  "id": "AZB01",
+  "t": 4,
+  "q": "An applicant for an original Arizona contractor's license does not want to buy a surety bond. What does A.R.S. 32-1152 allow instead?",
+  "o": [
+   "A cash deposit with the state treasurer",
+   "A letter of credit filed with the county recorder",
+   "Proof of general liability insurance of equal amount",
+   "A personal guarantee signed by the qualifying party"
+  ],
+  "e": "A.R.S. 32-1152 requires a surety bond or a cash deposit for an original license, and the bond or deposit must stay in force for renewal. The bond must come from a corporate surety authorized in Arizona; the alternative is cash deposited with the state treasurer.",
+  "r": "A.R.S. 32-1152(A), (D)"
+ },
+ {
+  "id": "AZB02",
+  "t": 4,
+  "q": "A new general commercial contractor estimates its annual volume at $120,000. What bond amount does A.R.S. 32-1152 set for this license?",
+  "o": [
+   "$5,000",
+   "$2,500",
+   "$15,000",
+   "$10,000"
+  ],
+  "e": "For a general commercial license with an estimated annual volume under $150,000, the statute sets a flat bond of $5,000. Larger volumes move into higher ranges, up to $50,000–$100,000 for $10 million or more.",
+  "r": "A.R.S. 32-1152(B)"
+ },
+ {
+  "id": "AZB03",
+  "t": 4,
+  "q": "A specialty commercial contractor expects less than $150,000 of work per year. What bond amount does A.R.S. 32-1152 set?",
+  "o": [
+   "$2,500",
+   "$5,000",
+   "$1,000",
+   "$7,500"
+  ],
+  "e": "For a specialty commercial license with an estimated annual volume under $150,000, the statute sets a flat bond of $2,500 (a general commercial license at the same volume is $5,000).",
+  "r": "A.R.S. 32-1152(B)"
+ },
+ {
+  "id": "AZB04",
+  "t": 4,
+  "q": "Within what range does A.R.S. 32-1152 set the bond for a general residential contractor's license?",
+  "o": [
+   "$5,000 to $15,000",
+   "$1,000 to $7,500",
+   "$15,000 to $50,000",
+   "$2,500 to $10,000"
+  ],
+  "e": "The statute sets the general residential bond between $5,000 and $15,000; the specialty residential range is $1,000 to $7,500. The exact amount within the range is set by rule.",
+  "r": "A.R.S. 32-1152(B)"
+ },
+ {
+  "id": "AZB05",
+  "t": 4,
+  "q": "A residential contractor chooses not to participate in the Residential Contractors' Recovery Fund. What must it do instead under A.R.S. 32-1152?",
+  "o": [
+   "Post an additional $200,000 bond for claimants under 32-1132",
+   "Post an additional $30,000 bond for each residential contract",
+   "Carry $1,000,000 of general liability insurance",
+   "Deposit 10% of its annual volume with the registrar"
+  ],
+  "e": "Residential and dual licensees must either pay the recovery fund assessment or post an additional $200,000 bond, used only for actual damages to persons who would be eligible fund claimants under 32-1132.",
+  "r": "A.R.S. 32-1152(C)"
+ },
+ {
+  "id": "AZB06",
+  "t": 4,
+  "q": "A supplier wants to sue on a contractor's license bond. Except for claims of fraud, how long after the act, delivery or services does the supplier have to file suit?",
+  "o": [
+   "2 years",
+   "1 year",
+   "90 days",
+   "6 years"
+  ],
+  "e": "An action on the license bond must be filed within two years after the act, delivery or services at issue; fraud claims follow the separate limitation in 12-543.",
+  "r": "A.R.S. 32-1152(E)"
+ },
+ {
+  "id": "AZB07",
+  "t": 4,
+  "q": "A surety wants to cancel a contractor's license bond. How much written notice must it give before the cancellation takes effect?",
+  "o": [
+   "30 days",
+   "10 days",
+   "60 days",
+   "15 days"
+  ],
+  "e": "The surety must give 30 days' written notice before canceling. Similarly, if a cash deposit is used up by claims, the contractor has 30 days to replenish it or post a bond, or the license is suspended.",
+  "r": "A.R.S. 32-1152(F)"
+ },
+ {
+  "id": "AZB08",
+  "t": 4,
+  "q": "A contractor kept the same $15,000 license bond in force for five years. Several claimants now hold valid claims on it totaling $40,000. What is the most the surety must pay in total?",
+  "o": [
+   "$15,000",
+   "$40,000",
+   "$75,000",
+   "$30,000"
+  ],
+  "e": "The surety's total liability is limited to the face amount of the bond, no matter how many years the bond stays in force or how many claims are filed: $15,000, not $15,000 × 5 years = $75,000. Claims are paid in the order filed.",
+  "r": "A.R.S. 32-1152(E)"
+ },
+ {
+  "id": "AZB09",
+  "t": 4,
+  "q": "After a hearing, the registrar finds that the qualifying party of a specialty commercial applicant (estimated volume under $150,000) previously had a contractor's license revoked in a disciplinary action. Under A.R.S. 32-1152(H), what is the largest bond the registrar may require?",
+  "o": [
+   "$25,000",
+   "$5,000",
+   "$12,500",
+   "$50,000"
+  ],
+  "e": "Under 32-1152(H), after a hearing the registrar may require a bond or cash deposit in an amount it fixes, but not more than ten times the amount required by subsection B. The subsection B bond for specialty commercial under $150,000 is $2,500, so the maximum is $2,500 × 10 = $25,000. This bond is in addition to any other bond the chapter requires.",
+  "r": "A.R.S. 32-1152(B), (H)"
+ },
+ {
+  "id": "AZB10",
+  "t": 4,
+  "q": "Which person is eligible to claim against Arizona's Residential Contractors' Recovery Fund?",
+  "o": [
+   "An individual owner who lives in the damaged home as a primary residence",
+   "An investor who owns the damaged house only as a rental property for tenants",
+   "A lumber supplier the contractor failed to pay",
+   "The owner of a damaged retail building"
+  ],
+  "e": "Eligible claimants include an individual owner who occupies or intends to occupy the residence as a primary residence, certain LLCs and revocable trusts whose members or trustors live there, associations after turnover (common elements), and certain lessees who live there. Rental investors, suppliers and commercial owners are not listed.",
+  "r": "A.R.S. 32-1132"
+ },
+ {
+  "id": "AZB11",
+  "t": 4,
+  "q": "For a homeowner to recover from the Residential Contractors' Recovery Fund, when must the residential contractor have been appropriately licensed?",
+  "o": [
+   "When the contract was signed, the first payment was made or work began",
+   "Only on the date the homeowner files the claim",
+   "On the date the judgment is entered",
+   "At every moment from the first bid through final payment and the warranty period"
+  ],
+  "e": "The contractor must have held a valid license that was not canceled, inactive, expired, suspended or revoked at the time the contract was entered into, the first payment was made, or work first began.",
+  "r": "A.R.S. 32-1132"
+ },
+ {
+  "id": "AZB12",
+  "t": 4,
+  "q": "A homeowner wins a $36,000 judgment for actual damages against a residential contractor and has already recovered $9,000 from the contractor's bond. How much can the court order paid from the Recovery Fund?",
+  "o": [
+   "$27,000",
+   "$30,000",
+   "$36,000",
+   "$21,000"
+  ],
+  "e": "Amounts recovered from other sources, such as the bond, are deducted from actual damages, and the fund pays the difference up to $30,000. $36,000 − $9,000 = $27,000, which is under the $30,000 cap.",
+  "r": "A.R.S. 32-1136(D), (E)"
+ },
+ {
+  "id": "AZB13",
+  "t": 4,
+  "q": "A homeowner plans a court action that may lead to payment from the Residential Contractors' Recovery Fund. What is the deadline to start that action?",
+  "o": [
+   "Within 2 years after the contractor's act or the date of occupancy",
+   "Within 1 year after the contract was signed by both of the parties",
+   "Within 6 months after the work stopped",
+   "Within 4 years after final payment"
+  ],
+  "e": "The action must be commenced no later than two years after the act causing the injury or the date of occupancy. The injured person must notify the registrar when filing.",
+  "r": "A.R.S. 32-1136(A)"
+ },
+ {
+  "id": "AZB14",
+  "t": 4,
+  "q": "Claims against the Recovery Fund arising from one residential license total $260,000. What does the fund do?",
+  "o": [
+   "Pay at most $200,000 for that license, shared pro rata among claimants",
+   "Pay each claimant in full, up to $30,000 each",
+   "Pay the earliest claimants in full until the entire fund balance has been exhausted",
+   "Pay no more than $100,000 per year for that license"
+  ],
+  "e": "The fund's total liability is capped at $200,000 per residential contractor's license. If claims exceed that amount, the $200,000 is paid pro rata among the claimants.",
+  "r": "A.R.S. 32-1139(A)"
+ },
+ {
+  "id": "AZB15",
+  "t": 4,
+  "q": "The Recovery Fund pays a claim caused by a residential contractor. What happens to that contractor's license?",
+  "o": [
+   "It is suspended until the fund is repaid in full plus 10% annual interest",
+   "It is revoked permanently with no right to reapply",
+   "It stays active as long as the contractor signs a payment plan with the fund",
+   "It is placed on probation for one year"
+  ],
+  "e": "Payment from the fund automatically suspends the license until the contractor repays the fund in full plus interest at 10% a year. Persons named on the suspended license cannot get or keep another license until repayment.",
+  "r": "A.R.S. 32-1139(B)"
+ },
+ {
+  "id": "AZP01",
+  "t": 5,
+  "q": "An Arizona construction contract and its plans say nothing about the billing cycle. Under the prompt pay law, what billing cycle applies to the owner's progress payments?",
+  "o": [
+   "30 days",
+   "14 days",
+   "45 days",
+   "Monthly only if the owner agrees in writing"
+  ],
+  "e": "Progress payments follow a 30-day billing cycle unless the contract and each page of the plans state a different cycle. Contracts shorter than 60 days have progress payments only by mutual agreement.",
+  "r": "A.R.S. 32-1182(A), (B)"
+ },
+ {
+  "id": "AZP02",
+  "t": 5,
+  "q": "An owner receives a contractor's progress billing and has concerns about it. Under A.R.S. 32-1182, what must the owner do to keep the billing from being deemed approved?",
+  "o": [
+   "Issue a written statement of the reasons within 14 days after receiving it",
+   "Call the contractor within 7 days to discuss it",
+   "Withhold the entire payment until the next billing cycle and then pay in full",
+   "Notify the Registrar of Contractors within 30 days"
+  ],
+  "e": "A billing is deemed certified and approved 14 days after the owner receives it unless, before then, the owner issues a written statement giving reasonably detailed reasons for declining all or part of it (for example, defective work or unsatisfactory progress).",
+  "r": "A.R.S. 32-1182(D)"
+ },
+ {
+  "id": "AZP03",
+  "t": 5,
+  "q": "An owner receives a contractor's properly submitted progress billing on Tuesday, March 2, 2027, and never objects in writing. The contract sets no other periods. By what date must the owner pay?",
+  "o": [
+   "Tuesday, March 23, 2027",
+   "Tuesday, March 16, 2027",
+   "Tuesday, March 9, 2027",
+   "Thursday, April 1, 2027"
+  ],
+  "e": "The billing is deemed approved 14 days after receipt: March 2 + 14 days = March 16. Payment is due within 7 days after approval: March 16 + 7 days = March 23, 2027 (a Tuesday, not a holiday). Days are counted excluding the first day and including the last (A.R.S. 1-243).",
+  "r": "A.R.S. 32-1182(A), (D); A.R.S. 1-243"
+ },
+ {
+  "id": "AZP04",
+  "t": 5,
+  "q": "At substantial completion a contractor bills for release of retention. Unfinished punch-list work is reasonably expected to cost $8,000 to complete. What is the most the owner may withhold for that incomplete work?",
+  "o": [
+   "$12,000",
+   "$8,000",
+   "$16,000",
+   "$10,000"
+  ],
+  "e": "When reasons are given, the owner may withhold up to 150% of the reasonably expected direct cost to complete incomplete work: $8,000 × 1.5 = $12,000.",
+  "r": "A.R.S. 32-1182(H), (I)"
+ },
+ {
+  "id": "AZP05",
+  "t": 5,
+  "q": "An owner pays an approved $40,000 progress payment 2 months and 10 days late. The contract sets no interest rate. How much statutory interest does the owner owe?",
+  "o": [
+   "$1,800",
+   "$1,200",
+   "$2,400",
+   "$600"
+  ],
+  "e": "Late payments bear interest at 1.5% a month or fraction of a month, so any part of a month counts as a full month. 2 months and 10 days = 3 periods: $40,000 × 1.5% × 3 = $1,800.",
+  "r": "A.R.S. 32-1182(Q)"
+ },
+ {
+  "id": "AZP06",
+  "t": 5,
+  "q": "A contractor receives the owner's progress payment on Monday, April 5, 2027, which includes $20,000 for a subcontractor's approved work. There is no basis for withholding. If the contractor has not paid, on what date does interest begin to accrue on the subcontractor's payment?",
+  "o": [
+   "Tuesday, April 13, 2027",
+   "Monday, April 12, 2027",
+   "Wednesday, April 21, 2027",
+   "Tuesday, April 6, 2027"
+  ],
+  "e": "The contractor must pay the subcontractor within 7 days after receiving payment: April 5 + 7 = Monday, April 12. If payment is delayed more than 7 days, interest at 1.5% per month accrues beginning on the 8th day, Tuesday, April 13, 2027.",
+  "r": "A.R.S. 32-1183(B), (H)"
+ },
+ {
+  "id": "AZP07",
+  "t": 5,
+  "q": "A general contractor decides to withhold part of a subcontractor's payment because of defective work that has not been fixed. Within how many days must it give the subcontractor a written statement of its reasons?",
+  "o": [
+   "14 days",
+   "7 days",
+   "21 days",
+   "30 days"
+  ],
+  "e": "A contractor or subcontractor that withholds payment for a reason listed in 32-1183(C) must issue a written statement with reasonably detailed reasons to each affected subcontractor or supplier within 14 days.",
+  "r": "A.R.S. 32-1183(E)"
+ },
+ {
+  "id": "AZP08",
+  "t": 5,
+  "q": "The owner declines part of a contractor's billing because of one subcontractor's defective work. Another subcontractor's work was not the reason for withholding. The owner's payment would otherwise have been due Thursday, May 6, 2027. By what date must the contractor pay the unaffected subcontractor?",
+  "o": [
+   "Thursday, May 27, 2027",
+   "Thursday, May 13, 2027",
+   "Thursday, May 20, 2027",
+   "Saturday, June 5, 2027"
+  ],
+  "e": "The contractor must pay a subcontractor whose work was not the basis for the owner's withholding within 21 days after the owner's payment would otherwise have been due: May 6 + 21 days = Thursday, May 27, 2027.",
+  "r": "A.R.S. 32-1183(G)"
+ },
+ {
+  "id": "AZP09",
+  "t": 5,
+  "q": "An owner fails to pay a contractor an amount that was certified and approved. What may the contractor do under A.R.S. 32-1185?",
+  "o": [
+   "Suspend or terminate after at least 7 calendar days' written notice",
+   "Stop work immediately without any notice",
+   "Suspend work only after the Registrar of Contractors approves it in writing",
+   "File a lien, which is its only remedy"
+  ],
+  "e": "The contractor may suspend performance or terminate after giving at least 7 calendar days' written notice (or a shorter period set by the contract). It is not a breach, and on suspension the contractor need not resume until paid, plus shutdown and start-up mobilization costs.",
+  "r": "A.R.S. 32-1185(A), (E)"
+ },
+ {
+  "id": "AZP10",
+  "t": 5,
+  "q": "A contractor is remodeling a single-family home for an owner-occupant. When does the owner's prompt payment duty in A.R.S. 32-1182 apply to this job?",
+  "o": [
+   "Only if each billing's front page carries the statutory prompt pay notice",
+   "Always, for every residential contract the contractor signs with the owner",
+   "Never, for any home the owner occupies as a primary residence",
+   "Only if the contract price is over $50,000 and the work needs a permit"
+  ],
+  "e": "Section 32-1182 does not apply to a contract for an owner-occupant's dwelling unless the contractor includes the statutory notice on the front page of each billing or estimate, telling the owner that payments are subject to the prompt pay act (14 days to object in writing, 7 days to pay).",
+  "r": "A.R.S. 32-1188(A)"
+ },
+ {
+  "id": "AZO01",
+  "t": 6,
+  "q": "A licensed plumbing contractor wants to start installing solar water-heating systems. What must it do first under Arizona law?",
+  "o": [
+   "Pass the registrar's solar exam for its class and have its license marked for solar",
+   "Notify the registrar in writing at least 30 days before its first solar installation",
+   "Obtain a separate solar installer license from the Arizona Corporation Commission",
+   "Nothing beyond keeping its plumbing license active"
+  ],
+  "e": "A contractor may not install, alter or repair a solar device without first qualifying as a solar contractor. To qualify, it applies, pays the fee and passes a registrar exam on solar requirements for its license class; the license is then marked to show solar qualification within that license's scope.",
+  "r": "A.R.S. 32-1170.01; 32-1170.02"
+ },
+ {
+  "id": "AZO02",
+  "t": 6,
+  "q": "Under A.R.S. 44-1762, how long must the collectors, heat exchangers and storage units of a solar energy device and their installation be warranted, unless an energy output guarantee is given?",
+  "o": [
+   "At least 2 years",
+   "At least 1 year",
+   "At least 5 years",
+   "At least 90 days"
+  ],
+  "e": "Collectors, heat exchangers, storage units and their installation must be warranted for at least two years (or the device must carry an energy production output guarantee); the remaining components and their installation need at least one year.",
+  "r": "A.R.S. 44-1762(A)"
+ },
+ {
+  "id": "AZO03",
+  "t": 6,
+  "q": "A homeowner signs an agreement to buy a rooftop solar system. Under A.R.S. 44-1763, what cancellation right must the agreement give?",
+  "o": [
+   "At least 3 business days after signing, and before installation, to rescind",
+   "At least 10 calendar days after installation to rescind",
+   "No right to rescind once the agreement is signed",
+   "At least 30 calendar days after the utility approves interconnection of the system"
+  ],
+  "e": "A distributed energy generation system agreement must include a separately acknowledged provision giving the buyer or lessee at least three business days after signing, and before installation, to rescind. The agreement must also be in at least 10-point type.",
+  "r": "A.R.S. 44-1763(A)(2), (A)(3)"
+ },
+ {
+  "id": "AZO04",
+  "t": 6,
+  "q": "Under A.R.S. 44-1763, when may recurring payments under a residential solar lease begin?",
+  "o": [
+   "After the utility grants permission to operate and the system is energized",
+   "On the day the lease is signed",
+   "When the installer first delivers the panels and racking to the home for installation",
+   "30 days after the building permit is issued"
+  ],
+  "e": "Recurring lease payments cannot begin until the local utility grants permission to operate and the lessor has energized and interconnected the system.",
+  "r": "A.R.S. 44-1763(E)"
+ },
+ {
+  "id": "AZO05",
+  "t": 6,
+  "q": "Before a solar system is first installed on a home's roof, what does A.R.S. 44-1762 require of the licensed contractor?",
+  "o": [
+   "Evaluate whether the roof can support it and recommend a licensed roofer's inspection",
+   "Obtain a written roof warranty from the roofer who installed the existing roof covering",
+   "Replace any roofing more than 10 years old",
+   "Have the homeowner hire a structural engineer"
+  ],
+  "e": "The contractor must evaluate the roof and roofing components to determine whether they can support the system and recommend that the customer get an inspection by a licensed roofing contractor. By installing, the contractor is deemed to accept the roof surface and must repair roof damage the installation causes.",
+  "r": "A.R.S. 44-1762(I)"
+ },
+ {
+  "id": "AZO06",
+  "t": 6,
+  "q": "A contractor disagrees with a final administrative decision in its license case. Under Arizona's uniform administrative hearing procedures, when must it file a motion for rehearing or review?",
+  "o": [
+   "Within 30 days after service of the final decision",
+   "Within 10 days after the hearing ends",
+   "Within 60 days after the decision is signed by the agency head",
+   "Within 15 days after the decision is mailed"
+  ],
+  "e": "A motion for rehearing or review must be filed within 30 days after service of the final administrative decision; other parties may respond within 15 days. Service by mail is complete 5 days after mailing.",
+  "r": "A.R.S. 41-1092.09(A), (C)"
+ },
+ {
+  "id": "AZO07",
+  "t": 6,
+  "q": "After an administrative hearing on a contractor's license, how soon must the administrative law judge issue a written decision?",
+  "o": [
+   "Within 20 days after the hearing ends",
+   "Within 5 days after the hearing ends",
+   "Within 60 days after the hearing ends",
+   "Within 90 days after the complaint was filed"
+  ],
+  "e": "The ALJ must issue a written decision with findings of fact and conclusions of law within 20 days after the hearing concludes. The agency head then has 30 days to accept, reject or modify it; if it does nothing, the ALJ decision becomes final.",
+  "r": "A.R.S. 41-1092.08(A), (B), (D)"
+ },
+ {
+  "id": "AZO08",
+  "t": 6,
+  "q": "A prime contractor receives $400,000 in gross receipts for building a new commercial structure in Arizona. What portion of those receipts is the tax base for transaction privilege tax under the prime contracting classification?",
+  "o": [
+   "$260,000",
+   "$400,000",
+   "$140,000",
+   "$300,000"
+  ],
+  "e": "The prime contracting tax base is 65% of gross receipts: $400,000 × 0.65 = $260,000. The prime contractor cannot deduct its payments to subcontractors.",
+  "r": "A.R.S. 42-5075(B); ADOR contracting FAQs"
+ },
+ {
+  "id": "AZO09",
+  "t": 6,
+  "q": "A contractor without a TPT license replaces a homeowner's existing roof (maintenance, repair, replacement or alteration work, MRRA). How is Arizona transaction privilege tax normally handled?",
+  "o": [
+   "It pays retail tax on materials when buying them; the contract is not prime contracting",
+   "It adds prime contracting tax on 65% of the contract price as a separate line on the invoice",
+   "The homeowner pays use tax on the full contract price, including the contractor's labor",
+   "The roofing materials and labor are both exempt from all tax"
+  ],
+  "e": "MRRA work is excluded from the prime contracting classification; labor is not taxed, and no tax line should appear on the invoice. Materials are subject to retail TPT, so an MRRA-only contractor without a TPT license generally pays the tax when it buys the materials.",
+  "r": "A.R.S. 42-5075(P); ADOR MRRA guidance"
+ },
+ {
+  "id": "AZO10",
+  "t": 6,
+  "q": "An Arizona contractor regularly employs three workers. How must it secure workers' compensation for them?",
+  "o": [
+   "Insure with an authorized carrier or qualify with the Industrial Commission to self-insure",
+   "Wait until it employs five or more workers, then buy a policy",
+   "Have each worker sign a waiver of coverage",
+   "Post a cash bond with the Registrar of Contractors for each employee it hires during the year"
+  ],
+  "e": "Any person who regularly employs workers under a contract of hire is an employer covered by the Arizona workers' compensation law. It must insure with a carrier authorized in Arizona or prove to the Industrial Commission that it can pay compensation directly (self-insurance or an approved pool).",
+  "r": "A.R.S. 23-902(A); 23-961(A)"
+ },
+ {
+  "id": "AZN01",
+  "t": 7,
+  "q": "A supplier first delivers materials to an Arizona jobsite and wants to keep its lien rights. What must it serve, and by when?",
+  "o": [
+   "A preliminary 20-day notice within 20 days after first furnishing materials",
+   "A notice and claim of lien within 20 days after first furnishing any of the materials",
+   "A preliminary notice within 60 days after the project is complete",
+   "A conditional lien waiver within 20 days after its first invoice"
+  ],
+  "e": "A preliminary 20-day notice is a prerequisite to a valid lien. It must be given no later than 20 days after the claimant first furnishes labor, materials or services to the jobsite, to the owner, the original contractor, the construction lender (if any) and the person who hired the claimant. Wage laborers are exempt.",
+  "r": "A.R.S. 33-992.01(B), (C)"
+ },
+ {
+  "id": "AZN02",
+  "t": 7,
+  "q": "A supplier began delivering to a jobsite on March 1, 2027, but did not serve its preliminary 20-day notice until April 12, 2027. For which deliveries may it claim a lien?",
+  "o": [
+   "Deliveries on or after March 23, 2027",
+   "All deliveries since March 1, 2027",
+   "Deliveries made only after April 12, 2027",
+   "Deliveries on or after April 2, 2027"
+  ],
+  "e": "A claimant that serves a late notice may claim a lien only for items furnished within 20 days before service of the notice and afterward. April 12, 2027 − 20 days = March 23, 2027.",
+  "r": "A.R.S. 33-992.01(E)"
+ },
+ {
+  "id": "AZN03",
+  "t": 7,
+  "q": "A subcontractor's preliminary 20-day notice estimated its total price at $50,000. At what new estimated total must it give an additional notice to keep full coverage?",
+  "o": [
+   "$65,000 or more",
+   "$55,000 or more",
+   "$60,000 or more",
+   "$75,000 or more"
+  ],
+  "e": "One notice covers all of the claimant's work unless the actual estimated total exceeds the total in the prior notice by 30% or more. $50,000 × 1.30 = $65,000.",
+  "r": "A.R.S. 33-992.01(G), (H)"
+ },
+ {
+  "id": "AZN04",
+  "t": 7,
+  "q": "The city gives final inspection and written final acceptance of a project on Monday, June 7, 2027. No notice of completion is recorded and work never stopped earlier. What is the last day for a claimant to record its notice and claim of lien?",
+  "o": [
+   "Thursday, November 4, 2027",
+   "Tuesday, October 5, 2027",
+   "Wednesday, July 7, 2027",
+   "Saturday, December 4, 2027"
+  ],
+  "e": "Completion is 30 days after final inspection and written acceptance: June 7 + 30 days = July 7, 2027. Without a notice of completion, the lien must be recorded within 120 days after completion: July 7 + 120 days = Thursday, November 4, 2027.",
+  "r": "A.R.S. 33-993(A), (C)(1); A.R.S. 1-243"
+ },
+ {
+  "id": "AZN05",
+  "t": 7,
+  "q": "The owner records a notice of completion and, within 15 days, mails copies by certified mail to the original contractor and everyone who sent it a preliminary 20-day notice. How long does a claimant then have to record its lien?",
+  "o": [
+   "60 days after the notice of completion is recorded",
+   "120 days after the notice of completion is recorded",
+   "30 days after the claimant receives the copy",
+   "20 days after the notice of completion is recorded"
+  ],
+  "e": "A lien must be recorded within 60 days after a notice of completion is recorded. If the owner does not mail the copies within 15 days, those persons keep the full 120 days after completion.",
+  "r": "A.R.S. 33-993(A), (I)"
+ },
+ {
+  "id": "AZN06",
+  "t": 7,
+  "q": "A contractor recorded its mechanic's lien on February 1. What must it do to keep the lien from expiring?",
+  "o": [
+   "Sue to enforce it and record a lis pendens within 6 months after recording",
+   "Re-record the lien every 120 days until paid",
+   "Send a written demand letter to the owner and lender within 1 year after recording",
+   "Sue to enforce it within 2 years after completion"
+  ],
+  "e": "A lien expires six months after it is recorded unless, within that time, the claimant brings an action to enforce it and records a notice of pendency of action (lis pendens). The court may award reasonable attorney fees to the successful party.",
+  "r": "A.R.S. 33-998"
+ },
+ {
+  "id": "AZN07",
+  "t": 7,
+  "q": "An owner-occupant hires a general contractor in writing to remodel the home the owner already lives in. The contractor does not pay its tile subcontractor. Can the subcontractor record a lien on the home?",
+  "o": [
+   "No; only parties with a direct written contract with the owner-occupant can lien",
+   "Yes, as long as it served its preliminary 20-day notice on time to everyone required",
+   "Yes, but only for the materials portion of its claim",
+   "No, unless the owner-occupant signed a written waiver of the owner-occupant rule"
+  ],
+  "e": "No lien may be recorded against an owner-occupant's dwelling except by a party that signed a written contract directly with the owner-occupant. Any agreement by the owner-occupant to waive this protection is void.",
+  "r": "A.R.S. 33-1002(B), (C)"
+ },
+ {
+  "id": "AZN08",
+  "t": 7,
+  "q": "A subcontractor is asked to sign a lien waiver in exchange for a progress check it has not yet cashed. Which Arizona statutory form should it use, and why?",
+  "o": [
+   "The conditional progress waiver, because it takes effect only when the check is paid by the bank",
+   "The unconditional progress waiver, because it takes effect only when the check is paid by the bank",
+   "The unconditional final waiver, because it covers all future payments",
+   "Any written release, because Arizona does not prescribe waiver forms"
+  ],
+  "e": "A.R.S. 33-1008 prescribes four forms. The conditional waiver on progress payment becomes effective only when the check has been properly endorsed and paid by the bank on which it is drawn. An unconditional waiver is enforceable even if the claimant has not been paid, and a waiver not substantially in a statutory form is unenforceable.",
+  "r": "A.R.S. 33-1008(A), (D)"
+ }
+]

@@ -1,0 +1,983 @@
+{
+ "areas": {
+  "1": "Licencias y clasificaciones",
+  "2": "Contratos, publicidad y conducta",
+  "3": "Quejas, sanciones y multas",
+  "4": "Fianzas y el Fondo de Recuperación",
+  "5": "Pago oportuno",
+  "6": "Otras leyes de Arizona (impuestos, compensación al trabajador, energía solar)",
+  "7": "Gravámenes de constructor"
+ },
+ "q": {
+  "AZL01": {
+   "q": "Una asesora le dice a un dueño de vivienda en Arizona que, a cambio de un pago, ella administrará la remodelación del dueño: contratará a los contratistas de especialidad, programará el trabajo y comprará los materiales. Según la ley de Arizona, ¿cómo se trata a la asesora?",
+   "o": [
+    "Como contratista que necesita licencia del ROC",
+    "Como asesora de proyecto exenta porque no hace trabajo físico",
+    "Como contratista solo si ella misma hace parte del trabajo",
+    "Como profesional de diseño regulada por la Junta de Registro Técnico (Board of Technical Registration)"
+   ],
+   "e": "La A.R.S. 32-1101 define \"contratista\" de modo que incluye a los asesores que dicen que pueden supervisar o administrar un proyecto de construcción en beneficio del dueño, incluso contratar a los contratistas de especialidad, programar el trabajo y comprar los materiales. Ese asesor debe tener licencia."
+  },
+  "AZL02": {
+   "q": "La parte calificadora (qualifying party) de un solicitante aprobó el examen del oficio de Arizona y el examen de Estatutos y Reglamentos (Statutes and Rules Exam). ¿Con cuánta anticipación a la solicitud de licencia pueden haberse presentado esos exámenes?",
+   "o": [
+    "No más de 2 años antes de la solicitud",
+    "No más de 1 año antes de la solicitud",
+    "No más de 3 años antes de la solicitud",
+    "No más de 5 años antes de la fecha de la solicitud"
+   ],
+   "e": "La A.R.S. 32-1122(E)(2) exige que la parte calificadora apruebe el examen escrito requerido, presentado no más de dos años antes de la solicitud."
+  },
+  "AZL03": {
+   "q": "Según los estatutos de contratistas de Arizona, ¿qué persona puede servir como parte calificadora (qualifying party) de un titular de licencia?",
+   "o": [
+    "Una persona que tiene participación en la propiedad del titular de la licencia o que es su empleada regular",
+    "Cualquier contratista con licencia que acepte por escrito supervisar todas las obras del titular de la licencia",
+    "Solo un dueño que tenga al menos el 50% del negocio con licencia",
+    "Solo una persona que haya tenido licencia en Arizona por al menos cinco años"
+   ],
+   "e": "La A.R.S. 32-1101 define a la parte calificadora como la persona responsable de la conducta del titular de la licencia bajo la licencia, que tiene participación en la propiedad del titular de la licencia o que es empleada regular del titular de la licencia."
+  },
+  "AZL04": {
+   "q": "Una compañía sin licencia saca un permiso de construcción en Arizona y contrata a dos trabajadores para una obra. En un proceso posterior sobre si actuaba como contratista, ¿qué efecto legal tienen el permiso y la contratación?",
+   "o": [
+    "Son prueba prima facie (prima facie evidence) de que existía un contrato de construcción",
+    "Son prueba concluyente de que la compañía tiene una licencia válida",
+    "No tienen efecto a menos que también se presente un contrato por escrito",
+    "Crean una exención porque una agencia pública revisó y aprobó el trabajo"
+   ],
+   "e": "La A.R.S. 32-1151 hace ilegal actuar como contratista, o presentar una oferta o una respuesta a una solicitud de calificaciones o de propuestas, sin licencia. La prueba de haber obtenido un permiso de una agencia gubernamental o de haber empleado a cualquier persona en un proyecto de construcción se acepta como prueba prima facie de un contrato."
+  },
+  "AZL05": {
+   "q": "Un hombre de oficios varios (handyman) sin licencia en Arizona quiere usar la exención para trabajos ocasionales o menores (casual or minor). ¿Cuánto debe ser el precio total del contrato de todo el proyecto?",
+   "o": [
+    "Menos de $1,000, incluyendo mano de obra y materiales",
+    "Menos de $2,500, incluyendo mano de obra, materiales y cuotas de permisos",
+    "Menos de $5,000 solo por mano de obra",
+    "Menos de $1,000 solo por mano de obra"
+   ],
+   "e": "La A.R.S. 32-1121(A)(14) exime los trabajos ocasionales o menores solo cuando el precio total del contrato por mano de obra, materiales y todo lo demás es menos de $1,000 para todo el proyecto, el trabajo no forma parte de un proyecto más grande o dividido, y no se requiere permiso de construcción local."
+  },
+  "AZL06": {
+   "q": "Un hombre de oficios varios (handyman) sin licencia que califica para la exención de trabajos menores en Arizona pone un anuncio en el periódico. ¿Qué debe incluir el anuncio para conservar la exención?",
+   "o": [
+    "Las palabras \"not a licensed contractor\" (no es contratista con licencia)",
+    "El número de solicitud del ROC del handyman",
+    "Una declaración de que todos los trabajos son de menos de $1,000",
+    "El número de teléfono del Registrador de Contratistas (Registrar of Contractors)"
+   ],
+   "e": "Según la A.R.S. 32-1121(A)(14), la exención de trabajos menores no aplica a una persona que se anuncia al público sin revelar que no tiene licencia, incluyendo en el anuncio las palabras \"not a licensed contractor\" (no es contratista con licencia)."
+  },
+  "AZL07": {
+   "q": "Una persona sin licencia en Arizona ofrece cambiar una alarma de humo cableada (hardwired) por $150 en total. ¿Por qué NO puede usar la exención de trabajos menores de menos de $1,000?",
+   "o": [
+    "El trabajo de seguridad contra incendios, como las alarmas de humo cableadas, está excluido de esa exención",
+    "La exención cubre solo trabajos en propiedades comerciales",
+    "La exención exige un contrato por escrito para cualquier trabajo de más de $100",
+    "La exención aplica solo cuando el trabajo se hace bajo la supervisión de un electricista con licencia"
+   ],
+   "e": "La A.R.S. 32-1121(D) dice que las exenciones de la subsección A, párrafos 4, 9 y 14, no aplican al trabajo de seguridad contra incendios (incluidas las alarmas de humo cableadas o interconectadas y los rociadores contra incendios) ni a la conexión a un suministro de gas natural, propano u otro gas combustible."
+  },
+  "AZL08": {
+   "q": "Un dueño en Arizona construye una casa en su propio terreno sin licencia de contratista y alega la exención de dueño-constructor (owner-builder). ¿Qué hecho es prueba prima facie de que en realidad la casa se construyó para vender o rentar?",
+   "o": [
+    "La ofrece en venta o en renta dentro de un año después de terminarla",
+    "Contrata subcontratistas con licencia para la plomería y la electricidad",
+    "Se muda a la casa antes de la inspección final",
+    "Financia la construcción con un préstamo bancario"
+   ],
+   "e": "La A.R.S. 32-1121(A)(5) exime a los dueños que construyen estructuras solo para ocuparlas ellos mismos, no para vender o rentar. Vender la estructura, u ofrecerla en venta o en renta, dentro de un año después de terminarla o de emitirse el certificado de ocupación es prueba prima facie de que el proyecto se hizo para vender o rentar."
+  },
+  "AZL09": {
+   "q": "Una LLC solicita una licencia de contratista en Arizona. Además de sus gerentes o miembros, ¿qué dueños debe nombrar la solicitud?",
+   "o": [
+    "Toda persona que tenga el 25% o más de la LLC",
+    "Toda persona que tenga el 10% o más de la LLC",
+    "Solo la persona que tenga la mayor parte de la LLC",
+    "Solo los dueños que trabajarán en las obras"
+   ],
+   "e": "La A.R.S. 32-1122(B)(1)(d) exige que la solicitud verificada de una compañía de responsabilidad limitada nombre a sus gerentes (si la administran gerentes) o a sus miembros (si la administran sus miembros) y a cada persona que tenga el 25% o más de las acciones o del interés beneficiario. El párrafo (B)(1)(e) fija el mismo límite de 25% para las corporaciones, junto con sus funcionarios y directores."
+  },
+  "AZL10": {
+   "q": "Una compañía de Arizona tiene licencia B-1 de Contratista General Comercial (General Commercial Contractor) y gana un contrato para un edificio nuevo de oficinas. ¿Qué parte del trabajo debe subcontratar con un contratista que tenga la licencia apropiada?",
+   "o": [
+    "El trabajo eléctrico y de plomería",
+    "La cimentación y la losa de concreto",
+    "La estructura de madera (framing) y el drywall",
+    "El techado y los acabados exteriores"
+   ],
+   "e": "Según la R4-9-102, el Contratista General Comercial B-1 puede construir y reparar toda o parte de una estructura, pero el trabajo relacionado con electricidad, plomería, sistemas de aire acondicionado, calderas, piscinas, spas y pozos de agua debe subcontratarse con un contratista con la licencia apropiada."
+  },
+  "AZL11": {
+   "q": "Según los reglamentos de Arizona tal como están codificados, ¿cuál es el límite por proyecto de un Contratista General Comercial Pequeño B-2 (General Small Commercial Contractor)?",
+   "o": [
+    "$2,000,000 o menos, incluyendo mano de obra y materiales",
+    "$1,000,000 o menos por proyecto, incluyendo mano de obra, materiales y cuotas",
+    "$2,000,000 o menos solo por mano de obra",
+    "$750,000 o menos, incluyendo mano de obra y materiales"
+   ],
+   "e": "La R4-9-102 limita al Contratista General Comercial Pequeño B-2 a proyectos de $2,000,000 o menos, incluyendo mano de obra y materiales, para estructuras nuevas o ampliaciones. La electricidad, la plomería, la protección contra incendios, el aire acondicionado, las calderas, las piscinas, los spas y los pozos de agua deben subcontratarse."
+  },
+  "AZL12": {
+   "q": "Según los reglamentos de Arizona, ¿qué clasificación dual combina en una sola licencia el alcance de la licencia B-2 General Comercial Pequeño y el de la licencia B General Residencial?",
+   "o": [
+    "KB-2 Dual Residencial y Comercial Pequeño (Dual Residential and Small Commercial)",
+    "KB-1 Contratista Dual de Edificios (Dual Building Contractor)",
+    "B-3 Remodelación y Reparación General (General Remodeling and Repair)",
+    "B-4 Ingeniería Residencial General (General Residential Engineering)"
+   ],
+   "e": "Según la R4-9-104, la KB-2 Dual Residencial y Comercial Pequeño combina el alcance de las licencias B-2 General Comercial Pequeño y B General Residencial. La KB-1 combina la B-1 General Comercial con la B General Residencial."
+  },
+  "AZL13": {
+   "q": "Un contratista de Arizona tiene licencia R-62 de Mejoras Menores al Hogar (Minor Home Improvements). ¿Qué trabajo está dentro de su límite en dólares?",
+   "o": [
+    "Un trabajo de $4,800, incluyendo mano de obra y materiales",
+    "Un trabajo de $6,500, incluyendo mano de obra y materiales",
+    "Un trabajo de $9,000, incluyendo mano de obra y materiales",
+    "Un trabajo de $12,000, incluyendo mano de obra y materiales"
+   ],
+   "e": "La R4-9-103 limita la licencia R-62 de Mejoras Menores al Hogar a proyectos de $5,000 o menos, incluyendo mano de obra y materiales; el trabajo estructural está excluido, y la electricidad, la plomería, el aire acondicionado y las calderas deben subcontratarse. Solo $4,800 está en $5,000 o por debajo."
+  },
+  "AZL14": {
+   "q": "Al renovar, un contratista de Arizona con licencia dual designa su licencia como solo comercial. ¿Qué dice el reglamento sobre esa decisión?",
+   "o": [
+    "La designación es permanente",
+    "Puede volver a dual en la siguiente renovación",
+    "Puede volver a dual dentro de un año pagando una cuota",
+    "Dura solo hasta que cambie la parte calificadora"
+   ],
+   "e": "La R4-9-111 permite que el titular de una licencia dual, al renovar, la mantenga dual o la designe como comercial o residencial. Una vez que la licencia se designa comercial o residencial, la designación es permanente."
+  },
+  "AZL15": {
+   "q": "Según el estatuto de licencias, ¿qué experiencia mínima en el oficio debe demostrar normalmente una parte calificadora (qualifying party) en Arizona?",
+   "o": [
+    "4 años, con al menos 2 de ellos dentro de los últimos 10 años",
+    "4 años, todos dentro de los últimos 5 años",
+    "2 años, con al menos 1 de ellos dentro de los últimos 10 años",
+    "5 años, con al menos 3 de ellos dentro de los últimos 10 años en Arizona"
+   ],
+   "e": "La A.R.S. 32-1122(E)(1) exige al menos cuatro años de experiencia práctica o de gerencia en el oficio, de los cuales al menos dos deben ser de los últimos diez años. El Registrador puede reducir el requisito."
+  },
+  "AZL16": {
+   "q": "Un candidato a parte calificadora (qualifying party) en Arizona terminó un programa acreditado de capacitación técnica de tres años en el oficio. ¿Cuánto de esa capacitación puede contar para el requisito de experiencia?",
+   "o": [
+    "No más de 2 años",
+    "Los 3 años completos",
+    "No más de 1 año",
+    "Nada, porque solo cuenta el trabajo de campo"
+   ],
+   "e": "La A.R.S. 32-1122(E)(1) permite que la capacitación técnica acreditada sustituya parte del requisito de cuatro años de experiencia, pero la capacitación acreditada no puede pasar de dos años."
+  },
+  "AZL17": {
+   "q": "Una persona ya es la parte calificadora (qualifying party) de un titular de licencia en Arizona. ¿Cuándo puede servir también como parte calificadora de un titular de licencia adicional?",
+   "o": [
+    "Cuando hay propiedad común de al menos el 25% de cada entidad con licencia",
+    "Cuando los dos titulares tienen la misma clasificación de licencia",
+    "Cuando el segundo titular deposita una fianza del doble del monto normal",
+    "Cuando el Registrador recibe el consentimiento por escrito de los dos titulares y de sus afianzadoras"
+   ],
+   "e": "La A.R.S. 32-1127(A) permite que una parte calificadora actúe para un titular de licencia adicional solo si hay propiedad común de al menos el 25% de cada entidad con licencia, o si un titular es subsidiaria (con al menos el 25% de propiedad) del otro. No basta con tener la misma clasificación, una fianza más grande ni un consentimiento por escrito."
+  },
+  "AZL18": {
+   "q": "Mientras sirve a un titular de licencia en Arizona, ¿de qué es responsable la parte calificadora (qualifying party) según el estatuto?",
+   "o": [
+    "De las violaciones del capítulo cometidas por el titular de la licencia, solo para fines de la regulación de licencias",
+    "De todas las deudas del titular de la licencia con proveedores y subcontratistas",
+    "De responsabilidad civil personal por cada defecto en el trabajo del titular de la licencia en proyectos residenciales",
+    "Solo de las violaciones que la parte calificadora cometió personalmente"
+   ],
+   "e": "La A.R.S. 32-1127(B) hace que la parte calificadora sea responsable de las violaciones del capítulo cometidas por el titular de la licencia para fines de la regulación de licencias. El estatuto dice que esto no impone responsabilidad personal por esas violaciones."
+  },
+  "AZL19": {
+   "q": "La parte calificadora (qualifying party) de un titular de licencia en Arizona renuncia. Para evitar una sanción, ¿qué plazos de aviso y de reemplazo debe cumplir el titular de la licencia?",
+   "o": [
+    "Avisar por escrito al Registrador dentro de 15 días y calificar por medio de otra persona dentro de 60 días",
+    "Avisar por escrito al Registrador dentro de 30 días y calificar por medio de otra persona dentro de 90 días",
+    "Avisar por escrito al Registrador dentro de 10 días y calificar por medio de otra persona dentro de 30 días",
+    "Avisar por escrito al Registrador dentro de 15 días y calificar por medio de otra persona antes de la siguiente fecha de renovación"
+   ],
+   "e": "La A.R.S. 32-1154(A)(18) hace causa de sanción no avisar por escrito al Registrador dentro de 15 días de cualquier separación (disassociation) de la parte calificadora. El titular de la licencia debe calificar por medio de otra persona dentro de 60 días después de la fecha de la separación."
+  },
+  "AZL20": {
+   "q": "El número de licencia de un contratista de Arizona es 123456. ¿Cómo debe aparecer el número en sus ofertas por escrito, su papelería con membrete y su publicidad impresa?",
+   "o": [
+    "Precedido por las letras \"ROC\"",
+    "Seguido por la clasificación de la licencia y la fecha de vencimiento",
+    "Precedido por las letras \"AZ\" y el código del condado",
+    "Impreso solo en los contratos, no en las ofertas ni en la publicidad"
+   ],
+   "e": "La A.R.S. 32-1124 exige el número de licencia, precedido por \"ROC\", en las obras, las ofertas y los presupuestos por escrito, la publicidad publicada, la correspondencia del negocio y los anuncios por radio o televisión, por internet o en carteleras. Los anuncios por internet, radio o televisión pueden omitirlo si tienen un enlace a un sitio web que muestre en un lugar visible el nombre y el número del titular de la licencia."
+  },
+  "AZL21": {
+   "q": "El propietario único (sole proprietor) dueño de un negocio de contratación con licencia en Arizona le vende el negocio a otra persona. ¿Qué pasa con la licencia?",
+   "o": [
+    "El comprador necesita una licencia nueva porque las licencias no se pueden transferir",
+    "La licencia se transfiere automáticamente cuando se vuelve a emitir la fianza",
+    "La licencia se transfiere si el comprador paga una cuota de cambio de $100",
+    "El comprador puede seguir usando la licencia hasta la siguiente fecha de renovación programada"
+   ],
+   "e": "La A.R.S. 32-1124 dice que una licencia no se puede transferir, y la R4-9-110 exige una licencia nueva cada vez que cambia la entidad legal, incluido un cambio de dueño de un negocio de propietario único."
+  },
+  "AZL22": {
+   "q": "Un contratista de Arizona sin ninguna sanción pendiente pone su licencia en estado inactivo. ¿Qué afirmación sobre el estado inactivo es correcta?",
+   "o": [
+    "Puede durar hasta 5 años cada vez, y una licencia no puede inactivarse más de dos veces",
+    "Puede durar hasta 2 años cada vez, y el contratista puede terminar los trabajos que ya tiene contratados",
+    "Puede durar hasta 10 años, pero para reactivarla hay que volver a presentar el examen del oficio",
+    "Puede durar indefinidamente mientras la fianza siga vigente"
+   ],
+   "e": "La A.R.S. 32-1125.01 permite el estado inactivo por hasta cinco años cada vez, y una licencia no puede inactivarse más de dos veces. Un titular de licencia inactiva no puede trabajar como contratista; la reactiva pagando la cuota de renovación vigente con 30 días de aviso por escrito, sin examen."
+  },
+  "AZL23": {
+   "q": "Un contratista de Arizona no renovó a tiempo y su licencia quedó suspendida de pleno derecho (by operation of law). Ocho meses después quiere recuperar la licencia. ¿Qué debe hacer?",
+   "o": [
+    "Presentar la solicitud de renovación y pagar la cuota de renovación más $50",
+    "Solicitar una licencia nueva y volver a presentar el examen de Estatutos y Reglamentos",
+    "Pagar la cuota de renovación más $500 y depositar una fianza nueva",
+    "Esperar hasta que vuelva a llegar la fecha original de renovación"
+   ],
+   "e": "Según la A.R.S. 32-1125, una licencia que no se renueva queda suspendida de pleno derecho el siguiente día hábil después de la fecha de renovación. Dentro de un año puede reactivarse presentando la solicitud y pagando la cuota de renovación más $50; después de más de un año se requiere una licencia nueva."
+  },
+  "AZL24": {
+   "q": "¿Cuál es el período normal de renovación de una licencia de contratista en Arizona?",
+   "o": [
+    "Bienal, con renovación anual permitida mediante una petición por dificultad (hardship)",
+    "Anual, con renovación bienal permitida por una cuota más alta",
+    "Cada tres años, escalonado por número de licencia",
+    "Cada cinco años, según el cumpleaños y la fecha de examen de la parte calificadora"
+   ],
+   "e": "La A.R.S. 32-1123.01 ordena al Registrador usar un ciclo de renovación bienal (de dos años) con fechas escalonadas, pero permite la renovación anual si un contratista lo pide por escrito y demuestra una dificultad real e inmediata. La A.R.S. 32-1126(B) fija la cuota de renovación anual en la mitad de la cuota bienal."
+  },
+  "AZL25": {
+   "q": "Para ser parte calificadora (qualifying party) en Arizona, ¿qué exámenes debe aprobar el candidato y con qué calificación?",
+   "o": [
+    "Un examen de estatutos y reglamentos y un examen del oficio, con al menos 70% en cada uno",
+    "Solo un examen de estatutos y reglamentos, con al menos 75% en total",
+    "Un examen del oficio y un examen de administración de negocios, con al menos 70% combinado",
+    "Solo un examen del oficio, con al menos 80% en el primer intento"
+   ],
+   "e": "La R4-9-106 exige tanto un examen de estatutos y reglamentos como un examen del oficio, con una calificación de al menos 70% en cada uno. Si reprueba, el candidato espera 30 días calendario para volver a presentarlo (después de la primera y la segunda vez que reprueba) y 90 días después de cualquier reprobación posterior."
+  },
+  "AZC01": {
+   "q": "Según la ley de Arizona, un contrato entre un contratista con licencia y un dueño de propiedad debe contener por escrito una lista de puntos específicos cuando el monto del contrato es de más de ¿cuánto?",
+   "o": [
+    "$1,000",
+    "$500",
+    "$2,500",
+    "$5,000"
+   ],
+   "e": "La A.R.S. 32-1158(A) aplica a todo contrato de más de $1,000 entre un contratista y un dueño. Ese contrato debe hacerse por escrito e incluir los puntos de la lista, como los nombres, el número de licencia, las fechas, la descripción del trabajo, el precio y las condiciones de pago."
+  },
+  "AZC02": {
+   "q": "Un contratista de Arizona hace un contrato de $28,000 con un dueño de vivienda para remodelar la cocina. ¿Cómo debe indicar el contrato el monto total que pagará el dueño?",
+   "o": [
+    "Como el monto total a pagar, incluyendo los impuestos que apliquen",
+    "Como el precio de la mano de obra solamente, con los materiales cobrados después al costo",
+    "Como un precio antes de impuestos, agregando los impuestos en la factura final",
+    "Como un rango estimado que puede cambiar hasta un 10 por ciento"
+   ],
+   "e": "La A.R.S. 32-1158(A)(6) exige que el contrato por escrito indique el monto total en dólares que pagará el dueño, incluyendo los impuestos que apliquen. Dejar los impuestos para agregarlos después no cumple con este requisito."
+  },
+  "AZC03": {
+   "q": "En un contrato con un dueño en Arizona, el aviso que le dice al dueño que puede presentar una queja por escrito ante el Registrador de Contratistas (Registrar of Contractors) debe imprimirse ¿con qué tipo de letra?",
+   "o": [
+    "Letra negrita de al menos diez puntos",
+    "Letra cursiva de al menos ocho puntos",
+    "Letras mayúsculas de al menos doce puntos",
+    "De cualquier tamaño, si está en la primera página"
+   ],
+   "e": "La A.R.S. 32-1158(A)(9) exige que el aviso del derecho a presentar quejas esté en letra negrita de al menos diez puntos. El contrato también debe estar firmado por el dueño y por el contratista o su representante designado."
+  },
+  "AZC04": {
+   "q": "Además de decirle al dueño que puede presentar una queja ante el Registrador de Contratistas (Registrar of Contractors), ¿qué más debe incluir el aviso de quejas en un contrato con un dueño en Arizona?",
+   "o": [
+    "El número de teléfono y el sitio web del Registrador, y el plazo para presentar la queja que fija la ley",
+    "El número de fianza del contratista y el nombre y la dirección de la afianzadora que la emitió",
+    "La dirección de la casa de la parte calificadora del contratista",
+    "El nombre del inspector de construcción de la ciudad asignado a la obra"
+   ],
+   "e": "La A.R.S. 32-1158(A)(9) exige que el aviso dé el número de teléfono y la dirección del sitio web del Registrador y diga que una queja debe presentarse dentro del plazo de la A.R.S. 32-1162(A)."
+  },
+  "AZC05": {
+   "q": "El contrato de $15,000 de un contratista de Arizona con un dueño no incluyó la fecha estimada de terminación. El dueño se niega a pagar el trabajo terminado y alega que por eso el contrato no se puede hacer cumplir. Según la A.R.S. 32-1158, ¿qué efecto tiene el punto que falta?",
+   "o": [
+    "No es una defensa contra un reclamo basado en el contrato; el contrato se puede hacer cumplir",
+    "Anula el contrato, así que el contratista no puede cobrar nada",
+    "Permite que el dueño se quede con el trabajo y pague solo los materiales",
+    "Hace que el dueño pueda anular el contrato en cualquier momento dentro de 30 días después de firmarlo"
+   ],
+   "e": "La A.R.S. 32-1158(C) dice que los requisitos del contrato por escrito no son condición previa para formar o hacer cumplir un contrato, y que no cumplirlos no es una defensa para ninguna de las partes contra un reclamo basado en el contrato. La omisión todavía puede ser un problema regulatorio para el contratista."
+  },
+  "AZC06": {
+   "q": "Un dueño de vivienda firma un contrato de remodelación en Arizona y paga el depósito en efectivo. ¿Qué exige la A.R.S. 32-1158 que el contratista le entregue al dueño?",
+   "o": [
+    "Una copia legible de todos los documentos firmados y un recibo firmado por el efectivo",
+    "Una copia de la fianza del contratista y el certificado de seguro",
+    "Una renuncia de gravamen (lien waiver) notariada por el monto del depósito",
+    "Una copia de la licencia, más un recibo solo por depósitos en efectivo de más de $5,000"
+   ],
+   "e": "La A.R.S. 32-1158(B) exige que el contratista le entregue al dueño una copia legible de todos los documentos firmados por el dueño y un recibo firmado por cualquier pago en efectivo."
+  },
+  "AZC07": {
+   "q": "Un contrato con un dueño en Arizona de más de $1,000 incluye pagos parciales por avance de obra (progress payments). ¿Qué debe indicar sobre ellos el contrato por escrito?",
+   "o": [
+    "El monto de cada pago y la etapa de la construcción en que se debe",
+    "Solo el total de todos los pagos parciales, dejando abierta la fecha de cada uno",
+    "La tasa de interés que aplica si un pago parcial se atrasa",
+    "El nombre del prestamista que financiará cada pago parcial"
+   ],
+   "e": "La A.R.S. 32-1158(A)(8) exige que el contrato indique el monto de cualquier pago parcial por avance de obra y la etapa de la construcción en que se debe cada pago. También debe indicarse el monto del depósito por adelantado (párrafo 7)."
+  },
+  "AZC09": {
+   "q": "Un contratista de Arizona pone un anuncio corto en video por internet que no muestra su número de licencia. ¿Cuándo está permitido?",
+   "o": [
+    "Cuando tiene un enlace a un sitio web que muestra en un lugar visible su nombre y su número de licencia",
+    "Cuando el contratista ha tenido licencia por al menos cinco años",
+    "Cuando el anuncio sale por menos de 30 días",
+    "Cuando el anuncio da el teléfono del negocio del contratista y su dirección completa"
+   ],
+   "e": "La A.R.S. 32-1124(B) permite que los anuncios por internet, radio o televisión omitan el número si tienen un enlace a un sitio web que muestre en un lugar visible el nombre y el número de licencia del titular de la licencia."
+  },
+  "AZC10": {
+   "q": "Un contratista de Arizona olvidó poner su número de licencia en una oferta firmada. Según la A.R.S. 32-1124, ¿qué efecto tiene?",
+   "o": [
+    "El Registrador puede sancionarlo, pero la omisión por sí sola no anula el contrato",
+    "El contrato es nulo, y el contratista no puede cobrar nada por el trabajo terminado",
+    "El dueño puede cancelar el contrato en cualquier momento sin pagar",
+    "La licencia del contratista queda suspendida de pleno derecho"
+   ],
+   "e": "La A.R.S. 32-1124(C) hace que no colocar o no poner el número de licencia sea un asunto de sanción a criterio del Registrador. Por sí solo no anula un contrato ni impide una adjudicación."
+  },
+  "AZC12": {
+   "q": "Una persona sin licencia de contratista en Arizona, y sin exención, pone anuncios ofreciendo construir techos de patio (patio covers) a cambio de pago. ¿Cuál es la clasificación de este delito?",
+   "o": [
+    "Delito menor de clase 1 (class 1 misdemeanor)",
+    "Delito menor de clase 3 (class 3 misdemeanor)",
+    "Delito grave de clase 6 (class 6 felony)",
+    "Solo una infracción civil (civil infraction)"
+   ],
+   "e": "La A.R.S. 32-1165 hace delito menor de clase 1 anunciar que uno puede prestar servicios o contratar a cambio de pago en actividades reguladas por el Registrador sin tener licencia primero, salvo la publicidad permitida por la A.R.S. 32-1121(A)."
+  },
+  "AZC13": {
+   "q": "Después de firmar un contrato, un contratista de Arizona deja de presentarse y se niega a terminar el trabajo, sin excusa legal. Según la A.R.S. 32-1154, ¿cómo se llama este acto?",
+   "o": [
+    "Abandono del contrato, una causa de suspensión o revocación",
+    "Terminación sustancial (substantial completion), que pone fin al contrato",
+    "Una condición diferente del sitio (differing site condition) que el dueño debe pagar",
+    "Un retraso permitido, si el contratista le manda al dueño un aviso por escrito dentro de 30 días"
+   ],
+   "e": "La A.R.S. 32-1154(A)(1) incluye el abandono de un contrato, o la negativa a cumplir después de presentar una oferta, sin excusa legal, como causa para suspender o revocar una licencia."
+  },
+  "AZC14": {
+   "q": "Según los reglamentos del Registrador de Contratistas (Registrar of Contractors) de Arizona, ¿qué norma aplica a todo el trabajo que hace un contratista?",
+   "o": [
+    "Profesional y bien hecho (workmanlike), cumpliendo los códigos aplicables y las normas de la industria",
+    "Debe seguir las especificaciones por escrito del dueño en lugar del código de construcción",
+    "Debe ser inspeccionado por un ingeniero antes del pago final",
+    "Debe tener una garantía por escrito de al menos cinco años"
+   ],
+   "e": "La A.A.C. R4-9-108(A)-(B) exige que el contratista haga todo el trabajo de manera profesional y bien hecha (workmanlike), de acuerdo con los códigos de construcción aplicables y las normas profesionales de la industria."
+  },
+  "AZC15": {
+   "q": "Un contratista de Arizona trabaja en una zona rural cuyo condado no ha adoptado un código de construcción. Según el reglamento de calidad del trabajo del Registrador, ¿qué norma debe cumplir el trabajo?",
+   "o": [
+    "Las normas profesionales de la industria",
+    "Ninguna norma aparte de los términos del contrato por escrito",
+    "Solo las instrucciones verbales del dueño",
+    "El código de la ciudad más cercana que haya adoptado uno"
+   ],
+   "e": "La A.A.C. R4-9-108(C) exige que el trabajo en un condado, ciudad o pueblo que no ha adoptado códigos de construcción, o cuyos códigos no cubren esa parte del trabajo, se haga según las normas profesionales de la industria."
+  },
+  "AZC16": {
+   "q": "Una compañía con licencia en Arizona como \"Desert Ridge Builders LLC\" empieza a firmar contratos como \"Sunbelt Home Pros\", un nombre que no está en su licencia. Según la ley de Arizona, ¿cuál es el problema?",
+   "o": [
+    "Actuar como contratista con un nombre que no está en la licencia es causa de sanción",
+    "Se puede usar cualquier nombre comercial siempre que el número de licencia del ROC aparezca junto a él",
+    "Está permitido hasta por 60 días mientras está pendiente un cambio de nombre",
+    "Solo importa si el nombre nuevo no está registrado en la ciudad"
+   ],
+   "e": "La A.R.S. 32-1154(A)(14) hace causa de sanción actuar como contratista con un nombre distinto del que aparece en la licencia. La A.A.C. R4-9-109 también exige que los titulares de licencia hagan negocios con el nombre que aparece en la licencia."
+  },
+  "AZC17": {
+   "q": "Un contratista de Arizona que solo tiene licencia de pintura quiere hacer negocios como \"Complete Home Remodeling\". ¿Por qué podría objetar este nombre el Registrador?",
+   "o": [
+    "Su nombre no puede sugerir un alcance de trabajo mayor que el que cubre su licencia",
+    "Los nombres no pueden contener la palabra \"Home\"",
+    "Los nombres comerciales deben incluir el apellido del dueño",
+    "Los nombres comerciales deben ser aprobados primero por la ciudad o el condado donde más trabaja el contratista"
+   ],
+   "e": "La A.A.C. R4-9-109 dispone que el nombre de un titular de licencia no puede sugerir un alcance de trabajo fuera de la licencia (con excepciones limitadas), y el Registrador puede negar un nombre que engañe al público."
+  },
+  "AZC18": {
+   "q": "Un contrato de construcción privado en Arizona exige que el subcontratista indemnice al contratista general por pérdidas causadas por la negligencia exclusiva (sole negligence) del contratista general. ¿Cómo trata esta cláusula la ley de Arizona?",
+   "o": [
+    "Es contraria al orden público y nula",
+    "Es válida si las dos partes ponen sus iniciales en la cláusula",
+    "Es válida solo para contratos de más de $100,000",
+    "Es válida si el subcontratista tiene un seguro paraguas (umbrella)"
+   ],
+   "e": "La A.R.S. 32-1159(A) declara nula, por ser contraria al orden público, cualquier cláusula de un contrato de construcción que indemnice al beneficiario de la promesa (promisee) contra responsabilidad por daños causados por su propia negligencia exclusiva. La subsección C aplica esto a los contratos entre partes privadas."
+  },
+  "AZC19": {
+   "q": "Un contratista de Arizona le vende una piscina enterrada (in-ground pool) de $64,000 a un dueño de vivienda que vivirá en la casa. El comprador no exige fianzas de pago y de cumplimiento (payment and performance bonds). ¿Cuál es el mayor pago inicial (down payment) que puede cobrar el contratista al firmar el contrato?",
+   "o": [
+    "$9,600",
+    "$6,400",
+    "$12,800",
+    "$16,000"
+   ],
+   "e": "La A.R.S. 32-1158.01(A)(2)(a) limita el pago inicial de un contrato residencial de piscina o spa al 15% del precio original del contrato: 0.15 × $64,000 = $9,600. Las etapas siguientes se limitan al 25% cada una (más las órdenes de cambio aprobadas), a menos que el comprador exija fianzas."
+  },
+  "AZC20": {
+   "q": "Un contratista general con licencia en Arizona contrata a una cuadrilla de estructura de madera (framing) para un trabajo que requiere licencia, sabiendo que la cuadrilla no tiene licencia de contratista. Según la A.R.S. 32-1154, ¿cuál es el resultado para el contratista general?",
+   "o": [
+    "Contratar a sabiendas con una persona sin licencia es causa de sanción",
+    "Solo se puede sancionar a la cuadrilla sin licencia, no al contratista general",
+    "Está permitido siempre que el contratista general supervise todos los días en la obra a la cuadrilla sin licencia",
+    "Está permitido si el trabajo de la cuadrilla es menos de la mitad del contrato"
+   ],
+   "e": "La A.R.S. 32-1154(A)(13) incluye contratar a sabiendas con una persona sin licencia para un trabajo que requiere licencia como causa para suspender o revocar la licencia."
+  },
+  "AZD01": {
+   "q": "El dueño ya le pagó a un contratista de Arizona, pero este no paga a su vencimiento la factura de $2,300 de un proveedor de madera. Según la A.R.S. 32-1154, no pagar materiales o servicios es causa de sanción cuando el monto adeudado es de más de ¿cuánto?",
+   "o": [
+    "$750",
+    "$500",
+    "$1,000",
+    "$2,500"
+   ],
+   "e": "La A.R.S. 32-1154(A)(10) hace causa de sanción no pagar a su vencimiento dinero de más de $750 por materiales o servicios, a menos que el titular de la licencia no tenga capacidad para pagar y no haya recibido un pago suficiente por el trabajo."
+  },
+  "AZD03": {
+   "q": "Un contratista de Arizona terminó la remodelación de un baño en una casa existente el 1 de marzo de 2025 (March 1, 2025). Según la A.R.S. 32-1162, ¿hasta aproximadamente cuándo tiene el dueño para presentar una queja por escrito ante el Registrador?",
+   "o": [
+    "1 de marzo de 2027, dos años después de terminar",
+    "1 de marzo de 2026, un año después de terminar",
+    "1 de septiembre de 2025, seis meses después de terminar",
+    "1 de marzo de 2029, cuatro años después de terminar"
+   ],
+   "e": "La A.R.S. 32-1162(A)(2) exige que una queja sobre un proyecto que no es construcción nueva se presente dentro de dos años después de terminado el proyecto: 1 de marzo de 2025 + 2 años = 1 de marzo de 2027. En la construcción de una casa nueva u otro edificio nuevo, los dos años corren desde lo que ocurra primero: el cierre de la compraventa (close of escrow) o la ocupación real."
+  },
+  "AZD04": {
+   "q": "Una persona sin licencia está construyendo ampliaciones de cuartos en Arizona a cambio de pago. ¿Qué puede emitir el Registrador de Contratistas (Registrar of Contractors) para que la persona pare de inmediato?",
+   "o": [
+    "Una orden de cese y desistimiento (cease and desist order), vigente al recibirla",
+    "Un aviso de paro de obra que entra en vigor después de 30 días",
+    "Una liberación de gravamen que obliga a los dueños a suspender los pagos",
+    "Un aviso de terminación registrado en el condado"
+   ],
+   "e": "La A.R.S. 32-1166(A)-(B) permite que el Registrador emita una orden de cese y desistimiento a una persona sin licencia que está obligada a tener licencia y que contrata en violación del capítulo; la orden puede exigir que la persona pare de inmediato al recibirla. La notificación se hace por entrega personal o por correo certificado (32-1166(C))."
+  },
+  "AZD05": {
+   "q": "El Registrador de Arizona le envía a un titular de licencia una citación y una queja por correo certificado. ¿Cuándo queda completa la notificación, y cuánto tiempo tiene después el titular de la licencia para presentar una respuesta por escrito?",
+   "o": [
+    "Completa 5 días después del envío; respuesta dentro de 10 días de la notificación",
+    "Completa el día del envío; respuesta dentro de 30 días",
+    "Completa 10 días después del envío; respuesta dentro de 15 días de la notificación",
+    "Completa cuando se firma de recibido; respuesta dentro de 20 días"
+   ],
+   "e": "La A.R.S. 32-1155(B) hace que la notificación por correo certificado quede completa 5 días después del envío, y la 32-1155(A) exige una respuesta por escrito dentro de 10 días después de la notificación. Según la 32-1155(C), no responder puede tomarse como aceptación de los cargos."
+  },
+  "AZD06": {
+   "q": "Un dueño de vivienda se queja ante el Registrador de Arizona por un trabajo mal hecho. Antes de que el Registrador pueda citar al contratista por ese trabajo, ¿qué debe haber pasado?",
+   "o": [
+    "Se le ofreció al contratista la oportunidad de inspeccionar dentro de 15 días después de un aviso por escrito",
+    "El dueño contrató a un segundo contratista para reparar el trabajo",
+    "El dueño obtuvo una sentencia judicial contra el contratista",
+    "El inspector de construcción de la ciudad emitió un informe por escrito de inspección reprobada sobre el mismo trabajo"
+   ],
+   "e": "La A.R.S. 32-1155(D) prohíbe una citación por calidad del trabajo si no se le ofreció al contratista la oportunidad de inspeccionar el trabajo dentro de 15 días después del aviso por escrito del Registrador, o si el trabajo sufrió descuido, modificación o uso anormal."
+  },
+  "AZD07": {
+   "q": "Después de una audiencia, el Registrador de Arizona determina que un contratista cometió 3 violaciones separadas al no tomar las medidas correctivas exigidas por instrucciones por escrito. ¿Cuál es la multa civil total máxima que el Registrador puede imponer por estas violaciones?",
+   "o": [
+    "$1,500",
+    "$750",
+    "$3,000",
+    "$7,500"
+   ],
+   "e": "La A.R.S. 32-1154(E) permite una multa civil de hasta $500 por cada violación del párrafo 22 (no tomar medidas correctivas): 3 × $500 = $1,500. La instrucción debe dar al menos 15 días para cumplir, y no aplica ninguna multa sino hasta después de una audiencia (32-1154(A)(22))."
+  },
+  "AZD08": {
+   "q": "Un contratista de Arizona presenta ofertas en 2 proyectos mientras su licencia está suspendida. ¿Cuál es la multa civil total máxima que el Registrador puede imponer por estas 2 violaciones?",
+   "o": [
+    "$2,000",
+    "$1,000",
+    "$5,000",
+    "$500"
+   ],
+   "e": "La A.R.S. 32-1154(A)(17) hace violación presentar ofertas o contratar mientras la licencia está suspendida o inactiva, y la 32-1154(F) permite hasta $1,000 por violación: 2 × $1,000 = $2,000. Si la multa no se paga, la licencia se revoca permanentemente 30 días después de la orden."
+  },
+  "AZD09": {
+   "q": "Una persona es condenada por segunda vez en Arizona por actuar como contratista sin licencia. ¿Cuál es la clasificación del delito y la multa mínima?",
+   "o": [
+    "Delito menor de clase 1 (class 1 misdemeanor); multa de no menos de $2,000",
+    "Delito menor de clase 1 (class 1 misdemeanor); multa de no menos de $1,000",
+    "Delito menor de clase 2 (class 2 misdemeanor); multa de no menos de $500",
+    "Delito grave de clase 6 (class 6 felony); multa de no menos de $5,000 por cargo"
+   ],
+   "e": "La A.R.S. 32-1164(A) hace delito menor de clase 1 contratar sin licencia. Según la 32-1164(B), la multa es de al menos $1,000 por una primera infracción y de al menos $2,000 por una segunda infracción o posteriores. Si la persona queda en libertad condicional (probation), debe pagar cualquier impuesto sobre el privilegio de transacción o impuesto de uso (transaction privilege or use tax) no pagado por el trabajo (32-1164(C))."
+  },
+  "AZD10": {
+   "q": "El Registrador de Arizona emite una citación con una orden de cese y desistimiento (cease and desist order) a una persona que nunca ha tenido licencia, por 4 violaciones separadas de contratación en el mismo día. ¿Cuál es la multa civil total máxima por las violaciones de ese día?",
+   "o": [
+    "$2,500",
+    "$10,000",
+    "$800",
+    "$5,000"
+   ],
+   "e": "La A.R.S. 32-1166.01(C) permite una multa civil de hasta $2,500 por violación de una persona sin licencia, pero no más de $2,500 por todas las violaciones del mismo día. Así que 4 violaciones en un día tienen un tope de $2,500, no de 4 × $2,500. Si la persona no cumple, puede imponerse una multa adicional de hasta $2,500 por día (32-1166.01(F))."
+  },
+  "AZD11": {
+   "q": "La licencia de un contratista de Arizona se revoca según la A.R.S. 32-1154. ¿Cuándo se puede renovar o volver a emitir la licencia?",
+   "o": [
+    "Después de un año desde la decisión final, una vez que se demuestre que se pagó toda la pérdida causada",
+    "De inmediato, una vez que el contratista pague una cuota de restablecimiento",
+    "Después de 30 días, si el contratista vuelve a presentar y aprueba el examen de Estatutos y Reglamentos",
+    "Después de cinco años, sin ninguna otra condición"
+   ],
+   "e": "La A.R.S. 32-1161(C) prohíbe renovar o volver a emitir una licencia revocada durante un año después de la determinación final de la revocación, y después solo con prueba de que toda la pérdida causada por el acto u omisión se pagó por completo (o de que se agotaron todos los medios razonables para remediarla). En cambio, después de una suspensión el titular de la licencia todavía puede hacer trabajos de garantía o correctivos sin cobrar (32-1161(B))."
+  },
+  "AZD12": {
+   "q": "Un contratista de Arizona demanda a un dueño por un saldo no pagado de $40,000. Para presentar y mantener la demanda, ¿qué debe alegar y probar el contratista?",
+   "o": [
+    "Que tenía licencia cuando se hizo el contrato y cuando surgió la causa de acción",
+    "Que tenía licencia cuando empezó el trabajo y cuando se presentó la demanda",
+    "Que tenía licencia cuando se hizo el contrato y cuando venció el pago final",
+    "Que tuvo licencia en algún momento durante el proyecto"
+   ],
+   "e": "La A.R.S. 32-1153 prohíbe que un contratista presente o mantenga una demanda en un tribunal estatal para cobrar el pago por trabajo que requiere licencia, a menos que alegue y pruebe que tenía la licencia debida cuando se celebró el contrato y cuando surgió la causa de acción."
+  },
+  "AZB01": {
+   "q": "Un solicitante de una licencia original de contratista en Arizona no quiere comprar una fianza (surety bond). ¿Qué permite en su lugar la A.R.S. 32-1152?",
+   "o": [
+    "Un depósito en efectivo ante el tesorero estatal",
+    "Una carta de crédito presentada ante la oficina de registro del condado (county recorder)",
+    "Prueba de un seguro de responsabilidad civil general por el mismo monto",
+    "Una garantía personal firmada por la parte calificadora (qualifying party)"
+   ],
+   "e": "La A.R.S. 32-1152 exige una fianza o un depósito en efectivo para una licencia original, y la fianza o el depósito debe mantenerse vigente para renovar. La fianza debe ser de una afianzadora corporativa autorizada en Arizona; la alternativa es un depósito en efectivo ante el tesorero estatal."
+  },
+  "AZB02": {
+   "q": "Un nuevo contratista comercial general calcula su volumen anual en $120,000. ¿Qué monto de fianza fija la A.R.S. 32-1152 para esta licencia?",
+   "o": [
+    "$5,000",
+    "$2,500",
+    "$15,000",
+    "$10,000"
+   ],
+   "e": "Para una licencia comercial general con un volumen anual estimado de menos de $150,000, la ley fija una fianza única de $5,000. Los volúmenes mayores pasan a rangos más altos, hasta $50,000–$100,000 para $10 millones o más."
+  },
+  "AZB03": {
+   "q": "Un contratista comercial de especialidad espera menos de $150,000 de trabajo al año. ¿Qué monto de fianza fija la A.R.S. 32-1152?",
+   "o": [
+    "$2,500",
+    "$5,000",
+    "$1,000",
+    "$7,500"
+   ],
+   "e": "Para una licencia comercial de especialidad con un volumen anual estimado de menos de $150,000, la ley fija una fianza única de $2,500 (una licencia comercial general con el mismo volumen es de $5,000)."
+  },
+  "AZB04": {
+   "q": "¿Dentro de qué rango fija la A.R.S. 32-1152 la fianza para una licencia de contratista residencial general?",
+   "o": [
+    "De $5,000 a $15,000",
+    "De $1,000 a $7,500",
+    "De $15,000 a $50,000",
+    "De $2,500 a $10,000"
+   ],
+   "e": "La ley fija la fianza residencial general entre $5,000 y $15,000; el rango residencial de especialidad es de $1,000 a $7,500. El monto exacto dentro del rango se fija por reglamento."
+  },
+  "AZB05": {
+   "q": "Un contratista residencial decide no participar en el Fondo de Recuperación para Contratistas Residenciales (Residential Contractors' Recovery Fund). ¿Qué debe hacer en su lugar según la A.R.S. 32-1152?",
+   "o": [
+    "Presentar una fianza adicional de $200,000 para reclamantes según la 32-1132",
+    "Presentar una fianza adicional de $30,000 por cada contrato residencial",
+    "Tener $1,000,000 de seguro de responsabilidad civil general",
+    "Depositar el 10% de su volumen anual ante el registrador"
+   ],
+   "e": "Los titulares de licencias residenciales y duales deben pagar la cuota (assessment) del fondo de recuperación o presentar una fianza adicional de $200,000, que se usa solo para daños reales a personas que serían reclamantes elegibles del fondo según la 32-1132."
+  },
+  "AZB06": {
+   "q": "Un proveedor quiere demandar con base en la fianza de licencia de un contratista. Salvo en reclamos por fraude, ¿cuánto tiempo tiene el proveedor después del acto, la entrega o los servicios para presentar la demanda?",
+   "o": [
+    "2 años",
+    "1 año",
+    "90 días",
+    "6 años"
+   ],
+   "e": "Una acción contra la fianza de licencia debe presentarse dentro de dos años después del acto, la entrega o los servicios en cuestión; los reclamos por fraude siguen el plazo de prescripción aparte de la 12-543."
+  },
+  "AZB07": {
+   "q": "Una afianzadora quiere cancelar la fianza de licencia de un contratista. ¿Con cuánto aviso por escrito debe avisar antes de que la cancelación entre en vigor?",
+   "o": [
+    "30 días",
+    "10 días",
+    "60 días",
+    "15 días"
+   ],
+   "e": "La afianzadora debe dar un aviso por escrito de 30 días antes de cancelar. De igual manera, si un depósito en efectivo se agota por reclamos, el contratista tiene 30 días para reponerlo o presentar una fianza, o la licencia se suspende."
+  },
+  "AZB08": {
+   "q": "Un contratista mantuvo vigente la misma fianza de licencia de $15,000 durante cinco años. Ahora varios reclamantes tienen reclamos válidos contra ella que suman $40,000. ¿Cuánto es lo máximo que debe pagar la afianzadora en total?",
+   "o": [
+    "$15,000",
+    "$40,000",
+    "$75,000",
+    "$30,000"
+   ],
+   "e": "La responsabilidad total de la afianzadora se limita al monto nominal de la fianza, sin importar cuántos años esté vigente la fianza ni cuántos reclamos se presenten: $15,000, no $15,000 × 5 años = $75,000. Los reclamos se pagan en el orden en que se presentan."
+  },
+  "AZB09": {
+   "q": "Después de una audiencia, el registrador determina que a la parte calificadora (qualifying party) de un solicitante comercial de especialidad (volumen estimado de menos de $150,000) se le revocó antes una licencia de contratista en una acción disciplinaria. Según la A.R.S. 32-1152(H), ¿cuál es la fianza más grande que puede exigir el registrador?",
+   "o": [
+    "$25,000",
+    "$5,000",
+    "$12,500",
+    "$50,000"
+   ],
+   "e": "Según la 32-1152(H), después de una audiencia el registrador puede exigir una fianza o un depósito en efectivo por un monto que él fija, pero no mayor de diez veces el monto que exige la subsección B. La fianza de la subsección B para comercial de especialidad con menos de $150,000 es de $2,500, así que el máximo es $2,500 × 10 = $25,000. Esta fianza es adicional a cualquier otra fianza que exija el capítulo."
+  },
+  "AZB10": {
+   "q": "¿Qué persona es elegible para presentar un reclamo contra el Fondo de Recuperación para Contratistas Residenciales (Residential Contractors' Recovery Fund) de Arizona?",
+   "o": [
+    "Un dueño individual que vive en la casa dañada como su residencia principal",
+    "Un inversionista que tiene la casa dañada solo como propiedad de renta para inquilinos",
+    "Un proveedor de madera al que el contratista no le pagó",
+    "El dueño de un edificio comercial de tiendas dañado"
+   ],
+   "e": "Entre los reclamantes elegibles están el dueño individual que ocupa o piensa ocupar la residencia como residencia principal, ciertas LLC y fideicomisos revocables cuyos miembros o fideicomitentes viven ahí, las asociaciones después de la entrega del control (áreas comunes) y ciertos arrendatarios que viven ahí. Los inversionistas que rentan, los proveedores y los dueños comerciales no están en la lista."
+  },
+  "AZB11": {
+   "q": "Para que un dueño de casa cobre del Fondo de Recuperación para Contratistas Residenciales, ¿en qué momento debía el contratista residencial tener la licencia apropiada?",
+   "o": [
+    "Cuando se firmó el contrato, se hizo el primer pago o empezó el trabajo",
+    "Solo en la fecha en que el dueño de casa presenta el reclamo",
+    "En la fecha en que se dicta la sentencia",
+    "En todo momento, desde la primera oferta hasta el pago final y el período de garantía"
+   ],
+   "e": "El contratista debía tener una licencia válida que no estuviera cancelada, inactiva, vencida, suspendida ni revocada en el momento en que se firmó el contrato, se hizo el primer pago o empezó el trabajo."
+  },
+  "AZB12": {
+   "q": "Un dueño de casa gana una sentencia de $36,000 por daños reales contra un contratista residencial y ya cobró $9,000 de la fianza del contratista. ¿Cuánto puede ordenar el tribunal que se pague del Fondo de Recuperación?",
+   "o": [
+    "$27,000",
+    "$30,000",
+    "$36,000",
+    "$21,000"
+   ],
+   "e": "Los montos cobrados de otras fuentes, como la fianza, se restan de los daños reales, y el fondo paga la diferencia hasta $30,000. $36,000 − $9,000 = $27,000, que está por debajo del límite de $30,000."
+  },
+  "AZB13": {
+   "q": "Un dueño de casa planea una acción judicial que puede llevar a un pago del Fondo de Recuperación para Contratistas Residenciales. ¿Cuál es la fecha límite para iniciar esa acción?",
+   "o": [
+    "Dentro de 2 años después del acto del contratista o de la fecha de ocupación",
+    "Dentro de 1 año después de que ambas partes firmaron el contrato",
+    "Dentro de 6 meses después de que se paró el trabajo",
+    "Dentro de 4 años después del pago final"
+   ],
+   "e": "La acción debe iniciarse a más tardar dos años después del acto que causó el daño o de la fecha de ocupación. La persona perjudicada debe avisar al registrador cuando presenta la demanda."
+  },
+  "AZB14": {
+   "q": "Los reclamos contra el Fondo de Recuperación que surgen de una sola licencia residencial suman $260,000. ¿Qué hace el fondo?",
+   "o": [
+    "Paga como máximo $200,000 por esa licencia, repartidos a prorrata entre los reclamantes",
+    "Paga a cada reclamante completo, hasta $30,000 cada uno",
+    "Paga completos a los primeros reclamantes hasta que se agote todo el saldo del fondo",
+    "Paga no más de $100,000 por año por esa licencia"
+   ],
+   "e": "La responsabilidad total del fondo tiene un límite de $200,000 por cada licencia de contratista residencial. Si los reclamos pasan de ese monto, los $200,000 se pagan a prorrata entre los reclamantes."
+  },
+  "AZB15": {
+   "q": "El Fondo de Recuperación paga un reclamo causado por un contratista residencial. ¿Qué pasa con la licencia de ese contratista?",
+   "o": [
+    "Se suspende hasta que se le pague al fondo todo, más 10% de interés anual",
+    "Se revoca para siempre, sin derecho a volver a solicitarla",
+    "Sigue activa mientras el contratista firme un plan de pagos con el fondo",
+    "Queda en período de prueba (probation) por un año"
+   ],
+   "e": "El pago del fondo suspende automáticamente la licencia hasta que el contratista le pague al fondo todo, más interés de 10% al año. Las personas que aparecen en la licencia suspendida no pueden obtener ni mantener otra licencia hasta que se haga el pago."
+  },
+  "AZP01": {
+   "q": "Un contrato de construcción en Arizona y sus planos no dicen nada sobre el ciclo de facturación. Según la ley de pago oportuno (prompt pay), ¿qué ciclo de facturación aplica a los pagos parciales (progress payments) del dueño?",
+   "o": [
+    "30 días",
+    "14 días",
+    "45 días",
+    "Mensual solo si el dueño lo acepta por escrito"
+   ],
+   "e": "Los pagos parciales siguen un ciclo de facturación de 30 días, a menos que el contrato y cada página de los planos indiquen un ciclo diferente. En contratos de menos de 60 días hay pagos parciales solo por acuerdo mutuo."
+  },
+  "AZP02": {
+   "q": "Un dueño recibe la factura de avance (progress billing) de un contratista y tiene dudas sobre ella. Según la A.R.S. 32-1182, ¿qué debe hacer el dueño para que la factura no se considere aprobada?",
+   "o": [
+    "Entregar una declaración por escrito con los motivos dentro de 14 días después de recibirla",
+    "Llamar al contratista dentro de 7 días para hablar del asunto",
+    "Retener todo el pago hasta el siguiente ciclo de facturación y entonces pagarlo completo",
+    "Avisar al Registrador de Contratistas (Registrar of Contractors) dentro de 30 días"
+   ],
+   "e": "Una factura se considera certificada y aprobada 14 días después de que el dueño la recibe, a menos que antes de ese plazo el dueño entregue una declaración por escrito con motivos razonablemente detallados para rechazar toda la factura o parte de ella (por ejemplo, trabajo defectuoso o avance insatisfactorio)."
+  },
+  "AZP03": {
+   "q": "Un dueño recibe la factura de avance de un contratista, presentada correctamente, el martes 2 de marzo de 2027, y nunca la objeta por escrito. El contrato no fija otros plazos. ¿Para qué fecha debe pagar el dueño?",
+   "o": [
+    "Martes 23 de marzo de 2027",
+    "Martes 16 de marzo de 2027",
+    "Martes 9 de marzo de 2027",
+    "Jueves 1 de abril de 2027"
+   ],
+   "e": "La factura se considera aprobada 14 días después de recibirla: 2 de marzo + 14 días = 16 de marzo. El pago vence dentro de 7 días después de la aprobación: 16 de marzo + 7 días = 23 de marzo de 2027 (un martes, que no es día feriado). Los días se cuentan sin incluir el primer día e incluyendo el último (A.R.S. 1-243)."
+  },
+  "AZP04": {
+   "q": "En la terminación sustancial (substantial completion), un contratista factura la liberación de la retención. Se espera razonablemente que el trabajo pendiente de la lista de pendientes (punch list) cueste $8,000. ¿Cuánto es lo máximo que puede retener el dueño por ese trabajo incompleto?",
+   "o": [
+    "$12,000",
+    "$8,000",
+    "$16,000",
+    "$10,000"
+   ],
+   "e": "Cuando da sus motivos, el dueño puede retener hasta el 150% del costo directo que razonablemente se espera para terminar el trabajo incompleto: $8,000 × 1.5 = $12,000."
+  },
+  "AZP05": {
+   "q": "Un dueño paga un pago parcial aprobado de $40,000 con 2 meses y 10 días de atraso. El contrato no fija una tasa de interés. ¿Cuánto interés según la ley debe el dueño?",
+   "o": [
+    "$1,800",
+    "$1,200",
+    "$2,400",
+    "$600"
+   ],
+   "e": "Los pagos atrasados generan interés de 1.5% por mes o fracción de mes, así que cualquier parte de un mes cuenta como mes completo. 2 meses y 10 días = 3 períodos: $40,000 × 1.5% × 3 = $1,800."
+  },
+  "AZP06": {
+   "q": "Un contratista recibe el pago parcial del dueño el lunes 5 de abril de 2027, que incluye $20,000 por el trabajo aprobado de un subcontratista. No hay motivo para retener. Si el contratista no ha pagado, ¿en qué fecha empieza a generarse interés sobre el pago del subcontratista?",
+   "o": [
+    "Martes 13 de abril de 2027",
+    "Lunes 12 de abril de 2027",
+    "Miércoles 21 de abril de 2027",
+    "Martes 6 de abril de 2027"
+   ],
+   "e": "El contratista debe pagarle al subcontratista dentro de 7 días después de recibir el pago: 5 de abril + 7 = lunes 12 de abril. Si el pago se atrasa más de 7 días, se genera interés de 1.5% por mes a partir del día 8, el martes 13 de abril de 2027."
+  },
+  "AZP07": {
+   "q": "Un contratista general decide retener parte del pago de un subcontratista por trabajo defectuoso que no se ha corregido. ¿Dentro de cuántos días debe darle al subcontratista una declaración por escrito con sus motivos?",
+   "o": [
+    "14 días",
+    "7 días",
+    "21 días",
+    "30 días"
+   ],
+   "e": "Un contratista o subcontratista que retiene un pago por un motivo de la lista de la 32-1183(C) debe entregar una declaración por escrito con motivos razonablemente detallados a cada subcontratista o proveedor afectado dentro de 14 días."
+  },
+  "AZP08": {
+   "q": "El dueño rechaza parte de la factura de un contratista por el trabajo defectuoso de un subcontratista. El trabajo de otro subcontratista no fue el motivo de la retención. De otro modo, el pago del dueño habría vencido el jueves 6 de mayo de 2027. ¿Para qué fecha debe el contratista pagarle al subcontratista no afectado?",
+   "o": [
+    "Jueves 27 de mayo de 2027",
+    "Jueves 13 de mayo de 2027",
+    "Jueves 20 de mayo de 2027",
+    "Sábado 5 de junio de 2027"
+   ],
+   "e": "El contratista debe pagarle a un subcontratista cuyo trabajo no fue la base de la retención del dueño dentro de 21 días después de la fecha en que, de otro modo, habría vencido el pago del dueño: 6 de mayo + 21 días = jueves 27 de mayo de 2027."
+  },
+  "AZP09": {
+   "q": "Un dueño no le paga a un contratista un monto que fue certificado y aprobado. ¿Qué puede hacer el contratista según la A.R.S. 32-1185?",
+   "o": [
+    "Suspender o terminar después de dar un aviso por escrito de por lo menos 7 días calendario",
+    "Parar el trabajo de inmediato sin ningún aviso",
+    "Suspender el trabajo solo después de que el Registrador de Contratistas lo apruebe por escrito",
+    "Presentar un gravamen, que es su único recurso"
+   ],
+   "e": "El contratista puede suspender el trabajo o terminar el contrato después de dar un aviso por escrito de por lo menos 7 días calendario (o el plazo más corto que fije el contrato). No es incumplimiento, y si suspende, el contratista no tiene que reanudar el trabajo hasta que le paguen, más los costos de movilización por el cierre y el reinicio."
+  },
+  "AZP10": {
+   "q": "Un contratista está remodelando una casa unifamiliar para un dueño-ocupante (owner-occupant). ¿Cuándo aplica a este trabajo la obligación de pago oportuno del dueño de la A.R.S. 32-1182?",
+   "o": [
+    "Solo si la primera página de cada factura lleva el aviso de pago oportuno que exige la ley",
+    "Siempre, en todo contrato residencial que el contratista firme con el dueño",
+    "Nunca, en ninguna casa que el dueño ocupe como residencia principal",
+    "Solo si el precio del contrato es de más de $50,000 y el trabajo requiere permiso"
+   ],
+   "e": "La sección 32-1182 no aplica a un contrato para la vivienda de un dueño-ocupante, a menos que el contratista incluya el aviso que exige la ley en la primera página de cada factura o estimado, informando al dueño que los pagos están sujetos a la ley de pago oportuno (14 días para objetar por escrito, 7 días para pagar)."
+  },
+  "AZO01": {
+   "q": "Un contratista de plomería con licencia quiere empezar a instalar sistemas solares para calentar agua. ¿Qué debe hacer primero según la ley de Arizona?",
+   "o": [
+    "Aprobar el examen solar del registrador para su clase y hacer que su licencia quede marcada para trabajo solar",
+    "Avisar al registrador por escrito por lo menos 30 días antes de su primera instalación solar",
+    "Obtener una licencia aparte de instalador solar de la Comisión de Corporaciones de Arizona (Arizona Corporation Commission)",
+    "Nada, aparte de mantener activa su licencia de plomería"
+   ],
+   "e": "Un contratista no puede instalar, modificar ni reparar un dispositivo solar sin antes calificar como contratista solar. Para calificar, presenta la solicitud, paga la cuota y aprueba un examen del registrador sobre los requisitos solares de su clase de licencia; luego la licencia se marca para mostrar la calificación solar dentro del alcance de esa licencia."
+  },
+  "AZO02": {
+   "q": "Según la A.R.S. 44-1762, a menos que se dé una garantía de producción de energía, ¿por cuánto tiempo deben estar garantizados los colectores, los intercambiadores de calor y las unidades de almacenamiento de un dispositivo de energía solar, y su instalación?",
+   "o": [
+    "Por lo menos 2 años",
+    "Por lo menos 1 año",
+    "Por lo menos 5 años",
+    "Por lo menos 90 días"
+   ],
+   "e": "Los colectores, los intercambiadores de calor, las unidades de almacenamiento y su instalación deben tener garantía de por lo menos dos años (o el dispositivo debe tener una garantía de producción de energía); los demás componentes y su instalación necesitan por lo menos un año."
+  },
+  "AZO03": {
+   "q": "Un dueño de casa firma un contrato para comprar un sistema solar para el techo. Según la A.R.S. 44-1763, ¿qué derecho de cancelación debe dar el contrato?",
+   "o": [
+    "Por lo menos 3 días hábiles después de firmar, y antes de la instalación, para rescindirlo",
+    "Por lo menos 10 días calendario después de la instalación para rescindirlo",
+    "Ningún derecho a rescindirlo una vez firmado el contrato",
+    "Por lo menos 30 días calendario después de que la compañía de luz apruebe la interconexión del sistema"
+   ],
+   "e": "Un contrato de sistema de generación distribuida de energía debe incluir una cláusula, reconocida por separado, que le dé al comprador o arrendatario por lo menos tres días hábiles después de firmar, y antes de la instalación, para rescindirlo. El contrato también debe estar en letra de por lo menos 10 puntos."
+  },
+  "AZO04": {
+   "q": "Según la A.R.S. 44-1763, ¿cuándo pueden empezar los pagos periódicos de un arrendamiento solar residencial?",
+   "o": [
+    "Después de que la compañía de luz dé el permiso para operar y el sistema esté energizado",
+    "El día en que se firma el arrendamiento",
+    "Cuando el instalador entrega por primera vez los paneles y la estructura de montaje en la casa para instalarlos",
+    "30 días después de que se emite el permiso de construcción"
+   ],
+   "e": "Los pagos periódicos del arrendamiento no pueden empezar hasta que la compañía de luz local dé el permiso para operar (permission to operate) y el arrendador haya energizado e interconectado el sistema."
+  },
+  "AZO05": {
+   "q": "Antes de instalar por primera vez un sistema solar en el techo de una casa, ¿qué le exige la A.R.S. 44-1762 al contratista con licencia?",
+   "o": [
+    "Evaluar si el techo lo puede soportar y recomendar una inspección de un techador con licencia",
+    "Obtener una garantía de techo por escrito del techador que instaló la cubierta de techo existente",
+    "Reemplazar cualquier techado de más de 10 años",
+    "Hacer que el dueño de casa contrate a un ingeniero estructural"
+   ],
+   "e": "El contratista debe evaluar el techo y sus componentes para determinar si pueden soportar el sistema y recomendar que el cliente obtenga una inspección de un contratista de techado con licencia. Al instalar, se considera que el contratista acepta la superficie del techo y debe reparar los daños al techo que cause la instalación."
+  },
+  "AZO06": {
+   "q": "Un contratista no está de acuerdo con una decisión administrativa final en su caso de licencia. Según los procedimientos uniformes de audiencias administrativas de Arizona, ¿cuándo debe presentar una moción de nueva audiencia o revisión (motion for rehearing or review)?",
+   "o": [
+    "Dentro de 30 días después de la notificación de la decisión final",
+    "Dentro de 10 días después de que termina la audiencia",
+    "Dentro de 60 días después de que el jefe de la agencia firma la decisión",
+    "Dentro de 15 días después de que se envía la decisión por correo"
+   ],
+   "e": "La moción de nueva audiencia o revisión debe presentarse dentro de 30 días después de la notificación de la decisión administrativa final; las otras partes pueden responder dentro de 15 días. La notificación por correo se completa 5 días después del envío."
+  },
+  "AZO07": {
+   "q": "Después de una audiencia administrativa sobre la licencia de un contratista, ¿en cuánto tiempo debe el juez de derecho administrativo (administrative law judge, ALJ) emitir una decisión por escrito?",
+   "o": [
+    "Dentro de 20 días después de que termina la audiencia",
+    "Dentro de 5 días después de que termina la audiencia",
+    "Dentro de 60 días después de que termina la audiencia",
+    "Dentro de 90 días después de que se presentó la queja"
+   ],
+   "e": "El ALJ debe emitir una decisión por escrito con conclusiones de hecho y de derecho dentro de 20 días después de que termina la audiencia. Luego el jefe de la agencia tiene 30 días para aceptarla, rechazarla o modificarla; si no hace nada, la decisión del ALJ queda firme."
+  },
+  "AZO08": {
+   "q": "Un contratista principal (prime contractor) recibe $400,000 de ingresos brutos por construir un edificio comercial nuevo en Arizona. ¿Qué parte de esos ingresos es la base gravable del impuesto sobre el privilegio de transacción (transaction privilege tax, TPT) en la clasificación de contratación principal (prime contracting)?",
+   "o": [
+    "$260,000",
+    "$400,000",
+    "$140,000",
+    "$300,000"
+   ],
+   "e": "La base gravable de la contratación principal es el 65% de los ingresos brutos: $400,000 × 0.65 = $260,000. El contratista principal no puede deducir lo que les paga a los subcontratistas."
+  },
+  "AZO09": {
+   "q": "Un contratista sin licencia de TPT reemplaza el techo existente de un dueño de casa (trabajo de mantenimiento, reparación, reemplazo o modificación, MRRA). ¿Cómo se maneja normalmente el impuesto sobre el privilegio de transacción de Arizona?",
+   "o": [
+    "Paga el impuesto al por menor (retail) sobre los materiales al comprarlos; el contrato no es contratación principal",
+    "Agrega el impuesto de contratación principal sobre el 65% del precio del contrato como una línea aparte en la factura",
+    "El dueño de casa paga el impuesto sobre el uso (use tax) sobre todo el precio del contrato, incluyendo la mano de obra del contratista",
+    "Los materiales y la mano de obra del techo están exentos de todo impuesto"
+   ],
+   "e": "El trabajo MRRA queda excluido de la clasificación de contratación principal; la mano de obra no paga impuesto y no debe aparecer ninguna línea de impuesto en la factura. Los materiales están sujetos al TPT al por menor, así que un contratista que solo hace trabajo MRRA y no tiene licencia de TPT generalmente paga el impuesto cuando compra los materiales."
+  },
+  "AZO10": {
+   "q": "Un contratista de Arizona emplea de forma regular a tres trabajadores. ¿Cómo debe asegurar la compensación al trabajador (workers' compensation) para ellos?",
+   "o": [
+    "Asegurarse con una aseguradora autorizada o calificar ante la Comisión Industrial (Industrial Commission) para autoasegurarse",
+    "Esperar hasta emplear a cinco o más trabajadores y entonces comprar una póliza",
+    "Hacer que cada trabajador firme una renuncia a la cobertura",
+    "Depositar una fianza en efectivo ante el Registrador de Contratistas por cada empleado que contrate durante el año"
+   ],
+   "e": "Toda persona que emplea trabajadores de forma regular mediante un contrato de trabajo es un empleador cubierto por la ley de compensación al trabajador de Arizona. Debe asegurarse con una aseguradora autorizada en Arizona o probarle a la Comisión Industrial que puede pagar la compensación directamente (autoseguro o un fondo común aprobado)."
+  },
+  "AZN01": {
+   "q": "Un proveedor entrega materiales por primera vez a una obra en Arizona y quiere conservar su derecho de gravamen. ¿Qué debe entregar y para cuándo?",
+   "o": [
+    "Un aviso preliminar de 20 días (preliminary 20-day notice) dentro de 20 días después de suministrar materiales por primera vez",
+    "Un aviso y reclamo de gravamen (notice and claim of lien) dentro de 20 días después de suministrar por primera vez cualquiera de los materiales",
+    "Un aviso preliminar dentro de 60 días después de que se termina el proyecto",
+    "Una renuncia de gravamen condicional dentro de 20 días después de su primera factura"
+   ],
+   "e": "El aviso preliminar de 20 días es un requisito previo para un gravamen válido. Debe darse a más tardar 20 días después de que el reclamante suministra por primera vez mano de obra, materiales o servicios a la obra, al dueño, al contratista original, al prestamista de la construcción (si hay uno) y a la persona que contrató al reclamante. Los trabajadores asalariados están exentos."
+  },
+  "AZN02": {
+   "q": "Un proveedor empezó a hacer entregas a una obra el 1 de marzo de 2027, pero no entregó su aviso preliminar de 20 días hasta el 12 de abril de 2027. ¿Por qué entregas puede reclamar un gravamen?",
+   "o": [
+    "Las entregas del 23 de marzo de 2027 en adelante",
+    "Todas las entregas desde el 1 de marzo de 2027",
+    "Solo las entregas hechas después del 12 de abril de 2027",
+    "Las entregas del 2 de abril de 2027 en adelante"
+   ],
+   "e": "Un reclamante que entrega el aviso tarde solo puede reclamar un gravamen por lo suministrado dentro de los 20 días antes de entregar el aviso y después. 12 de abril de 2027 − 20 días = 23 de marzo de 2027."
+  },
+  "AZN03": {
+   "q": "El aviso preliminar de 20 días de un subcontratista calculó su precio total en $50,000. ¿Con qué nuevo total estimado debe dar un aviso adicional para mantener la cobertura completa?",
+   "o": [
+    "$65,000 o más",
+    "$55,000 o más",
+    "$60,000 o más",
+    "$75,000 o más"
+   ],
+   "e": "Un solo aviso cubre todo el trabajo del reclamante, a menos que el total estimado real pase del total del aviso anterior por 30% o más. $50,000 × 1.30 = $65,000."
+  },
+  "AZN04": {
+   "q": "La ciudad hace la inspección final y da la aceptación final por escrito de un proyecto el lunes 7 de junio de 2027. No se registra ningún aviso de terminación y el trabajo nunca se paró antes. ¿Cuál es el último día para que un reclamante registre su aviso y reclamo de gravamen?",
+   "o": [
+    "Jueves 4 de noviembre de 2027",
+    "Martes 5 de octubre de 2027",
+    "Miércoles 7 de julio de 2027",
+    "Sábado 4 de diciembre de 2027"
+   ],
+   "e": "La terminación es 30 días después de la inspección final y la aceptación por escrito: 7 de junio + 30 días = 7 de julio de 2027. Sin aviso de terminación (notice of completion), el gravamen debe registrarse dentro de 120 días después de la terminación: 7 de julio + 120 días = jueves 4 de noviembre de 2027."
+  },
+  "AZN05": {
+   "q": "El dueño registra un aviso de terminación (notice of completion) y, dentro de 15 días, envía copias por correo certificado al contratista original y a todos los que le enviaron un aviso preliminar de 20 días. ¿Cuánto tiempo tiene entonces un reclamante para registrar su gravamen?",
+   "o": [
+    "60 días después de que se registra el aviso de terminación",
+    "120 días después de que se registra el aviso de terminación",
+    "30 días después de que el reclamante recibe la copia",
+    "20 días después de que se registra el aviso de terminación"
+   ],
+   "e": "Un gravamen debe registrarse dentro de 60 días después de que se registra un aviso de terminación. Si el dueño no envía las copias por correo dentro de 15 días, esas personas conservan los 120 días completos después de la terminación."
+  },
+  "AZN06": {
+   "q": "Un contratista registró su gravamen de constructor (mechanic's lien) el 1 de febrero. ¿Qué debe hacer para que el gravamen no venza?",
+   "o": [
+    "Demandar para ejecutarlo y registrar un aviso de acción pendiente (lis pendens) dentro de 6 meses después del registro",
+    "Volver a registrar el gravamen cada 120 días hasta que le paguen",
+    "Enviar una carta de cobro por escrito al dueño y al prestamista dentro de 1 año después del registro",
+    "Demandar para ejecutarlo dentro de 2 años después de la terminación"
+   ],
+   "e": "Un gravamen vence seis meses después de registrarse, a menos que dentro de ese plazo el reclamante inicie una acción para ejecutarlo y registre un aviso de acción pendiente (lis pendens). El tribunal puede otorgar honorarios razonables de abogado a la parte que gane."
+  },
+  "AZN07": {
+   "q": "Un dueño-ocupante (owner-occupant) contrata por escrito a un contratista general para remodelar la casa donde ya vive. El contratista no le paga a su subcontratista de azulejo. ¿Puede el subcontratista registrar un gravamen sobre la casa?",
+   "o": [
+    "No; solo las partes con un contrato escrito directo con el dueño-ocupante pueden presentar gravamen",
+    "Sí, siempre que haya entregado a tiempo su aviso preliminar de 20 días a todos los que se requiere",
+    "Sí, pero solo por la parte de materiales de su reclamo",
+    "No, a menos que el dueño-ocupante haya firmado una renuncia por escrito a la regla del dueño-ocupante"
+   ],
+   "e": "No se puede registrar ningún gravamen sobre la vivienda de un dueño-ocupante, salvo una parte que firmó un contrato escrito directamente con el dueño-ocupante. Cualquier acuerdo del dueño-ocupante para renunciar a esta protección es nulo."
+  },
+  "AZN08": {
+   "q": "A un subcontratista le piden firmar una renuncia de gravamen (lien waiver) a cambio de un cheque de pago parcial que todavía no ha cobrado. ¿Qué formulario de la ley de Arizona debe usar y por qué?",
+   "o": [
+    "La renuncia condicional por pago parcial, porque entra en vigor solo cuando el banco paga el cheque",
+    "La renuncia incondicional por pago parcial, porque entra en vigor solo cuando el banco paga el cheque",
+    "La renuncia incondicional final, porque cubre todos los pagos futuros",
+    "Cualquier liberación por escrito, porque Arizona no establece formularios de renuncia"
+   ],
+   "e": "La A.R.S. 33-1008 establece cuatro formularios. La renuncia condicional por pago parcial entra en vigor solo cuando el cheque se ha endosado correctamente y el banco contra el que se giró lo ha pagado. Una renuncia incondicional se puede hacer cumplir aunque al reclamante no le hayan pagado, y una renuncia que no siga en lo esencial un formulario de la ley no se puede hacer cumplir."
+  }
+ }
+}

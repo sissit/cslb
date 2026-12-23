@@ -16,6 +16,7 @@ EXAMS = [
     ("ca-b", None, "b", {"en": "California CSLB · General Building (B)", "zh": "加州 CSLB · B 类总包", "es": "California CSLB · Construcción General (B)"}, "ca/practice.html"),
     ("nascla", "nascla-bank.js", None, {"en": "NASCLA · Commercial General Building", "zh": "NASCLA 商业总包（多州通用）", "es": "NASCLA · Construcción Comercial General"}, "us/nascla-commercial.html"),
     ("nv", "nv-bank.js", None, {"en": "Nevada · Business and Law (CMS)", "zh": "Nevada · 商务与法律（CMS）", "es": "Nevada · Negocios y Leyes (CMS)"}, "nv/business-law.html"),
+    ("az", "az-bank.js", None, {"en": "Arizona · Statutes and Rules (SRE)", "zh": "Arizona · 法规考试（SRE）", "es": "Arizona · Estatutos y Reglamentos (SRE)"}, "az/statutes-rules.html"),
     ("tx-je", "tx-je-bank.js", None, {"en": "Texas · Journeyman Electrician", "zh": "德州 · 学徒电工", "es": "Texas · Journeyman Electrician"}, "tx/journeyman-electrician.html"),
     ("tx-me", "tx-me-bank.js", None, {"en": "Texas · Master Electrician", "zh": "德州 · 电工师傅", "es": "Texas · Master Electrician"}, "tx/master-electrician.html"),
     ("tx-plumb", "tx-plumb-bank.js", None, {"en": "Texas · Journeyman Plumber", "zh": "德州 · 水管工", "es": "Texas · Journeyman Plumber"}, "tx/journeyman-plumber.html"),
