@@ -32,6 +32,11 @@ The California section is at https://constructionexam.org/ca/; every page there 
 - [Texas practice tests](https://constructionexam.org/tx/): TDLR electrician (journeyman, master, residential wireman), TSBPE plumber (journeyman IPC and UPC, tradesman) and TDLR HVAC (ACR) exams, each with practice questions, a page of all questions with answers and timed mock exams
 - [EPA 608 certification practice](https://constructionexam.org/us/epa-608-certification.html): Core, Type I, II and III
 
+## Multi-state and state business and law exams
+
+- [NASCLA Commercial General Building practice](https://constructionexam.org/us/nascla-commercial.html): all 12 exam areas, 115-question timed mock, accepted in AZ, FL, GA, NV, NC and other states
+- [Nevada Business and Law (CMS) practice](https://constructionexam.org/nv/business-law.html): all 10 areas, 60-question timed mock, Nevada statutes checked
+
 ## About
 
 - [Site home](https://constructionexam.org/): All exam sections on this site

@@ -196,7 +196,7 @@ html.menu-open{overflow:hidden}
 .callout .btn.pri{background:var(--red);border-color:var(--red);color:#fff}
 @media(max-width:760px){.callout{grid-template-columns:1fr}.callout .row .btn{flex:1 1 100%}}
 /* footer */
-.footcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-bottom:18px;border-bottom:1px solid var(--rule);margin-bottom:14px}
+.footcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px;padding-bottom:18px;border-bottom:1px solid var(--rule);margin-bottom:14px}
 .footcols ul{list-style:none;margin:0;padding:0}
 .footcols li{margin:0}
 .footcols a{display:inline-flex;align-items:center;min-height:32px;color:var(--ink);text-decoration:none;font-size:14px}

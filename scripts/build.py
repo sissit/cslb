@@ -256,6 +256,9 @@ def llms(chs):
             '(journeyman IPC and UPC, tradesman) and TDLR HVAC (ACR) exams, each with practice questions, a page of all questions '
             'with answers and timed mock exams',
             f'- [EPA 608 certification practice]({SITE}/us/epa-608-certification.html): Core, Type I, II and III',
+            '', '## Multi-state and state business and law exams', '',
+            f'- [NASCLA Commercial General Building practice]({SITE}/us/nascla-commercial.html): all 12 exam areas, 115-question timed mock, accepted in AZ, FL, GA, NV, NC and other states',
+            f'- [Nevada Business and Law (CMS) practice]({SITE}/nv/business-law.html): all 10 areas, 60-question timed mock, Nevada statutes checked',
             '', '## About', '',
             f'- [Site home]({SITE}/): All exam sections on this site',
             f'- [California home]({url("en", "index")}): What the {law} and {b} exams cover, with section weights from the '
