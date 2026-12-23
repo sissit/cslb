@@ -260,6 +260,7 @@ def llms(chs):
             f'- [NASCLA Commercial General Building practice]({SITE}/us/nascla-commercial.html): all 12 exam areas, 115-question timed mock, accepted in AZ, FL, GA, NV, NC and other states',
             f'- [Nevada Business and Law (CMS) practice]({SITE}/nv/business-law.html): all 10 areas, 60-question timed mock, Nevada statutes checked',
             f'- [Arizona Statutes and Rules Exam (SRE) practice]({SITE}/az/statutes-rules.html): 97 questions on Arizona contractor law with sources, 50-question timed mock (our format)',
+            f'- [Georgia Business and Law practice]({SITE}/ga/business-law.html): all 9 areas, 50-question timed mock, Georgia statutes and Board rules checked',
             '', '## About', '',
             f'- [Site home]({SITE}/): All exam sections on this site',
             f'- [California home]({url("en", "index")}): What the {law} and {b} exams cover, with section weights from the '

@@ -1,0 +1,595 @@
+{
+ "areas": {
+  "1": "Requisitos de licencia",
+  "2": "Estimación y licitación",
+  "3": "Organización empresarial y administración financiera",
+  "4": "Leyes fiscales",
+  "5": "Leyes laborales",
+  "6": "Gestión de proyectos y ley de gravámenes",
+  "7": "Contratos",
+  "8": "Gestión de riesgos",
+  "9": "Medio ambiente y seguridad"
+ },
+ "q": {
+  "GAL01": {
+   "q": "Un contratista de Georgia quiere una licencia que cubra obras de edificación comercial. ¿Cuál de estas es una de las cuatro categorías de licencia que otorga la Junta Estatal de Licencias para Contratistas Residenciales y Generales de Georgia (Georgia State Licensing Board for Residential and General Contractors)?",
+   "o": [
+    "Contratista general comercial de nivel limitado (Commercial General Contractor Limited Tier)",
+    "Contratista comercial especializado de nivel intermedio (Commercial Specialty Contractor Intermediate Tier)",
+    "Contratista industrial ligero (Light Industrial Contractor)",
+    "Contratista general comercial de nivel ilimitado plus (Commercial General Contractor Unlimited Plus Tier)"
+   ],
+   "e": "La Junta otorga cuatro categorías: residencial básica (Residential Basic), residencial comercial ligera (Residential Light Commercial), contratista general comercial (Commercial General Contractor) y contratista general comercial de nivel limitado (Commercial General Contractor Limited Tier). Los otros nombres no son categorías de licencia de Georgia."
+  },
+  "GAL02": {
+   "q": "Un contratista de Georgia con licencia de contratista general comercial de nivel limitado (Commercial General Contractor Limited Tier) firma un contrato de $940,000 para un edificio comercial de tiendas. Después, el dueño pide trabajo adicional por $85,000. ¿Qué permite la regla de la Junta?",
+   "o": [
+    "La orden de cambio (change order) no puede subir el contrato a más de $1,000,000",
+    "La orden de cambio se permite porque solo se limita el monto original del contrato",
+    "La orden de cambio se permite si el dueño firma una renuncia por escrito al límite",
+    "La orden de cambio se permite si el trabajo adicional se termina dentro del plazo original del contrato"
+   ],
+   "e": "Los titulares del nivel limitado (Limited Tier) solo pueden tomar contratos de no más de $1,000,000, y las órdenes de cambio no pueden pasar del monto máximo permitido por contrato. $940,000 + $85,000 = $1,025,000, que pasa del límite."
+  },
+  "GAL03": {
+   "q": "En Georgia, ¿cuándo necesita una licencia de contratista residencial una persona que hace trabajo residencial básico (residential-basic)?",
+   "o": [
+    "Cuando el valor del trabajo o la remuneración, lo que sea mayor, pasa de $2,500",
+    "Cuando solo el valor del trabajo pasa de $10,000",
+    "Cuando solo la remuneración pasa de $1,000 en un mismo trabajo",
+    "Cuando el trabajo requiere un permiso de construcción de la ciudad o del condado, sin importar el monto del trabajo"
+   ],
+   "e": "La O.C.G.A. 43-41-2 define como contratista residencial a quien tiene un valor total del trabajo o una remuneración total, lo que sea mayor, de más de $2,500.00 en trabajo residencial básico (residential-basic) o residencial comercial ligero (residential-light commercial)."
+  },
+  "GAL04": {
+   "q": "Una persona solicita en Georgia una licencia ilimitada de contratista general comercial (Commercial General Contractor). ¿Qué patrimonio neto (net worth) mínimo debe declarar y qué seguro mínimo de responsabilidad civil general (general liability) debe comprobar?",
+   "o": [
+    "Patrimonio neto de $150,000 y responsabilidad civil general de $500,000",
+    "Patrimonio neto de $25,000 y responsabilidad civil general de $500,000",
+    "Patrimonio neto de $150,000 y responsabilidad civil general de $300,000",
+    "Patrimonio neto de $250,000 y cobertura de responsabilidad civil general de $1,000,000"
+   ],
+   "e": "La regla 553-4-.01 de la Junta exige que el solicitante de contratista general declare un patrimonio neto mínimo de $150,000 y compruebe un seguro de responsabilidad civil general de no menos de $500,000. La cifra de $25,000 de patrimonio neto es para el nivel limitado (Limited Tier); la de $300,000 de responsabilidad civil es para la licencia residencial básica (Residential Basic)."
+  },
+  "GAL05": {
+   "q": "Una compañía de contratación general de Georgia tiene dos agentes calificadores (qualifying agents) con licencia. Uno de ellos solo se encarga de las estimaciones de la compañía. Según la ley de Georgia, ¿quién es responsable de supervisar las operaciones de construcción, el trabajo de campo y las finanzas de obra de la compañía en Georgia?",
+   "o": [
+    "Los dos agentes calificadores, en forma conjunta y por igual",
+    "Solo el agente calificador que firma los contratos",
+    "Solo el agente calificador que aparece primero en la solicitud",
+    "Solo los dueños de la compañía, porque los agentes calificadores son empleados y no tienen una obligación personal"
+   ],
+   "e": "La O.C.G.A. 43-41-9(h) y la regla 553-4-.03(7) de la Junta hacen a todos los agentes calificadores de una organización empresarial responsables en forma conjunta y por igual de supervisar sus operaciones. Además, cada agente calificador debe declarar bajo juramento (affidavit) que tiene la autoridad final de aprobación sobre el trabajo de construcción de la compañía."
+  },
+  "GAE01": {
+   "q": "Un estacionamiento de 150 ft por 80 ft va a recibir una capa de rodadura de asfalto compactado de 3 pulgadas. Si el asfalto compactado pesa 145 libras por pie cúbico y no se agrega margen por desperdicio, ¿cuántas toneladas de asfalto se necesitan?",
+   "o": [
+    "217.5 toneladas",
+    "181.3 toneladas",
+    "870.0 toneladas",
+    "435.0 toneladas"
+   ],
+   "e": "Volumen = 150 × 80 × (3 ÷ 12) = 3,000 pies cúbicos. Peso = 3,000 × 145 = 435,000 lb ÷ 2,000 lb por tonelada = 217.5 toneladas."
+  },
+  "GAE02": {
+   "q": "Un contratista compra un cargador por $180,000 y espera venderlo en $30,000 después de 5 años, usándolo 1,500 horas al año. El combustible, el mantenimiento y las reparaciones cuestan en promedio $34.50 por hora de operación. Sin contar intereses, seguro ni operador, ¿qué tarifa por hora del equipo cubre el costo de propiedad (en línea recta) y el costo de operación?",
+   "o": [
+    "$54.50 por hora",
+    "$58.50 por hora",
+    "$20.00 por hora",
+    "$44.50 por hora"
+   ],
+   "e": "Propiedad = ($180,000 − $30,000) ÷ (5 × 1,500 horas) = $150,000 ÷ 7,500 = $20.00 por hora. Al sumar el costo de operación de $34.50, da $54.50 por hora."
+  },
+  "GAE03": {
+   "q": "Un trabajo necesita 2,400 pies lineales de cerca de malla ciclónica (chain-link). Una cuadrilla de cercas cuesta $1,850 por día, incluyendo salarios y cargas laborales (labor burden), e instala 160 pies lineales por día. ¿Cuál es el costo estimado de mano de obra de la cuadrilla?",
+   "o": [
+    "$27,750",
+    "$29,600",
+    "$24,050",
+    "$23,125"
+   ],
+   "e": "Duración = 2,400 ÷ 160 = 15 días-cuadrilla. Costo de mano de obra = 15 × $1,850 = $27,750."
+  },
+  "GAE04": {
+   "q": "El día de la licitación, un GC compara dos cotizaciones de techado. El subcontratista A cotiza $212,000 con todo incluido. El subcontratista B cotiza $198,000, pero excluye el izaje, que el GC estima en $9,500, y la fianza de cumplimiento (performance bond) requerida, que cuesta 1.5% de la cotización. Después de nivelar los alcances, ¿qué cotización es más baja y por cuánto?",
+   "o": [
+    "El subcontratista B, por $1,530",
+    "El subcontratista A, por $1,530",
+    "El subcontratista B, por $14,000",
+    "El subcontratista B, por $4,500"
+   ],
+   "e": "B ajustado = $198,000 + $9,500 + (0.015 × $198,000 = $2,970) = $210,470. A = $212,000, así que B sigue siendo más bajo por $212,000 − $210,470 = $1,530."
+  },
+  "GAE05": {
+   "q": "Un dueño quiere un precio de presupuesto para un nuevo edificio de oficinas antes de que exista cualquier plano de diseño. ¿Qué tipo de estimación es la más apropiada en esta etapa?",
+   "o": [
+    "Una estimación por pie cuadrado (conceptual) basada en datos de costos de edificios similares",
+    "Una estimación detallada por precios unitarios hecha con una cuantificación (takeoff) completa de cada partida",
+    "Una tabulación de ofertas de subcontratistas con cotizaciones en firme de cada oficio",
+    "Un desglose de valores tomado de la última solicitud de pago del contratista"
+   ],
+   "e": "Sin planos no hay cantidades que cuantificar, así que los presupuestos iniciales usan métodos conceptuales, como el costo por pie cuadrado de proyectos comparables. Las estimaciones detalladas por precios unitarios vienen después, cuando los documentos están completos."
+  },
+  "GAE06": {
+   "q": "Después de ganar un contrato, un GC les muestra la cotización eléctrica más baja a otros subcontratistas eléctricos y le pide a cada uno que la mejore. ¿Cómo se llama esta práctica?",
+   "o": [
+    "Regateo de ofertas (bid shopping)",
+    "Ofrecimiento de ofertas por debajo (bid peddling)",
+    "Ingeniería de valor (value engineering)",
+    "Nivelación de alcances (scope leveling)"
+   ],
+   "e": "Usar el precio de un subcontratista para presionar a otros a bajar sus precios después de la adjudicación es bid shopping, que se considera en general poco ético; algunos dueños públicos lo limitan exigiendo que los postores incluyan la lista de sus subcontratistas. El bid peddling es lo contrario: un subcontratista se acerca al GC después de la adjudicación y ofrece cobrar menos que el subcontratista de la lista. La ingeniería de valor busca formas más baratas de cumplir la intención del diseño, y la nivelación de alcances compara cotizaciones sobre un mismo alcance."
+  },
+  "GAE07": {
+   "q": "Un contrato a suma global (stipulated sum) incluye una partida provisional (allowance) de $15,000 para herrajes de puertas que el dueño elegirá después. ¿Qué pasa normalmente si los herrajes que elige el dueño cuestan un monto diferente?",
+   "o": [
+    "El precio del contrato se ajusta hacia arriba o hacia abajo por la diferencia mediante una orden de cambio",
+    "El contratista absorbe cualquier aumento y se queda con cualquier ahorro como ganancia adicional",
+    "La partida provisional es fija, así que el dueño debe elegir herrajes que cuesten exactamente $15,000",
+    "El arquitecto reparte la diferencia en partes iguales entre el dueño y el contratista"
+   ],
+   "e": "Una partida provisional es un monto de reserva dentro del precio del contrato para trabajo que todavía no está definido. Cuando se conoce el costo real, el precio del contrato se ajusta por la diferencia, hacia arriba o hacia abajo, mediante una orden de cambio (change order) (así funcionan las condiciones generales tipo AIA)."
+  },
+  "GAE08": {
+   "q": "Antes de presentar una oferta a suma global para la ampliación de un edificio, ¿por qué debe el estimador visitar el sitio?",
+   "o": [
+    "Para encontrar condiciones del sitio que no aparecen en los documentos de licitación",
+    "Para medir todas las cantidades en el sitio en lugar de usar los planos",
+    "Para ganar el derecho de cambiar la oferta después de la apertura de ofertas",
+    "Para no tener que revisar los planos y las especificaciones"
+   ],
+   "e": "Una visita al sitio revela condiciones que afectan el costo y los métodos, como el acceso, las áreas de maniobra y almacenamiento, los servicios existentes y los trabajos vecinos. Muchos documentos de licitación dicen que se considera que los postores visitaron el sitio, así que no visitarlo puede dejar costos sin cubrir."
+  },
+  "GAF01": {
+   "q": "Un contratista quiere elegir ante el IRS el estatus de corporación S. ¿Qué característica de propiedad impediría que la corporación califique?",
+   "o": [
+    "Uno de sus accionistas es un extranjero no residente",
+    "Tiene 60 accionistas, todos ciudadanos de EE. UU.",
+    "Uno de sus accionistas es la sucesión (estate) de un dueño fallecido",
+    "Tiene una sola clase de acciones en manos de tres personas"
+   ],
+   "e": "Para ser corporación S, una corporación nacional no puede tener más de 100 accionistas, solo puede tener una clase de acciones y solo puede tener accionistas permitidos (personas físicas, ciertos fideicomisos y sucesiones). Las sociedades colectivas, las corporaciones y los extranjeros no residentes no pueden ser accionistas."
+  },
+  "GAF02": {
+   "q": "Dos contratistas tienen una sociedad colectiva general (general partnership). Uno de los socios firma un arrendamiento de equipo de $90,000 para el negocio, y la sociedad no puede pagar. ¿Qué responsabilidad tiene el otro socio?",
+   "o": [
+    "El otro socio puede ser responsable personalmente de la deuda",
+    "Ninguna, porque solo es responsable el socio que firmó el arrendamiento",
+    "Solo hasta el monto que ese socio invirtió en el negocio",
+    "Ninguna, porque una sociedad colectiva es un contribuyente aparte que protege a sus dueños"
+   ],
+   "e": "En una sociedad colectiva general, cada socio general tiene responsabilidad personal ilimitada por las deudas de la sociedad, incluidas las obligaciones que otro socio contraiga dentro del giro del negocio. Para tener responsabilidad limitada se necesita una entidad como una LLC o una corporación (o la calidad de socio limitado)."
+  },
+  "GAF03": {
+   "q": "Un contratista tuvo ingresos de $3,650,000 el año pasado y tiene cuentas por cobrar de $450,000. Usando un año de 365 días, ¿cuál es su período promedio de cobro (days sales outstanding)?",
+   "o": [
+    "45 días",
+    "30 días",
+    "81 días",
+    "60 días"
+   ],
+   "e": "Período promedio de cobro = (cuentas por cobrar ÷ ingresos anuales) × 365 = ($450,000 ÷ $3,650,000) × 365 = 0.1233 × 365 = 45 días."
+  },
+  "GAF04": {
+   "q": "Un trabajo tiene un presupuesto de costos de $250,000. El gerente de proyecto informa que lleva 40% de avance, y los costos reales a la fecha son $112,000. Si los costos siguen al mismo ritmo, ¿cuál es el sobrecosto proyectado al terminar?",
+   "o": [
+    "$30,000",
+    "$12,000",
+    "$138,000",
+    "$18,000"
+   ],
+   "e": "Costo proyectado al terminar = $112,000 ÷ 0.40 = $280,000. Sobrecosto = $280,000 − $250,000 = $30,000. (El costo presupuestado para 40% sería $100,000, así que el trabajo ya va $12,000 por encima a la fecha.)"
+  },
+  "GAF05": {
+   "q": "Un contratista empieza el mes con $60,000 en efectivo. Espera cobrar $310,000 y pagar $140,000 de nómina, $180,000 a subcontratistas y proveedores y $25,000 de gastos generales. Su política es mantener por lo menos $50,000 en efectivo. ¿Cuánto debe usar de su línea de crédito este mes?",
+   "o": [
+    "$25,000",
+    "$50,000",
+    "$75,000",
+    "$35,000"
+   ],
+   "e": "Efectivo final antes de pedir prestado = $60,000 + $310,000 − $140,000 − $180,000 − $25,000 = $25,000. Para llegar al mínimo de $50,000 necesita $50,000 − $25,000 = $25,000 de la línea de crédito."
+  },
+  "GAF06": {
+   "q": "Un camión de volteo cuesta $70,000, tiene un valor de rescate estimado de $10,000 y se espera que recorra 200,000 millas en su vida útil. Con depreciación por unidades de producción, ¿cuál es la depreciación de un año en que recorre 45,000 millas?",
+   "o": [
+    "$13,500",
+    "$15,750",
+    "$12,000",
+    "$9,000"
+   ],
+   "e": "Tasa = ($70,000 − $10,000) ÷ 200,000 millas = $0.30 por milla. Depreciación = 45,000 × $0.30 = $13,500."
+  },
+  "GAF07": {
+   "q": "El estado de resultados de un contratista muestra ganancias constantes, pero siempre le falta efectivo para pagar la nómina. ¿Cuál es la causa más probable?",
+   "o": [
+    "La retención (retainage) y las cuentas por cobrar lentas inmovilizan el efectivo que ya ganó",
+    "El gasto por depreciación reduce cada mes el efectivo de su cuenta bancaria",
+    "Su ganancia bruta es mayor que su ganancia neta en la mayoría de sus trabajos",
+    "Registra los ingresos de sus trabajos largos con el método de porcentaje de avance"
+   ],
+   "e": "La ganancia no es efectivo. La retención que guardan los dueños y los cobros lentos dejan sin pagar ingresos ya ganados, mientras que la nómina, los proveedores y los subcontratistas se tienen que pagar ahora. La depreciación es un gasto que no es efectivo y no saca dinero del banco."
+  },
+  "GAF08": {
+   "q": "El único dueño de una LLC de construcción paga cuentas personales con la cuenta de la empresa, no lleva registros separados y deja a la empresa casi sin capital. ¿Qué riesgo legal crea esto?",
+   "o": [
+    "Un tribunal puede desconocer la LLC y hacer al dueño responsable personalmente de sus deudas",
+    "El IRS reclasificará automáticamente la LLC como corporación C",
+    "La licencia estatal de la LLC se convierte automáticamente en una licencia de propietario único",
+    "Los acreedores de la LLC pierden su derecho a cobrar con los bienes de la propia empresa"
+   ],
+   "e": "Mezclar fondos, ignorar las formalidades y la falta de capital son causas clásicas para que un tribunal \"levante el velo corporativo\" (pierce the veil) y haga responsables personalmente a los dueños. Mantener cuentas y registros separados protege la responsabilidad limitada que da la entidad."
+  },
+  "GAT01": {
+   "q": "Un contratista de Georgia compra concreto y varilla (rebar) para un nuevo edificio de oficinas del condado que construye bajo un contrato a suma global (lump sum). ¿Cómo se aplica el impuesto sobre las ventas y el uso (sales and use tax) de Georgia a esos materiales?",
+   "o": [
+    "El contratista paga el impuesto, porque se le considera el consumidor de los materiales",
+    "No se debe impuesto, porque los materiales van a un edificio que es propiedad del gobierno",
+    "El contratista compra sin impuesto y el condado paga el impuesto cuando acepta el edificio",
+    "El contratista compra sin impuesto con un certificado de reventa (resale certificate) y cobra el impuesto en su factura al condado"
+   ],
+   "e": "Según la O.C.G.A. 48-8-63, al contratista se le considera el consumidor de los bienes muebles tangibles que usa para cumplir un contrato, y el impuesto se debe al comprarlos o usarlos. El Departamento de Ingresos de Georgia (Georgia Department of Revenue, DOR) indica que los contratistas no pueden comprar sin impuesto aunque el trabajo sea para una agencia del gobierno."
+  },
+  "GAT02": {
+   "q": "Un contratista de Georgia vende e instala una puerta comercial de cochera (overhead door). La factura muestra el precio de la puerta y, en una línea aparte, la mano de obra de instalación. Según las guías del Departamento de Ingresos de Georgia (DOR), ¿cómo se trata la mano de obra de instalación?",
+   "o": [
+    "Está exenta del impuesto sobre las ventas porque aparece por separado",
+    "Está sujeta al impuesto porque la mano de obra es parte del precio total de venta",
+    "Está exenta solo si el cliente es una agencia del gobierno",
+    "Está sujeta al impuesto a menos que el contratista también tenga una fianza de contratista no residente"
+   ],
+   "e": "El DOR de Georgia indica que la mano de obra de reparación e instalación está exenta cuando aparece por separado en la factura; si no aparece por separado, está sujeta al impuesto. La mano de obra de fabricación está sujeta al impuesto."
+  },
+  "GAT03": {
+   "q": "Un contratista con sede en otro estado, sin establecimiento de negocios en Georgia, gana un contrato de $480,000 en Georgia. ¿Qué fianza de contratista no residente (nonresident contractor bond) y qué cuota debe presentar al Departamento de Ingresos de Georgia (Georgia Department of Revenue)?",
+   "o": [
+    "Una fianza de al menos $48,000 más una cuota de $10",
+    "Una fianza de al menos $24,000 más una cuota de $10",
+    "Una fianza de al menos $9,600 más una cuota de $100",
+    "Una fianza de al menos $48,000 más una cuota del 1% del contrato"
+   ],
+   "e": "Para contratos de no residentes de $10,000 o más, la O.C.G.A. 48-13-32 exige una fianza de garantía de impuestos (performance tax bond) de al menos el 10% del precio del contrato más una cuota de $10 por contrato: $480,000 × 10% = $48,000. Un no residente es un contratista que no ha tenido un establecimiento permanente de negocios en Georgia por al menos un año."
+  },
+  "GAT04": {
+   "q": "Un contratista general de Georgia contrata a un subcontratista no residente con un subcontrato de $600,000. El contratista general no tiene confirmación del Departamento de Ingresos (Department of Revenue) de que el subcontratista haya presentado su fianza de no residente. ¿Cuánto debe retener el contratista general para el estado?",
+   "o": [
+    "$12,000",
+    "$60,000",
+    "$30,000",
+    "No se requiere ninguna retención"
+   ],
+   "e": "Para contratos de no residentes de $250,000 o más, el contratista general debe retener el 2% a menos que tenga la confirmación del DOR de la fianza del no residente: $600,000 × 2% = $12,000."
+  },
+  "GAT05": {
+   "q": "Un trabajador de la cuadrilla gana $2,400 de salario bruto en una semana y está muy por debajo de la base salarial del Seguro Social. ¿Cuál es el total del impuesto del Seguro Social y Medicare de ese cheque, contando la parte del empleado y la del empleador?",
+   "o": [
+    "$367.20",
+    "$183.60",
+    "$148.80",
+    "$34.80"
+   ],
+   "e": "El Seguro Social es 6.2% y Medicare es 1.45%, cada uno para el empleado y para el empleador, así que la tasa combinada es 15.3%: $2,400 × 15.3% = $367.20 ($183.60 de cada parte)."
+  },
+  "GAT06": {
+   "q": "Un contratista de Georgia tiene 8 empleados, y a cada uno le pagó más de $7,000 durante el año. El contratista pagó a tiempo su impuesto estatal de desempleo y recibe el crédito completo contra el FUTA. ¿Cuál es su impuesto federal de desempleo (FUTA) del año?",
+   "o": [
+    "$336",
+    "$3,360",
+    "$3,024",
+    "$420"
+   ],
+   "e": "El FUTA es 6.0% sobre los primeros $7,000 de salario de cada empleado, menos un crédito de hasta 5.4% por el impuesto estatal de desempleo, lo que deja 0.6%: 8 × $7,000 × 0.6% = $336."
+  },
+  "GAW01": {
+   "q": "Una compañía de remodelación de Georgia tiene 2 empleados de tiempo completo y 1 ayudante regular de medio tiempo. ¿Debe tener seguro de compensación al trabajador (workers' compensation)?",
+   "o": [
+    "Sí, porque tiene tres trabajadores contando a los de medio tiempo regulares",
+    "No, porque solo se cuentan los empleados de tiempo completo",
+    "No, porque la cobertura se exige solo con 5 o más empleados",
+    "Sí, pero solo para los empleados que trabajan más de 30 horas cada semana"
+   ],
+   "e": "La Junta Estatal de Compensación al Trabajador de Georgia (State Board of Workers' Compensation, SBWC) indica que todo negocio con tres o más trabajadores, incluidos los de medio tiempo regulares, debe tener seguro de compensación al trabajador. La Junta de Licencias también lo exige con 3 o más empleados."
+  },
+  "GAW02": {
+   "q": "Un empleador de Georgia publica una lista tradicional de médicos (panel of physicians) para la compensación al trabajador. ¿Qué debe incluir la lista?",
+   "o": [
+    "Al menos 6 doctores, incluido un ortopedista, y no más de dos clínicas industriales",
+    "Al menos 3 doctores, incluida una clínica industrial",
+    "Al menos 4 doctores, incluidos un quiropráctico y un ortopedista",
+    "Al menos 10 doctores de por lo menos dos hospitales, sin límite de clínicas industriales"
+   ],
+   "e": "La SBWC indica que la lista publicada debe tener un mínimo de seis doctores, debe incluir un ortopedista y puede incluir no más de dos clínicas industriales (la Junta puede hacer excepciones al tamaño de la lista)."
+  },
+  "GAW03": {
+   "q": "Un carpintero de Georgia se lastima un músculo de la espalda en el trabajo, pero no le avisa al empleador durante varias semanas. Según la Junta Estatal de Compensación al Trabajador (State Board of Workers' Compensation), ¿cuál es el riesgo?",
+   "o": [
+    "Si el trabajador espera más de 30 días para reportarlo, puede perder los beneficios",
+    "Si el trabajador espera más de 7 días, pierde solo los beneficios médicos",
+    "No hay riesgo mientras se presente un reclamo dentro de dos años",
+    "Si el trabajador espera más de 90 días, el empleador debe pagar una multa"
+   ],
+   "e": "La SBWC les dice a los trabajadores que reporten la lesión al empleador de inmediato; si el trabajador espera más de 30 días, puede perder los beneficios. Aparte, el reclamo (Formulario WC-14) generalmente se presenta dentro de un año del accidente."
+  },
+  "GAW04": {
+   "q": "Un trabajador de Georgia con un salario semanal promedio (average weekly wage) de $1,350 se lastima en el trabajo en marzo de 2026 y no puede trabajar. ¿Qué beneficio semanal de ingresos le corresponde?",
+   "o": [
+    "$800 por semana",
+    "$900 por semana",
+    "$1,350 por semana",
+    "$675 por semana"
+   ],
+   "e": "Los beneficios semanales de ingresos son dos tercios del salario semanal promedio, hasta $800 por semana para accidentes ocurridos el 1 de julio de 2023 o después (O.C.G.A. 34-9-261). $1,350 × 2/3 = $900, que se limita a $800."
+  },
+  "GAW05": {
+   "q": "Un obrero no exento gana $31.50 por hora y trabaja 46 horas en una semana laboral. ¿Qué salario bruto exige la ley federal para esa semana?",
+   "o": [
+    "$1,543.50",
+    "$1,449.00",
+    "$1,638.00",
+    "$1,260.00"
+   ],
+   "e": "Según la FLSA, las horas de más de 40 en una semana laboral se pagan a no menos de 1.5 veces la tarifa regular: 40 × $31.50 = $1,260.00; 6 × $47.25 = $283.50; total $1,543.50. Las horas no se pueden promediar entre dos semanas."
+  },
+  "GAW06": {
+   "q": "Un empleado nuevo empieza a trabajar con pago un lunes, y esa semana no hay días feriados. ¿Para qué día debe el empleador llenar la Sección 2 del Formulario I-9 (Form I-9)?",
+   "o": [
+    "El jueves de esa semana",
+    "El lunes, el primer día de trabajo",
+    "El viernes de la semana siguiente",
+    "El miércoles de esa semana"
+   ],
+   "e": "El USCIS exige que el empleado llene la Sección 1 a más tardar el primer día de trabajo con pago y que el empleador llene la Sección 2 dentro de 3 días hábiles después de que el empleado empieza a trabajar. Tres días hábiles después del lunes es el jueves."
+  },
+  "GAN01": {
+   "q": "Un proveedor de Georgia entregó materiales por última vez a un proyecto privado de oficinas el 10 de junio de 2026 y no le han pagado. ¿Cuál es el último día para registrar su reclamo de gravamen (claim of lien) y cuánto tiempo tiene después de registrarlo para iniciar la demanda del gravamen (lien action)?",
+   "o": [
+    "8 de septiembre de 2026; 365 días después de registrarlo",
+    "10 de julio de 2026; 365 días después de registrarlo",
+    "8 de septiembre de 2026; 180 días después de registrarlo",
+    "8 de diciembre de 2026; 2 años después de la última entrega"
+   ],
+   "e": "La O.C.G.A. 44-14-361.1 exige registrar el reclamo de gravamen dentro de 90 días después de entregar el material (10 de junio + 90 días = 8 de septiembre de 2026), enviar una copia al dueño dentro de 2 días hábiles e iniciar la demanda del gravamen dentro de 365 días a partir del registro, con un aviso de la demanda registrado dentro de 30 días después de iniciarla."
+  },
+  "GAN02": {
+   "q": "En un proyecto privado de Georgia, ¿quién puede registrar el Aviso de Inicio de Obra (Notice of Commencement) y cuándo?",
+   "o": [
+    "El dueño, el agente del dueño o el contratista, dentro de 15 días después de que el contratista empieza físicamente el trabajo",
+    "Cualquier subcontratista, dentro de 30 días después de su primera entrega de mano de obra o materiales",
+    "Solo el prestamista de la construcción, antes de que se desembolse el primer pago del préstamo (draw)",
+    "El funcionario local de construcción, dentro de 10 días después de que se otorga al dueño el permiso de construcción del proyecto"
+   ],
+   "e": "La O.C.G.A. 44-14-361.5(b) dice que el Aviso de Inicio de Obra se registra con el secretario del tribunal superior (superior court clerk) por el dueño, el agente del dueño o el contratista, a más tardar 15 días después de que el contratista empieza físicamente el trabajo. Incluye los datos del contratista, del proyecto, del dueño, de la afianzadora y del prestamista."
+  },
+  "GAN03": {
+   "q": "Se registró un Aviso de Inicio de Obra (Notice of Commencement) para un proyecto de Georgia el 3 de marzo de 2026. Un proveedor de un subcontratista, sin contrato con el contratista general, hizo su primera entrega el 16 de marzo de 2026. ¿Cuál es la fecha límite para su Aviso al Contratista (Notice to Contractor)?",
+   "o": [
+    "15 de abril de 2026",
+    "2 de abril de 2026",
+    "26 de marzo de 2026",
+    "15 de mayo de 2026"
+   ],
+   "e": "La O.C.G.A. 44-14-361.5(a) exige el Aviso al Contratista dentro de 30 días a partir del registro del Aviso de Inicio de Obra o 30 días después de la primera entrega, lo que sea más tarde. Aviso de Inicio: 3 de marzo + 30 = 2 de abril; primera entrega: 16 de marzo + 30 = 15 de abril de 2026 (un miércoles, así que no hay extensión por fin de semana según la O.C.G.A. 1-3-1(d)(3)). Rige la fecha más tardía, el 15 de abril de 2026."
+  },
+  "GAN04": {
+   "q": "Un subcontratista de Georgia firma una renuncia de gravamen parcial (interim lien waiver) de la ley por $50,000, pero nunca recibe el cheque. Si no firma ningún reconocimiento de pago, ¿qué debe hacer para que la renuncia no entre en vigor?",
+   "o": [
+    "Registrar una declaración jurada de falta de pago (affidavit of nonpayment) dentro de 90 días después de firmar la renuncia",
+    "Enviarle al dueño una carta dentro de 30 días para pedir el pago",
+    "Nada, porque una renuncia nunca entra en vigor si no se recibe el pago",
+    "Registrar un nuevo reclamo de gravamen dentro de 10 días después de la fecha de pago y avisarle al dueño"
+   ],
+   "e": "Según la O.C.G.A. 44-14-366, una renuncia de la ley (statutory waiver) entra en vigor en lo que ocurra primero: al recibir los fondos, al firmar un reconocimiento por escrito aparte de pago total, o 90 días después de firmarla, a menos que el reclamante registre una declaración jurada de falta de pago dentro de esos 90 días. Las renuncias dadas antes de entregar el trabajo o los materiales son nulas."
+  },
+  "GAN05": {
+   "q": "Un dueño privado de Georgia paga 2 meses tarde un pago parcial aprobado de $40,000. La solicitud de pago del contratista avisaba de la sección de intereses de la ley de pago puntual (prompt pay) de Georgia. ¿Cuánto interés debe el dueño?",
+   "o": [
+    "$800",
+    "$400",
+    "$1,200",
+    "$2,400"
+   ],
+   "e": "La O.C.G.A. 13-11-7 fija un interés de 1% mensual sobre los pagos atrasados, pero solo si se avisó a la parte de esa sección en la solicitud de pago: $40,000 × 1% × 2 = $800. Según la 13-11-4, el dueño paga dentro de 15 días de recibir la solicitud, y el contratista les paga a los subcontratistas dentro de 10 días de recibir el pago."
+  },
+  "GAN06": {
+   "q": "En un contrato de obra pública de Georgia de $3,200,000, el contratista presenta una solicitud de pago parcial de $260,000. ¿Cuál es la retención (retainage) máxima que el dueño público puede retener de ese pago?",
+   "o": [
+    "$13,000",
+    "$26,000",
+    "$6,500",
+    "$32,500"
+   ],
+   "e": "La O.C.G.A. 13-10-80 permite una retención máxima del 5 por ciento de cada pago parcial en contratos de obra pública: $260,000 × 5% = $13,000."
+  },
+  "GAN07": {
+   "q": "Un programa de obra tiene estas actividades: A (4 días, primera), B (6 días, después de A), C (3 días, después de A), D (5 días, después de C) y E (2 días, después de B y de D). ¿Cuál es la holgura total (total float) de la actividad B?",
+   "o": [
+    "2 días",
+    "0 días",
+    "4 días",
+    "6 días"
+   ],
+   "e": "Ruta A-B-E = 4 + 6 + 2 = 12 días; ruta A-C-D-E = 4 + 3 + 5 + 2 = 14 días, la ruta crítica. B se puede atrasar 14 - 12 = 2 días sin retrasar el proyecto."
+  },
+  "GAC01": {
+   "q": "En un contrato a suma global (stipulated sum o lump sum), las cuadrillas del contratista necesitan muchas más horas de mano de obra de las que el contratista estimó para trabajo que se muestra claramente en los documentos. ¿Quién paga el costo adicional?",
+   "o": [
+    "El contratista, porque aceptó hacer el alcance definido por un precio fijo",
+    "El dueño, porque los excesos de mano de obra son reembolsables en un contrato de precio fijo",
+    "El arquitecto, porque aprobó el desglose de valores del contratista",
+    "El dueño y el contratista en partes iguales, a menos que una orden de cambio diga otra cosa"
+   ],
+   "e": "En un contrato a suma global, el contratista asume el riesgo de su propia estimación para el alcance definido. El precio cambia solo mediante órdenes de cambio por cambios de alcance, demoras causadas por el dueño u otros eventos que el contrato permita."
+  },
+  "GAC02": {
+   "q": "El representante del dueño le dice al superintendente en la obra que agregue trabajo que no está en los documentos del contrato. El contrato exige aviso por escrito de los reclamos por costo adicional. ¿Qué debe hacer el contratista?",
+   "o": [
+    "Dar aviso por escrito de inmediato y obtener un cambio por escrito antes de continuar",
+    "Hacer el trabajo de inmediato e incluir el costo en la solicitud de pago final sin dar aviso",
+    "Negarse a hacer el trabajo, porque una instrucción verbal anula los procedimientos de cambio del contrato",
+    "Hacer el trabajo y confiar en la instrucción verbal, porque los cambios verbales siempre obligan al dueño"
+   ],
+   "e": "Los contratos normalmente exigen que los cambios sean por escrito y que los reclamos se avisen por escrito a tiempo. No seguir el procedimiento de aviso y de orden de cambio es una razón común por la que los contratistas pierden reclamos por trabajo adicional, aun cuando de verdad se les ordenó hacer el trabajo."
+  },
+  "GAC03": {
+   "q": "En una obra federal, los documentos del contrato no dicen nada sobre las condiciones del subsuelo. El contratista se encuentra una condición física de naturaleza poco común que difiere de manera importante de lo que normalmente se encuentra en ese tipo de trabajo. Según la cláusula estándar de condiciones diferentes del sitio (differing site conditions), ¿qué tipo de condición es esta y qué debe hacer el contratista?",
+   "o": [
+    "Una condición Tipo II; dar aviso por escrito de inmediato antes de alterarla",
+    "Una condición Tipo I; terminar primero el trabajo y luego presentar un reclamo dentro de un año",
+    "Una condición Tipo II; no se necesita aviso porque los documentos no decían nada",
+    "Una condición Tipo I; parar todo el trabajo hasta que el dueño rediseñe el proyecto"
+   ],
+   "e": "La FAR 52.236-2(a)(2) cubre condiciones físicas desconocidas de naturaleza poco común que difieren de manera importante de las que normalmente se encuentran (Tipo II); la (a)(1) cubre condiciones que difieren de las indicadas en el contrato (Tipo I). En los dos casos, el contratista debe dar aviso por escrito de inmediato y antes de que se alteren las condiciones."
+  },
+  "GAC04": {
+   "q": "¿Cuándo hará cumplir generalmente un tribunal una cláusula de daños liquidados (liquidated damages) en un contrato de construcción?",
+   "o": [
+    "Cuando era un cálculo razonable, al firmar, de daños difíciles de medir",
+    "Siempre que las dos partes firmaron el contrato, sin importar qué tan alto sea el monto diario",
+    "Solo cuando el dueño puede probar que sus daños reales por demora son iguales al monto fijado",
+    "Solo cuando el monto busca castigar al contratista por terminar tarde"
+   ],
+   "e": "Los tribunales generalmente hacen cumplir los daños liquidados que son un pronóstico razonable de pérdidas por demora difíciles de medir, fijado cuando se celebra el contrato. Un monto que busca castigar se considera una penalidad que no se puede hacer cumplir."
+  },
+  "GAC05": {
+   "q": "Un subcontrato exige que el subcontratista indemnice al GC aun por lesiones causadas únicamente por la negligencia del propio GC. En muchos estados, ¿cuál es probablemente la situación legal de esa parte de la cláusula?",
+   "o": [
+    "Es nula según la ley estatal contra cláusulas de indemnización (anti-indemnity statute)",
+    "Se puede hacer cumplir en todos los estados, porque el subcontratista la firmó",
+    "Se puede hacer cumplir solo si el subcontratista también tiene compensación al trabajador (workers' compensation)",
+    "Convierte el subcontrato en un contrato de costo más honorario (cost-plus)"
+   ],
+   "e": "Muchos estados tienen leyes contra cláusulas de indemnización que anulan las cláusulas de contratos de construcción que obligan a una parte a indemnizar a otra por la negligencia exclusiva de esa otra parte; algunos estados van más allá. La regla exacta varía según el estado, así que la cláusula se debe revisar contra la ley local."
+  },
+  "GAC06": {
+   "q": "Un subcontratista se sigue atrasando y no tiene en la obra el personal requerido. Antes de que el GC rescinda el subcontrato por incumplimiento, ¿qué paso exigen la mayoría de los contratos de construcción?",
+   "o": [
+    "Aviso por escrito del incumplimiento y un plazo determinado para corregirlo",
+    "Una orden judicial que apruebe la rescisión antes de que el GC actúe",
+    "El pago de la ganancia esperada del subcontratista por el trabajo que falta",
+    "La aprobación de la rescisión por la afianzadora y la aseguradora del subcontratista"
+   ],
+   "e": "Las cláusulas de terminación por incumplimiento normalmente exigen un aviso por escrito que describa el incumplimiento y un plazo para corregirlo; la duración depende del formato (por ejemplo, AIA A401-2017 da diez días después del aviso, mientras que ConsensusDocs 750 usa tres días hábiles seguidos de un segundo aviso de dos días hábiles). Rescindir sin seguir la cláusula puede convertir la rescisión en un incumplimiento del GC."
+  },
+  "GAC07": {
+   "q": "Un contrato tipo AIA incluye un período de corrección de un año después de la terminación sustancial (substantial completion). Dieciocho meses después de la terminación, el dueño descubre trabajo defectuoso oculto. ¿Qué efecto tiene el período de un año?",
+   "o": [
+    "No termina la responsabilidad; los recursos siguen hasta que venza la prescripción o el plazo de caducidad (repose)",
+    "Termina toda la responsabilidad, porque el dueño no reportó el defecto dentro de un año",
+    "Pasa el costo de la reparación al arquitecto una vez que termina el período de un año",
+    "Obliga a la aseguradora de riesgo del constructor (builder's risk) del dueño a pagar la reparación"
+   ],
+   "e": "El período de corrección es la obligación de regresar a corregir el trabajo que resulte defectuoso dentro de ese tiempo. La A201-2017 §12.2.5 dice que no establece un plazo de limitación para las demás obligaciones del contratista y que no tiene relación con el tiempo dentro del cual se pueden exigir esas obligaciones; ese tiempo lo fijan la ley de prescripción (statute of limitations) y la ley de caducidad (statute of repose) (y cualquier límite del contrato)."
+  },
+  "GAR01": {
+   "q": "Un contratista de diseño y construcción tiene un seguro de responsabilidad profesional con base en reclamos presentados (claims-made). La póliza vence en 2026, y un reclamo por un error de diseño de 2024 se presenta por primera vez en 2027. A menos que se haya comprado un período extendido para reportar (tail), ¿cuál es el resultado probable?",
+   "o": [
+    "No hay cobertura, porque el reclamo se presentó después de que terminó la póliza",
+    "Cobertura completa, porque el error ocurrió mientras la póliza estaba vigente",
+    "Cobertura por la mitad del límite, porque la póliza venció",
+    "Cobertura solo si la póliza de riesgo del constructor del dueño también venció"
+   ],
+   "e": "Una póliza claims-made cubre los reclamos que se presentan por primera vez durante el período de la póliza (sujeto a cualquier fecha retroactiva). Una póliza por ocurrencia (occurrence), como la mayoría de las pólizas CGL, cubre las lesiones o daños que ocurren durante el período de la póliza, sin importar cuándo se presente el reclamo. Un tail amplía el tiempo para reportar reclamos."
+  },
+  "GAR02": {
+   "q": "En un proyecto de edificio público, donde no se permiten gravámenes sobre la propiedad, el GC no le paga a un proveedor que entregó materiales. ¿Cuál es el recurso usual del proveedor?",
+   "o": [
+    "Un reclamo contra la fianza de pago (payment bond) del GC",
+    "Un reclamo contra la fianza de licitación (bid bond) del GC",
+    "Un reclamo contra la fianza de cumplimiento (performance bond) del GC",
+    "Un reclamo contra la póliza de riesgo del constructor del dueño"
+   ],
+   "e": "Por lo general no se puede poner un gravamen sobre una propiedad pública, así que los dueños públicos exigen fianzas de pago que protegen a los subcontratistas y proveedores. La fianza de cumplimiento protege al dueño; la fianza de licitación protege al dueño si el postor más bajo no firma."
+  },
+  "GAR03": {
+   "q": "La cuadrilla de un subcontratista causa un incendio que daña el edificio. La aseguradora de la propiedad del dueño paga la pérdida y luego piensa demandar al subcontratista para recuperar lo que pagó. ¿Qué disposición del contrato, si existe, impediría esa demanda?",
+   "o": [
+    "Una renuncia a la subrogación (waiver of subrogation)",
+    "Una cláusula de pago cuando se cobre (pay-when-paid)",
+    "Una cláusula de daños liquidados",
+    "Una cláusula de no daños por demora (no-damages-for-delay)"
+   ],
+   "e": "Después de pagar un reclamo, la aseguradora toma el lugar (se subroga en) del derecho de su asegurado a demandar al culpable. Una renuncia a la subrogación, acordada en el contrato y aceptada por la aseguradora, renuncia a ese derecho y deja la pérdida en el seguro de la propiedad."
+  },
+  "GAR04": {
+   "q": "Un año después de que un contratista terminó una tienda, se cae un plafón que instaló y lesiona a un cliente. ¿Qué parte de la cobertura de responsabilidad civil general comercial (CGL) del contratista responde normalmente?",
+   "o": [
+    "La cobertura de productos y operaciones terminadas (products-completed operations)",
+    "La cobertura de instalaciones y operaciones (premises and operations)",
+    "La cobertura de lesiones personales y por publicidad (personal and advertising injury)",
+    "La cobertura de gastos médicos (medical payments)"
+   ],
+   "e": "El riesgo de productos y operaciones terminadas de una póliza CGL cubre lesiones corporales y daños a la propiedad que ocurren después de terminado el trabajo y que se deben a ese trabajo. Instalaciones y operaciones cubre lesiones durante el trabajo en curso o en las instalaciones del contratista; lesiones personales y por publicidad cubre delitos como la difamación (libel); los gastos médicos de la CGL excluyen las lesiones dentro del riesgo de productos y operaciones terminadas. Los dueños a menudo exigen que la cobertura de operaciones terminadas se mantenga vigente por algunos años después de la terminación."
+  },
+  "GAR05": {
+   "q": "Unos ladrones se roban de una obra la excavadora propia de un contratista. ¿Qué tipo de seguro está diseñado para cubrir esta pérdida?",
+   "o": [
+    "Una póliza flotante de transporte terrestre (inland marine) para equipo del contratista",
+    "La póliza de responsabilidad civil general comercial",
+    "La póliza de compensación al trabajador",
+    "La póliza de riesgo del constructor del dueño para todo el proyecto"
+   ],
+   "e": "La cobertura de equipo del contratista (una póliza flotante inland marine) cubre equipo móvil y herramientas que se mueven de una obra a otra. La CGL cubre la responsabilidad ante terceros, no los bienes propios del contratista, y el riesgo del constructor cubre la obra en construcción."
+  },
+  "GAS01": {
+   "q": "Un trabajador se corta una mano en el trabajo. El médico le limpia y venda la herida y le recomienda un analgésico de venta libre a dosis de receta, y el trabajador regresa a sus labores completas el mismo día. Para el registro de OSHA, ¿cómo se trata este caso?",
+   "o": [
+    "Es registrable, porque la dosis de receta es tratamiento médico",
+    "No es registrable, porque el trabajador no perdió días de trabajo",
+    "No es registrable, porque cualquier medicamento de venta libre es primeros auxilios",
+    "Es registrable solo si el trabajador queda hospitalizado una noche"
+   ],
+   "e": "Según la 29 CFR 1904.7, usar un medicamento de venta libre a dosis de venta libre es primeros auxilios, pero si un médico recomienda usarlo a dosis de receta, es tratamiento médico, y eso hace que el caso sea registrable."
+  },
+  "GAS02": {
+   "q": "Un empleado lesionado en el trabajo queda fuera de sus labores 210 días calendario. ¿Cuál es el mayor número de días de ausencia que OSHA exige que el empleador anote para este caso en el Registro OSHA 300 (OSHA 300 Log)?",
+   "o": [
+    "180 días, porque el conteo se puede limitar a 180",
+    "210 días, porque se debe contar cada día calendario",
+    "150 días, contando solo los días de trabajo programados",
+    "211 días, porque también se cuenta el día de la lesión"
+   ],
+   "e": "La 29 CFR 1904.7(b)(3)(vii) permite que el empleador limite el total de días de ausencia a 180 días calendario, así que no hay que anotar más de 180. El conteo empieza el día después de la lesión, por lo que el día de la lesión no se cuenta, y se cuentan días calendario, no solo los días de trabajo programados."
+  },
+  "GAS03": {
+   "q": "Un empleado actual le pide al contratista una copia del Registro OSHA 300 de este año. ¿Qué exige OSHA?",
+   "o": [
+    "Darle una copia a más tardar al final del siguiente día hábil, sin costo",
+    "Darle una copia dentro de 30 días, cobrando solo el costo de las copias",
+    "Dársela solo después de que se publique el resumen anual cada febrero",
+    "Negarse, porque el registro solo lo pueden ver los inspectores de OSHA"
+   ],
+   "e": "Según la 29 CFR 1904.35(b)(2), los empleados, los exempleados y sus representantes pueden obtener una copia del Registro 300 a más tardar al final del siguiente día hábil, y el empleador no puede cobrar por la primera copia."
+  },
+  "GAS04": {
+   "q": "Una cuadrilla corta concreto con sierra en una obra. Según la norma de OSHA sobre sílice en la construcción, ¿cuál es el límite de exposición permisible (PEL) para la sílice cristalina respirable?",
+   "o": [
+    "50 microgramos por metro cúbico como promedio ponderado en el tiempo de 8 horas",
+    "25 microgramos por metro cúbico como límite de corto plazo de 15 minutos",
+    "50 microgramos por metro cúbico como límite de corto plazo de 15 minutos",
+    "100 microgramos por metro cúbico como promedio ponderado en el tiempo de 8 horas"
+   ],
+   "e": "La 29 CFR 1926.1153(d)(1) fija el PEL en 50 µg/m³ calculado como TWA (promedio ponderado en el tiempo) de 8 horas. El empleador también debe tener un plan escrito de control de exposición y revisarlo por lo menos una vez al año."
+  },
+  "GAS05": {
+   "q": "Una empresa de renovación certificada va a volver a pintar una casa de alquiler construida antes de 1978 y va a alterar más pintura que la cantidad permitida para reparaciones menores. Según la regla de Renovación, Reparación y Pintura (Renovation, Repair and Painting, RRP) de la EPA sobre el plomo, ¿cuándo le debe entregar al dueño el folleto sobre los peligros del plomo?",
+   "o": [
+    "No más de 60 días antes de que empiece la renovación",
+    "El día en que se termina el trabajo de renovación",
+    "Por lo menos 90 días antes de que empiece el trabajo de renovación",
+    "Dentro de 30 días después de que empieza el trabajo de renovación"
+   ],
+   "e": "La 40 CFR 745.84(a) exige entregar el folleto no más de 60 días antes de que empiece la renovación, con el acuse de recibo por escrito del dueño o, si se envía por correo, con un certificado de envío obtenido por lo menos 7 días antes de la renovación."
+  },
+  "GAS06": {
+   "q": "Un proyecto altera más de un acre. El dueño controla los planos y las especificaciones, y el GC tiene el control diario de las actividades en el sitio. Según el Permiso General de Construcción (CGP) de la EPA, ¿quién debe obtener cobertura del permiso de aguas pluviales?",
+   "o": [
+    "El dueño y el GC, porque cada uno es un operador",
+    "Solo el GC, porque hace todo el trabajo de movimiento de tierra",
+    "Solo el dueño, porque es el titular del terreno",
+    "Cada subcontratista que mueve o nivela tierra en el sitio"
+   ],
+   "e": "La EPA define como operador a la parte que tiene el control operativo sobre los planos y especificaciones de construcción, o el control operativo diario de las actividades necesarias para cumplir con el permiso. Cuando un proyecto tiene varios operadores, todos deben obtener cobertura; por lo general, los subcontratistas no son operadores."
+  }
+ }
+}
