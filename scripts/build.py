@@ -262,6 +262,7 @@ def llms(chs):
             f'- [Arizona Statutes and Rules Exam (SRE) practice]({SITE}/az/statutes-rules.html): 97 questions on Arizona contractor law with sources, 50-question timed mock (our format)',
             f'- [Georgia Business and Law practice]({SITE}/ga/business-law.html): all 9 areas, 50-question timed mock, Georgia statutes and Board rules checked',
             f'- [North Carolina Business and Law practice]({SITE}/nc/business-law.html): all 5 areas, 40-question timed mock, NC statutes and Board rules checked',
+            f'- [Florida Business and Finance practice]({SITE}/fl/business-finance.html): all 6 outline areas, 120-question timed mock, Florida statutes, IRS and OSHA rules checked',
             '', '## About', '',
             f'- [Site home]({SITE}/): All exam sections on this site',
             f'- [California home]({url("en", "index")}): What the {law} and {b} exams cover, with section weights from the '

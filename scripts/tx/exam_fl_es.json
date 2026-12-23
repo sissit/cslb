@@ -1,0 +1,1362 @@
+{
+ "areas": {
+  "1": "Establecimiento de la empresa contratista",
+  "2": "Gestión de tareas administrativas",
+  "3": "Gestión de operaciones del oficio",
+  "4": "Funciones contables",
+  "5": "Gestión de recursos humanos",
+  "6": "Cumplimiento de regulaciones gubernamentales"
+ },
+ "q": {
+  "FLA01": {
+   "q": "María opera su negocio de paneles de yeso (drywall) como propietaria única (sole proprietorship). Un cliente gana una sentencia de $180,000 contra el negocio, que solo tiene $40,000 en activos del negocio. ¿Qué pasa con el saldo no pagado?",
+   "o": [
+    "María es personalmente responsable, y se pueden usar sus bienes personales para pagarlo",
+    "La sentencia se limita a los $40,000 en activos del negocio",
+    "El saldo no pagado se cancela porque el negocio es insolvente",
+    "El fondo estatal de recuperación paga automáticamente el resto de la sentencia"
+   ],
+   "e": "Una empresa de propietario único no es una entidad legal separada, así que el dueño tiene responsabilidad personal ilimitada por las deudas y sentencias del negocio. Se pueden cobrar con sus bienes personales las cantidades que el negocio no pueda pagar."
+  },
+  "FLA02": {
+   "q": "Dos contratistas forman una sociedad colectiva general (general partnership) sin acuerdo por escrito. Uno de los socios firma un arrendamiento de equipo de $60,000 a nombre de la sociedad y luego desaparece. ¿Quién es responsable ante la compañía arrendadora?",
+   "o": [
+    "La sociedad y cada socio, incluido el que no firmó",
+    "Solo el socio que firmó el arrendamiento, porque el otro no dio su consentimiento",
+    "Solo los activos de la sociedad, nunca los socios en lo personal",
+    "Nadie, porque una sociedad necesita un acuerdo por escrito para quedar obligada"
+   ],
+   "e": "En una sociedad colectiva general, cada socio es agente de la empresa, y los socios generales son personalmente responsables (en forma conjunta) por las obligaciones de la sociedad. No se necesita un acuerdo por escrito para formar una sociedad colectiva general."
+  },
+  "FLA03": {
+   "q": "Un contratista forma una LLC de un solo miembro y no presenta ante el IRS ninguna elección de clasificación de entidad. Por defecto, ¿cómo se trata la LLC para el impuesto federal sobre la renta?",
+   "o": [
+    "Como una entidad no considerada separada de su dueño (disregarded entity)",
+    "Como una corporación C que paga impuestos a nivel de la entidad",
+    "Como una sociedad que presenta su propia declaración informativa anual de sociedad",
+    "Como una corporación S con ingresos que se transfieren a los dueños"
+   ],
+   "e": "Por defecto, el IRS trata una LLC de un solo miembro como entidad no considerada (disregarded entity) para el impuesto sobre la renta (sigue siendo separada para impuestos sobre la nómina y ciertos impuestos sobre consumos específicos). Una LLC de varios miembros se trata por defecto como sociedad; con el Formulario 8832 se puede elegir el trato de corporación."
+  },
+  "FLA04": {
+   "q": "Los tres dueños de una LLC de techado quieren que pague impuestos como corporación S para que las ganancias pasen directamente a ellos. ¿Qué requisito debe cumplir la compañía para mantener el estatus de corporación S?",
+   "o": [
+    "Solo puede tener una clase de acciones",
+    "Debe tener por lo menos 100 accionistas",
+    "Puede tener una sociedad como accionista",
+    "Debe pagar el impuesto federal sobre la renta a nivel de la entidad"
+   ],
+   "e": "Una corporación S no puede tener más de 100 accionistas, solo puede tener accionistas permitidos (personas físicas y ciertos fideicomisos y sucesiones, no sociedades ni corporaciones) y solo una clase de acciones; los ingresos, pérdidas, deducciones y créditos pasan a los accionistas. La elección se hace con el Formulario 2553."
+  },
+  "FLA05": {
+   "q": "Una corporación C obtiene una ganancia, paga el impuesto corporativo sobre la renta y luego reparte la ganancia después de impuestos a sus accionistas como dividendos. ¿Cómo se llama normalmente este resultado fiscal?",
+   "o": [
+    "Doble tributación",
+    "Tributación de transferencia directa (pass-through)",
+    "Impuesto sobre el trabajo por cuenta propia",
+    "Tributación de entidad no considerada"
+   ],
+   "e": "Una corporación C paga impuestos sobre sus propios ingresos, y los accionistas vuelven a pagar impuestos sobre los dividendos que se pagan de las ganancias después de impuestos; esto se conoce como doble tributación. El trato de transferencia directa (pass-through) aplica a las corporaciones S, a las sociedades y a las LLC no consideradas entidades separadas."
+  },
+  "FLA06": {
+   "q": "Un contratista nuevo prepara un plan de negocios para presentarlo a un banco al solicitar una línea de crédito. ¿En qué sección se basaría más el prestamista para juzgar si el negocio puede pagar el préstamo?",
+   "o": [
+    "El flujo de efectivo proyectado y los estados financieros",
+    "La historia de la compañía, la declaración de misión y la biografía del dueño",
+    "El organigrama y las descripciones de puestos",
+    "El lema de mercadeo y el diseño del logotipo"
+   ],
+   "e": "Los prestamistas miran primero la sección financiera del plan de negocios (flujo de efectivo proyectado, estado de resultados y balance general) para juzgar la capacidad de pago. Las demás secciones apoyan el plan, pero no muestran la capacidad de pago."
+  },
+  "FLA07": {
+   "q": "Un contratista construye un almacén nuevo. Antes de terminar, una tormenta de viento daña la estructura a medio construir y los materiales almacenados en el sitio. ¿Qué tipo de seguro está diseñado para cubrir esta pérdida?",
+   "o": [
+    "Seguro de riesgo del constructor (builder's risk)",
+    "Seguro de responsabilidad civil general comercial",
+    "Seguro de compensación al trabajador",
+    "Seguro de auto comercial"
+   ],
+   "e": "El seguro de riesgo del constructor (builder's risk) es un seguro de propiedad sobre una estructura en construcción y los materiales en el sitio. La responsabilidad civil general cubre lesiones o daños a terceros, la compensación al trabajador cubre las lesiones de los empleados y el seguro de auto cubre los vehículos."
+  },
+  "FLA08": {
+   "q": "Un solicitante de la licencia de contratista general certificado (certified general contractor) de Florida debe comprobar su cobertura de seguro. ¿Qué cobertura mínima de responsabilidad civil y de daños a la propiedad exige la CILB a los contratistas generales y de edificación (building contractors)?",
+   "o": [
+    "$300,000 de responsabilidad civil y $50,000 de daños a la propiedad",
+    "$100,000 de responsabilidad civil y $25,000 de daños a la propiedad",
+    "$500,000 de responsabilidad civil y $100,000 de daños a la propiedad",
+    "$1,000,000 de responsabilidad civil y $300,000 de daños a la propiedad"
+   ],
+   "e": "La sección 489.115(5)(a) exige una declaración jurada (affidavit) de seguro de responsabilidad civil y de daños a la propiedad por los montos que fije la regla de la junta. La regla 61G4-15.003(2)(h) fija $300,000 de responsabilidad civil y $50,000 de daños a la propiedad para contratistas generales y de edificación; los contratistas residenciales y las demás categorías de la lista necesitan $100,000 y $25,000."
+  },
+  "FLA09": {
+   "q": "Un contratista con licencia del estado obtenida por aprobar el examen de competencia de un condado quiere presentar una oferta para un trabajo en otro condado. Según los Estatutos de Florida, ¿qué limita a este contratista?",
+   "o": [
+    "Como contratista registrado (registered contractor), solo puede trabajar donde está registrado",
+    "Como contratista certificado (certified contractor), puede trabajar en cualquier condado del estado",
+    "Como contratista registrado, puede trabajar en cualquier lugar después de avisar al estado",
+    "Como contratista certificado, también debe aprobar el examen de competencia de cada condado"
+   ],
+   "e": "Un contratista registrado (registered contractor) se registró ante el departamento con base en su competencia local y solo puede contratar en las jurisdicciones donde está registrado. Un contratista certificado (certified contractor) tiene un certificado de competencia del estado y puede contratar en todo el estado."
+  },
+  "FLA10": {
+   "q": "Una persona tiene licencia de contratista de edificación certificado (certified building contractor) de Florida y forma una corporación para contratar a nombre de la corporación. Según la ley de Florida, ¿qué debe pasar antes de que la corporación pueda contratar?",
+   "o": [
+    "El titular de la licencia debe solicitar calificar a la corporación como su agente calificador (qualifying agent)",
+    "La corporación misma debe aprobar el examen de Negocios y Finanzas (Business and Finance)",
+    "La corporación solo necesita un recibo de impuesto local de negocios (local business tax receipt) a su propio nombre",
+    "El titular de la licencia debe transferir su licencia personal a la corporación"
+   ],
+   "e": "Según la s. 489.119(2), una organización comercial (o un negocio que use un nombre distinto del nombre legal del titular de la licencia) contrata por medio de un titular de licencia que solicita la certificación o el registro como su agente calificador (qualifying agent); la solicitud indica los funcionarios, socios o miembros y cualquier nombre ficticio."
+  },
+  "FLA11": {
+   "q": "El único agente calificador (qualifying agent) de una corporación contratista de Florida renuncia. La corporación avisa al departamento. ¿Cuánto tiempo tiene la corporación para conseguir un nuevo agente calificador?",
+   "o": [
+    "60 días desde que termina la afiliación del agente",
+    "30 días desde que termina la afiliación del agente",
+    "90 días desde la fecha en que se avisa al departamento",
+    "120 días desde la fecha en que se avisa al departamento"
+   ],
+   "e": "Según la s. 489.119(3)(a), si el agente que se va era el único contratista certificado o registrado, el negocio tiene 60 días desde que termina la afiliación para emplear a otro, y mientras tanto no puede dedicarse a contratar, a menos que se le emita un certificado temporal."
+  },
+  "FLA12": {
+   "q": "Una compañía contratista de Florida tiene un funcionario financieramente responsable (financially responsible officer, FRO) aprobado por la junta y un agente calificador principal (primary qualifying agent). ¿Cómo divide la s. 489.1195 sus responsabilidades?",
+   "o": [
+    "El FRO se encarga de los asuntos financieros; el agente calificador, de la construcción",
+    "El agente calificador se encarga de las finanzas y de la construcción; el FRO solo firma",
+    "El FRO se encarga de la construcción; el agente calificador, de los asuntos financieros",
+    "Ambos comparten todo el trabajo de campo, pero ninguno responde por las finanzas"
+   ],
+   "e": "Según la s. 489.1195(1), el funcionario financieramente responsable responde por todos los aspectos financieros del negocio, y cuando se designa un FRO, el agente calificador principal responde por todas las actividades de construcción. Un FRO no puede ser también el agente calificador principal."
+  },
+  "FLA13": {
+   "q": "A un reparador (handyman) sin licencia en Florida le piden hacer varios trabajos pequeños de reparación. Según la exención por trabajo menor, ¿por debajo de qué monto debe estar el precio total del contrato por mano de obra, materiales y todo lo demás?",
+   "o": [
+    "$2,500",
+    "$1,000",
+    "$5,000",
+    "$7,500"
+   ],
+   "e": "Según la s. 489.103(9), el trabajo ocasional, menor o sin importancia está exento cuando el precio total del contrato por mano de obra, materiales y todo lo demás es menor de $2,500; no puede ser parte de un proyecto más grande, dividirse en partes ni anunciarse como trabajo de contratista."
+  },
+  "FLA14": {
+   "q": "Un contratista general de Georgia ha tenido una licencia activa de Georgia por 12 años y, con esa base, solicita un certificado de contratista general de Florida por reconocimiento (by endorsement). ¿Qué curso adicional debe completar el solicitante?",
+   "o": [
+    "Un curso de 2 horas sobre el Código de Construcción de Florida (Florida Building Code) que incluya mitigación de viento",
+    "Un curso de 14 horas de responsabilidad y estabilidad financiera aprobado por la junta",
+    "Un curso de 7 horas de compensación al trabajador y seguridad",
+    "Un curso de 40 horas de seguridad en la construcción de OSHA"
+   ],
+   "e": "Según la s. 489.115(3)(d), un solicitante con por lo menos 10 años de licencia válida en otro estado puede certificarse por reconocimiento (endorsement); los solicitantes de la División I y de techado deben completar un curso de 2 horas sobre el Código de Construcción de Florida que incluya mitigación de viento (puede tomarse en línea)."
+  },
+  "FLA15": {
+   "q": "Un solicitante de certificación como contratista en Florida presenta un informe de crédito con un puntaje FICO de 640. Según la regla de estabilidad financiera de la CILB, ¿qué debe hacer el solicitante para cumplir el requisito?",
+   "o": [
+    "Completar un curso de 14 horas de responsabilidad financiera aprobado por la junta",
+    "Mostrar un patrimonio neto mínimo de $20,000 en estados financieros auditados",
+    "Obtener de una compañía de fianzas una carta de afianzabilidad (letter of bondability) por $50,000",
+    "Presentar un segundo informe de crédito con un puntaje de por lo menos 600"
+   ],
+   "e": "La sección 489.115(5)(b) exige un informe de crédito que muestre responsabilidad financiera. Según la regla 61G4-15.006(2), un solicitante que no puede mostrar un puntaje derivado de FICO de 660 o más cumple el requisito de estabilidad financiera al completar un curso de 14 horas de responsabilidad financiera aprobado por la junta. Un puntaje de 640 está por debajo de 660, así que se exige el curso. (Otra regla, la 61G4-15.0021(2), exige una fianza o carta de crédito de $100,000 cuando una organización comercial usa un funcionario financieramente responsable.)"
+  },
+  "FLB01": {
+   "q": "Un proveedor de madera que no tiene contrato con el dueño hace su primera entrega de materiales en una obra residencial de Florida el martes 12 de octubre de 2027. El dueño no ha hecho el pago final. Contando desde el día siguiente a la primera entrega, ¿cuál es el último día en que el proveedor puede entregar su aviso al dueño (notice to owner)?",
+   "o": [
+    "Lunes 29 de noviembre de 2027",
+    "Viernes 26 de noviembre de 2027",
+    "Jueves 25 de noviembre de 2027",
+    "Jueves 11 de noviembre de 2027"
+   ],
+   "e": "Un titular de gravamen (lienor) sin relación contractual directa con el dueño debe entregar el aviso al dueño antes de empezar a suministrar o dentro de 45 días después de empezar. 12 de octubre + 45 días = viernes 26 de noviembre de 2027, el viernes después del Día de Acción de Gracias, que es un día feriado de la lista de la s.110.117(1). Según la s.713.011, el plazo se corre al siguiente día hábil: lunes 29 de noviembre de 2027."
+  },
+  "FLB02": {
+   "q": "Un subcontratista suministró mano de obra y materiales por última vez en un proyecto de Florida el lunes 1 de marzo de 2027. El contrato no se terminó. Según la ley de gravámenes de Florida, ¿cuál es el último día en que puede registrar su reclamo de gravamen (claim of lien)?",
+   "o": [
+    "Martes 1 de junio de 2027",
+    "Lunes 31 de mayo de 2027",
+    "Viernes 28 de mayo de 2027",
+    "Miércoles 31 de marzo de 2027"
+   ],
+   "e": "El reclamo de gravamen debe registrarse a más tardar 90 días después del último suministro (final furnishing). 1 de marzo + 90 días = domingo 30 de mayo de 2027; el lunes 31 de mayo es el Día de los Caídos (Memorial Day), un día feriado de la lista de la s.110.117(1). Según la s.713.011, el plazo se corre al siguiente día hábil: martes 1 de junio de 2027."
+  },
+  "FLB03": {
+   "q": "Un dueño registra un aviso de impugnación del gravamen (Notice of Contest of Lien), y el secretario del tribunal (clerk) se lo entrega al titular del gravamen el martes 1 de junio de 2027. ¿Cuál es el último día en que el titular del gravamen puede presentar la demanda para hacer valer el gravamen antes de que se extinga?",
+   "o": [
+    "Lunes 2 de agosto de 2027",
+    "Sábado 31 de julio de 2027",
+    "Viernes 30 de julio de 2027",
+    "Jueves 1 de junio de 2028"
+   ],
+   "e": "Después de que se registra un aviso de impugnación, el secretario del tribunal se lo entrega al titular del gravamen, y este tiene 60 días desde la fecha de entrega para demandar; si no, el gravamen se extingue. 1 de junio + 60 días = sábado 31 de julio de 2027. Según la s.713.011, un plazo que termina en sábado, domingo o día feriado de la s.110.117(1) se corre hasta el final del siguiente día hábil: lunes 2 de agosto de 2027."
+  },
+  "FLB04": {
+   "q": "Se registró un reclamo de gravamen en Florida, y el dueño no ha registrado un aviso de impugnación ni ha presentado ninguna otra objeción. A menos que antes se inicie una acción para hacerlo valer, ¿cuánto tiempo sigue vigente el gravamen?",
+   "o": [
+    "1 año después de registrar el reclamo de gravamen",
+    "90 días después de registrar el reclamo de gravamen",
+    "2 años después de la fecha del último suministro",
+    "Hasta que venza el aviso de inicio de obra (notice of commencement)"
+   ],
+   "e": "Un gravamen no dura más de 1 año después de que se registra el reclamo de gravamen, a menos que dentro de ese plazo se inicie una acción para hacerlo valer (o que un reclamo enmendado muestre una fecha posterior de último suministro)."
+  },
+  "FLB05": {
+   "q": "Un titular de gravamen (lienor) de Florida registra su reclamo de gravamen. Para evitar que el reclamo se vuelva anulable por entregarlo tarde, ¿cuándo debe entregárselo al dueño?",
+   "o": [
+    "Antes de registrarlo o dentro de 15 días después de registrarlo",
+    "Dentro de 45 días después de registrar el reclamo de gravamen",
+    "Dentro de 90 días después de registrar el reclamo de gravamen",
+    "Solo después de que el dueño haya hecho el pago final"
+   ],
+   "e": "El reclamo de gravamen debe entregarse al dueño; si no se entrega antes de registrarlo o dentro de 15 días después de registrarlo, el reclamo es anulable en la medida en que la falta de entrega o el retraso perjudicó a una persona con derecho a confiar en esa entrega."
+  },
+  "FLB06": {
+   "q": "Un dueño registra un aviso de inicio de obra (notice of commencement), pero un retraso en el financiamiento impide que el trabajo empiece de verdad. Según la ley de Florida, ¿qué pasa si la mejora no empieza realmente dentro de 90 días después de registrar el aviso?",
+   "o": [
+    "El aviso de inicio de obra queda sin validez",
+    "El aviso se extiende automáticamente por 1 año",
+    "El contratista debe registrar un nuevo aviso de inicio de obra",
+    "La autoridad que lo emitió revoca el permiso de construcción"
+   ],
+   "e": "Si la mejora descrita en el aviso de inicio de obra no empieza realmente dentro de 90 días después de registrarlo, el aviso queda sin validez y sin ningún efecto."
+  },
+  "FLB07": {
+   "q": "Un proyecto en Florida dura más de lo planeado, y el aviso de inicio de obra (notice of commencement) del dueño vence antes de terminar el trabajo. El dueño sigue haciendo pagos parciales de avance sin registrar un nuevo aviso. ¿Cómo trata la ley de gravámenes esos pagos posteriores?",
+   "o": [
+    "Como pagos indebidos que pueden hacer que el dueño pague dos veces",
+    "Como pagos debidos porque el permiso sigue activo",
+    "Como pagos debidos si el contratista firma una liberación parcial (partial release)",
+    "Como pagos indebidos solo si pasan del 10 por ciento del precio del contrato"
+   ],
+   "e": "Los pagos que hace el dueño después de que vence el aviso de inicio de obra se consideran pagos indebidos (improper payments); la advertencia de la ley dice que esto puede hacer que pague dos veces por las mejoras. El dueño debe registrar un aviso nuevo o enmendado antes de seguir pagando."
+  },
+  "FLB08": {
+   "q": "¿Para cuál de estos permisos de construcción de Florida debe el solicitante presentar una copia del aviso de inicio de obra (notice of commencement) registrado ante la autoridad que emite el permiso antes de la primera inspección?",
+   "o": [
+    "Un contrato directo de $6,500 para reparar un techo",
+    "Un reemplazo de $14,000 de un sistema de aire acondicionado existente",
+    "Un contrato directo de $4,800 para construir una cerca de madera",
+    "Un contrato directo de $3,900 para reemplazar un calentador de agua"
+   ],
+   "e": "Se debe presentar una copia del aviso de inicio de obra registrado antes de la primera inspección cuando el contrato directo (direct contract) es mayor de $5,000. Se excluyen los contratos directos para reparar o reemplazar un sistema existente de calefacción o aire acondicionado por menos de $15,000, así que solo la reparación del techo de $6,500 lo exige."
+  },
+  "FLB09": {
+   "q": "Un dueño de casa en Florida contrata a un contratista para instalar una nueva puerta de entrada por un precio de contrato directo (direct contract) de $2,400. Aparte de la s.713.05, ¿cómo aplica a este trabajo la Parte I del Capítulo 713 (la Ley de Gravámenes de Construcción, Construction Lien Law)?",
+   "o": [
+    "La mejora está exenta del resto de la Parte I",
+    "Solo aplican las reglas del aviso de inicio de obra",
+    "Aplica toda la Parte I, porque cubre todas las mejoras",
+    "Solo aplican las reglas del aviso al dueño"
+   ],
+   "e": "Cualquier mejora con un precio de contrato directo de $2,500 o menos está exenta de todas las disposiciones de la Parte I, excepto la s.713.05."
+  },
+  "FLB10": {
+   "q": "¿Cuál de estos contratos directos debe incluir el aviso obligatorio de la ley de gravámenes de Florida que empieza con \"ACCORDING TO FLORIDA'S CONSTRUCTION LIEN LAW\"?",
+   "o": [
+    "Una remodelación de cocina de $18,000 para el dueño de un dúplex",
+    "Una reparación de $2,200 para el dueño de una casa unifamiliar",
+    "Una remodelación de vestíbulo de $40,000 para el dueño de un edificio de 12 apartamentos",
+    "Una ampliación de $25,000 donde el dueño es un contratista con licencia"
+   ],
+   "e": "El aviso se exige en los contratos directos de más de $2,500 para mejoras a viviendas unifamiliares o multifamiliares de hasta cuatro unidades, inclusive, en letra negrita y mayúsculas de por lo menos 12 puntos, firmado y fechado por el dueño. No aplica cuando el dueño es un contratista con licencia según el cap. 489."
+  },
+  "FLB11": {
+   "q": "Un contratista general de Florida piensa demandar al dueño para hacer valer su gravamen. Según la ley de gravámenes, ¿cuándo debe entregarle al dueño su declaración jurada de pago final (final payment affidavit)?",
+   "o": [
+    "Por lo menos 5 días antes de iniciar la demanda",
+    "Por lo menos 30 días antes de iniciar la demanda",
+    "Dentro de 15 días después de registrar su reclamo de gravamen",
+    "Dentro de 45 días después del último suministro"
+   ],
+   "e": "Cuando se debe el pago final, el contratista debe darle al dueño una declaración jurada que indique los titulares de gravamen que entregaron su aviso a tiempo y que siguen sin cobrar, y debe entregarla por lo menos 5 días antes de iniciar una acción para hacer valer su gravamen."
+  },
+  "FLB12": {
+   "q": "Un dueño en Florida piensa pagarle directamente a un sub-subcontratista en lugar de pagar por medio del contratista general. El contratista no ha dado su consentimiento por escrito. ¿Qué debe hacer primero el dueño?",
+   "o": [
+    "Darle al contratista un aviso por escrito con por lo menos 10 días de anticipación",
+    "Obtener una orden judicial que apruebe el pago directo",
+    "Registrar un aviso de inicio de obra enmendado que nombre al sub-subcontratista",
+    "Darle al contratista un aviso verbal con por lo menos 3 días de anticipación"
+   ],
+   "e": "A menos que el contratista dé su consentimiento por escrito, antes de pagarle a cualquier titular de gravamen que no sea el contratista o un obrero (laborer), el dueño debe darle al contratista un aviso por escrito con por lo menos 10 días de anticipación que indique el pago que piensa hacer y el monto para cada titular de gravamen."
+  },
+  "FLB13": {
+   "q": "El saldo restante del contrato en una obra de Florida no alcanza para pagar completo a todos los titulares de gravamen (lienors). ¿En qué orden reparte el dinero la ley de gravámenes?",
+   "o": [
+    "Los obreros, luego los demás titulares de gravamen y luego el contratista",
+    "El contratista, luego los obreros y luego los demás titulares de gravamen",
+    "Los demás titulares de gravamen, luego los obreros y luego el contratista",
+    "Todos los titulares de gravamen y el contratista se reparten a prorrata"
+   ],
+   "e": "Los gravámenes se pagan en este orden de prioridad: primero los obreros (laborers), luego todas las personas que no sean el contratista y luego el contratista. Se paga completa una clase antes de pasar a la siguiente; dentro de una misma clase, lo que falte se reparte a prorrata."
+  },
+  "FLB14": {
+   "q": "En un proyecto de Florida, ¿cuál de estos titulares de gravamen está exento de entregar un aviso al dueño (notice to owner) para conservar sus derechos de gravamen?",
+   "o": [
+    "Un obrero (laborer) empleado por un subcontratista",
+    "Un sub-subcontratista contratado por un subcontratista",
+    "Un proveedor que vende materiales a un subcontratista",
+    "Una compañía de alquiler de equipo que arrienda a un subcontratista"
+   ],
+   "e": "El requisito del aviso al dueño de la s.713.06(2)(a) aplica a los titulares de gravamen que no tienen relación contractual directa (privity) con el dueño, excepto los obreros."
+  },
+  "FLB15": {
+   "q": "Un subcontratista de Florida hace trabajo de techado sin tener la licencia de contratista de techado que exige el Capítulo 489, y no le pagan. ¿Qué derechos de gravamen tiene sobre la propiedad?",
+   "o": [
+    "No tiene derechos de gravamen por ese trabajo",
+    "Tiene derechos de gravamen solo por sus materiales",
+    "Tiene todos los derechos de gravamen después de un período de corrección de 30 días",
+    "Tiene derechos de gravamen si entrega el aviso dentro de 45 días"
+   ],
+   "e": "No existe ningún gravamen a favor de un contratista, subcontratista o sub-subcontratista sin licencia, según lo descrito en la s.489.128 o la s.489.532."
+  },
+  "FLB16": {
+   "q": "Un dueño privado en Florida paga tarde una solicitud de pago debida de un contratista. Según la Ley de Pago Oportuno de Contratos de Construcción (Construction Contract Prompt Payment Act), ¿qué interés se aplica al monto atrasado?",
+   "o": [
+    "La tasa de sentencias de la s.55.03 más 12% anual, desde el día 14 después de la fecha de pago",
+    "Un 2% fijo mensual, desde la fecha de pago",
+    "La tasa del contrato o 18% anual, la que sea menor, desde la fecha en que se recibió la solicitud",
+    "Solo la tasa de sentencias de la s.55.03, desde 30 días después de la fecha de pago"
+   ],
+   "e": "Los pagos atrasados generan interés a la tasa de la s.55.03 más un 12 por ciento anual adicional, calculado a partir del día 14 después de la fecha en que se debía el pago."
+  },
+  "FLB17": {
+   "q": "Según la Ley de Pago Oportuno de Contratos de Construcción de Florida, un dueño recibe una solicitud de pago que cree que tiene defectos. ¿Qué debe hacer para no deber interés sobre toda la solicitud?",
+   "o": [
+    "Devolver la solicitud dentro de 14 días con los motivos por escrito",
+    "Pagar el 90 por ciento y disputar el resto dentro de 30 días",
+    "Devolver la solicitud dentro de 30 días sin explicación",
+    "Avisar al contratista de forma verbal dentro de 7 días hábiles"
+   ],
+   "e": "Si una solicitud de pago tiene defectos, el obligado al pago (obligor) tiene 14 días para devolvérsela al acreedor (obligee) con los motivos por escrito; luego el interés corre desde el día 14 después de presentar la solicitud corregida."
+  },
+  "FLB18": {
+   "q": "Un condado de Florida contrata un edificio de $1.8 millones. La solicitud de pago de avance de un contratista es por $240,000. ¿Cuánto es lo máximo que el condado puede retener como retención (retainage) de este pago?",
+   "o": [
+    "$12,000",
+    "$24,000",
+    "$6,000",
+    "$18,000"
+   ],
+   "e": "En los contratos de construcción de gobiernos locales de más de $200,000, la retención no puede pasar del 5 por ciento de cada pago de avance: $240,000 × 0.05 = $12,000."
+  },
+  "FLB19": {
+   "q": "Una ciudad de Florida paga tarde un pago de avance no disputado de $60,000, y el contrato no fija ninguna tasa de interés. Según la Ley de Pago Oportuno del Gobierno Local (Local Government Prompt Payment Act), ¿cuánto interés se acumula por cada mes de atraso?",
+   "o": [
+    "$1,200",
+    "$600",
+    "$900",
+    "$3,000"
+   ],
+   "e": "Los pagos atrasados generan interés del 2 por ciento mensual o la tasa del contrato, la que sea mayor. Sin tasa en el contrato: $60,000 × 0.02 = $1,200 por mes."
+  },
+  "FLB20": {
+   "q": "Un presupuesto suma $480,000 en costos directos e indirectos del trabajo. El contratista quiere un margen bruto (gross margin) de 20% sobre el precio de venta. ¿Qué precio de oferta debe presentar?",
+   "o": [
+    "$600,000",
+    "$576,000",
+    "$384,000",
+    "$580,000"
+   ],
+   "e": "El margen es un porcentaje del precio de venta: precio = costo ÷ (1 − margen) = $480,000 ÷ 0.80 = $600,000. Agregar un recargo (markup) de 20% sobre el costo ($576,000) daría solo un margen de 16.7%."
+  },
+  "FLB21": {
+   "q": "Un contratista espera $3,000,000 de costos directos de obra este año y tiene $360,000 de gastos generales (overhead) anuales. Aplica los gastos generales como porcentaje del costo directo y agrega 8% de ganancia sobre el costo más los gastos generales. ¿Cuál es la oferta para un trabajo con $250,000 de costo directo?",
+   "o": [
+    "$302,400",
+    "$300,000",
+    "$290,000",
+    "$297,000"
+   ],
+   "e": "Tasa de gastos generales = $360,000 ÷ $3,000,000 = 12%. Gastos generales = $250,000 × 0.12 = $30,000. Oferta = ($250,000 + $30,000) × 1.08 = $302,400."
+  },
+  "FLB22": {
+   "q": "Un contrato a precios unitarios (unit-price contract) fija la excavación a $14.50 por yarda cúbica, con una cantidad estimada de 1,850 cy. La cantidad medida que realmente se excavó es de 2,140 cy, y el contrato no tiene cláusula de ajuste del precio unitario. ¿Cuánto se le paga al contratista por la excavación?",
+   "o": [
+    "$31,030",
+    "$26,825",
+    "$29,500",
+    "$4,205"
+   ],
+   "e": "En un contrato a precios unitarios, el pago se basa en la cantidad real medida por el precio unitario ofertado: 2,140 × $14.50 = $31,030."
+  },
+  "FLB23": {
+   "q": "Un estimador calcula 2,400 sq ft (pies cuadrados) de armazón de muros a 0.045 horas de mano de obra por sq ft. El salario base es de $38.00 por hora, y la carga laboral (labor burden: impuestos sobre la nómina, seguros, beneficios) agrega 32%. ¿Cuál es el costo estimado de mano de obra?",
+   "o": [
+    "$5,417.28",
+    "$4,104.00",
+    "$5,200.00",
+    "$3,283.20"
+   ],
+   "e": "Horas de mano de obra = 2,400 × 0.045 = 108 horas. Costo = 108 × $38.00 × 1.32 = $5,417.28."
+  },
+  "FLB24": {
+   "q": "El proveedor A cotiza $42,500 FOB en la obra (FOB jobsite), con flete incluido. El proveedor B cotiza $40,900 FOB en el punto de embarque (FOB shipping point), y el flete a la obra costará $1,850. Sin tomar en cuenta otras condiciones, ¿qué cotización tiene el menor costo puesto en obra?",
+   "o": [
+    "El proveedor A, por $250",
+    "El proveedor B, por $1,600",
+    "El proveedor B, por $250",
+    "El proveedor A, por $1,850"
+   ],
+   "e": "Con FOB en el punto de embarque, el comprador paga el flete: $40,900 + $1,850 = $42,750. El precio puesto en obra del proveedor A es de $42,500, que es $250 menos."
+  },
+  "FLB25": {
+   "q": "Una factura de materiales por $18,400 tiene condiciones de 2/10, net 30 y se paga el día 8. ¿Cuánto debe pagar el contratista?",
+   "o": [
+    "$18,032",
+    "$18,400",
+    "$16,560",
+    "$18,368"
+   ],
+   "e": "Si se paga dentro de 10 días, se gana el descuento de 2%: $18,400 × 0.98 = $18,032."
+  },
+  "FLB26": {
+   "q": "Un contrato es de $1,200,000 más $60,000 de órdenes de cambio (change orders) aprobadas. El trabajo terminado a la fecha vale $756,000 y los materiales debidamente almacenados valen $44,000. La retención (retainage) es del 10%, y los pagos anteriores suman $540,000. ¿Cuál es el pago que se debe ahora?",
+   "o": [
+    "$180,000",
+    "$260,000",
+    "$140,400",
+    "$220,000"
+   ],
+   "e": "Total ganado = $756,000 + $44,000 = $800,000. Menos 10% de retención ($80,000) = $720,000. Menos pagos anteriores de $540,000 = $180,000. El monto del contrato solo importa para el porcentaje de avance."
+  },
+  "FLB27": {
+   "q": "Un contrato fija daños liquidados (liquidated damages) de $750 por día calendario. El proyecto termina 23 días después de la fecha de terminación original, y el dueño concedió una extensión de plazo de 5 días por un retraso por mal tiempo. ¿Cuántos daños liquidados puede cobrar el dueño?",
+   "o": [
+    "$13,500",
+    "$17,250",
+    "$3,750",
+    "$21,000"
+   ],
+   "e": "Solo cuenta el retraso no justificado: 23 − 5 = 18 días × $750 = $13,500."
+  },
+  "FLB28": {
+   "q": "¿Por qué los tribunales normalmente hacen cumplir una cláusula de daños liquidados en un contrato de construcción?",
+   "o": [
+    "Es un cálculo razonable de pérdidas por retraso que son difíciles de medir",
+    "Le permite al dueño castigar al contratista por cualquier retraso",
+    "Elimina la necesidad de demostrar que el proyecto se retrasó",
+    "Le da al dueño un bono además de los daños reales"
+   ],
+   "e": "Los daños liquidados generalmente se hacen cumplir cuando los daños reales por retraso son difíciles de calcular al firmar y el monto es un pronóstico razonable de ellos; una cláusula que funciona como castigo (penalty) generalmente no se hace cumplir."
+  },
+  "FLB29": {
+   "q": "La tasa de compensación al trabajador (workers' compensation) de un contratista para su código de clasificación principal es de $6.40 por cada $100 de nómina. La nómina anual en esa clasificación es de $850,000, y su factor de modificación por experiencia (experience modification factor) es de 0.88. ¿Cuál es la prima modificada para esa clasificación?",
+   "o": [
+    "$47,872",
+    "$54,400",
+    "$61,818",
+    "$5,440"
+   ],
+   "e": "Prima según tarifa (manual premium) = $850,000 ÷ 100 × $6.40 = $54,400. Prima modificada = $54,400 × 0.88 = $47,872."
+  },
+  "FLB30": {
+   "q": "Un contratista general pide un certificado de seguro (certificate of insurance) a cada subcontratista antes de empezar el trabajo. ¿Qué hace realmente un certificado de seguro estándar?",
+   "o": [
+    "Da información sobre la cobertura, pero no cambia la póliza",
+    "Agrega al contratista general como asegurado en la póliza",
+    "Garantiza que la aseguradora no puede cancelar ni reducir la póliza mientras dure la obra",
+    "Extiende la cobertura a los propios empleados del contratista general"
+   ],
+   "e": "Un certificado de seguro es una prueba de cobertura emitida solo como información; no modifica, amplía ni altera la póliza. Para tener el estatus de asegurado adicional (additional insured) o una renuncia a la subrogación (waiver of subrogation) se necesita un endoso a la póliza, así que el GC también debe obtener los endosos y llevar control de las fechas de vencimiento."
+  },
+  "FLB31": {
+   "q": "Durante la construcción, el dueño y el contratista firman un documento que agrega una marquesina y aumenta el monto del contrato en $38,000 y el plazo del contrato en 6 días. ¿Qué es este documento?",
+   "o": [
+    "Una orden de cambio (change order)",
+    "Una directiva de cambio de construcción (construction change directive)",
+    "Una solicitud de información (RFI)",
+    "Una orden de campo para cambios menores"
+   ],
+   "e": "Una orden de cambio es un documento escrito firmado por el dueño y el contratista (y normalmente el arquitecto) en el que acuerdan un cambio en el trabajo y cualquier ajuste al monto y al plazo del contrato. La directiva se usa cuando las partes no se han puesto de acuerdo sobre el ajuste."
+  },
+  "FLB32": {
+   "q": "Un contrato exige que el contratista dé aviso por escrito de cualquier reclamo de tiempo adicional dentro de 21 días después del suceso. El contratista espera 75 días para avisar de un retraso. ¿Cuál es el riesgo principal?",
+   "o": [
+    "Puede perder el derecho al reclamo por no avisar a tiempo",
+    "El dueño debe conceder el tiempo, pero sin pagar dinero",
+    "El reclamo se convierte automáticamente en una orden de cambio",
+    "El límite de 21 días no se puede hacer cumplir en ningún contrato"
+   ],
+   "e": "Las cláusulas de aviso generalmente se hacen cumplir; no cumplir con un plazo de aviso del contrato puede impedir el reclamo o hacer que se pierda el derecho a él, así que los contratistas llevan control de los plazos de aviso y avisan por escrito de inmediato."
+  },
+  "FLB33": {
+   "q": "Un subcontrato exige que el subcontratista indemnice al GC por reclamos por lesiones que resulten del trabajo del subcontratista, pero solo en la medida en que los cause la negligencia del subcontratista. ¿Qué tipo de cláusula de indemnización es esta?",
+   "o": [
+    "Forma limitada (comparativa)",
+    "Forma amplia (broad form)",
+    "Forma intermedia (culpa parcial)",
+    "Forma ilimitada"
+   ],
+   "e": "Una cláusula de forma limitada hace que quien indemniza responda solo por su propia parte de la culpa. La forma amplia cubre las pérdidas aun cuando la parte indemnizada tiene toda la culpa, y la forma intermedia cubre las pérdidas cuando la parte indemnizada tiene parte de la culpa. Muchos estados restringen las cláusulas de forma amplia."
+  },
+  "FLB34": {
+   "q": "Un dueño termina un contrato por su propia conveniencia mientras el contratista no está en incumplimiento. Según una cláusula típica de terminación por conveniencia (termination for convenience), ¿a qué tiene derecho normalmente el contratista?",
+   "o": [
+    "Al pago del trabajo hecho y de los costos relacionados, más los gastos generales y la ganancia permitidos sobre ese trabajo",
+    "A todo el saldo restante del contrato, incluida la ganancia que habría obtenido por el trabajo no realizado",
+    "A nada más que el último pago de avance aprobado",
+    "A daños liquidados por cada día que queda en el programa"
+   ],
+   "e": "Las cláusulas de terminación por conveniencia normalmente pagan el trabajo realizado, los costos causados por la terminación y unos gastos generales y una ganancia razonables sobre el trabajo realizado, pero no la ganancia esperada por el trabajo no realizado."
+  },
+  "FLB35": {
+   "q": "Antes de que una cuadrilla empiece una tarea nueva con peligros fuera de lo común, el superintendente divide la tarea en pasos, identifica los peligros de cada paso y fija controles. ¿Cómo se llama esta práctica del programa de seguridad?",
+   "o": [
+    "Un análisis de peligros del trabajo (job hazard analysis)",
+    "Una charla de seguridad (toolbox talk)",
+    "Una investigación de incidentes",
+    "Una auditoría de seguridad"
+   ],
+   "e": "Un análisis de peligros del trabajo (o de la actividad) revisa cada paso de una tarea para identificar los peligros y elegir controles antes de empezar. Las charlas de seguridad (toolbox talks) son reuniones breves de capacitación; las investigaciones de incidentes se hacen después de que ocurre algo."
+  },
+  "FLC01": {
+   "q": "Actividades y duraciones (días): A 4 (inicia el proyecto); B 6 y C 3 (cada una sigue a A); D 5 (sigue a B); E 7 (sigue a C); F 2 (sigue a D y a E). ¿Cuál es la duración total del proyecto?",
+   "o": [
+    "17 días",
+    "16 días",
+    "27 días",
+    "15 días"
+   ],
+   "e": "Ruta A-B-D-F = 4 + 6 + 5 + 2 = 17 días; ruta A-C-E-F = 4 + 3 + 7 + 2 = 16 días. La ruta más larga (ruta crítica) fija la duración: 17 días."
+  },
+  "FLC02": {
+   "q": "Actividades y duraciones (días): A 4 (inicia el proyecto); B 6 y C 3 (cada una sigue a A); D 5 (sigue a B); E 7 (sigue a C); F 2 (sigue a D y a E). ¿Cuál es la holgura total (total float) de la actividad C?",
+   "o": [
+    "1 día",
+    "0 días",
+    "3 días",
+    "2 días"
+   ],
+   "e": "Ruta crítica A-B-D-F = 17 días. C: inicio temprano (ES) 4, terminación temprana (EF) 7. Cálculo hacia atrás: F LS 15; E LF 15, así que LS 8; C LF 8, así que LS 5. Holgura total = LS − ES = 5 − 4 = 1 día."
+  },
+  "FLC03": {
+   "q": "Actividades y duraciones (días): A 4 (inicia el proyecto); B 6 y C 3 (cada una sigue a A); D 5 (sigue a B); E 7 (sigue a C); F 2 (sigue a D y a E). ¿Cuál es la holgura libre (free float) de la actividad C?",
+   "o": [
+    "0 días",
+    "1 día",
+    "2 días",
+    "3 días"
+   ],
+   "e": "Holgura libre = el ES más temprano de las sucesoras − EF. La terminación temprana de C es el día 7, y su sucesora E tiene inicio temprano en el día 7, así que la holgura libre = 7 − 7 = 0. Su 1 día de holgura total lo comparte con E."
+  },
+  "FLC04": {
+   "q": "Una actividad crítica tiene una duración normal de 10 días con un costo de $20,000. Se puede acelerar (crash) a 7 días con un costo de $29,000. ¿Cuál es su costo de aceleración por día?",
+   "o": [
+    "$3,000 por día",
+    "$2,900 por día",
+    "$9,000 por día",
+    "$4,143 por día"
+   ],
+   "e": "Pendiente de costo = (costo acelerado − costo normal) ÷ (tiempo normal − tiempo acelerado) = ($29,000 − $20,000) ÷ (10 − 7) = $3,000 por día ahorrado."
+  },
+  "FLC05": {
+   "q": "Un empleado se lesiona en una obra de Florida, y la lesión se debe registrar en el Registro OSHA 300 (OSHA 300 Log). ¿Cuánto tiempo tiene el empleador para anotarla en el Registro 300 y en el Informe de Incidente 301 (301 Incident Report)?",
+   "o": [
+    "Dentro de 7 días calendario después de recibir la información sobre el caso",
+    "Dentro de 24 horas después del incidente",
+    "Dentro de 30 días calendario después del incidente o del primer día de ausencia del trabajo",
+    "A más tardar el 1 de febrero del año siguiente"
+   ],
+   "e": "Cada lesión o enfermedad registrable debe anotarse en el Registro OSHA 300 y en el Informe de Incidente 301 (o un formulario equivalente) dentro de siete días calendario después de recibir la información de que ocurrió un caso registrable."
+  },
+  "FLC06": {
+   "q": "Un contratista con 45 empleados lleva registros de lesiones de OSHA. ¿Cuándo debe exhibir el resumen anual OSHA 300A del año calendario anterior?",
+   "o": [
+    "Del 1 de febrero al 30 de abril",
+    "Del 1 de enero al 31 de marzo",
+    "Del 2 de marzo al 30 de junio",
+    "Del 31 de enero al 31 de diciembre"
+   ],
+   "e": "El resumen anual debe exhibirse a más tardar el 1 de febrero del año siguiente al año cubierto y mantenerse exhibido hasta el 30 de abril, y debe estar certificado por un ejecutivo de la compañía."
+  },
+  "FLC07": {
+   "q": "¿Cuánto tiempo debe guardar un empleador sus Registros OSHA 300, sus resúmenes 300A y sus Informes de Incidente 301?",
+   "o": [
+    "5 años después del final del año calendario que cubren",
+    "3 años después de la fecha de cada lesión",
+    "7 años después del final del año calendario que cubren",
+    "Lo que dure el empleo de cada trabajador más 30 años"
+   ],
+   "e": "Los Registros OSHA 300, las listas de casos de privacidad, los resúmenes anuales y los formularios 301 deben guardarse por cinco años después del final del año calendario que cubren los registros."
+  },
+  "FLC08": {
+   "q": "Un carpintero se lesiona el miércoles 3 de marzo. El médico lo mantiene fuera del trabajo, y el trabajador regresa el lunes 15 de marzo. ¿Cuántos días de ausencia del trabajo se anotan en el Registro OSHA 300?",
+   "o": [
+    "11 días",
+    "12 días",
+    "8 días",
+    "13 días"
+   ],
+   "e": "Se cuentan días calendario, empezando el día después de la lesión (incluidos los fines de semana) y terminando el día antes del regreso: del 4 al 14 de marzo = 11 días."
+  },
+  "FLC09": {
+   "q": "Un contratista puede comprar un cargador por $180,000 y venderlo por $50,000 después de 4 años; los costos de propiedad por mantenimiento, seguro e impuestos son de $9,000 por año. O puede arrendar el cargador por $3,600 al mes con el mantenimiento incluido. Sin tomar en cuenta los intereses ni los impuestos sobre la renta, ¿qué opción es más barata en 4 años y por cuánto?",
+   "o": [
+    "Comprar, por $6,800",
+    "Arrendar, por $6,800",
+    "Comprar, por $42,800",
+    "Arrendar, por $13,800"
+   ],
+   "e": "Comprar: $180,000 − $50,000 + ($9,000 × 4) = $166,000. Arrendar: $3,600 × 48 = $172,800. Comprar cuesta $6,800 menos."
+  },
+  "FLC10": {
+   "q": "Tener una compactadora propia cuesta $28,000 por año en costos fijos de propiedad más $22 por hora de operación. Alquilar la misma máquina cuesta $60 por hora, con los costos de operación incluidos. ¿A partir de aproximadamente cuántas horas por año resulta más barato tenerla propia que alquilarla?",
+   "o": [
+    "737 horas",
+    "467 horas",
+    "1,273 horas",
+    "1,000 horas"
+   ],
+   "e": "Horas de punto de equilibrio = costo fijo ÷ (tarifa de alquiler − costo de operación de la máquina propia) = $28,000 ÷ ($60 − $22) = 736.8, aproximadamente 737 horas por año."
+  },
+  "FLC11": {
+   "q": "Un contratista compra una excavadora por $150,000. Espera un valor de rescate (salvage value) de $30,000 después de 5 años y 1,500 horas de operación por año. Con depreciación en línea recta, ¿cuál es el costo de depreciación por hora de operación?",
+   "o": [
+    "$16.00",
+    "$20.00",
+    "$24.00",
+    "$80.00"
+   ],
+   "e": "Monto depreciable = $150,000 − $30,000 = $120,000. Total de horas = 5 × 1,500 = 7,500. $120,000 ÷ 7,500 = $16.00 por hora."
+  },
+  "FLC12": {
+   "q": "El taller de un contratista usa 2,400 cajas de sujetadores al año. Hacer cada pedido cuesta $50, y mantener una caja en inventario por un año cuesta $6. ¿Cuál es la cantidad económica de pedido (economic order quantity, EOQ)?",
+   "o": [
+    "200 cajas",
+    "400 cajas",
+    "100 cajas",
+    "283 cajas"
+   ],
+   "e": "EOQ = √(2 × demanda anual × costo por pedido ÷ costo de mantener) = √(2 × 2,400 × 50 ÷ 6) = √40,000 = 200 cajas."
+  },
+  "FLC13": {
+   "q": "Un patio de materiales usa unos 40 rollos de cerca para sedimentos (silt fence) por día de trabajo. El tiempo de entrega del proveedor es de 6 días de trabajo, y el contratista mantiene un inventario de seguridad de 60 rollos. ¿En qué nivel de inventario debe volver a pedir?",
+   "o": [
+    "300 rollos",
+    "240 rollos",
+    "100 rollos",
+    "360 rollos"
+   ],
+   "e": "Punto de reorden = (uso diario × tiempo de entrega) + inventario de seguridad = (40 × 6) + 60 = 300 rollos."
+  },
+  "FLD01": {
+   "q": "El balance general de un contratista muestra activos corrientes de $480,000 y pasivos corrientes de $300,000. ¿Cuál es la razón corriente (current ratio) de la empresa?",
+   "o": [
+    "1.60",
+    "0.63",
+    "1.80",
+    "0.38"
+   ],
+   "e": "Razón corriente = activos corrientes ÷ pasivos corrientes = $480,000 ÷ $300,000 = 1.60. Una razón mayor de 1.0 significa que los activos corrientes son mayores que las deudas que vencen dentro de un año."
+  },
+  "FLD02": {
+   "q": "Un contratista tiene efectivo de $60,000, cuentas por cobrar de $150,000, inventario de materiales de $90,000, seguro pagado por adelantado de $20,000 y pasivos corrientes de $200,000. ¿Cuál es la razón rápida (prueba ácida)?",
+   "o": [
+    "1.05",
+    "1.60",
+    "1.15",
+    "0.30"
+   ],
+   "e": "La razón rápida usa solo el efectivo, los valores negociables y las cuentas por cobrar: ($60,000 + $150,000) ÷ $200,000 = 1.05. El inventario y los gastos pagados por adelantado no se incluyen porque no se pueden convertir rápido en efectivo."
+  },
+  "FLD03": {
+   "q": "Al cierre del año, un contratista reporta activos corrientes de $725,000 y pasivos corrientes de $410,000. ¿Cuál es el capital de trabajo (working capital) de la empresa?",
+   "o": [
+    "$315,000",
+    "$1,135,000",
+    "$1.77",
+    "$410,000"
+   ],
+   "e": "Capital de trabajo = activos corrientes − pasivos corrientes = $725,000 − $410,000 = $315,000. (Dividir las dos cifras, 1.77, daría la razón corriente, no el capital de trabajo)."
+  },
+  "FLD04": {
+   "q": "El balance general de un contratista muestra pasivos totales de $540,000 y capital de los dueños (owners' equity) de $360,000. ¿Cuál es la razón de deuda a capital (debt-to-equity)?",
+   "o": [
+    "1.50",
+    "0.67",
+    "0.60",
+    "2.50"
+   ],
+   "e": "Deuda a capital = pasivos totales ÷ capital de los dueños = $540,000 ÷ $360,000 = 1.50. La empresa usa $1.50 de dinero de acreedores por cada $1.00 de dinero de los dueños; 0.60 sería la razón de deuda a activos totales ($540,000 ÷ $900,000)."
+  },
+  "FLD05": {
+   "q": "Un contrato a precio fijo de $1,500,000 usa el método de porcentaje de avance por costo a costo (cost-to-cost). Al final del año 1, los costos eran de $300,000 y el costo total estimado era de $1,200,000. Al final del año 2, los costos acumulados son de $840,000 y el costo total estimado se revisa a $1,050,000. ¿Cuánto ingreso del contrato se reconoce en el año 2?",
+   "o": [
+    "$825,000",
+    "$1,200,000",
+    "$675,000",
+    "$771,429"
+   ],
+   "e": "Año 1: $300,000 ÷ $1,200,000 = 25% × $1,500,000 = $375,000. Al final del año 2: $840,000 ÷ $1,050,000 = 80% × $1,500,000 = $1,200,000 acumulado. Ingreso del año 2 = $1,200,000 − $375,000 = $825,000."
+  },
+  "FLD06": {
+   "q": "En un contrato de $2,400,000 con un costo total estimado de $2,000,000, el contratista ha incurrido en $1,100,000 de costos y le ha facturado $1,450,000 al dueño. Usando el método de porcentaje de avance por costo a costo, ¿cuál es el monto sobrefacturado (overbilling)?",
+   "o": [
+    "$130,000",
+    "$350,000",
+    "$1,320,000",
+    "$50,000"
+   ],
+   "e": "Porcentaje de avance = $1,100,000 ÷ $2,000,000 = 55%. Ingreso ganado = 55% × $2,400,000 = $1,320,000. Sobrefacturación = facturado − ingreso ganado = $1,450,000 − $1,320,000 = $130,000, que se reporta como pasivo corriente (facturación en exceso de costos y ganancias estimadas)."
+  },
+  "FLD07": {
+   "q": "Una solicitud de pago (pay application) muestra trabajo terminado a la fecha de $420,000 y materiales almacenados en la obra de $30,000. El contrato tiene una retención (retainage) de 10%, y los pagos anteriores suman $270,000. ¿Cuál es el pago que se debe ahora?",
+   "o": [
+    "$135,000",
+    "$180,000",
+    "$108,000",
+    "$157,500"
+   ],
+   "e": "Total ganado a la fecha = $420,000 + $30,000 = $450,000. Menos 10% de retención ($45,000) = $405,000. Menos pagos anteriores de $270,000 = $135,000 a pagar en este período."
+  },
+  "FLD08": {
+   "q": "Un contratista espera $360,000 de gastos generales (overhead) anuales y $1,200,000 de costo de mano de obra directa, y asigna los gastos generales a los trabajos según el costo de mano de obra directa. ¿Cuántos gastos generales se deben cargar a un trabajo con $45,000 de mano de obra directa?",
+   "o": [
+    "$13,500",
+    "$4,050",
+    "$15,000",
+    "$10,800"
+   ],
+   "e": "Tasa de gastos generales = $360,000 ÷ $1,200,000 = 30% de la mano de obra directa. Gastos generales del trabajo = $45,000 × 30% = $13,500."
+  },
+  "FLD09": {
+   "q": "El costo total estimado de un trabajo, incluidos los gastos generales, es de $80,000. El contratista quiere un margen bruto del 20% del precio de venta. ¿Qué precio de oferta debe presentar?",
+   "o": [
+    "$100,000",
+    "$96,000",
+    "$64,000",
+    "$120,000"
+   ],
+   "e": "Precio = costo ÷ (1 − margen) = $80,000 ÷ 0.80 = $100,000; comprobación: $20,000 de ganancia ÷ $100,000 = 20%. Agregar un recargo (markup) del 20% sobre el costo ($96,000) daría un margen de solo 16.7%."
+  },
+  "FLD10": {
+   "q": "Los gastos generales fijos de un contratista son de $240,000 al año, y sus trabajos tienen en promedio un margen de contribución (bruto) del 16% sobre los ingresos después de los costos directos. ¿Qué ingresos anuales necesita para llegar al punto de equilibrio?",
+   "o": [
+    "$1,500,000",
+    "$278,400",
+    "$285,714",
+    "$1,740,000"
+   ],
+   "e": "Ingresos de punto de equilibrio = costos fijos ÷ razón de margen de contribución = $240,000 ÷ 0.16 = $1,500,000. Con ese volumen, el margen del 16% ($240,000) cubre exactamente los gastos generales fijos."
+  },
+  "FLD11": {
+   "q": "Un empleado gana $1,200 de pago bruto en la semana y no ha llegado a la base salarial del Seguro Social. ¿Cuánto impuesto FICA en total (Seguro Social más Medicare) debe retener el empleador del pago del empleado?",
+   "o": [
+    "$91.80",
+    "$183.60",
+    "$74.40",
+    "$90.00"
+   ],
+   "e": "Seguro Social del empleado 6.2% × $1,200 = $74.40, más Medicare 1.45% × $1,200 = $17.40, total $91.80. El empleador paga aparte una parte igual de $91.80; esa parte no se retiene del empleado."
+  },
+  "FLD12": {
+   "q": "Un empleado gana $12,000 durante el año. El empleador califica para el crédito completo de 5.4% contra el FUTA. ¿Cuál es el impuesto FUTA del empleador por este empleado en el año?",
+   "o": [
+    "$42",
+    "$72",
+    "$420",
+    "$378"
+   ],
+   "e": "El FUTA se aplica a los primeros $7,000 de salario de cada empleado, a una tasa de 6.0%; con el crédito máximo de 5.4%, la tasa neta es 0.6%. $7,000 × 0.6% = $42."
+  },
+  "FLD13": {
+   "q": "Un empleador nuevo de Florida, que todavía tiene la tasa inicial del impuesto de reempleo (reemployment tax) de 2.7%, tiene tres empleados que ganan $25,000 cada uno durante el año calendario. ¿Cuál es el impuesto de reempleo de Florida del empleador en el año?",
+   "o": [
+    "$567",
+    "$2,025",
+    "$1,134",
+    "$189"
+   ],
+   "e": "El impuesto de reempleo de Florida se aplica solo a los primeros $7,000 de salario de cada empleado por año calendario. 3 × $7,000 × 2.7% = $567."
+  },
+  "FLD14": {
+   "q": "En 2027, la base salarial del Seguro Social es de $192,300. El salario de un empleado antes del último cheque de diciembre suma $188,000. El cheque de diciembre es de $9,000. ¿Cuánto impuesto del Seguro Social se debe retener del cheque de diciembre?",
+   "o": [
+    "$266.60",
+    "$558.00",
+    "$328.95",
+    "$0.00"
+   ],
+   "e": "Solo $192,300 − $188,000 = $4,300 del cheque todavía está sujeto al impuesto del Seguro Social: $4,300 × 6.2% = $266.60. El Medicare (1.45%) sigue aplicándose a los $9,000 completos porque no tiene límite de base salarial."
+  },
+  "FLD15": {
+   "q": "El estado de cuenta bancario de un contratista muestra un saldo final de $42,350. Los depósitos en tránsito suman $3,200 y los cheques pendientes de cobro (outstanding checks) suman $5,875. Si no hay otras partidas de conciliación, ¿cuál es el saldo de efectivo ajustado (real)?",
+   "o": [
+    "$39,675",
+    "$45,025",
+    "$51,425",
+    "$36,475"
+   ],
+   "e": "Saldo bancario ajustado = saldo del estado de cuenta + depósitos en tránsito − cheques pendientes de cobro = $42,350 + $3,200 − $5,875 = $39,675."
+  },
+  "FLD16": {
+   "q": "Con la contabilidad en base devengada (accrual basis), ¿cuándo registra un contratista el ingreso por el trabajo realizado?",
+   "o": [
+    "Cuando lo gana, haya recibido o no el efectivo",
+    "Solo cuando el pago del cliente se deposita en el banco",
+    "Cuando se firma el contrato, antes de empezar el trabajo",
+    "Al cierre del año, cuando se prepara la declaración de impuestos"
+   ],
+   "e": "La contabilidad en base devengada registra los ingresos cuando se ganan y los gastos cuando se incurren, sin importar cuándo se mueve el efectivo. La base de efectivo (cash basis) registra los ingresos solo cuando se recibe el efectivo."
+  },
+  "FLD17": {
+   "q": "Un contratista usa el método de contrato terminado (completed-contract) para un proyecto de edificación de dos años. ¿Cuándo se reconoce la ganancia bruta del proyecto?",
+   "o": [
+    "Cuando el contrato está sustancialmente terminado",
+    "Cada año, en proporción a los costos incurridos",
+    "Cada vez que se envía una factura de avance",
+    "Cuando se libera el primer pago de retención"
+   ],
+   "e": "El método de contrato terminado difiere todos los ingresos y la ganancia bruta hasta que el contrato está sustancialmente terminado; mientras tanto, los costos y las facturas se acumulan en el balance general. Reconocer la ganancia en proporción al costo es el método de porcentaje de avance."
+  },
+  "FLD18": {
+   "q": "A mitad de un contrato a precio fijo, el estimado actualizado del contratista muestra que los costos totales serán mayores que el precio del contrato. ¿Cómo se debe manejar la pérdida esperada en los estados financieros?",
+   "o": [
+    "Reconocer toda la pérdida estimada en el período actual",
+    "Repartir la pérdida en partes iguales en los meses que quedan del trabajo",
+    "Reconocer la pérdida solo cuando se termine el trabajo",
+    "No tomarla en cuenta hasta que el dueño apruebe una orden de cambio"
+   ],
+   "e": "Según la práctica contable generalmente aceptada para contratos de construcción, una pérdida proyectada en un contrato se registra completa tan pronto como se hace evidente, ya sea que el contratista use el porcentaje de avance o el contrato terminado."
+  },
+  "FLD19": {
+   "q": "En un trabajo con porcentaje de avance, el ingreso que el contratista ha ganado es mayor que el monto que le ha facturado al dueño hasta ahora. ¿Cómo se reporta esta diferencia en el balance general?",
+   "o": [
+    "Como activo corriente (costos y ganancias estimadas en exceso de la facturación)",
+    "Como pasivo corriente (facturación en exceso de costos y ganancias estimadas)",
+    "Como ingreso diferido dentro del capital de los dueños",
+    "Como pasivo a largo plazo por trabajo futuro"
+   ],
+   "e": "La subfacturación (underbilling: ganado pero todavía no facturado) es un activo corriente, a menudo llamado \"costos y ganancias estimadas en exceso de la facturación\". La sobrefacturación es el pasivo."
+  },
+  "FLD20": {
+   "q": "El dueño tiene retenidos $48,000 de retención (retainage) en un trabajo del contratista que se espera terminar dentro de los próximos seis meses. ¿Dónde reporta el contratista este monto?",
+   "o": [
+    "Como activo corriente, retención por cobrar",
+    "Como gasto en el estado de resultados",
+    "Como pasivo a largo plazo que se le debe devolver al dueño",
+    "Como una reducción del capital de los dueños"
+   ],
+   "e": "La retención que guarda el dueño es dinero que el contratista ya ganó y que va a cobrar, así que es una cuenta por cobrar; cuando se espera cobrarla dentro del ciclo de operación o de un año, es un activo corriente."
+  },
+  "FLD21": {
+   "q": "¿Qué costo se debe cargar directamente a un trabajo específico y no a los gastos generales de la empresa?",
+   "o": [
+    "La renta de una grúa que se usa solo en ese proyecto",
+    "La renta del edificio de la oficina principal y su estacionamiento",
+    "El sueldo del tenedor de libros de la empresa",
+    "La cuota anual del software de contabilidad"
+   ],
+   "e": "Un costo directo (del trabajo) es el que se puede asignar a un solo proyecto, como el equipo rentado solo para ese trabajo. La renta de la oficina, los sueldos de oficina y el software general sirven a toda la empresa y son gastos generales indirectos."
+  },
+  "FLD22": {
+   "q": "Un informe de costos del trabajo (job cost report) muestra que el código de costo de concreto va 60% por encima del presupuesto, y el trabajo apenas va a la mitad. ¿Qué es lo más útil que puede hacer el contratista?",
+   "o": [
+    "Encontrar la causa y actualizar el costo estimado para terminar",
+    "Pasar el costo en exceso a un código de costo que esté por debajo del presupuesto",
+    "Esperar al cierre del trabajo para revisar la variación",
+    "Cargar el sobrecosto al código de concreto del siguiente trabajo"
+   ],
+   "e": "Los informes de costos del trabajo comparan el presupuesto con lo real por código de costo para encontrar los problemas a tiempo. El contratista debe investigar la variación y revisar el costo para terminar (cost-to-complete); pasar costos de un código o de un trabajo a otro distorsiona los registros."
+  },
+  "FLD23": {
+   "q": "¿Cuál es el propósito principal de un reporte de antigüedad de cuentas por cobrar (accounts receivable aging)?",
+   "o": [
+    "Mostrar cuánto tiempo llevan sin pagarse las facturas de cada cliente",
+    "Listar las fechas de vencimiento y los montos de las facturas que la empresa debe a sus proveedores",
+    "Calcular la depreciación de cada equipo",
+    "Llevar el control de las horas de los empleados por código de costo"
+   ],
+   "e": "El reporte de antigüedad de cuentas por cobrar agrupa las facturas de clientes no pagadas por antigüedad (por ejemplo, corrientes, 30, 60, 90+ días) para que el contratista dé seguimiento a las cuentas lentas y estime las cuentas de cobro dudoso. Lo que se debe a los proveedores se controla con un reporte de antigüedad de cuentas por pagar (AP aging)."
+  },
+  "FLD24": {
+   "q": "Antes de aprobar el pago de la factura de un proveedor, el empleado de cuentas por pagar la compara con otros dos documentos. ¿Cuáles son los dos documentos que forman esta \"conciliación de tres vías\" (three-way match)?",
+   "o": [
+    "La orden de compra y el informe de recepción",
+    "El estado de cuenta bancario y el libro mayor",
+    "La tabulación de ofertas y la tabla de valores (schedule of values)",
+    "El certificado de seguro y la renuncia de gravamen (lien waiver)"
+   ],
+   "e": "La conciliación de tres vías comprueba que la factura coincide con lo que se pidió (orden de compra) y con lo que realmente se entregó (informe de recepción o boleta de entrega) antes de liberar el pago."
+  },
+  "FLD25": {
+   "q": "En un estado de flujos de efectivo, ¿dónde se reporta el efectivo pagado para comprar una excavadora nueva?",
+   "o": [
+    "Actividades de inversión",
+    "Actividades de operación",
+    "Actividades de financiamiento",
+    "No se reporta, porque no es un gasto"
+   ],
+   "e": "Las compras de activos a largo plazo, como el equipo, son actividades de inversión. Pedir préstamos y pagar el capital de los préstamos son actividades de financiamiento; los cobros a clientes y los pagos de costos de trabajos son actividades de operación."
+  },
+  "FLD26": {
+   "q": "¿Qué método de depreciación produce, por lo general, el mayor gasto por depreciación en el primer año de vida de un activo?",
+   "o": [
+    "Saldo doblemente decreciente (double-declining balance)",
+    "Línea recta",
+    "Unidades de producción con poco uso el primer año",
+    "Ninguna depreciación hasta terminar de pagar el activo"
+   ],
+   "e": "El saldo doblemente decreciente aplica el doble de la tasa de línea recta al valor en libros que queda, así que el gasto es mayor en los primeros años y baja después. La línea recta reparte el costo en partes iguales."
+  },
+  "FLD27": {
+   "q": "Los empleados ganaron $18,000 de salarios en la última semana de diciembre, pero el día de pago es el 3 de enero. ¿Qué asiento de ajuste de fin de año hace un contratista que usa la base devengada?",
+   "o": [
+    "Registrar el gasto de salarios y los salarios devengados por pagar de diciembre",
+    "No registrar nada hasta que los cheques de nómina se paguen en enero",
+    "Registrar los salarios como un activo de gasto pagado por adelantado",
+    "Registrar los salarios como una reducción de los ingresos"
+   ],
+   "e": "En la base devengada, los salarios son gasto del período en que se hace el trabajo. Al cierre del año, el contratista registra el gasto de salarios y un pasivo corriente (salarios devengados por pagar), que se cancela cuando se paga la nómina."
+  },
+  "FLD28": {
+   "q": "¿Cuándo vence el Formulario 941, Declaración Federal Trimestral del Empleador (Employer's Quarterly Federal Tax Return), del primer trimestre (enero–marzo)?",
+   "o": [
+    "30 de abril",
+    "15 de abril",
+    "31 de marzo",
+    "15 de mayo"
+   ],
+   "e": "El Formulario 941 vence el último día del mes siguiente al cierre del trimestre: 30 de abril, 31 de julio, 31 de octubre y 31 de enero. Si todos los impuestos se depositaron a tiempo, la declaración se puede presentar a más tardar el día 10 del segundo mes después del trimestre."
+  },
+  "FLD29": {
+   "q": "¿Para cuándo debe un empleador, por lo general, presentar el Formulario 940 anual (declaración del impuesto FUTA)?",
+   "o": [
+    "31 de enero del año siguiente",
+    "15 de abril del año siguiente",
+    "El último día del mes siguiente al cierre de cada trimestre",
+    "15 de marzo del año siguiente"
+   ],
+   "e": "El Formulario 940 vence el 31 de enero después del cierre del año (se pasa al siguiente día hábil cuando el 31 de enero cae en fin de semana; por ejemplo, la declaración de 2026 vence el 1 de febrero de 2027). Si todo el impuesto FUTA se depositó a tiempo, el empleador tiene hasta el 10 de febrero."
+  },
+  "FLD30": {
+   "q": "¿Para qué fecha debe un empleador entregar a los empleados sus Formularios W-2 y presentar la Copia A ante la Administración del Seguro Social (SSA) junto con el Formulario W-3?",
+   "o": [
+    "31 de enero, para ambos",
+    "31 de enero a los empleados y 31 de marzo a la SSA",
+    "28 de febrero a los empleados y 15 de abril a la SSA",
+    "15 de abril, para ambos"
+   ],
+   "e": "Las Copias B, C y 2 van a los empleados y la Copia A va a la SSA con el Formulario W-3 (el formulario de envío) en la misma fecha, el 31 de enero (el siguiente día hábil si cae en fin de semana; para los formularios de 2026, el 1 de febrero de 2027)."
+  },
+  "FLD31": {
+   "q": "En 2026, un contratista le pagó $1,500 por mano de obra a un subcontratista de pintura no incorporado. Según el umbral de reporte que aplica a los pagos hechos en 2026, ¿debe el contratista presentar el Formulario 1099-NEC por este subcontratista?",
+   "o": [
+    "No, porque los pagos son menores de $2,000",
+    "Sí, porque los pagos son de $600 o más",
+    "Sí, porque todo pago a un subcontratista se debe reportar",
+    "No, porque los pagos por mano de obra nunca se reportan"
+   ],
+   "e": "Para los pagos hechos en 2026, la compensación a no empleados se reporta en el Formulario 1099-NEC cuando suma $2,000 o más en el año (el umbral era de $600 antes de 2026 y después se ajusta por inflación). $1,500 está por debajo del umbral."
+  },
+  "FLD32": {
+   "q": "Un contratista debe emitir el Formulario 1099-NEC a un subcontratista eléctrico no incorporado. ¿Cuándo vence el formulario ante el IRS y para el subcontratista?",
+   "o": [
+    "31 de enero para ambos",
+    "28 de febrero al IRS y 31 de enero al subcontratista",
+    "31 de marzo para ambos",
+    "15 de abril al IRS y 15 de marzo al subcontratista"
+   ],
+   "e": "El Formulario 1099-NEC se debe presentar ante el IRS y entregar al receptor a más tardar el 31 de enero del año siguiente al pago (IRC §6071(c))."
+  },
+  "FLD33": {
+   "q": "Un contratista reportó $38,000 de impuestos sobre la nómina durante su período retroactivo (lookback period). Según las reglas federales de depósito, ¿cuándo debe depositar los impuestos retenidos de los salarios pagados en mayo?",
+   "o": [
+    "A más tardar el 15 de junio",
+    "A más tardar el 31 de mayo",
+    "A más tardar el siguiente día hábil después de cada día de pago",
+    "Con el Formulario 941 trimestral el 31 de julio"
+   ],
+   "e": "Un empleador que reportó $50,000 o menos en el período retroactivo (los 12 meses del 1 de julio de hace dos años al 30 de junio del año anterior) es depositante de calendario mensual y debe depositar los impuestos de cada mes a más tardar el día 15 del mes siguiente."
+  },
+  "FLD34": {
+   "q": "En un solo día de pago, un contratista acumula $105,000 de obligación de impuestos sobre la nómina. ¿Cuándo se debe depositar el impuesto?",
+   "o": [
+    "A más tardar el siguiente día hábil",
+    "A más tardar el día 15 del mes siguiente",
+    "A más tardar el miércoles o el viernes siguiente",
+    "Con el siguiente Formulario 941 trimestral"
+   ],
+   "e": "Según la regla de depósito al día siguiente de $100,000, cuando el impuesto acumulado llega a $100,000 o más en cualquier día, se debe depositar a más tardar el siguiente día hábil, sea el empleador depositante mensual o bisemanal."
+  },
+  "FLD35": {
+   "q": "Un depositante de calendario bisemanal (semiweekly) les paga a sus cuadrillas cada viernes. ¿Para cuándo se deben depositar los impuestos sobre la nómina de una nómina pagada en viernes?",
+   "o": [
+    "El miércoles siguiente",
+    "El lunes siguiente",
+    "El día 15 del mes siguiente",
+    "El último día del trimestre"
+   ],
+   "e": "Los depositantes bisemanales depositan los impuestos de los salarios pagados en miércoles, jueves o viernes a más tardar el miércoles siguiente."
+  },
+  "FLD36": {
+   "q": "Un contratista retiene a sus empleados los impuestos sobre los ingresos y el FICA, pero usa ese dinero para pagar a proveedores en lugar de depositarlo. Según la multa de recuperación del fondo fiduciario (trust fund recovery penalty), ¿qué puede cobrar el IRS a las personas responsables?",
+   "o": [
+    "El 100% de los impuestos del fondo fiduciario no pagados",
+    "El 10% de los impuestos del fondo fiduciario no pagados",
+    "Solo los intereses por los depósitos atrasados",
+    "Nada, siempre que la empresa sea una corporación"
+   ],
+   "e": "El impuesto sobre los ingresos retenido y la parte del FICA del empleado se guardan en fideicomiso para el gobierno. A las personas responsables que de forma intencional no los pagan se les puede cobrar personalmente una multa del 100% del impuesto del fondo fiduciario no pagado, aunque el negocio sea una corporación o una LLC."
+  },
+  "FLD37": {
+   "q": "Según las reglas federales de impuestos sobre la nómina, ¿por cuánto tiempo, como mínimo, debe un empleador guardar sus registros de impuestos sobre la nómina?",
+   "o": [
+    "4 años",
+    "2 años",
+    "3 años",
+    "7 años"
+   ],
+   "e": "La Publicación 15 del IRS dice que los empleadores deben guardar todos los registros de impuestos sobre la nómina por al menos 4 años."
+  },
+  "FLD38": {
+   "q": "Un subcontratista nuevo se niega a dar su número de identificación del contribuyente (TIN). Si los pagos se deben reportar, ¿a qué tasa debe aplicar el contratista la retención adicional (backup withholding)?",
+   "o": [
+    "24%",
+    "22%",
+    "28%",
+    "10%"
+   ],
+   "e": "Cuando un beneficiario del pago no entrega un TIN correcto, el pagador, por lo general, debe retener el 24% de los pagos que se deben reportar como retención adicional."
+  },
+  "FLD39": {
+   "q": "Un contratista le paga a un superintendente un bono de fin de año de $5,000, por separado. Los salarios suplementarios del superintendente en el año están muy por debajo de $1 millón. Si el empleador usa el método opcional de tasa fija, ¿qué tasa de impuesto federal sobre los ingresos se aplica al bono?",
+   "o": [
+    "22%",
+    "24%",
+    "37%",
+    "15%"
+   ],
+   "e": "A los salarios suplementarios identificados por separado de los salarios regulares se les puede retener una tasa fija de 22%. La tasa obligatoria de 37% se aplica solo a los salarios suplementarios de más de $1 millón en un año calendario."
+  },
+  "FLD40": {
+   "q": "El salario de un gerente de proyecto llega a $230,000 en el año. ¿Cómo se aplica el Impuesto Adicional de Medicare (Additional Medicare Tax)?",
+   "o": [
+    "El empleador retiene 0.9% sobre los $30,000 por encima de $200,000, sin parte igual del empleador",
+    "El empleador retiene 0.9% sobre los $230,000 completos y paga una parte igual de 0.9%",
+    "El empleador paga el 0.9% por su cuenta sobre todo salario por encima de $200,000, sin retener nada al empleado",
+    "No se aplica, porque el impuesto de Medicare tiene un límite de base salarial"
+   ],
+   "e": "Los empleadores deben retener el Impuesto Adicional de Medicare de 0.9% sobre los salarios de más de $200,000 que le pagan a un empleado en un año calendario: $30,000 × 0.9% = $270. Este impuesto no tiene parte del empleador, y el impuesto regular de Medicare no tiene límite de base salarial."
+  },
+  "FLD41": {
+   "q": "¿Cómo se paga el impuesto de reempleo (desempleo) de Florida?",
+   "o": [
+    "Lo paga todo el empleador, sobre los primeros $7,000 del salario anual de cada empleado",
+    "Se divide en partes iguales entre el empleador y el empleado, sobre todos los salarios pagados en el año",
+    "Se retiene de los cheques de los empleados, sobre los primeros $7,000 de salario",
+    "Lo paga todo el empleado, sobre el salario por encima de $7,000"
+   ],
+   "e": "El impuesto de reempleo de Florida lo pagan los empleadores al Fondo Fiduciario de Compensación por Desempleo (Unemployment Compensation Trust Fund); solo son gravables los primeros $7,000 de salario pagados a cada empleado en un año calendario. No se retiene a los empleados."
+  },
+  "FLD42": {
+   "q": "Al final del primer trimestre, la obligación de impuesto FUTA no depositada de un contratista es de $310. ¿Qué debe hacer con ese monto?",
+   "o": [
+    "Pasarlo al siguiente trimestre",
+    "Depositarlo a más tardar el 30 de abril",
+    "Pagarlo con el Formulario 941 del trimestre",
+    "Depositarlo a más tardar el siguiente día hábil"
+   ],
+   "e": "El impuesto FUTA se debe depositar solo cuando el monto no depositado es mayor de $500. Un monto menor se pasa al siguiente trimestre y se suma a la obligación de ese trimestre."
+  },
+  "FLE01": {
+   "q": "Un nuevo ayudante empieza a trabajar con pago el lunes, y la compañía tiene una semana laboral normal de lunes a viernes sin días feriados. ¿Para qué día debe el empleador terminar la Sección 2 del Formulario I-9 (Form I-9)?",
+   "o": [
+    "El jueves de la misma semana",
+    "El lunes, el primer día de trabajo",
+    "El viernes de la misma semana",
+    "El lunes de la semana siguiente"
+   ],
+   "e": "El empleado llena la Sección 1 al momento de la contratación; el empleador debe revisar los documentos y llenar la Sección 2 dentro de tres días hábiles después de la contratación. Tres días hábiles después del lunes: martes (1), miércoles (2), jueves (3)."
+  },
+  "FLE02": {
+   "q": "Un empleado fue contratado el 1 de marzo de 2022 y renunció el 30 de junio de 2023. ¿Hasta qué fecha debe el empleador guardar el Formulario I-9 de esta persona?",
+   "o": [
+    "1 de marzo de 2025",
+    "30 de junio de 2024",
+    "30 de junio de 2026",
+    "1 de marzo de 2023"
+   ],
+   "e": "Se guarda el I-9 por 3 años después de la fecha de contratación o por 1 año después de que termina el empleo, lo que sea más tarde: 3 años después de la contratación = 1 de marzo de 2025; 1 año después de la terminación = 30 de junio de 2024. La fecha más tardía es el 1 de marzo de 2025."
+  },
+  "FLE03": {
+   "q": "Un contratista contrata a un trabajador para un trabajo de limpieza de dos días. El trabajador muestra un recibo por el reemplazo de su tarjeta del Seguro Social en lugar de la tarjeta misma. ¿Cómo debe manejar el empleador el Formulario I-9?",
+   "o": [
+    "Llenar la Sección 2 al momento de la contratación y rechazar el recibo",
+    "Aceptar el recibo y llenar la Sección 2 dentro de 90 días",
+    "No llenar el Formulario I-9 porque el trabajo dura menos de tres días",
+    "Aceptar el recibo y terminar la Sección 2 dentro de tres días hábiles"
+   ],
+   "e": "Si el empleo dura menos de tres días hábiles, el empleador debe revisar los documentos y llenar la Sección 2 al momento de la contratación, y no puede aceptar un recibo en lugar de un documento requerido."
+  },
+  "FLE04": {
+   "q": "Una compañía privada de construcción de Florida quiere saber si la ley estatal le exige usar E-Verify para los nuevos empleados. Según la s. 448.095, ¿los empleadores privados con cuántos empleados deben usar E-Verify?",
+   "o": [
+    "25 empleados o más",
+    "15 empleados o más",
+    "50 empleados o más",
+    "Cualquier número de empleados"
+   ],
+   "e": "Según la s. 448.095(2)(b)2., a partir del 1 de julio de 2023, un empleador privado con 25 empleados o más debe usar E-Verify para cada nuevo empleado. Las agencias públicas deben usarlo sin importar su tamaño."
+  },
+  "FLE05": {
+   "q": "Un empleador privado de Florida obligado a usar E-Verify no lo usa tres veces dentro de un período de 24 meses. ¿Qué sanción debe imponer el Departamento de Comercio (Department of Commerce) según la s. 448.095?",
+   "o": [
+    "Una multa de $1,000 por día hasta que se corrija el incumplimiento",
+    "Una multa única de $10,000 por cada empleado no verificado",
+    "La revocación automática de la licencia de contratista del empleador sin audiencia",
+    "Una multa de $500 por cada empleado no verificado"
+   ],
+   "e": "Según la s. 448.095(6)(b), si el empleador no usa E-Verify tres veces en cualquier período de 24 meses, el departamento impone una multa de $1,000 por día hasta que se corrija; el incumplimiento también puede ser motivo para suspender las licencias estatales del empleador hasta que se corrija. Primero se aplica un aviso de corrección de 30 días."
+  },
+  "FLE06": {
+   "q": "Un contratista de Florida contrata a un nuevo carpintero. ¿Dentro de cuántos días después de la fecha de contratación debe el empleador reportar el nombre, la dirección, el número de Seguro Social y la fecha de contratación del empleado al Directorio Estatal de Nuevas Contrataciones (State Directory of New Hires)?",
+   "o": [
+    "20 días",
+    "10 días",
+    "30 días",
+    "45 días"
+   ],
+   "e": "Según la s. 409.2576(4)(a), los empleadores deben reportar la información de las nuevas contrataciones dentro de 20 días después de la fecha de contratación del empleado (quienes reportan por vía electrónica pueden, en cambio, hacer dos transmisiones mensuales con 12 a 16 días de separación)."
+  },
+  "FLE07": {
+   "q": "Un contratista de Florida no tiene contrato de empleo por escrito con un armador (framer), y ningún convenio sindical cubre el trabajo. En general, ¿con qué base puede el contratista terminar el empleo del armador?",
+   "o": [
+    "En cualquier momento, por cualquier motivo legal o sin motivo",
+    "Solo por una causa documentada en tres advertencias por escrito",
+    "Solo después de dar un aviso por escrito con 30 días de anticipación",
+    "Solo con la aprobación del departamento estatal del trabajo"
+   ],
+   "e": "A menos que un contrato o convenio diga otra cosa, el empleo en EE. UU., incluido Florida, generalmente es a voluntad (at-will): cualquiera de las partes puede terminarlo en cualquier momento por cualquier motivo que no sea ilegal (por ejemplo, que no sea discriminación ni represalia)."
+  },
+  "FLE08": {
+   "q": "Un contratista quiere que sus evaluaciones anuales de desempeño de los empleados se sostengan si luego se impugna un despido. ¿Qué práctica apoya mejor ese objetivo?",
+   "o": [
+    "Calificar a cada trabajador según estándares escritos y relacionados con el puesto",
+    "Calificar a los trabajadores principalmente por su personalidad y actitud",
+    "Hacer las evaluaciones de forma verbal para que nunca quede nada por escrito",
+    "Usar un formulario distinto para la cuadrilla de cada supervisor"
+   ],
+   "e": "Las evaluaciones se pueden defender mejor cuando miden de forma constante estándares objetivos relacionados con el puesto y se documentan por escrito; las calificaciones vagas de personalidad y las evaluaciones sin documentar son difíciles de defender."
+  },
+  "FLF01": {
+   "q": "A un trabajador le amputan un dedo en un accidente con una sierra en una obra de Florida. Nadie queda hospitalizado. ¿Dentro de cuánto tiempo después de enterarse de la amputación debe el empleador reportarla a OSHA?",
+   "o": [
+    "24 horas",
+    "8 horas",
+    "7 días calendario",
+    "30 días"
+   ],
+   "e": "Según la 29 CFR 1904.39(a)(2), una hospitalización como paciente internado, una amputación o la pérdida de un ojo se debe reportar dentro de 24 horas; una muerte se debe reportar dentro de 8 horas según la (a)(1)."
+  },
+  "FLF02": {
+   "q": "Un contratista con 40 empleados lleva un Registro OSHA 300 (OSHA 300 Log). ¿Durante qué período se debe exhibir el resumen anual OSHA 300A del año pasado?",
+   "o": [
+    "Del 1 de febrero al 30 de abril",
+    "Del 1 de enero al 31 de marzo",
+    "Del 15 de enero al final de junio",
+    "Del 1 de marzo al 31 de mayo"
+   ],
+   "e": "Según la 29 CFR 1904.32, el resumen se debe exhibir a más tardar el 1 de febrero del año siguiente al año que cubre y mantenerse exhibido hasta el 30 de abril; debe estar certificado por un ejecutivo de la empresa."
+  },
+  "FLF03": {
+   "q": "Una pequeña empresa de remodelación tuvo como máximo 9 empleados en todo momento durante el año calendario pasado. ¿Qué obligación de registros de OSHA todavía aplica este año?",
+   "o": [
+    "Reportar una muerte o una amputación relacionada con el trabajo",
+    "Llevar el Registro OSHA 300 de lesiones y enfermedades",
+    "Exhibir el resumen anual OSHA 300A",
+    "Llenar un formulario OSHA 301 por cada caso"
+   ],
+   "e": "Según la 29 CFR 1904.1, los empleadores con 10 empleados o menos en todo momento durante el año calendario pasado no tienen que llevar los registros de lesiones y enfermedades de OSHA, a menos que OSHA o la BLS se lo pidan, pero sí deben reportar las muertes y las lesiones graves según la 1904.39."
+  },
+  "FLF04": {
+   "q": "Unos trabajadores están colocando armaduras (trusses) sobre la solera superior (top plate) de un muro, a 8 pies sobre la losa del piso. Según las reglas de construcción de OSHA, ¿a qué altura se les debe proteger contra caídas en un borde sin protección?",
+   "o": [
+    "A 6 pies o más sobre un nivel inferior",
+    "A 10 pies o más sobre un nivel inferior",
+    "A 4 pies o más sobre un nivel inferior",
+    "A 15 pies o más sobre un nivel inferior"
+   ],
+   "e": "La 29 CFR 1926.501(b)(1) exige que los empleados en superficies para caminar o trabajar con un lado o borde sin protección a 6 pies o más sobre un nivel inferior estén protegidos con barandales, redes de seguridad o sistemas personales de detención de caídas. A 8 pies, la protección es obligatoria."
+  },
+  "FLF05": {
+   "q": "Un carpintero no exento gana $24.00 por hora y trabaja 46 horas en una semana laboral. Según la FLSA, ¿cuál es el salario bruto del carpintero en la semana?",
+   "o": [
+    "$1,176.00",
+    "$1,104.00",
+    "$1,656.00",
+    "$1,248.00"
+   ],
+   "e": "Según la FLSA, las horas extra se pagan por lo menos a 1.5 veces la tarifa regular por las horas de más de 40 en una semana laboral. 40 × $24.00 = $960.00; 6 × ($24.00 × 1.5 = $36.00) = $216.00; total $1,176.00."
+  },
+  "FLF06": {
+   "q": "Un ayudante no exento trabaja 6 horas el sábado y 8 horas el domingo, para un total de 38 horas en esa semana laboral. ¿Qué pago de horas extra exige la FLSA?",
+   "o": [
+    "Ninguno, porque el total de horas no pasó de 40",
+    "Tiempo y medio por las 14 horas trabajadas en el fin de semana",
+    "Pago doble por las 8 horas trabajadas el domingo",
+    "Tiempo y medio por las 6 horas del sábado"
+   ],
+   "e": "La FLSA no exige un pago adicional por fines de semana ni días festivos; las horas extra se deben solo por las horas de más de 40 en la semana laboral. Con 38 horas en total, no se debe pago de horas extra según la ley federal."
+  },
+  "FLF07": {
+   "q": "Según las reglas de registros de la FLSA, ¿por cuánto tiempo, como mínimo, debe un empleador guardar sus registros de nómina?",
+   "o": [
+    "3 años",
+    "1 año",
+    "2 años",
+    "7 años"
+   ],
+   "e": "Los empleadores deben conservar los registros de nómina por al menos tres años; los registros en que se basan los cálculos de salario, como las tarjetas de tiempo y las tablas de tarifas salariales, se deben guardar por dos años."
+  },
+  "FLF08": {
+   "q": "Un contratista eléctrico de Florida tiene 17 empleados todo el año. Una solicitante de empleo dice que la rechazaron por su sexo. ¿Qué afirmación sobre la cobertura federal es correcta?",
+   "o": [
+    "La empresa está cubierta por el Título VII porque tiene al menos 15 empleados",
+    "La empresa está exenta porque el Título VII se aplica solo con 20 empleados o más",
+    "La empresa está exenta porque el Título VII se aplica solo con 50 empleados o más",
+    "La empresa está cubierta solo si tiene un contrato federal"
+   ],
+   "e": "La mayoría de las leyes que hace cumplir la EEOC, incluido el Título VII, cubren a los empleadores con al menos 15 empleados (20 para la discriminación por edad). Con 17 empleados, la empresa está cubierta."
+  },
+  "FLF09": {
+   "q": "Una empresa de plomería con 22 empleados se niega a contratar a un solicitante calificado de 58 años por su edad. ¿Qué ley federal se aplica más directamente?",
+   "o": [
+    "Ley contra la Discriminación por Edad en el Empleo (Age Discrimination in Employment Act)",
+    "Ley de Licencia Familiar y Médica de 1993 (Family and Medical Leave Act of 1993)",
+    "Ley de Normas Justas de Trabajo (Fair Labor Standards Act)",
+    "Ley de Seguridad y Salud Ocupacional de 1970 (Occupational Safety and Health Act of 1970)"
+   ],
+   "e": "La ADEA prohíbe la discriminación por edad contra personas de 40 años o más y cubre a los empleadores con 20 empleados o más. La empresa tiene 22 empleados y el solicitante tiene 58 años."
+  },
+  "FLF10": {
+   "q": "Un contratista tiene 80 empleados que trabajan a menos de 20 millas de su oficina. Un capataz que ha trabajado ahí 3 años, con 1,600 horas en los últimos 12 meses, pide una licencia por un problema de salud grave propio. ¿A cuánta licencia con protección del empleo según la FMLA tiene derecho?",
+   "o": [
+    "Hasta 12 semanas laborales en un período de 12 meses",
+    "Hasta 6 semanas laborales en un período de 12 meses",
+    "Hasta 26 semanas laborales en un período de 12 meses",
+    "Hasta 12 semanas laborales en cada trimestre calendario"
+   ],
+   "e": "El empleador está cubierto (50 empleados o más), y el capataz es elegible: más de 12 meses de servicio, al menos 1,250 horas en los 12 meses anteriores y 50 empleados o más dentro de 75 millas. Los empleados elegibles tienen derecho a hasta 12 semanas laborales en 12 meses (26 solo para la licencia para cuidar a un familiar militar)."
+  },
+  "FLF11": {
+   "q": "La CILB de Florida determina que un contratista certificado cometió dos violaciones separadas de la s. 489.129(1). ¿Cuál es la multa administrativa máxima que la junta le puede imponer al contratista?",
+   "o": [
+    "$20,000",
+    "$10,000",
+    "$5,000",
+    "$50,000"
+   ],
+   "e": "La sección 489.129(1) permite una multa administrativa que no pase de $10,000 por violación. Dos violaciones × $10,000 = $20,000 como máximo (también pueden aplicarse otras sanciones, como la suspensión o la restitución)."
+  },
+  "FLF12": {
+   "q": "Un contratista de Florida para el trabajo en un proyecto residencial sin causa justificada y sin avisar debidamente al dueño. ¿Después de cuántos días consecutivos sin trabajo se presume abandonado el proyecto según la s. 489.129?",
+   "o": [
+    "90 días consecutivos",
+    "30 días consecutivos",
+    "60 días consecutivos",
+    "120 días consecutivos"
+   ],
+   "e": "Según la s. 489.129(1)(j), se presume el abandono después de 90 días si el contratista termina el proyecto sin causa justificada o sin el aviso debido, o si no hace el trabajo sin causa justificada durante 90 días consecutivos."
+  },
+  "FLF13": {
+   "q": "Un contratista certificado de Florida es declarado culpable de aplicación indebida de fondos de construcción (misapplication of construction funds). ¿Qué debe hacer la CILB con las licencias del contratista?",
+   "o": [
+    "Suspenderlas todas por un mínimo de 1 año",
+    "Emitir una amonestación y ponerlas en período de prueba",
+    "Suspenderlas por un mínimo de 90 días",
+    "Exigir solo 14 horas adicionales de educación continua"
+   ],
+   "e": "Según la s. 489.129(1)(r), cuando hay una condena por aplicación indebida de fondos de construcción, la junta debe suspender por un mínimo de 1 año todas las licencias emitidas al titular según el ch. 489."
+  },
+  "FLF14": {
+   "q": "Un dueño de vivienda firmó un contrato con un contratista de la División I (Division I) en marzo de 2025 y después obtuvo una sentencia final que califica por $140,000 en daños reales. ¿Cuánto es lo máximo que puede pagar el Fondo de Recuperación para la Construcción de los Dueños de Vivienda de Florida (Florida Homeowners' Construction Recovery Fund) por este reclamo?",
+   "o": [
+    "$100,000",
+    "$140,000",
+    "$50,000",
+    "$30,000"
+   ],
+   "e": "Para los contratos firmados el 1 de julio de 2024 o después, la s. 489.143(3) limita el pago a $100,000 por reclamo de la División I ($30,000 por reclamo de la División II), con un límite total de $2 millones por titular de licencia de la División I. El reclamo de $140,000 queda limitado a $100,000."
+  },
+  "FLF15": {
+   "q": "El Fondo de Recuperación para la Construcción de los Dueños de Vivienda de Florida le paga a un dueño de vivienda un reclamo basado en una violación de un contratista. ¿Qué pasa con la licencia de ese contratista?",
+   "o": [
+    "Se suspende automáticamente hasta que le devuelva al fondo todo lo pagado, con intereses",
+    "Sigue activa, porque el fondo funciona como una forma de seguro para los contratistas con licencia",
+    "Se pone en período de prueba por 1 año, sin obligación de devolver nada",
+    "Se suspende por 30 días y después se restablece automáticamente"
+   ],
+   "e": "Según la s. 489.143(9), la licencia del titular se suspende automáticamente en la fecha del pago del fondo y no se puede restablecer hasta que el titular le haya devuelto al fondo todo lo pagado, más intereses."
+  },
+  "FLF16": {
+   "q": "Durante un estado de emergencia declarado, una persona sin licencia de contratista de Florida hace contratos para reparar techos dañados por una tormenta. Es la primera infracción de la persona. ¿Cuál es la clasificación penal según la s. 489.127?",
+   "o": [
+    "Delito grave (felony) de tercer grado",
+    "Delito menor (misdemeanor) de primer grado",
+    "Delito menor (misdemeanor) de segundo grado",
+    "Solo una infracción civil no penal"
+   ],
+   "e": "Contratar sin licencia es normalmente un delito menor de primer grado en la primera infracción (s. 489.127(2)(a)), pero hacerlo durante un estado de emergencia declarado es un delito grave de tercer grado según la s. 489.127(2)(c)."
+  },
+  "FLF17": {
+   "q": "Una persona que no tenía licencia cuando se firmó el contrato construye una ampliación de garaje, y el dueño se niega a pagar los últimos $12,000. Según la s. 489.128, ¿puede el contratista sin licencia demandar para hacer cumplir el contrato?",
+   "o": [
+    "No; el contratista sin licencia no puede hacer cumplir el contrato",
+    "Sí, pero solo por el costo de los materiales que suministró",
+    "Sí, si el trabajo terminado aprobó la inspección final de construcción",
+    "Sí, si el contratista obtiene la licencia antes de demandar"
+   ],
+   "e": "Según la s. 489.128(1), los contratos que firma un contratista sin licencia no los puede hacer cumplir ese contratista, ni por la vía legal ni por la de equidad; la licencia se juzga en la fecha de vigencia del contrato. Las otras partes todavía pueden hacer valer los recursos del contrato, de gravamen o de fianza."
+  },
+  "FLF18": {
+   "q": "Una empresa nueva de estructuras de madera (framing) en Florida contrata a su primer y único empleado. Según la ley de compensación al trabajador de Florida, ¿cuándo debe la empresa obtener la cobertura (a menos que esté exenta)?",
+   "o": [
+    "Ahora, porque los empleadores de la construcción con 1 empleado o más están cubiertos",
+    "Solo después de tener 4 empleados o más",
+    "Solo después de tener 10 empleados o más",
+    "Solo si el empleado trabaja más de 40 horas por semana en obras de construcción"
+   ],
+   "e": "Según la s. 440.02, el empleo en la industria de la construcción incluye todo empleo privado con uno o más empleados; fuera de la construcción, el mínimo es de cuatro empleados o más."
+  },
+  "FLF19": {
+   "q": "Una corporación de construcción de Florida tiene cinco funcionarios (officers) y cada uno es dueño del 20% de las acciones. Los cinco quieren elegir la exención de la cobertura de compensación al trabajador. ¿Cuántos de ellos pueden quedar exentos?",
+   "o": [
+    "3",
+    "5",
+    "2",
+    "1"
+   ],
+   "e": "Según la s. 440.02, en la industria de la construcción no más de tres funcionarios de una corporación (o de un grupo de corporaciones afiliadas) pueden elegir la exención, y cada uno debe ser dueño de al menos el 10% de las acciones. Un miembro de una LLC que es dueño de al menos el 10% se trata como funcionario."
+  },
+  "FLF20": {
+   "q": "La división de compensación al trabajador de Florida emite una orden de suspensión de obra (stop-work order) a un contratista que no tenía cobertura. La prima que habría pagado por el período de incumplimiento en los 12 meses anteriores es de $4,200. ¿Cuál es la multa base antes de cualquier reducción por primera infracción?",
+   "o": [
+    "$8,400",
+    "$4,200",
+    "$1,000",
+    "$12,600"
+   ],
+   "e": "Según la s. 440.107(7)(d)1., la multa es igual a 2 veces la prima que el empleador habría pagado por el período de incumplimiento en los 12 meses anteriores, o $1,000, lo que sea mayor: 2 × $4,200 = $8,400, que es más de $1,000."
+  },
+  "FLF21": {
+   "q": "Un contratista general de Florida contrata a un subcontratista de tablaroca (drywall) que no ha obtenido cobertura de compensación al trabajador. Un trabajador de tablaroca se lesiona en la obra. Según la s. 440.10, ¿quién es responsable de la compensación de ese trabajador?",
+   "o": [
+    "El contratista general, que puede cobrarle el costo al subcontratista",
+    "El trabajador lesionado, porque los empleados de los subcontratistas están excluidos",
+    "El dueño de la propiedad, porque el trabajo mejora su terreno y él contrató al GC",
+    "El estado, por medio del Fondo de Recuperación para la Construcción de los Dueños de Vivienda de Florida"
+   ],
+   "e": "Según la s. 440.10(1)(b), cuando un contratista subcontrata trabajo, es responsable de la compensación de los empleados del subcontratista y debe asegurarla, a menos que el subcontratista la haya obtenido; según la (1)(d), el contratista puede cobrarle al subcontratista los beneficios pagados más intereses."
+  },
+  "FLF22": {
+   "q": "Un contratista con licencia de Florida se declara sin oposición (no contest) a un delito que no tiene relación con la construcción. Según el capítulo 455, ¿qué debe hacer el titular de la licencia?",
+   "o": [
+    "Reportarlo por escrito a la junta dentro de 30 días",
+    "Reportarlo solo al renovar la licencia",
+    "Reportarlo solo si el delito tiene relación con la contratación",
+    "Reportarlo por teléfono dentro de 10 días"
+   ],
+   "e": "Según la s. 455.227(1)(t), no reportar por escrito a la junta dentro de 30 días una condena, una determinación de culpabilidad (finding of guilt) o una declaración de culpable o de nolo contendere por cualquier delito en cualquier jurisdicción, haya o no adjudicación (adjudication), es causa de sanción disciplinaria. Esta obligación no se limita a los delitos relacionados con la práctica."
+  }
+ }
+}

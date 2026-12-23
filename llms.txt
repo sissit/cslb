@@ -39,6 +39,7 @@ The California section is at https://constructionexam.org/ca/; every page there 
 - [Arizona Statutes and Rules Exam (SRE) practice](https://constructionexam.org/az/statutes-rules.html): 97 questions on Arizona contractor law with sources, 50-question timed mock (our format)
 - [Georgia Business and Law practice](https://constructionexam.org/ga/business-law.html): all 9 areas, 50-question timed mock, Georgia statutes and Board rules checked
 - [North Carolina Business and Law practice](https://constructionexam.org/nc/business-law.html): all 5 areas, 40-question timed mock, NC statutes and Board rules checked
+- [Florida Business and Finance practice](https://constructionexam.org/fl/business-finance.html): all 6 outline areas, 120-question timed mock, Florida statutes, IRS and OSHA rules checked
 
 ## About
 

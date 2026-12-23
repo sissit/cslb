@@ -1,0 +1,1757 @@
+[
+ {
+  "id": "FLA01",
+  "t": 1,
+  "q": "Maria runs her drywall business as a sole proprietorship. A customer wins a $180,000 judgment against the business, which has only $40,000 in business assets. What happens to the unpaid balance?",
+  "o": [
+   "Maria is personally liable, and her own assets can be used to pay it",
+   "The judgment is limited to the $40,000 of business assets",
+   "The unpaid balance is discharged because the business is insolvent",
+   "The state recovery fund automatically pays the remaining balance of the judgment"
+  ],
+  "e": "A sole proprietorship is not a separate legal entity, so the owner has unlimited personal liability for business debts and judgments. Personal assets can be reached for any amount the business cannot pay.",
+  "r": "Common practice (business entities)"
+ },
+ {
+  "id": "FLA02",
+  "t": 1,
+  "q": "Two contractors form a general partnership with no written agreement. One partner signs a $60,000 equipment lease in the partnership's name and then disappears. Who is liable to the leasing company?",
+  "o": [
+   "The partnership and each partner, including the one who did not sign",
+   "Only the partner who signed the lease, because the other did not consent",
+   "Only the partnership's assets, never the partners personally",
+   "No one, because a partnership needs a written agreement to bind it"
+  ],
+  "e": "In a general partnership each partner is an agent of the firm, and general partners are personally liable (jointly) for partnership obligations. A written agreement is not required to form a general partnership.",
+  "r": "Common practice (business entities)"
+ },
+ {
+  "id": "FLA03",
+  "t": 1,
+  "q": "A contractor forms a single-member LLC and files no entity classification election with the IRS. How is the LLC treated for federal income tax purposes by default?",
+  "o": [
+   "As an entity disregarded as separate from its owner",
+   "As a C corporation taxed at the entity level",
+   "As a partnership filing its own annual partnership information return",
+   "As an S corporation with pass-through income"
+  ],
+  "e": "By default the IRS treats a one-member LLC as a disregarded entity for income tax (it is still separate for employment and certain excise taxes). A multi-member LLC defaults to partnership; Form 8832 can elect corporate treatment.",
+  "r": "IRS: Limited Liability Company (LLC) page"
+ },
+ {
+  "id": "FLA04",
+  "t": 1,
+  "q": "Three owners of a roofing LLC want it taxed as an S corporation so profits pass through to them. Which requirement must the company meet to keep S corporation status?",
+  "o": [
+   "It may have only one class of stock",
+   "It must have at least 100 shareholders",
+   "It may have a partnership as a shareholder",
+   "It must pay federal income tax at the entity level"
+  ],
+  "e": "An S corporation may have no more than 100 shareholders, only allowable shareholders (individuals, certain trusts and estates — not partnerships or corporations), and only one class of stock; income, losses, deductions and credits pass through to shareholders. The election is made on Form 2553.",
+  "r": "IRS: S Corporations page"
+ },
+ {
+  "id": "FLA05",
+  "t": 1,
+  "q": "A C corporation earns a profit, pays corporate income tax, and then pays the after-tax profit to its shareholders as dividends. What is this tax result usually called?",
+  "o": [
+   "Double taxation",
+   "Pass-through taxation",
+   "Self-employment taxation",
+   "Disregarded-entity taxation"
+  ],
+  "e": "A C corporation is taxed on its own income, and shareholders are taxed again on dividends paid from after-tax profits — commonly called double taxation. Pass-through treatment applies to S corporations, partnerships and disregarded LLCs.",
+  "r": "Common practice (business entities)"
+ },
+ {
+  "id": "FLA06",
+  "t": 1,
+  "q": "A new contractor is preparing a business plan to show a bank when applying for a line of credit. Which section would the lender rely on most to judge whether the business can repay the loan?",
+  "o": [
+   "Projected cash flow and financial statements",
+   "Company history, mission statement, and the owner's biography",
+   "Organizational chart and job descriptions",
+   "Marketing slogan and logo design"
+  ],
+  "e": "Lenders look first at the financial section of a business plan — projected cash flow, income statement and balance sheet — to judge repayment ability. Other sections support the plan but do not show repayment capacity.",
+  "r": "Common practice (business planning)"
+ },
+ {
+  "id": "FLA07",
+  "t": 1,
+  "q": "A contractor is building a new warehouse. A windstorm damages the partly built structure and stored materials on site before completion. Which type of insurance is designed to cover this loss?",
+  "o": [
+   "Builder's risk insurance",
+   "Commercial general liability insurance",
+   "Workers' compensation insurance",
+   "Commercial auto insurance"
+  ],
+  "e": "Builder's risk is property insurance on a structure under construction and materials on site. General liability covers injury or damage to third parties, workers' compensation covers employee injuries, and auto covers vehicles.",
+  "r": "Common practice (insurance types)"
+ },
+ {
+  "id": "FLA08",
+  "t": 1,
+  "q": "An applicant for a Florida certified general contractor license must show insurance coverage. What minimum public liability and property damage coverage does the CILB require for general and building contractors?",
+  "o": [
+   "$300,000 liability and $50,000 property damage",
+   "$100,000 liability and $25,000 property damage",
+   "$500,000 liability and $100,000 property damage",
+   "$1,000,000 liability and $300,000 property damage"
+  ],
+  "e": "Section 489.115(5)(a) requires an affidavit of public liability and property damage insurance in amounts set by board rule. Rule 61G4-15.003(2)(h) sets $300,000 liability and $50,000 property damage for general and building contractors; residential and the other listed categories need $100,000 and $25,000.",
+  "r": "Fla. Stat. 489.115(5)(a); Rule 61G4-15.003(2)(h), F.A.C."
+ },
+ {
+  "id": "FLA09",
+  "t": 1,
+  "q": "A contractor licensed by the state on the basis of passing a local county's competency exam wants to bid a job in another county. Under Florida Statutes, what limits this contractor?",
+  "o": [
+   "As a registered contractor, it may work only where registered",
+   "As a certified contractor, it may work in any county statewide",
+   "As a registered contractor, it may work anywhere after notifying the state",
+   "As a certified contractor, it must also pass each county's competency exam"
+  ],
+  "e": "A registered contractor has registered with the department based on local competency and may contract only in the jurisdictions where registered. A certified contractor holds a state certificate of competency and may contract statewide.",
+  "r": "Fla. Stat. 489.105(8), (10)"
+ },
+ {
+  "id": "FLA10",
+  "t": 1,
+  "q": "An individual holds a Florida certified building contractor license and forms a corporation to do contracting under the corporation's name. Under Florida law, what must happen before the corporation may contract?",
+  "o": [
+   "The licensee must apply to qualify the corporation as its qualifying agent",
+   "The corporation must pass the Business and Finance examination itself",
+   "The corporation needs only a local business tax receipt issued in its own name",
+   "The licensee must transfer the personal license to the corporation"
+  ],
+  "e": "Under s. 489.119(2), a business organization (or a business using a name other than the licensee's legal name) contracts through a licensee who applies for certification or registration as its qualifying agent; the application lists officers, partners or members and any fictitious name.",
+  "r": "Fla. Stat. 489.119(2)"
+ },
+ {
+  "id": "FLA11",
+  "t": 1,
+  "q": "A Florida contracting corporation's only qualifying agent quits. The corporation notifies the department. How long does the corporation have to obtain a new qualifying agent?",
+  "o": [
+   "60 days from the end of the agent's affiliation",
+   "30 days from the end of the agent's affiliation",
+   "90 days from the date the department is notified",
+   "120 days from the date the department is notified"
+  ],
+  "e": "Under s. 489.119(3)(a), if the departing agent was the only certified or registered contractor, the business has 60 days from termination of the affiliation to employ another, and it may not engage in contracting in the meantime unless a temporary certificate is issued.",
+  "r": "Fla. Stat. 489.119(3)(a)"
+ },
+ {
+  "id": "FLA12",
+  "t": 1,
+  "q": "A Florida contracting company has a board-approved financially responsible officer (FRO) and one primary qualifying agent. How does s. 489.1195 divide their duties?",
+  "o": [
+   "The FRO handles financial matters; the qualifying agent handles construction",
+   "The qualifying agent handles both finances and construction; the FRO only signs",
+   "The FRO handles construction; the qualifying agent handles financial matters",
+   "Both share all field work, but neither is responsible for finances"
+  ],
+  "e": "Under s. 489.1195(1), a financially responsible officer is responsible for all financial aspects of the business, and where an FRO is designated the primary qualifying agent is responsible for all construction activities. An FRO may not also be the primary qualifying agent.",
+  "r": "Fla. Stat. 489.1195(1)(b)-(c)"
+ },
+ {
+  "id": "FLA13",
+  "t": 1,
+  "q": "An unlicensed handyman in Florida is asked to do several small repair jobs. Under the minor-work exemption, the aggregate contract price for labor, materials, and all other items must be below what amount?",
+  "o": [
+   "$2,500",
+   "$1,000",
+   "$5,000",
+   "$7,500"
+  ],
+  "e": "Under s. 489.103(9), work that is casual, minor or inconsequential is exempt when the aggregate contract price for labor, materials and all other items is less than $2,500; it may not be part of a larger project, split up, or advertised as contracting.",
+  "r": "Fla. Stat. 489.103(9)"
+ },
+ {
+  "id": "FLA14",
+  "t": 1,
+  "q": "A Georgia general contractor has held an active Georgia license for 12 years and applies for a Florida general contractor certificate by endorsement on that basis. What additional course must the applicant complete?",
+  "o": [
+   "A 2-hour Florida Building Code course that includes wind mitigation",
+   "A 14-hour financial responsibility and financial stability course approved by the board",
+   "A 7-hour workers' compensation and safety course",
+   "A 40-hour OSHA construction safety course"
+  ],
+  "e": "Under s. 489.115(3)(d), an applicant with at least 10 years of valid out-of-state licensure may be certified by endorsement; Division I and roofing applicants must complete a 2-hour Florida Building Code course that includes wind mitigation (may be online).",
+  "r": "Fla. Stat. 489.115(3)(d)"
+ },
+ {
+  "id": "FLA15",
+  "t": 1,
+  "q": "An applicant for Florida contractor certification submits a credit report showing a FICO score of 640. Under the CILB's financial stability rule, what must the applicant do to meet the requirement?",
+  "o": [
+   "Complete a 14-hour board-approved financial responsibility course",
+   "Show a $20,000 minimum net worth on audited statements",
+   "Obtain a letter of bondability from a surety for $50,000",
+   "Submit a second credit report showing a score of at least 600"
+  ],
+  "e": "Section 489.115(5)(b) requires a credit report showing financial responsibility. Under Rule 61G4-15.006(2), an applicant who cannot show a FICO-derived score of 660 or higher meets the financial stability requirement by completing a 14-hour financial responsibility course approved by the board. A score of 640 is below 660, so the course is required. (A separate rule, 61G4-15.0021(2), requires a $100,000 bond or letter of credit when a business organization uses a financially responsible officer.)",
+  "r": "Fla. Stat. 489.115(5)(b); Rule 61G4-15.006(2), F.A.C."
+ },
+ {
+  "id": "FLB01",
+  "t": 2,
+  "q": "A lumber supplier that has no contract with the owner first delivers materials to a Florida residential job on Tuesday, October 12, 2027. The owner has not made final payment. Counting from the day after first delivery, what is the last day the supplier can serve its notice to owner?",
+  "o": [
+   "Monday, November 29, 2027",
+   "Friday, November 26, 2027",
+   "Thursday, November 25, 2027",
+   "Thursday, November 11, 2027"
+  ],
+  "e": "A non-privity lienor must serve the notice to owner before or within 45 days after it starts furnishing. October 12 + 45 days = Friday, November 26, 2027, the Friday after Thanksgiving, which is a holiday listed in s.110.117(1). Under s.713.011 the period runs to the next business day: Monday, November 29, 2027.",
+  "r": "Fla. Stat. 713.06(2)(a); 713.011(1); 110.117(1)(h)"
+ },
+ {
+  "id": "FLB02",
+  "t": 2,
+  "q": "A subcontractor last furnished labor and materials on a Florida project on Monday, March 1, 2027. The contract was not terminated. Under the Florida lien law, what is the last day it can record its claim of lien?",
+  "o": [
+   "Tuesday, June 1, 2027",
+   "Monday, May 31, 2027",
+   "Friday, May 28, 2027",
+   "Wednesday, March 31, 2027"
+  ],
+  "e": "A claim of lien must be recorded no later than 90 days after final furnishing. March 1 + 90 days = Sunday, May 30, 2027; Monday, May 31 is Memorial Day, a holiday listed in s.110.117(1). Under s.713.011 the deadline moves to the next business day, Tuesday, June 1, 2027.",
+  "r": "Fla. Stat. 713.08(5); 713.011(1)"
+ },
+ {
+  "id": "FLB03",
+  "t": 2,
+  "q": "An owner records a Notice of Contest of Lien, and the clerk serves it on the lienor on Tuesday, June 1, 2027. What is the last day the lienor can file suit to enforce the lien before it is extinguished?",
+  "o": [
+   "Monday, August 2, 2027",
+   "Saturday, July 31, 2027",
+   "Friday, July 30, 2027",
+   "Thursday, June 1, 2028"
+  ],
+  "e": "After a notice of contest is recorded, the clerk serves it on the lienor, and the lienor has 60 days from the date of service to sue or the lien is extinguished. June 1 + 60 days = Saturday, July 31, 2027. Under s.713.011 a period ending on a Saturday, Sunday or s.110.117(1) holiday runs to the end of the next business day: Monday, August 2, 2027.",
+  "r": "Fla. Stat. 713.22(2); 713.011(1)"
+ },
+ {
+  "id": "FLB04",
+  "t": 2,
+  "q": "A Florida claim of lien was recorded, and the owner has not recorded a notice of contest or filed any other challenge. Unless an action to enforce it is started first, how long does the lien remain in effect?",
+  "o": [
+   "1 year after the claim of lien is recorded",
+   "90 days after the claim of lien is recorded",
+   "2 years after the date of final furnishing",
+   "Until the notice of commencement expires"
+  ],
+  "e": "A lien does not continue longer than 1 year after the claim of lien has been recorded unless an action to enforce it is commenced within that time (or an amended claim shows a later final-furnishing date).",
+  "r": "Fla. Stat. 713.22(1)"
+ },
+ {
+  "id": "FLB05",
+  "t": 2,
+  "q": "A Florida lienor records its claim of lien. To avoid having the claim become voidable for late service, when should it be served on the owner?",
+  "o": [
+   "Before recording or within 15 days after recording",
+   "Within 45 days after recording the claim of lien",
+   "Within 90 days after recording the claim of lien",
+   "Only after the owner has made final payment"
+  ],
+  "e": "The claim of lien must be served on the owner; if it is not served before recording or within 15 days after recording, the claim is voidable to the extent the failure or delay prejudiced a person entitled to rely on the service.",
+  "r": "Fla. Stat. 713.08(4)(c)"
+ },
+ {
+  "id": "FLB06",
+  "t": 2,
+  "q": "An owner records a notice of commencement, but a financing delay keeps work from actually starting. Under Florida law, what happens if the improvement is not actually commenced within 90 days after recording?",
+  "o": [
+   "The notice of commencement becomes void",
+   "The notice is automatically extended for 1 year",
+   "The contractor must record a new notice of commencement",
+   "The building permit is revoked by the issuing authority"
+  ],
+  "e": "If the improvement described in the notice of commencement is not actually commenced within 90 days after recording, the notice is void and of no further effect.",
+  "r": "Fla. Stat. 713.13(2)"
+ },
+ {
+  "id": "FLB07",
+  "t": 2,
+  "q": "A Florida project runs longer than planned, and the owner's notice of commencement expires before the job is finished. The owner keeps making progress payments without recording a new notice. How does the lien law treat those later payments?",
+  "o": [
+   "As improper payments that may leave the owner paying twice",
+   "As proper payments because the permit is still active",
+   "As proper payments if the contractor signs a partial release",
+   "As improper only if they exceed 10 percent of the contract price"
+  ],
+  "e": "Payments made by the owner after the notice of commencement expires are considered improper payments; the statutory warning states this can result in paying twice for improvements. The owner should record a new or amended notice before continuing payments.",
+  "r": "Fla. Stat. 713.13(1)(c)"
+ },
+ {
+  "id": "FLB08",
+  "t": 2,
+  "q": "For which of these Florida building permits must the applicant file a copy of the recorded notice of commencement with the issuing authority before the first inspection?",
+  "o": [
+   "A $6,500 direct contract to repair a roof",
+   "A $14,000 replacement of an existing A/C system",
+   "A $4,800 direct contract to build a wood fence",
+   "A $3,900 direct contract to replace a water heater"
+  ],
+  "e": "A copy of the recorded notice of commencement must be filed before the first inspection when the direct contract is greater than $5,000. Direct contracts to repair or replace an existing heating or air-conditioning system for less than $15,000 are excluded, so only the $6,500 roof repair requires it.",
+  "r": "Fla. Stat. 713.135(1)"
+ },
+ {
+  "id": "FLB09",
+  "t": 2,
+  "q": "A Florida homeowner hires a contractor to install a new entry door for a direct contract price of $2,400. Apart from s.713.05, how does Part I of Chapter 713 (the Construction Lien Law) apply to this job?",
+  "o": [
+   "The improvement is exempt from the rest of Part I",
+   "Only the notice of commencement rules apply",
+   "All of Part I applies, because every improvement is covered",
+   "Only the notice-to-owner rules apply"
+  ],
+  "e": "Any improvement for which the direct contract price is $2,500 or less is exempt from all provisions of Part I except s.713.05.",
+  "r": "Fla. Stat. 713.02(5)"
+ },
+ {
+  "id": "FLB10",
+  "t": 2,
+  "q": "Which of these direct contracts must include Florida's mandatory lien-law disclosure that begins \"ACCORDING TO FLORIDA'S CONSTRUCTION LIEN LAW\"?",
+  "o": [
+   "An $18,000 kitchen remodel for the owner of a duplex",
+   "A $2,200 repair for the owner of a single-family home",
+   "A $40,000 lobby remodel for a 12-unit apartment owner",
+   "A $25,000 addition where the owner is a licensed contractor"
+  ],
+  "e": "The notice is required in direct contracts greater than $2,500 for improvements to single or multiple family dwellings up to and including four units, in at least 12-point capitalized boldface type, signed and dated by the owner. It does not apply where the owner is a contractor licensed under ch. 489.",
+  "r": "Fla. Stat. 713.015(1),(2)(c)"
+ },
+ {
+  "id": "FLB11",
+  "t": 2,
+  "q": "A Florida general contractor plans to sue to enforce its lien against the owner. Under the lien law, when must it deliver its final payment affidavit to the owner?",
+  "o": [
+   "At least 5 days before starting the lawsuit",
+   "At least 30 days before starting the lawsuit",
+   "Within 15 days after recording its claim of lien",
+   "Within 45 days after final furnishing"
+  ],
+  "e": "When final payment is due, the contractor must give the owner an affidavit listing any lienors who timely served notice and remain unpaid, and must deliver it at least 5 days before instituting an action to enforce its lien.",
+  "r": "Fla. Stat. 713.06(3)(d)1."
+ },
+ {
+  "id": "FLB12",
+  "t": 2,
+  "q": "A Florida owner intends to pay a sub-subcontractor directly instead of paying through the general contractor. The contractor has not consented in writing. What must the owner do first?",
+  "o": [
+   "Give the contractor at least 10 days' written notice",
+   "Obtain a court order approving the direct payment",
+   "Record an amended notice of commencement naming the sub-subcontractor",
+   "Give the contractor at least 3 days' verbal notice"
+  ],
+  "e": "Unless the contractor consents in writing, before paying any lienor other than the contractor or a laborer the owner must give the contractor at least 10 days' written notice stating the intended payment and the amount to each lienor.",
+  "r": "Fla. Stat. 713.06(3)(g)"
+ },
+ {
+  "id": "FLB13",
+  "t": 2,
+  "q": "The remaining contract balance on a Florida job is not enough to pay every lienor in full. In what order does the lien law distribute the money?",
+  "o": [
+   "Laborers, then other lienors, then the contractor",
+   "The contractor, then laborers, then other lienors",
+   "Other lienors, then laborers, then the contractor",
+   "All lienors and the contractor share pro rata"
+  ],
+  "e": "Liens are paid in this order of priority: laborers first, then all persons other than the contractor, then the contractor. A full class is paid before the next class; within a class shortfalls are shared pro rata.",
+  "r": "Fla. Stat. 713.06(4)(a)-(b)"
+ },
+ {
+  "id": "FLB14",
+  "t": 2,
+  "q": "On a Florida project, which of these lienors is exempt from serving a notice to owner to preserve its lien rights?",
+  "o": [
+   "A laborer employed by a subcontractor",
+   "A sub-subcontractor hired by a subcontractor",
+   "A supplier selling materials to a subcontractor",
+   "An equipment rental firm leasing to a subcontractor"
+  ],
+  "e": "The notice-to-owner requirement in s.713.06(2)(a) applies to lienors who are not in privity with the owner, except laborers.",
+  "r": "Fla. Stat. 713.06(2)(a)"
+ },
+ {
+  "id": "FLB15",
+  "t": 2,
+  "q": "A Florida subcontractor performs roofing work without holding the roofing contractor license required by Chapter 489 and is not paid. What lien rights does it have against the property?",
+  "o": [
+   "It has no lien rights for that work",
+   "It has lien rights only for its materials",
+   "It has full lien rights after a 30-day cure period",
+   "It has lien rights if it serves notice within 45 days"
+  ],
+  "e": "No lien exists in favor of any contractor, subcontractor, or sub-subcontractor who is unlicensed as described in s.489.128 or s.489.532.",
+  "r": "Fla. Stat. 713.02(7)"
+ },
+ {
+  "id": "FLB16",
+  "t": 2,
+  "q": "A private Florida owner pays a contractor's proper payment request late. Under the Construction Contract Prompt Payment Act, what interest applies to the late amount?",
+  "o": [
+   "The s.55.03 judgment rate plus 12% per year, from the 14th day after due",
+   "A flat 2% per month, starting on the due date",
+   "The contract rate or 18% per year, whichever is lower, from the date the request was received",
+   "The s.55.03 judgment rate alone, starting 30 days after due"
+  ],
+  "e": "Late payments bear interest at the rate in s.55.03 plus an additional 12 percent per annum, computed beginning on the 14th day after payment is due.",
+  "r": "Fla. Stat. 715.12(5)(a)"
+ },
+ {
+  "id": "FLB17",
+  "t": 2,
+  "q": "Under Florida's Construction Contract Prompt Payment Act, an owner receives a payment request that it believes is defective. What must it do to avoid owing interest on the full request?",
+  "o": [
+   "Return the request within 14 days with the reasons in writing",
+   "Pay 90 percent and dispute the rest within 30 days",
+   "Return the request within 30 days without explanation",
+   "Notify the contractor orally within 7 business days"
+  ],
+  "e": "If a payment request is defective, the obligor has 14 days to return it to the obligee with the reasons stated in writing; interest then runs from the 14th day after a corrected request is submitted.",
+  "r": "Fla. Stat. 715.12(5)(b)"
+ },
+ {
+  "id": "FLB18",
+  "t": 2,
+  "q": "A Florida county contracts for a $1.8 million building. A contractor's progress payment request is for $240,000. What is the most the county may withhold as retainage from this payment?",
+  "o": [
+   "$12,000",
+   "$24,000",
+   "$6,000",
+   "$18,000"
+  ],
+  "e": "For local government construction contracts over $200,000, retainage may not exceed 5 percent of each progress payment: $240,000 × 0.05 = $12,000.",
+  "r": "Fla. Stat. 218.735(8)(a),(f)"
+ },
+ {
+  "id": "FLB19",
+  "t": 2,
+  "q": "A Florida city pays a $60,000 undisputed progress payment late, and the contract sets no interest rate. Under the Local Government Prompt Payment Act, how much interest accrues for each month the payment is overdue?",
+  "o": [
+   "$1,200",
+   "$600",
+   "$900",
+   "$3,000"
+  ],
+  "e": "Overdue payments bear interest at 2 percent per month or the contract rate, whichever is greater. With no contract rate: $60,000 × 0.02 = $1,200 per month.",
+  "r": "Fla. Stat. 218.735(9)"
+ },
+ {
+  "id": "FLB20",
+  "t": 2,
+  "q": "An estimate totals $480,000 in direct and indirect job costs. The contractor wants a 20% gross margin on the selling price. What bid price should it submit?",
+  "o": [
+   "$600,000",
+   "$576,000",
+   "$384,000",
+   "$580,000"
+  ],
+  "e": "Margin is a percentage of the selling price: price = cost ÷ (1 − margin) = $480,000 ÷ 0.80 = $600,000. Adding a 20% markup on cost ($576,000) would give only a 16.7% margin.",
+  "r": "Common practice (markup vs. margin)"
+ },
+ {
+  "id": "FLB21",
+  "t": 2,
+  "q": "A contractor expects $3,000,000 of direct job costs this year and has $360,000 of annual overhead. It applies overhead as a percentage of direct cost and adds 8% profit on cost plus overhead. What is the bid on a job with $250,000 of direct cost?",
+  "o": [
+   "$302,400",
+   "$300,000",
+   "$290,000",
+   "$297,000"
+  ],
+  "e": "Overhead rate = $360,000 ÷ $3,000,000 = 12%. Overhead = $250,000 × 0.12 = $30,000. Bid = ($250,000 + $30,000) × 1.08 = $302,400.",
+  "r": "Common practice (overhead recovery in bids)"
+ },
+ {
+  "id": "FLB22",
+  "t": 2,
+  "q": "A unit-price contract lists excavation at $14.50 per cubic yard with an estimated quantity of 1,850 cy. The measured quantity actually excavated is 2,140 cy, and the contract has no unit-price adjustment clause. How much is the contractor paid for excavation?",
+  "o": [
+   "$31,030",
+   "$26,825",
+   "$29,500",
+   "$4,205"
+  ],
+  "e": "Under a unit-price contract, payment is based on the actual measured quantity times the bid unit price: 2,140 × $14.50 = $31,030.",
+  "r": "Common practice (unit-price contracts)"
+ },
+ {
+  "id": "FLB23",
+  "t": 2,
+  "q": "An estimator prices 2,400 sq ft of wall framing at 0.045 labor-hours per sq ft. The base wage is $38.00 per hour and labor burden (payroll taxes, insurance, benefits) adds 32%. What is the estimated labor cost?",
+  "o": [
+   "$5,417.28",
+   "$4,104.00",
+   "$5,200.00",
+   "$3,283.20"
+  ],
+  "e": "Labor-hours = 2,400 × 0.045 = 108 hours. Cost = 108 × $38.00 × 1.32 = $5,417.28.",
+  "r": "Common practice (labor estimating)"
+ },
+ {
+  "id": "FLB24",
+  "t": 2,
+  "q": "Supplier A quotes $42,500 FOB jobsite, freight included. Supplier B quotes $40,900 FOB shipping point, and freight to the jobsite will cost $1,850. Ignoring other terms, which quote has the lower delivered cost?",
+  "o": [
+   "Supplier A, by $250",
+   "Supplier B, by $1,600",
+   "Supplier B, by $250",
+   "Supplier A, by $1,850"
+  ],
+  "e": "Under FOB shipping point the buyer pays freight: $40,900 + $1,850 = $42,750. Supplier A's delivered price is $42,500, which is $250 lower.",
+  "r": "Common practice (purchasing, FOB terms)"
+ },
+ {
+  "id": "FLB25",
+  "t": 2,
+  "q": "A materials invoice for $18,400 carries terms of 2/10, net 30 and is paid on day 8. How much should the contractor pay?",
+  "o": [
+   "$18,032",
+   "$18,400",
+   "$16,560",
+   "$18,368"
+  ],
+  "e": "Paying within 10 days earns the 2% discount: $18,400 × 0.98 = $18,032.",
+  "r": "Common practice (cash discounts)"
+ },
+ {
+  "id": "FLB26",
+  "t": 2,
+  "q": "A contract is $1,200,000 plus $60,000 of approved change orders. Work completed to date is $756,000 and suitably stored materials are $44,000. Retainage is 10%, and previous payments total $540,000. What is the current payment due?",
+  "o": [
+   "$180,000",
+   "$260,000",
+   "$140,400",
+   "$220,000"
+  ],
+  "e": "Total earned = $756,000 + $44,000 = $800,000. Less 10% retainage ($80,000) = $720,000. Less previous payments $540,000 = $180,000. The contract sum only matters for percent complete.",
+  "r": "Common practice (progress payment applications)"
+ },
+ {
+  "id": "FLB27",
+  "t": 2,
+  "q": "A contract sets liquidated damages of $750 per calendar day. The project finishes 23 days after the original completion date, and the owner granted a 5-day time extension for a weather delay. How much in liquidated damages may the owner assess?",
+  "o": [
+   "$13,500",
+   "$17,250",
+   "$3,750",
+   "$21,000"
+  ],
+  "e": "Only unexcused delay counts: 23 − 5 = 18 days × $750 = $13,500.",
+  "r": "Common practice (liquidated damages)"
+ },
+ {
+  "id": "FLB28",
+  "t": 2,
+  "q": "Why do courts usually enforce a liquidated damages clause in a construction contract?",
+  "o": [
+   "It is a reasonable estimate of hard-to-measure delay losses",
+   "It lets the owner punish the contractor for any lateness",
+   "It replaces the need to show the project was late",
+   "It gives the owner a bonus in addition to actual damages"
+  ],
+  "e": "Liquidated damages are generally enforceable when actual delay damages are difficult to estimate at signing and the amount is a reasonable forecast of them; a clause that operates as a penalty is generally not enforced.",
+  "r": "General contract law (liquidated damages)"
+ },
+ {
+  "id": "FLB29",
+  "t": 2,
+  "q": "A contractor's workers' compensation rate for its main class code is $6.40 per $100 of payroll. Annual payroll in that class is $850,000, and its experience modification factor is 0.88. What is the modified premium for that class?",
+  "o": [
+   "$47,872",
+   "$54,400",
+   "$61,818",
+   "$5,440"
+  ],
+  "e": "Manual premium = $850,000 ÷ 100 × $6.40 = $54,400. Modified premium = $54,400 × 0.88 = $47,872.",
+  "r": "Common practice (workers' compensation premium)"
+ },
+ {
+  "id": "FLB30",
+  "t": 2,
+  "q": "A general contractor collects a certificate of insurance from each subcontractor before work starts. What does a standard certificate of insurance actually do?",
+  "o": [
+   "It provides information about coverage but does not change the policy",
+   "It adds the general contractor as an insured on the policy",
+   "It guarantees that the insurer cannot cancel or reduce the policy while the job is underway",
+   "It extends coverage to the general contractor's own employees"
+  ],
+  "e": "A certificate of insurance is evidence of coverage issued for information only; it does not amend, extend, or alter the policy. Additional-insured status or a waiver of subrogation requires an endorsement to the policy, so the GC should also obtain the endorsements and track expiration dates.",
+  "r": "Common practice (insurance certificates)"
+ },
+ {
+  "id": "FLB31",
+  "t": 2,
+  "q": "During construction, the owner and contractor sign a document that adds a canopy and increases the contract sum by $38,000 and the contract time by 6 days. What is this document?",
+  "o": [
+   "A change order",
+   "A construction change directive",
+   "A request for information",
+   "A field order for minor changes"
+  ],
+  "e": "A change order is a written instrument signed by the owner and the contractor (and usually the architect) agreeing to a change in the work and any adjustment to the contract sum and time. A directive is used when the parties have not agreed on the adjustment.",
+  "r": "Common practice (change orders)"
+ },
+ {
+  "id": "FLB32",
+  "t": 2,
+  "q": "A contract requires the contractor to give written notice of any claim for extra time within 21 days after the event. The contractor waits 75 days before giving notice of a delay. What is the main risk?",
+  "o": [
+   "The claim may be waived for failure to give timely notice",
+   "The owner must grant the time but pay no money",
+   "The claim automatically converts to a change order",
+   "The 21-day limit is unenforceable in all contracts"
+  ],
+  "e": "Notice provisions are generally enforced; missing a contractual notice deadline can bar or waive the claim, so contractors track notice periods and give written notice promptly.",
+  "r": "General contract law (notice of claims)"
+ },
+ {
+  "id": "FLB33",
+  "t": 2,
+  "q": "A subcontract requires the sub to indemnify the GC for injury claims arising from the sub's work, but only to the extent caused by the sub's negligence. What type of indemnity clause is this?",
+  "o": [
+   "Limited (comparative) form",
+   "Broad form",
+   "Intermediate (partial fault) form",
+   "Unlimited form"
+  ],
+  "e": "A limited-form clause makes the indemnitor responsible only for its own share of fault. Broad form covers losses even when the indemnitee is solely at fault, and intermediate form covers losses when the indemnitee is partly at fault. Many states restrict broad-form clauses.",
+  "r": "Common practice (indemnity clause types)"
+ },
+ {
+  "id": "FLB34",
+  "t": 2,
+  "q": "An owner ends a contract for its own convenience while the contractor is not in default. Under a typical termination-for-convenience clause, what is the contractor usually entitled to?",
+  "o": [
+   "Payment for work done and related costs, plus allowed overhead and profit on that work",
+   "The full remaining contract balance, including the profit it would have earned on unperformed work",
+   "Nothing beyond the last approved progress payment",
+   "Liquidated damages for each day remaining in the schedule"
+  ],
+  "e": "Termination for convenience clauses commonly pay for work performed, costs incurred because of termination, and reasonable overhead and profit on the work performed, but not anticipated profit on work not performed.",
+  "r": "General contract law (termination for convenience)"
+ },
+ {
+  "id": "FLB35",
+  "t": 2,
+  "q": "Before a crew begins a new task with unusual hazards, the superintendent breaks the task into steps, identifies the hazards in each step, and sets controls. What is this safety-program practice called?",
+  "o": [
+   "A job hazard analysis",
+   "A toolbox talk",
+   "An incident investigation",
+   "A safety audit"
+  ],
+  "e": "A job (or activity) hazard analysis reviews each step of a task to identify hazards and select controls before work starts. Toolbox talks are short training meetings; incident investigations happen after an event.",
+  "r": "Common practice (safety programs); OSHA job hazard analysis guidance"
+ },
+ {
+  "id": "FLC01",
+  "t": 3,
+  "q": "Activities and durations (days): A 4 (starts the project); B 6 and C 3 (each follow A); D 5 (follows B); E 7 (follows C); F 2 (follows D and E). What is the total project duration?",
+  "o": [
+   "17 days",
+   "16 days",
+   "27 days",
+   "15 days"
+  ],
+  "e": "Path A-B-D-F = 4 + 6 + 5 + 2 = 17 days; path A-C-E-F = 4 + 3 + 7 + 2 = 16 days. The longest path (critical path) sets the duration: 17 days.",
+  "r": "Common practice (CPM scheduling)"
+ },
+ {
+  "id": "FLC02",
+  "t": 3,
+  "q": "Activities and durations (days): A 4 (starts the project); B 6 and C 3 (each follow A); D 5 (follows B); E 7 (follows C); F 2 (follows D and E). What is the total float of activity C?",
+  "o": [
+   "1 day",
+   "0 days",
+   "3 days",
+   "2 days"
+  ],
+  "e": "Critical path A-B-D-F = 17 days. C: ES 4, EF 7. Backward pass: F LS 15, E LF 15 so LS 8, C LF 8 so LS 5. Total float = LS − ES = 5 − 4 = 1 day.",
+  "r": "Common practice (CPM float)"
+ },
+ {
+  "id": "FLC03",
+  "t": 3,
+  "q": "Activities and durations (days): A 4 (starts the project); B 6 and C 3 (each follow A); D 5 (follows B); E 7 (follows C); F 2 (follows D and E). What is the free float of activity C?",
+  "o": [
+   "0 days",
+   "1 day",
+   "2 days",
+   "3 days"
+  ],
+  "e": "Free float = earliest ES of successors − EF. C finishes early at day 7, and its successor E has an early start of day 7, so free float = 7 − 7 = 0. Its 1 day of total float is shared with E.",
+  "r": "Common practice (CPM free float)"
+ },
+ {
+  "id": "FLC04",
+  "t": 3,
+  "q": "A critical activity has a normal duration of 10 days at a cost of $20,000. It can be crashed to 7 days at a cost of $29,000. What is its crash cost per day?",
+  "o": [
+   "$3,000 per day",
+   "$2,900 per day",
+   "$9,000 per day",
+   "$4,143 per day"
+  ],
+  "e": "Cost slope = (crash cost − normal cost) ÷ (normal time − crash time) = ($29,000 − $20,000) ÷ (10 − 7) = $3,000 per day saved.",
+  "r": "Common practice (schedule crashing)"
+ },
+ {
+  "id": "FLC05",
+  "t": 3,
+  "q": "An employee is hurt on a Florida jobsite, and the injury is recordable on the OSHA 300 Log. How long does the employer have to record it on the 300 Log and the 301 Incident Report?",
+  "o": [
+   "Within 7 calendar days of receiving information about the case",
+   "Within 24 hours of the incident",
+   "Within 30 calendar days of the incident or the first day away from work",
+   "By February 1 of the following year"
+  ],
+  "e": "Each recordable injury or illness must be entered on the OSHA 300 Log and 301 Incident Report (or equivalent) within seven calendar days of receiving information that a recordable case occurred.",
+  "r": "29 CFR 1904.29(b)(3)"
+ },
+ {
+  "id": "FLC06",
+  "t": 3,
+  "q": "A contractor with 45 employees keeps OSHA injury records. When must it post the OSHA 300A annual summary for the past calendar year?",
+  "o": [
+   "From February 1 through April 30",
+   "From January 1 through March 31",
+   "From March 2 through June 30",
+   "From January 31 through December 31"
+  ],
+  "e": "The annual summary must be posted no later than February 1 of the year following the covered year and kept posted until April 30, and it must be certified by a company executive.",
+  "r": "29 CFR 1904.32(b)(6)"
+ },
+ {
+  "id": "FLC07",
+  "t": 3,
+  "q": "How long must an employer keep its OSHA 300 Logs, 300A summaries, and 301 Incident Reports?",
+  "o": [
+   "5 years after the end of the calendar year they cover",
+   "3 years after the date of each injury",
+   "7 years after the end of the calendar year they cover",
+   "For the length of each worker's employment plus 30 years"
+  ],
+  "e": "OSHA 300 Logs, privacy case lists, annual summaries, and 301 forms must be kept for five years following the end of the calendar year the records cover.",
+  "r": "29 CFR 1904.33(a)"
+ },
+ {
+  "id": "FLC08",
+  "t": 3,
+  "q": "A carpenter is injured on Wednesday, March 3. The doctor keeps the worker off work, and the worker returns on Monday, March 15. How many days away from work go on the OSHA 300 Log?",
+  "o": [
+   "11 days",
+   "12 days",
+   "8 days",
+   "13 days"
+  ],
+  "e": "Count calendar days, beginning the day after the injury (weekends included) and ending the day before the return: March 4 through March 14 = 11 days.",
+  "r": "29 CFR 1904.7(b)(3)"
+ },
+ {
+  "id": "FLC09",
+  "t": 3,
+  "q": "A contractor can buy a loader for $180,000 and sell it for $50,000 after 4 years; ownership costs for maintenance, insurance, and taxes are $9,000 per year. Or it can lease the loader for $3,600 per month with maintenance included. Ignoring interest and taxes on income, which is cheaper over 4 years and by how much?",
+  "o": [
+   "Buying, by $6,800",
+   "Leasing, by $6,800",
+   "Buying, by $42,800",
+   "Leasing, by $13,800"
+  ],
+  "e": "Buy: $180,000 − $50,000 + ($9,000 × 4) = $166,000. Lease: $3,600 × 48 = $172,800. Buying costs $6,800 less.",
+  "r": "Common practice (lease vs. buy analysis)"
+ },
+ {
+  "id": "FLC10",
+  "t": 3,
+  "q": "Owning a compactor costs $28,000 per year in fixed ownership costs plus $22 per operating hour. Renting the same machine costs $60 per hour including operating costs. Above roughly how many hours per year does owning become cheaper than renting?",
+  "o": [
+   "737 hours",
+   "467 hours",
+   "1,273 hours",
+   "1,000 hours"
+  ],
+  "e": "Break-even hours = fixed cost ÷ (rental rate − owned operating cost) = $28,000 ÷ ($60 − $22) = 736.8, about 737 hours per year.",
+  "r": "Common practice (equipment rent vs. own)"
+ },
+ {
+  "id": "FLC11",
+  "t": 3,
+  "q": "A contractor buys an excavator for $150,000. It expects a $30,000 salvage value after 5 years and 1,500 operating hours per year. Using straight-line depreciation, what is the depreciation cost per operating hour?",
+  "o": [
+   "$16.00",
+   "$20.00",
+   "$24.00",
+   "$80.00"
+  ],
+  "e": "Depreciable amount = $150,000 − $30,000 = $120,000. Total hours = 5 × 1,500 = 7,500. $120,000 ÷ 7,500 = $16.00 per hour.",
+  "r": "Common practice (equipment cost per hour)"
+ },
+ {
+  "id": "FLC12",
+  "t": 3,
+  "q": "A contractor's shop uses 2,400 boxes of fasteners a year. Each order costs $50 to place, and holding one box in inventory for a year costs $6. What is the economic order quantity?",
+  "o": [
+   "200 boxes",
+   "400 boxes",
+   "100 boxes",
+   "283 boxes"
+  ],
+  "e": "EOQ = √(2 × annual demand × order cost ÷ holding cost) = √(2 × 2,400 × 50 ÷ 6) = √40,000 = 200 boxes.",
+  "r": "Common practice (inventory control, EOQ)"
+ },
+ {
+  "id": "FLC13",
+  "t": 3,
+  "q": "A yard uses about 40 rolls of silt fence per working day. The supplier's lead time is 6 working days, and the contractor keeps a safety stock of 60 rolls. At what inventory level should it reorder?",
+  "o": [
+   "300 rolls",
+   "240 rolls",
+   "100 rolls",
+   "360 rolls"
+  ],
+  "e": "Reorder point = (daily usage × lead time) + safety stock = (40 × 6) + 60 = 300 rolls.",
+  "r": "Common practice (inventory control, reorder point)"
+ },
+ {
+  "id": "FLD01",
+  "t": 4,
+  "q": "A contractor's balance sheet shows current assets of $480,000 and current liabilities of $300,000. What is the company's current ratio?",
+  "o": [
+   "1.60",
+   "0.63",
+   "1.80",
+   "0.38"
+  ],
+  "e": "Current ratio = current assets ÷ current liabilities = $480,000 ÷ $300,000 = 1.60. A ratio above 1.0 means current assets exceed the debts due within a year.",
+  "r": "Common practice (financial ratios)"
+ },
+ {
+  "id": "FLD02",
+  "t": 4,
+  "q": "A contractor has cash of $60,000, accounts receivable of $150,000, materials inventory of $90,000, prepaid insurance of $20,000, and current liabilities of $200,000. What is the quick (acid-test) ratio?",
+  "o": [
+   "1.05",
+   "1.60",
+   "1.15",
+   "0.30"
+  ],
+  "e": "Quick ratio uses only cash, marketable securities and receivables: ($60,000 + $150,000) ÷ $200,000 = 1.05. Inventory and prepaid expenses are left out because they cannot quickly be turned into cash.",
+  "r": "Common practice (financial ratios)"
+ },
+ {
+  "id": "FLD03",
+  "t": 4,
+  "q": "At year end a contractor reports current assets of $725,000 and current liabilities of $410,000. What is the company's working capital?",
+  "o": [
+   "$315,000",
+   "$1,135,000",
+   "$1.77",
+   "$410,000"
+  ],
+  "e": "Working capital = current assets − current liabilities = $725,000 − $410,000 = $315,000. (Dividing the two, 1.77, would be the current ratio, not working capital.)",
+  "r": "Common practice (financial ratios)"
+ },
+ {
+  "id": "FLD04",
+  "t": 4,
+  "q": "A contractor's balance sheet shows total liabilities of $540,000 and owners' equity of $360,000. What is the debt-to-equity ratio?",
+  "o": [
+   "1.50",
+   "0.67",
+   "0.60",
+   "2.50"
+  ],
+  "e": "Debt-to-equity = total liabilities ÷ owners' equity = $540,000 ÷ $360,000 = 1.50. The company uses $1.50 of creditors' money for every $1.00 of owners' money; 0.60 would be the debt-to-total-assets ratio ($540,000 ÷ $900,000).",
+  "r": "Common practice (financial ratios)"
+ },
+ {
+  "id": "FLD05",
+  "t": 4,
+  "q": "A $1,500,000 fixed-price contract uses the percentage-of-completion (cost-to-cost) method. At the end of year 1, costs were $300,000 and estimated total cost was $1,200,000. At the end of year 2, cumulative costs are $840,000 and estimated total cost is revised to $1,050,000. How much contract revenue is recognized in year 2?",
+  "o": [
+   "$825,000",
+   "$1,200,000",
+   "$675,000",
+   "$771,429"
+  ],
+  "e": "Year 1: $300,000 ÷ $1,200,000 = 25% × $1,500,000 = $375,000. End of year 2: $840,000 ÷ $1,050,000 = 80% × $1,500,000 = $1,200,000 cumulative. Year 2 revenue = $1,200,000 − $375,000 = $825,000.",
+  "r": "Common practice (percentage-of-completion accounting)"
+ },
+ {
+  "id": "FLD06",
+  "t": 4,
+  "q": "On a $2,400,000 contract with an estimated total cost of $2,000,000, the contractor has incurred $1,100,000 of cost and has billed the owner $1,450,000. Using the cost-to-cost percentage-of-completion method, what is the amount of overbilling?",
+  "o": [
+   "$130,000",
+   "$350,000",
+   "$1,320,000",
+   "$50,000"
+  ],
+  "e": "Percent complete = $1,100,000 ÷ $2,000,000 = 55%. Earned revenue = 55% × $2,400,000 = $1,320,000. Overbilling = billings − earned revenue = $1,450,000 − $1,320,000 = $130,000, reported as a current liability (billings in excess of costs and estimated earnings).",
+  "r": "Common practice (percentage-of-completion accounting)"
+ },
+ {
+  "id": "FLD07",
+  "t": 4,
+  "q": "A pay application shows work completed to date of $420,000 and materials stored on site of $30,000. The contract withholds 10% retainage, and previous payments total $270,000. What is the current payment due?",
+  "o": [
+   "$135,000",
+   "$180,000",
+   "$108,000",
+   "$157,500"
+  ],
+  "e": "Total earned to date = $420,000 + $30,000 = $450,000. Less 10% retainage ($45,000) = $405,000. Less previous payments $270,000 = $135,000 due this period.",
+  "r": "Common practice (progress billing and retainage)"
+ },
+ {
+  "id": "FLD08",
+  "t": 4,
+  "q": "A contractor expects $360,000 of annual overhead and $1,200,000 of direct labor cost, and allocates overhead to jobs based on direct labor cost. How much overhead should be charged to a job with $45,000 of direct labor?",
+  "o": [
+   "$13,500",
+   "$4,050",
+   "$15,000",
+   "$10,800"
+  ],
+  "e": "Overhead rate = $360,000 ÷ $1,200,000 = 30% of direct labor. Overhead for the job = $45,000 × 30% = $13,500.",
+  "r": "Common practice (job cost and overhead allocation)"
+ },
+ {
+  "id": "FLD09",
+  "t": 4,
+  "q": "A job's estimated total cost, including overhead, is $80,000. The contractor wants a gross margin of 20% of the selling price. What bid price should be submitted?",
+  "o": [
+   "$100,000",
+   "$96,000",
+   "$64,000",
+   "$120,000"
+  ],
+  "e": "Price = cost ÷ (1 − margin) = $80,000 ÷ 0.80 = $100,000; check: $20,000 profit ÷ $100,000 = 20%. Adding a 20% markup on cost ($96,000) would give only a 16.7% margin.",
+  "r": "Common practice (markup vs. margin)"
+ },
+ {
+  "id": "FLD10",
+  "t": 4,
+  "q": "A contractor's fixed overhead is $240,000 per year, and its jobs average a 16% contribution (gross) margin on revenue after direct costs. What annual revenue is needed to break even?",
+  "o": [
+   "$1,500,000",
+   "$278,400",
+   "$285,714",
+   "$1,740,000"
+  ],
+  "e": "Break-even revenue = fixed costs ÷ contribution margin ratio = $240,000 ÷ 0.16 = $1,500,000. At that volume the 16% margin ($240,000) exactly covers fixed overhead.",
+  "r": "Common practice (break-even analysis)"
+ },
+ {
+  "id": "FLD11",
+  "t": 4,
+  "q": "An employee earns $1,200 gross pay for the week and has not reached the Social Security wage base. How much total FICA tax (Social Security plus Medicare) must the employer withhold from the employee's pay?",
+  "o": [
+   "$91.80",
+   "$183.60",
+   "$74.40",
+   "$90.00"
+  ],
+  "e": "Employee Social Security 6.2% × $1,200 = $74.40, plus Medicare 1.45% × $1,200 = $17.40, total $91.80. The employer pays a matching $91.80 separately; it is not withheld from the employee.",
+  "r": "IRS Pub. 15 (Circular E)"
+ },
+ {
+  "id": "FLD12",
+  "t": 4,
+  "q": "An employee earns $12,000 during the year. The employer qualifies for the full 5.4% FUTA credit. What is the employer's FUTA tax for this employee for the year?",
+  "o": [
+   "$42",
+   "$72",
+   "$420",
+   "$378"
+  ],
+  "e": "FUTA applies to the first $7,000 of each employee's wages at 6.0%; with the maximum 5.4% credit the net rate is 0.6%. $7,000 × 0.6% = $42.",
+  "r": "IRS Pub. 15, FUTA section"
+ },
+ {
+  "id": "FLD13",
+  "t": 4,
+  "q": "A new Florida employer, still at the initial reemployment tax rate of 2.7%, has three employees who each earn $25,000 during the calendar year. What is the employer's Florida reemployment tax for the year?",
+  "o": [
+   "$567",
+   "$2,025",
+   "$1,134",
+   "$189"
+  ],
+  "e": "Florida reemployment tax applies only to the first $7,000 of each employee's wages per calendar year. 3 × $7,000 × 2.7% = $567.",
+  "r": "Florida Dept. of Revenue, Reemployment Tax (taxable wages; rate information)"
+ },
+ {
+  "id": "FLD14",
+  "t": 4,
+  "q": "In 2027, the Social Security wage base is $192,300. An employee's wages before the final December paycheck total $188,000. The December paycheck is $9,000. How much Social Security tax should be withheld from the December paycheck?",
+  "o": [
+   "$266.60",
+   "$558.00",
+   "$328.95",
+   "$0.00"
+  ],
+  "e": "Only $192,300 − $188,000 = $4,300 of the paycheck is still subject to Social Security tax: $4,300 × 6.2% = $266.60. Medicare (1.45%) still applies to the full $9,000 because it has no wage base limit.",
+  "r": "IRS Pub. 15 (Circular E) — 2027 wage base $192,300"
+ },
+ {
+  "id": "FLD15",
+  "t": 4,
+  "q": "A contractor's bank statement shows an ending balance of $42,350. Deposits in transit total $3,200 and outstanding checks total $5,875. Assuming no other reconciling items, what is the adjusted (true) cash balance?",
+  "o": [
+   "$39,675",
+   "$45,025",
+   "$51,425",
+   "$36,475"
+  ],
+  "e": "Adjusted bank balance = statement balance + deposits in transit − outstanding checks = $42,350 + $3,200 − $5,875 = $39,675.",
+  "r": "Common practice (bank reconciliation)"
+ },
+ {
+  "id": "FLD16",
+  "t": 4,
+  "q": "Under the accrual basis of accounting, when does a contractor record revenue for work performed?",
+  "o": [
+   "When it is earned, whether or not cash has been received",
+   "Only when the customer's payment is deposited in the bank",
+   "When the contract is signed, before work begins",
+   "At year end, when the tax return is prepared"
+  ],
+  "e": "Accrual accounting records revenue when earned and expenses when incurred, regardless of when cash changes hands. The cash basis records revenue only when cash is received.",
+  "r": "Common practice (accrual vs. cash basis)"
+ },
+ {
+  "id": "FLD17",
+  "t": 4,
+  "q": "A contractor uses the completed-contract method for a two-year building project. When is the gross profit on the project recognized?",
+  "o": [
+   "When the contract is substantially completed",
+   "Each year in proportion to the costs incurred",
+   "Each time a progress billing is sent",
+   "When the first retainage payment is released"
+  ],
+  "e": "The completed-contract method defers all revenue and gross profit until the contract is substantially complete; costs and billings accumulate on the balance sheet in the meantime. Recognizing profit in proportion to cost is the percentage-of-completion method.",
+  "r": "Common practice (completed-contract method)"
+ },
+ {
+  "id": "FLD18",
+  "t": 4,
+  "q": "Midway through a fixed-price contract, a contractor's updated estimate shows total costs will exceed the contract price. How should the expected loss be handled in the financial statements?",
+  "o": [
+   "Recognize the entire estimated loss in the current period",
+   "Spread the loss evenly over the remaining months of the job",
+   "Recognize the loss only when the job is completed",
+   "Ignore it until the owner approves a change order"
+  ],
+  "e": "Under generally accepted accounting practice for construction contracts, a projected loss on a contract is recorded in full as soon as it becomes evident, whether the contractor uses percentage-of-completion or completed-contract.",
+  "r": "Common practice (contract loss provisions, GAAP)"
+ },
+ {
+  "id": "FLD19",
+  "t": 4,
+  "q": "On a percentage-of-completion job, the revenue the contractor has earned is greater than the amount billed to the owner so far. How is this difference reported on the balance sheet?",
+  "o": [
+   "As a current asset (costs and estimated earnings in excess of billings)",
+   "As a current liability (billings in excess of costs and estimated earnings)",
+   "As deferred revenue in owners' equity",
+   "As a long-term liability for future work"
+  ],
+  "e": "Underbilling (earned but not yet billed) is a current asset, often labeled 'costs and estimated earnings in excess of billings.' Overbilling is the liability.",
+  "r": "Common practice (percentage-of-completion accounting)"
+ },
+ {
+  "id": "FLD20",
+  "t": 4,
+  "q": "The owner is holding $48,000 of retainage on a contractor's job that is expected to finish within the next six months. Where does the contractor report this amount?",
+  "o": [
+   "As a current asset, retainage receivable",
+   "As an expense on the income statement",
+   "As a long-term liability owed back to the owner",
+   "As a reduction of owners' equity"
+  ],
+  "e": "Retainage withheld by the owner is money the contractor has earned and will collect, so it is a receivable; when collection is expected within the operating cycle or a year, it is a current asset.",
+  "r": "Common practice (retainage accounting)"
+ },
+ {
+  "id": "FLD21",
+  "t": 4,
+  "q": "Which cost should be charged directly to a specific job rather than to company overhead?",
+  "o": [
+   "Rental of a crane used only on that project",
+   "Rent for the main office building and its parking lot",
+   "Salary of the company's bookkeeper",
+   "Annual fee for the accounting software"
+  ],
+  "e": "A direct (job) cost is one that can be traced to a single project, such as equipment rented only for that job. Office rent, office salaries and general software serve the whole company and are indirect overhead costs.",
+  "r": "Common practice (job costing)"
+ },
+ {
+  "id": "FLD22",
+  "t": 4,
+  "q": "A job cost report shows the concrete cost code is 60% over budget while the work is only half done. What is the most useful action for the contractor?",
+  "o": [
+   "Find the cause and update the estimated cost to complete",
+   "Move the excess cost to a cost code that is under budget",
+   "Wait until the job is closed out to review the variance",
+   "Charge the overrun to the next job's concrete code"
+  ],
+  "e": "Job cost reports compare budget to actual by cost code so problems are found early. The contractor should investigate the variance and revise the cost-to-complete; shifting costs between codes or jobs distorts the records.",
+  "r": "Common practice (job cost control)"
+ },
+ {
+  "id": "FLD23",
+  "t": 4,
+  "q": "What is the main purpose of an accounts receivable aging schedule?",
+  "o": [
+   "To show how long each customer's unpaid invoices have been outstanding",
+   "To list the due dates and amounts of the company's unpaid bills to its vendors",
+   "To calculate depreciation on each piece of equipment",
+   "To track employee hours by cost code"
+  ],
+  "e": "An AR aging groups unpaid customer invoices by age (e.g., current, 30, 60, 90+ days) so the contractor can follow up on slow accounts and estimate doubtful accounts. Bills owed to vendors are tracked on an AP aging.",
+  "r": "Common practice (accounts receivable)"
+ },
+ {
+  "id": "FLD24",
+  "t": 4,
+  "q": "Before approving a supplier's invoice for payment, the accounts payable clerk compares it with two other documents. Which two documents make up this 'three-way match'?",
+  "o": [
+   "The purchase order and the receiving report",
+   "The bank statement and the general ledger",
+   "The bid tabulation and the schedule of values",
+   "The certificate of insurance and the lien waiver"
+  ],
+  "e": "A three-way match checks that the invoice agrees with what was ordered (purchase order) and what was actually delivered (receiving report or delivery ticket) before payment is released.",
+  "r": "Common practice (accounts payable controls)"
+ },
+ {
+  "id": "FLD25",
+  "t": 4,
+  "q": "On a statement of cash flows, where is cash paid to buy a new excavator reported?",
+  "o": [
+   "Investing activities",
+   "Operating activities",
+   "Financing activities",
+   "It is not reported, because it is not an expense"
+  ],
+  "e": "Purchases of long-term assets such as equipment are investing activities. Borrowing and repaying loan principal are financing activities; collections from customers and payments for job costs are operating activities.",
+  "r": "Common practice (statement of cash flows)"
+ },
+ {
+  "id": "FLD26",
+  "t": 4,
+  "q": "Which depreciation method generally produces the largest depreciation expense in the first year of an asset's life?",
+  "o": [
+   "Double-declining balance",
+   "Straight-line",
+   "Units-of-production at low first-year use",
+   "No depreciation until the asset is paid off"
+  ],
+  "e": "Double-declining balance applies twice the straight-line rate to the remaining book value, so expense is highest in early years and declines later. Straight-line spreads cost evenly.",
+  "r": "Common practice (depreciation methods)"
+ },
+ {
+  "id": "FLD27",
+  "t": 4,
+  "q": "Employees earned $18,000 of wages in the last week of December, but payday is January 3. What year-end adjusting entry does an accrual-basis contractor make?",
+  "o": [
+   "Record wage expense and accrued wages payable for December",
+   "Record nothing until the payroll checks are actually paid in January",
+   "Record a prepaid expense asset for the wages",
+   "Record the wages as a reduction of revenue"
+  ],
+  "e": "Under the accrual basis, wages are an expense in the period the work is done. At year end the contractor records wage expense and a current liability (accrued wages payable), which is cleared when payroll is paid.",
+  "r": "Common practice (accrual adjusting entries)"
+ },
+ {
+  "id": "FLD28",
+  "t": 4,
+  "q": "When is Form 941, Employer's Quarterly Federal Tax Return, due for the first quarter (January–March)?",
+  "o": [
+   "April 30",
+   "April 15",
+   "March 31",
+   "May 15"
+  ],
+  "e": "Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31 and January 31. If all taxes were deposited on time, the return may be filed by the 10th day of the second month after the quarter.",
+  "r": "IRS Instructions for Form 941"
+ },
+ {
+  "id": "FLD29",
+  "t": 4,
+  "q": "By when must an employer generally file the annual Form 940 (FUTA tax return)?",
+  "o": [
+   "January 31 of the following year",
+   "April 15 of the following year",
+   "The last day of the month after each quarter ends",
+   "March 15 of the following year"
+  ],
+  "e": "Form 940 is due January 31 after the end of the year (moved to the next business day when January 31 falls on a weekend; e.g., the 2026 return is due February 1, 2027). If all FUTA tax was deposited on time, the employer has until February 10.",
+  "r": "IRS Pub. 15, FUTA section"
+ },
+ {
+  "id": "FLD30",
+  "t": 4,
+  "q": "By what date must an employer give employees their Forms W-2 and file Copy A with the Social Security Administration along with Form W-3?",
+  "o": [
+   "January 31, for both",
+   "January 31 to employees and March 31 to the SSA",
+   "February 28 to employees and April 15 to the SSA",
+   "April 15, for both"
+  ],
+  "e": "Copies B, C and 2 go to employees and Copy A goes to the SSA with Form W-3 (the transmittal) by the same date, January 31 (next business day if it falls on a weekend; for 2026 forms, February 1, 2027).",
+  "r": "IRS General Instructions for Forms W-2 and W-3"
+ },
+ {
+  "id": "FLD31",
+  "t": 4,
+  "q": "In 2026, a contractor paid an unincorporated painting subcontractor $1,500 for labor. Under the reporting threshold that applies to payments made in 2026, must the contractor file Form 1099-NEC for this subcontractor?",
+  "o": [
+   "No, because the payments are below $2,000",
+   "Yes, because the payments are $600 or more",
+   "Yes, because every subcontractor payment is reportable",
+   "No, because labor payments are never reported"
+  ],
+  "e": "For payments made in 2026, nonemployee compensation is reported on Form 1099-NEC when it totals $2,000 or more for the year (the threshold was $600 before 2026 and is indexed afterward). $1,500 is below the threshold.",
+  "r": "IRS Instructions for Forms 1099-MISC and 1099-NEC"
+ },
+ {
+  "id": "FLD32",
+  "t": 4,
+  "q": "A contractor must issue Form 1099-NEC to an unincorporated electrical subcontractor. When is the form due to the IRS and to the subcontractor?",
+  "o": [
+   "January 31 to both",
+   "February 28 to the IRS and January 31 to the subcontractor",
+   "March 31 to both",
+   "April 15 to the IRS and March 15 to the subcontractor"
+  ],
+  "e": "Form 1099-NEC must be filed with the IRS and furnished to the recipient by January 31 of the year after payment (IRC §6071(c)).",
+  "r": "IRS Instructions for Forms 1099-MISC and 1099-NEC"
+ },
+ {
+  "id": "FLD33",
+  "t": 4,
+  "q": "A contractor reported $38,000 of employment taxes during its lookback period. Under the federal deposit rules, when must it deposit the taxes withheld from wages paid in May?",
+  "o": [
+   "By June 15",
+   "By May 31",
+   "By the next business day after each payday",
+   "With the quarterly Form 941 on July 31"
+  ],
+  "e": "An employer that reported $50,000 or less in the lookback period (the 12 months from July 1 two years before through June 30 of the prior year) is a monthly schedule depositor and must deposit each month's taxes by the 15th day of the following month.",
+  "r": "IRS Pub. 15, section 11 (deposit schedules)"
+ },
+ {
+  "id": "FLD34",
+  "t": 4,
+  "q": "On a single payday, a contractor accumulates $105,000 of employment tax liability. When must the tax be deposited?",
+  "o": [
+   "By the next business day",
+   "By the 15th of the following month",
+   "By the following Wednesday or Friday",
+   "With the next quarterly Form 941"
+  ],
+  "e": "Under the $100,000 next-day deposit rule, once accumulated tax reaches $100,000 or more on any day, it must be deposited by the next business day, whether the employer is a monthly or semiweekly depositor.",
+  "r": "IRS Pub. 15, section 11 ($100,000 next-day rule)"
+ },
+ {
+  "id": "FLD35",
+  "t": 4,
+  "q": "A semiweekly schedule depositor pays its crews every Friday. By when must the employment taxes for a Friday payroll be deposited?",
+  "o": [
+   "The following Wednesday",
+   "The following Monday",
+   "The 15th of the next month",
+   "The last day of the quarter"
+  ],
+  "e": "Semiweekly depositors deposit taxes for wages paid on Wednesday, Thursday or Friday by the following Wednesday.",
+  "r": "IRS Pub. 15, section 11 (semiweekly schedule)"
+ },
+ {
+  "id": "FLD36",
+  "t": 4,
+  "q": "A contractor withholds income and FICA taxes from employees but uses the money to pay suppliers instead of depositing it. Under the trust fund recovery penalty, what can the IRS assess against the responsible persons?",
+  "o": [
+   "100% of the unpaid trust fund taxes",
+   "10% of the unpaid trust fund taxes",
+   "Only the interest on the late deposits",
+   "Nothing, as long as the company is a corporation"
+  ],
+  "e": "Withheld income tax and the employee share of FICA are held in trust for the government. Responsible persons who willfully fail to pay them can be personally assessed a penalty of 100% of the unpaid trust fund tax, even if the business is a corporation or LLC.",
+  "r": "IRS Pub. 15 (trust fund recovery penalty)"
+ },
+ {
+  "id": "FLD37",
+  "t": 4,
+  "q": "Under federal employment tax rules, for at least how long must an employer keep its employment tax records?",
+  "o": [
+   "4 years",
+   "2 years",
+   "3 years",
+   "7 years"
+  ],
+  "e": "IRS Publication 15 states that employers should keep all records of employment taxes for at least 4 years.",
+  "r": "IRS Pub. 15 (recordkeeping)"
+ },
+ {
+  "id": "FLD38",
+  "t": 4,
+  "q": "A new subcontractor refuses to provide a taxpayer identification number. If the payments are reportable, at what rate must the contractor apply backup withholding?",
+  "o": [
+   "24%",
+   "22%",
+   "28%",
+   "10%"
+  ],
+  "e": "When a payee fails to furnish a correct TIN, the payer generally must withhold 24% of reportable payments as backup withholding.",
+  "r": "IRS Pub. 15 (backup withholding)"
+ },
+ {
+  "id": "FLD39",
+  "t": 4,
+  "q": "A contractor pays a superintendent a separate $5,000 year-end bonus. The superintendent's supplemental wages for the year are well under $1 million. If the employer uses the optional flat-rate method, what federal income tax rate applies to the bonus?",
+  "o": [
+   "22%",
+   "24%",
+   "37%",
+   "15%"
+  ],
+  "e": "Supplemental wages identified separately from regular wages may be withheld at a flat 22%. The mandatory 37% rate applies only to supplemental wages over $1 million in a calendar year.",
+  "r": "IRS Pub. 15 (supplemental wages)"
+ },
+ {
+  "id": "FLD40",
+  "t": 4,
+  "q": "A project manager's wages for the year reach $230,000. How does the Additional Medicare Tax apply?",
+  "o": [
+   "The employer withholds 0.9% on the $30,000 over $200,000, with no employer match",
+   "The employer withholds 0.9% on all $230,000 and pays a matching 0.9%",
+   "The employer pays the 0.9% itself on all wages over $200,000, with nothing withheld from the employee",
+   "It does not apply because Medicare tax has a wage base limit"
+  ],
+  "e": "Employers must withhold the 0.9% Additional Medicare Tax from wages over $200,000 paid to an employee in a calendar year: $30,000 × 0.9% = $270. There is no employer share of this tax, and regular Medicare tax has no wage base limit.",
+  "r": "IRS Pub. 15 (Additional Medicare Tax)"
+ },
+ {
+  "id": "FLD41",
+  "t": 4,
+  "q": "How is Florida reemployment (unemployment) tax paid?",
+  "o": [
+   "Entirely by the employer, on the first $7,000 of each employee's annual wages",
+   "Split equally between the employer and the employee on all wages paid during the year",
+   "Withheld from employees' paychecks on the first $7,000 of wages",
+   "Entirely by the employee, on wages above $7,000"
+  ],
+  "e": "Florida reemployment tax is paid by employers into the Unemployment Compensation Trust Fund; only the first $7,000 of wages paid to each employee in a calendar year is taxable. It is not withheld from employees.",
+  "r": "Florida Dept. of Revenue, Reemployment Tax"
+ },
+ {
+  "id": "FLD42",
+  "t": 4,
+  "q": "At the end of the first quarter, a contractor's undeposited FUTA tax liability is $310. What must it do with this amount?",
+  "o": [
+   "Carry it forward to the next quarter",
+   "Deposit it by April 30",
+   "Pay it with Form 941 for the quarter",
+   "Deposit it by the next business day"
+  ],
+  "e": "FUTA tax must be deposited only when the undeposited amount is over $500. A smaller amount is carried forward and added to the next quarter's liability.",
+  "r": "IRS Pub. 15, FUTA section"
+ },
+ {
+  "id": "FLE01",
+  "t": 5,
+  "q": "A new laborer starts work for pay on Monday, and the company has a normal Monday–Friday business week with no holidays. By what day must the employer finish Section 2 of Form I-9?",
+  "o": [
+   "Thursday of the same week",
+   "Monday, the first day of work",
+   "Friday of the same week",
+   "Monday of the following week"
+  ],
+  "e": "The employee completes Section 1 at the time of hire; the employer must examine documents and complete Section 2 within three business days of the hire. Three business days after Monday: Tuesday (1), Wednesday (2), Thursday (3).",
+  "r": "8 CFR 274a.2(b)(1)(i)-(ii)"
+ },
+ {
+  "id": "FLE02",
+  "t": 5,
+  "q": "An employee was hired on March 1, 2022 and quit on June 30, 2023. Until what date must the employer keep this person's Form I-9?",
+  "o": [
+   "March 1, 2025",
+   "June 30, 2024",
+   "June 30, 2026",
+   "March 1, 2023"
+  ],
+  "e": "Keep the I-9 for 3 years after the date of hire or 1 year after employment ends, whichever is later: 3 years after hire = March 1, 2025; 1 year after termination = June 30, 2024. The later date is March 1, 2025.",
+  "r": "8 CFR 274a.2(b)(2)(i)(A); USCIS M-274 §10.0"
+ },
+ {
+  "id": "FLE03",
+  "t": 5,
+  "q": "A contractor hires a worker for a two-day cleanup job. The worker shows a receipt for a replacement Social Security card instead of the card itself. How should the employer handle Form I-9?",
+  "o": [
+   "Complete Section 2 at the time of hire and refuse the receipt",
+   "Accept the receipt and complete Section 2 within 90 days",
+   "Skip Form I-9 because the job lasts under three days",
+   "Accept the receipt and finish Section 2 within three business days"
+  ],
+  "e": "If employment lasts less than three business days, the employer must examine documents and complete Section 2 at the time of hire, and may not accept a receipt in place of a required document.",
+  "r": "8 CFR 274a.2(b)(1)(iii)"
+ },
+ {
+  "id": "FLE04",
+  "t": 5,
+  "q": "A Florida private construction company is deciding whether state law requires it to use E-Verify for new hires. Under s. 448.095, private employers with how many employees must use E-Verify?",
+  "o": [
+   "25 or more employees",
+   "15 or more employees",
+   "50 or more employees",
+   "Any number of employees"
+  ],
+  "e": "Under s. 448.095(2)(b)2., beginning July 1, 2023, a private employer with 25 or more employees must use E-Verify for each new employee. Public agencies must use it regardless of size.",
+  "r": "Fla. Stat. 448.095(2)(b)"
+ },
+ {
+  "id": "FLE05",
+  "t": 5,
+  "q": "A Florida private employer required to use E-Verify fails to do so three times within a 24-month period. What penalty must the Department of Commerce impose under s. 448.095?",
+  "o": [
+   "A fine of $1,000 per day until the noncompliance is cured",
+   "A one-time fine of $10,000 for each unverified employee",
+   "Automatic revocation of the employer's contractor license without a hearing",
+   "A fine of $500 per employee not verified"
+  ],
+  "e": "Under s. 448.095(6)(b), if the employer fails to use E-Verify three times in any 24-month period, the department imposes a $1,000-per-day fine until cured; noncompliance can also be grounds for suspending the employer's state licenses until cured. A 30-day cure notice applies first.",
+  "r": "Fla. Stat. 448.095(6)"
+ },
+ {
+  "id": "FLE06",
+  "t": 5,
+  "q": "A Florida contractor hires a new carpenter. Within how many days of the hire date must the employer report the employee's name, address, Social Security number and date of hire to the State Directory of New Hires?",
+  "o": [
+   "20 days",
+   "10 days",
+   "30 days",
+   "45 days"
+  ],
+  "e": "Under s. 409.2576(4)(a), employers must report new-hire information within 20 days of the employee's hire date (electronic reporters may instead use two monthly transmissions 12 to 16 days apart).",
+  "r": "Fla. Stat. 409.2576(3)-(4)"
+ },
+ {
+  "id": "FLE07",
+  "t": 5,
+  "q": "A Florida contractor has no written employment contract with a framer and no union agreement covers the job. In general, on what basis may the contractor end the framer's employment?",
+  "o": [
+   "At any time for any lawful reason, or no reason",
+   "Only for cause documented in three written warnings",
+   "Only after giving 30 days' written notice",
+   "Only with the approval of the state labor department"
+  ],
+  "e": "Absent a contract or agreement providing otherwise, U.S. employment, including in Florida, is generally at-will: either side may end it at any time for any reason that is not illegal (for example, not discrimination or retaliation).",
+  "r": "Common practice (at-will employment)"
+ },
+ {
+  "id": "FLE08",
+  "t": 5,
+  "q": "A contractor wants its annual employee performance evaluations to hold up if a termination is later challenged. Which practice best supports that goal?",
+  "o": [
+   "Rating each worker against written, job-related standards",
+   "Rating workers mainly on personality and attitude",
+   "Holding reviews verbally so that nothing is ever put in writing",
+   "Using a different form for each supervisor's crew"
+  ],
+  "e": "Evaluations are most defensible when they measure objective, job-related standards consistently and are documented in writing; vague personality ratings and undocumented reviews are hard to defend.",
+  "r": "Common practice (HR — performance evaluation)"
+ },
+ {
+  "id": "FLF01",
+  "t": 6,
+  "q": "A worker's finger is amputated in a saw accident on a Florida jobsite. No one is hospitalized. Within what time after learning of the amputation must the employer report it to OSHA?",
+  "o": [
+   "24 hours",
+   "8 hours",
+   "7 calendar days",
+   "30 days"
+  ],
+  "e": "Under 29 CFR 1904.39(a)(2), an in-patient hospitalization, amputation, or loss of an eye must be reported within 24 hours; a fatality must be reported within 8 hours under (a)(1).",
+  "r": "29 CFR 1904.39(a)(2)"
+ },
+ {
+  "id": "FLF02",
+  "t": 6,
+  "q": "A contractor with 40 employees keeps an OSHA 300 Log. During which period must the OSHA 300A annual summary for last year be posted?",
+  "o": [
+   "February 1 through April 30",
+   "January 1 through March 31",
+   "January 15 through the end of June",
+   "March 1 through May 31"
+  ],
+  "e": "Under 29 CFR 1904.32, the summary must be posted no later than February 1 of the year after the year covered and kept posted until April 30; it must be certified by a company executive.",
+  "r": "29 CFR 1904.32"
+ },
+ {
+  "id": "FLF03",
+  "t": 6,
+  "q": "A small remodeling company had at most 9 employees at any time during last calendar year. Which OSHA recordkeeping duty still applies this year?",
+  "o": [
+   "Reporting a work-related fatality or amputation",
+   "Keeping the OSHA 300 Log of injuries and illnesses",
+   "Posting the OSHA 300A annual summary",
+   "Completing an OSHA 301 form for each case"
+  ],
+  "e": "Under 29 CFR 1904.1, employers with 10 or fewer employees at all times in the last calendar year need not keep OSHA injury and illness records unless asked by OSHA or BLS, but they must still report fatalities and serious injuries under 1904.39.",
+  "r": "29 CFR 1904.1; 1904.39"
+ },
+ {
+  "id": "FLF04",
+  "t": 6,
+  "q": "Workers are setting trusses on a wall top plate 8 feet above the floor slab. Under OSHA construction rules, at what height must they be protected from falling at an unprotected edge?",
+  "o": [
+   "6 feet or more above a lower level",
+   "10 feet or more above a lower level",
+   "4 feet or more above a lower level",
+   "15 feet or more above a lower level"
+  ],
+  "e": "29 CFR 1926.501(b)(1) requires employees on walking/working surfaces with an unprotected side or edge 6 feet or more above a lower level to be protected by guardrails, safety nets or personal fall arrest systems. At 8 feet, protection is required.",
+  "r": "29 CFR 1926.501(b)(1)"
+ },
+ {
+  "id": "FLF05",
+  "t": 6,
+  "q": "A nonexempt carpenter earns $24.00 per hour and works 46 hours in one workweek. Under the FLSA, what are the carpenter's gross wages for the week?",
+  "o": [
+   "$1,176.00",
+   "$1,104.00",
+   "$1,656.00",
+   "$1,248.00"
+  ],
+  "e": "FLSA overtime is at least 1.5 times the regular rate for hours over 40 in a workweek. 40 × $24.00 = $960.00; 6 × ($24.00 × 1.5 = $36.00) = $216.00; total $1,176.00.",
+  "r": "29 U.S.C. 207 (DOL WHD Overtime)"
+ },
+ {
+  "id": "FLF06",
+  "t": 6,
+  "q": "A nonexempt laborer works 6 hours on Saturday and 8 hours on Sunday, for a total of 38 hours that workweek. What overtime does the FLSA require?",
+  "o": [
+   "No overtime, because total hours did not exceed 40",
+   "Time-and-a-half for all 14 hours worked on the weekend",
+   "Double time for the 8 hours worked on Sunday",
+   "Time-and-a-half for the 6 Saturday hours"
+  ],
+  "e": "The FLSA does not require premium pay for weekends or holidays; overtime is owed only for hours over 40 in the workweek. At 38 total hours, no overtime is due under federal law.",
+  "r": "DOL WHD Overtime (FLSA)"
+ },
+ {
+  "id": "FLF07",
+  "t": 6,
+  "q": "Under FLSA recordkeeping rules, for at least how long must an employer keep its payroll records?",
+  "o": [
+   "3 years",
+   "1 year",
+   "2 years",
+   "7 years"
+  ],
+  "e": "Employers must preserve payroll records for at least three years; records on which wage computations are based, such as time cards and wage rate tables, must be kept for two years.",
+  "r": "29 CFR 516.5–516.6 (DOL Fact Sheet #21)"
+ },
+ {
+  "id": "FLF08",
+  "t": 6,
+  "q": "A Florida electrical contractor has 17 employees year-round. A job applicant claims she was rejected because of her sex. Which statement about federal coverage is correct?",
+  "o": [
+   "The company is covered by Title VII because it has at least 15 employees",
+   "The company is exempt because Title VII applies only with 20 or more employees",
+   "The company is exempt because Title VII applies only with 50 or more employees",
+   "The company is covered only if it holds a federal contract"
+  ],
+  "e": "Most EEOC-enforced laws, including Title VII, cover employers with at least 15 employees (20 for age discrimination). With 17 employees, the company is covered.",
+  "r": "EEOC Overview (Title VII coverage)"
+ },
+ {
+  "id": "FLF09",
+  "t": 6,
+  "q": "A plumbing company with 22 employees refuses to hire a qualified 58-year-old applicant because of his age. Which federal law most directly applies?",
+  "o": [
+   "Age Discrimination in Employment Act",
+   "Family and Medical Leave Act of 1993",
+   "Fair Labor Standards Act",
+   "Occupational Safety and Health Act of 1970"
+  ],
+  "e": "The ADEA forbids age discrimination against people age 40 or older and covers employers with 20 or more employees. The company has 22 employees and the applicant is 58.",
+  "r": "EEOC: Age Discrimination (ADEA)"
+ },
+ {
+  "id": "FLF10",
+  "t": 6,
+  "q": "A contractor has 80 employees working within 20 miles of its office. A foreman who has worked there 3 years and 1,600 hours in the past 12 months asks for leave for his own serious health condition. How much job-protected FMLA leave is he eligible for?",
+  "o": [
+   "Up to 12 workweeks in a 12-month period",
+   "Up to 6 workweeks in a 12-month period",
+   "Up to 26 workweeks in a 12-month period",
+   "Up to 12 workweeks in each calendar quarter"
+  ],
+  "e": "The employer is covered (50+ employees), and the foreman is eligible: 12+ months of service, at least 1,250 hours in the prior 12 months, and 50+ employees within 75 miles. Eligible employees get up to 12 workweeks in 12 months (26 only for military caregiver leave).",
+  "r": "DOL WHD: FMLA"
+ },
+ {
+  "id": "FLF11",
+  "t": 6,
+  "q": "The Florida CILB finds that a certified contractor committed two separate violations of s. 489.129(1). What is the maximum administrative fine the board may impose on the contractor?",
+  "o": [
+   "$20,000",
+   "$10,000",
+   "$5,000",
+   "$50,000"
+  ],
+  "e": "Section 489.129(1) allows an administrative fine not to exceed $10,000 per violation. Two violations × $10,000 = $20,000 maximum (other penalties such as suspension or restitution may also apply).",
+  "r": "Fla. Stat. 489.129(1)"
+ },
+ {
+  "id": "FLF12",
+  "t": 6,
+  "q": "A Florida contractor stops work on a residential project without just cause and without proper notice to the owner. After how many consecutive days of no work is the project presumed abandoned under s. 489.129?",
+  "o": [
+   "90 consecutive days",
+   "30 consecutive days",
+   "60 consecutive days",
+   "120 consecutive days"
+  ],
+  "e": "Under s. 489.129(1)(j), abandonment is presumed after 90 days if the contractor terminates the project without just cause or proper notice, or fails to perform work without just cause for 90 consecutive days.",
+  "r": "Fla. Stat. 489.129(1)(j)"
+ },
+ {
+  "id": "FLF13",
+  "t": 6,
+  "q": "A Florida certified contractor is convicted of misapplication of construction funds. What must the CILB do with the contractor's licenses?",
+  "o": [
+   "Suspend all of them for a minimum of 1 year",
+   "Issue a reprimand and place them on probation",
+   "Suspend them for a minimum of 90 days",
+   "Require 14 hours of extra continuing education only"
+  ],
+  "e": "Under s. 489.129(1)(r), upon a conviction for misapplication of construction funds, the board must suspend all licenses issued to the licensee under ch. 489 for a minimum of 1 year.",
+  "r": "Fla. Stat. 489.129(1)(r)"
+ },
+ {
+  "id": "FLF14",
+  "t": 6,
+  "q": "A homeowner signed a contract with a Division I contractor in March 2025 and later obtained a qualifying final judgment for $140,000 in actual damages. What is the most the Florida Homeowners' Construction Recovery Fund can pay on this claim?",
+  "o": [
+   "$100,000",
+   "$140,000",
+   "$50,000",
+   "$30,000"
+  ],
+  "e": "For contracts entered into on or after July 1, 2024, s. 489.143(3) caps payment at $100,000 per Division I claim ($30,000 per Division II claim), with an aggregate cap of $2 million per Division I licensee. The $140,000 claim is capped at $100,000.",
+  "r": "Fla. Stat. 489.143(3), (6)"
+ },
+ {
+  "id": "FLF15",
+  "t": 6,
+  "q": "The Florida Homeowners' Construction Recovery Fund pays a homeowner's claim based on a contractor's violation. What happens to that contractor's license?",
+  "o": [
+   "It is automatically suspended until the fund is repaid in full with interest",
+   "It stays active, because the fund works as a form of insurance for licensed contractors",
+   "It is placed on probation for 1 year with no repayment required",
+   "It is suspended for 30 days and then reinstated automatically"
+  ],
+  "e": "Under s. 489.143(9), the licensee's license is automatically suspended on the date of payment from the fund and cannot be reinstated until the licensee has repaid the fund in full, plus interest.",
+  "r": "Fla. Stat. 489.143(9)"
+ },
+ {
+  "id": "FLF16",
+  "t": 6,
+  "q": "During a declared state of emergency, a person with no Florida contractor license contracts to repair storm-damaged roofs. This is the person's first offense. What is the criminal classification under s. 489.127?",
+  "o": [
+   "Felony of the third degree",
+   "Misdemeanor of the first degree",
+   "Misdemeanor of the second degree",
+   "Noncriminal civil infraction only"
+  ],
+  "e": "Unlicensed contracting is normally a first-degree misdemeanor for a first offense (s. 489.127(2)(a)), but committing it during a declared state of emergency is a third-degree felony under s. 489.127(2)(c).",
+  "r": "Fla. Stat. 489.127(2)"
+ },
+ {
+  "id": "FLF17",
+  "t": 6,
+  "q": "A person who was not licensed when the contract was signed builds a garage addition, and the owner refuses to pay the last $12,000. Under s. 489.128, can the unlicensed contractor sue to enforce the contract?",
+  "o": [
+   "No; the contract is unenforceable by the unlicensed contractor",
+   "Yes, but only for the cost of materials supplied",
+   "Yes, if the completed work passed its final building inspection",
+   "Yes, if the contractor gets licensed before suing"
+  ],
+  "e": "Under s. 489.128(1), contracts entered into by an unlicensed contractor are unenforceable in law or in equity by that contractor; licensure is judged on the contract's effective date. Other parties may still enforce contract, lien or bond remedies.",
+  "r": "Fla. Stat. 489.128(1), (3)"
+ },
+ {
+  "id": "FLF18",
+  "t": 6,
+  "q": "A new Florida framing company hires its first and only employee. Under Florida's workers' compensation law, when must the company secure coverage (unless exempt)?",
+  "o": [
+   "Now, because construction employers with 1 or more employees are covered",
+   "Only after it has 4 or more employees",
+   "Only after it has 10 or more employees",
+   "Only if the employee works more than 40 hours a week on construction jobsites"
+  ],
+  "e": "Under s. 440.02, employment in the construction industry includes all private employment with one or more employees; outside construction, the threshold is four or more employees.",
+  "r": "Fla. Stat. 440.02(20)(b)2."
+ },
+ {
+  "id": "FLF19",
+  "t": 6,
+  "q": "A Florida construction corporation has five officers who each own 20% of the stock. All five want to elect exemption from workers' compensation coverage. How many of them may be exempt?",
+  "o": [
+   "3",
+   "5",
+   "2",
+   "1"
+  ],
+  "e": "Under s. 440.02, in the construction industry no more than three officers of a corporation (or group of affiliated corporations) may elect exemption, and each must own at least 10% of the stock. An LLC member owning at least 10% is treated as an officer.",
+  "r": "Fla. Stat. 440.02(18)(b)2."
+ },
+ {
+  "id": "FLF20",
+  "t": 6,
+  "q": "Florida's workers' compensation division issues a stop-work order to a contractor that had no coverage. The premium it would have paid for the noncompliant period in the prior 12 months is $4,200. What is the base penalty before any first-time reductions?",
+  "o": [
+   "$8,400",
+   "$4,200",
+   "$1,000",
+   "$12,600"
+  ],
+  "e": "Under s. 440.107(7)(d)1., the penalty equals 2 times the premium the employer would have paid for the noncompliant period in the preceding 12 months, or $1,000, whichever is greater: 2 × $4,200 = $8,400, which exceeds $1,000.",
+  "r": "Fla. Stat. 440.107(7)(d)1."
+ },
+ {
+  "id": "FLF21",
+  "t": 6,
+  "q": "A Florida general contractor hires a drywall subcontractor that has not secured workers' compensation coverage. A drywall worker is hurt on the job. Under s. 440.10, who is responsible for that worker's compensation?",
+  "o": [
+   "The general contractor, which may recover the cost from the subcontractor",
+   "The injured worker, because subcontractor employees are excluded",
+   "The property owner, because the work improves the owner's land and the owner hired the GC",
+   "The state, through the Florida Homeowners' Construction Recovery Fund"
+  ],
+  "e": "Under s. 440.10(1)(b), when a contractor sublets work, it is liable for and must secure compensation for the subcontractor's employees unless the subcontractor has secured it; under (1)(d) the contractor may recover benefits paid plus interest from the subcontractor.",
+  "r": "Fla. Stat. 440.10(1)(b), (d)"
+ },
+ {
+  "id": "FLF22",
+  "t": 6,
+  "q": "A Florida-licensed contractor pleads no contest to a crime unrelated to construction. Under chapter 455, what must the licensee do?",
+  "o": [
+   "Report it in writing to the board within 30 days",
+   "Report it only when renewing the license",
+   "Report it only if the crime relates to contracting",
+   "Report it within 10 days by telephone"
+  ],
+  "e": "Under s. 455.227(1)(t), failing to report in writing to the board within 30 days a conviction, finding of guilt, or plea of guilty or nolo contendere to any crime in any jurisdiction, regardless of adjudication, is a ground for discipline. This duty is not limited to practice-related crimes.",
+  "r": "Fla. Stat. 455.227(1)(t)"
+ }
+]
