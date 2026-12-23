@@ -505,12 +505,12 @@
   "MK50": {
    "q": "Los generadores portátiles de 15 kW o menos deben tener protección GFCI para:",
    "o": [
-    "Todas las salidas de tomacorriente de 125 V y 125/250 V, de 15 A y 20 A",
+    "Todas las salidas de tomacorriente de 125 V, de 15 A y 20 A",
     "Solo los tomacorrientes de 240 V",
     "Solo los tomacorrientes de más de 30 A",
     "Ningún tomacorriente"
    ],
-   "e": "445.20: se exige protección GFCI para las salidas de tomacorriente de 125 V y 125/250 V, de 15 A y 20 A, de los generadores portátiles de 15 kW o menos."
+   "e": "445.20 (2026): los generadores portátiles de 15 kW o menos necesitan protección GFCI listada en todas las salidas de tomacorriente de 125 V, de 15 A y 20 A, tengan el neutro unido al bastidor o flotante. Un generador con neutro flotante puede omitirla solo si sus salidas de 125 V quedan bloqueadas mientras se usa una salida de 125/250 V."
   },
   "MK51": {
    "q": "El dispositivo de protección contra cortocircuito y falla a tierra de un alimentador de motores da 173 A en el cálculo. ¿Cuál es la capacidad estándar máxima?",

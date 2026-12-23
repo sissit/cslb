@@ -400,7 +400,7 @@
    "Tamper-resistant covers only",
    "No special protection"
   ],
-  "e": "445.20 requires GFCI protection for all 125 V and 125/250 V, 15 A and 20 A receptacle outlets on portable generators rated 15 kW or less.",
+  "e": "445.20 requires listed GFCI protection on all 125 V, 15 A and 20 A receptacle outlets of portable generators rated 15 kW or less.",
   "r": "445.20",
   "v": "v"
  },
@@ -897,6 +897,546 @@
   ],
   "e": "690.8(A)(1): 125% of the sum of the parallel short-circuit currents = 1.25 × (2 × 9.8) = 24.5 A. 30.63 A applies the second 125% (690.8(B)), which is for sizing conductors, not for the maximum current itself.",
   "r": "690.8(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RK78",
+  "p": "k",
+  "t": 7,
+  "q": "A home standby generator (not a cord-and-plug portable) serves a one-family house. Where must its emergency shutdown device be?",
+  "o": [
+   "Outside the house, readily accessible; one on the outside of the generator enclosure is OK",
+   "Inside the house, next to the transfer switch",
+   "Inside the generator enclosure, behind a panel that needs a tool to open",
+   "None is needed, because the rule applies only to generators over 15 kW in other occupancies"
+  ],
+  "e": "445.19(C) covers one- and two-family dwellings. The emergency shutdown device must be outside the dwelling unit and readily accessible, and marked \"Generator Emergency Shutdown.\" A device on the exterior of the generator enclosure meets the location rule.",
+  "r": "445.19(C)",
+  "v": "v"
+ },
+ {
+  "id": "RK79",
+  "p": "k",
+  "t": 7,
+  "q": "On a generator's nameplate or markings, the manufacturer must show whether:",
+  "o": [
+   "The neutral is bonded to the generator frame",
+   "The generator may be installed inside an attached garage",
+   "The transfer switch is rated for use as service equipment",
+   "The fuel supply lasts at least 24 hours at full load"
+  ],
+  "e": "445.11(A)(2): the manufacturer marks whether the generator neutral is bonded to the frame. If the bonding is changed in the field, more marking is required.",
+  "r": "445.11(A)(2)",
+  "v": "v"
+ },
+ {
+  "id": "RK80",
+  "p": "k",
+  "t": 7,
+  "q": "A 7 kW portable generator has a floating (unbonded) neutral and both 125 V and 125/250 V receptacles. Using the exception to 445.20(A), GFCI protection for its 125 V, 15 A and 20 A receptacles is not required when:",
+  "o": [
+   "They are interlocked so they cannot be used while a 125/250 V receptacle is in use",
+   "The generator is used only at one-family dwellings that have a listed transfer switch",
+   "The 125/250 V receptacle has GFCI protection",
+   "The generator has a nameplate rating of 5 kW or less"
+  ],
+  "e": "445.20(A) normally requires GFCI on all 125 V, 15 A and 20 A receptacles of an unbonded portable generator rated 15 kW or less. The exception: not required when those 125 V receptacles are interlocked so they cannot be used while a 125/250 V receptacle is in use.",
+  "r": "445.20(A) Exc.",
+  "v": "v"
+ },
+ {
+  "id": "RK81",
+  "p": "k",
+  "t": 7,
+  "q": "A cord-and-plug-connected room air conditioner is rated 240 V. What is the maximum length of its flexible supply cord?",
+  "o": [
+   "6 ft",
+   "10 ft",
+   "3 ft",
+   "8 ft"
+  ],
+  "e": "440.64: the supply cord of a room A/C may be no longer than 10 ft at 120 V, or 6 ft at 208 V or 240 V. This unit is 240 V, so 6 ft.",
+  "r": "440.64",
+  "v": "v"
+ },
+ {
+  "id": "RK82",
+  "p": "k",
+  "t": 7,
+  "q": "A single-phase window air conditioner has a cord and attachment plug. Which factory-installed protection must be in the plug or in the cord within 12 in. of the plug?",
+  "o": [
+   "An LCDI, AFCI or HDCI",
+   "A Class A GFCI only",
+   "A surge protective device",
+   "A thermal overload relay rated 140%"
+  ],
+  "e": "440.65: single-phase cord-and-plug room A/C units need a factory-installed leakage-current detector-interrupter (LCDI), AFCI or heat detecting circuit interrupter (HDCI). It is part of the plug or in the cord within 12 in. of the plug.",
+  "r": "440.65",
+  "v": "v"
+ },
+ {
+  "id": "RK83",
+  "p": "k",
+  "t": 7,
+  "q": "One condition for treating a cord-and-plug-connected room air conditioner as a single motor unit (440.62(A)) is that it is rated not more than:",
+  "o": [
+   "40 A and 250 V, single-phase",
+   "60 A and 250 V, single- or 3-phase",
+   "40 A and 600 V, 3-phase",
+   "20 A and 120 V, single-phase"
+  ],
+  "e": "440.62(A): a room A/C counts as a single motor unit when it is cord-and-plug connected, rated not more than 40 A and 250 V single-phase, has its total rated-load current on the nameplate, and its branch protection is not larger than the conductor ampacity or receptacle rating (whichever is less).",
+  "r": "440.62(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC57",
+  "p": "c",
+  "t": 7,
+  "q": "A home standby generator is marked 20 kW, 120/240 V, single-phase, unity power factor. What is the minimum ampacity of the conductors from the generator terminals to the first overcurrent device? (No special design to prevent overload.)",
+  "o": [
+   "95.83 A",
+   "83.33 A",
+   "104.17 A",
+   "55.33 A"
+  ],
+  "e": "Current = 20,000 W ÷ 240 V = 83.33 A. 445.13(A): conductors at least 115% of nameplate current. 83.33 × 1.15 = 95.83 A. Do not use the 3-phase formula (√3) on a single-phase generator.",
+  "r": "445.13(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC58",
+  "p": "c",
+  "t": 7,
+  "q": "A bedroom 15 A, 120 V branch circuit also supplies the room's lighting and general-use receptacles. A cord-and-plug room air conditioner is added on this circuit (not interlocked). What is the maximum total marked rating of the A/C?",
+  "o": [
+   "7.5 A",
+   "12 A",
+   "15 A",
+   "18.75 A"
+  ],
+  "e": "440.62(C): when the circuit also supplies lighting, other appliances or general-use receptacles, the room A/C may not be more than 50% of the branch-circuit rating. 15 A × 0.50 = 7.5 A. The 80% limit (12 A) is only for a circuit with no other loads (440.62(B)). The 80% (interlocked) option does not apply here.",
+  "r": "440.62(B), (C)",
+  "v": "v"
+ },
+ {
+  "id": "RC59",
+  "p": "c",
+  "t": 7,
+  "q": "A house heat pump compressor has a rated-load current of 17.5 A. A separate overload relay protects it. What is the maximum trip current of the overload relay?",
+  "o": [
+   "24.5 A",
+   "21.88 A",
+   "20.13 A",
+   "30.63 A"
+  ],
+  "e": "440.52(A)(1): a separate overload relay must trip at not more than 140% of the motor-compressor rated-load current. 17.5 A × 1.40 = 24.5 A. 175% is the short-circuit device limit (440.22(A)), not the overload limit.",
+  "r": "440.52(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RC60",
+  "p": "c",
+  "t": 7,
+  "q": "One set of branch-circuit conductors supplies a separate motor-compressor (rated-load current 21 A) and a separate condenser fan motor (full-load current 1.8 A). They are not one listed unit, so no minimum circuit ampacity is marked. Using 440.33, what is the minimum conductor ampacity?",
+  "o": [
+   "28.05 A",
+   "22.8 A",
+   "28.5 A",
+   "26.25 A"
+  ],
+  "e": "440.33: add the compressor rated-load current, plus the other motor FLC, plus 25% of the largest one. 21 + 1.8 + (0.25 × 21 = 5.25) = 28.05 A. Do not take 125% of every motor.",
+  "r": "440.33",
+  "v": "v"
+ },
+ {
+  "id": "RK84",
+  "p": "k",
+  "t": 8,
+  "q": "In an apartment building, a built-in dishwasher has a unit switch with a marked off position that opens all ungrounded conductors. For that unit switch to count as the required disconnect, the other disconnecting means must be:",
+  "o": [
+   "Within the dwelling unit or on the same floor as the unit",
+   "Anywhere in the building, including a basement electrical room",
+   "At the building's main service disconnect",
+   "Within 6 ft of the dishwasher"
+  ],
+  "e": "422.34(A): in a multifamily dwelling, the other disconnecting means must be within the dwelling unit or on the same floor as the dwelling unit. (In a two-family dwelling it may be inside or outside the unit; in a one-family dwelling the service disconnect may serve.)",
+  "r": "422.34(A)",
+  "v": "v"
+ },
+ {
+  "id": "RK85",
+  "p": "k",
+  "t": 8,
+  "q": "In a one-family house, a fixed baseboard heater has a built-in unit switch with a marked off position that opens all ungrounded conductors. Which may serve as the \"other disconnecting means\" required with that unit switch?",
+  "o": [
+   "The service disconnecting means for the house",
+   "Any wall switch in the same room",
+   "A thermostat that opens only one ungrounded conductor",
+   "The heater's internal high-limit cutout"
+  ],
+  "e": "424.19(C): a unit switch can be the heater disconnect when other means are also provided. In a one-family dwelling, the service disconnecting means may be that other means.",
+  "r": "424.19(C)",
+  "v": "v"
+ },
+ {
+  "id": "RK86",
+  "p": "k",
+  "t": 8,
+  "q": "A line-voltage thermostat controls a 240 V baseboard heater. It may also serve as the heater's disconnecting means only if it:",
+  "o": [
+   "Has a marked off position, opens all ungrounded conductors when set to off by hand, and can't turn itself back on",
+   "Opens at least one ungrounded conductor each time the room reaches the set temperature",
+   "Is a low-voltage remote-control thermostat that shows a marked off setting on its digital display screen in the room",
+   "Is mounted not more than 50 ft from the heater, measured along the wall"
+  ],
+  "e": "424.20(A): a thermostatically controlled switching device may be both controller and disconnect if it has a marked off position, directly opens all ungrounded conductors when manually placed off, cannot energize the circuit automatically after that, is located per 424.19, and is accessible. 424.20(B): remote-control thermostats and thermostats that do not open all ungrounded conductors cannot be the disconnect.",
+  "r": "424.20(A), (B)",
+  "v": "v"
+ },
+ {
+  "id": "RK87",
+  "p": "k",
+  "t": 8,
+  "q": "A 120 V window air conditioner is plugged into a receptacle. Under 440.63, the plug and receptacle may serve as its disconnect when the unit's manual controls are readily accessible and not more than ___ above the floor.",
+  "o": [
+   "6 ft",
+   "4 ft",
+   "5 ft",
+   "8 ft"
+  ],
+  "e": "440.63: for a single-phase room A/C rated 250 V or less, the attachment plug and receptacle may be the disconnect if the manual controls are readily accessible and within 6 ft of the floor. Otherwise, an approved manual disconnect that is readily accessible and within sight may be used.",
+  "r": "440.63",
+  "v": "v"
+ },
+ {
+  "id": "RK88",
+  "p": "k",
+  "t": 8,
+  "q": "The maintenance disconnect for a home pool pump motor must be readily accessible and within sight of the pump. With no permanent barrier, how far must it be from the inside wall of the pool, measured horizontally?",
+  "o": [
+   "At least 5 ft",
+   "At least 10 ft",
+   "At least 6 ft",
+   "Not more than 20 ft"
+  ],
+  "e": "680.13: the maintenance disconnect must open all ungrounded conductors, be readily accessible, within sight of the equipment, and at least 5 ft horizontally from the inside walls of the pool. A permanent barrier that makes a 5 ft reach path also works.",
+  "r": "680.13",
+  "v": "v"
+ },
+ {
+  "id": "RK89",
+  "p": "k",
+  "t": 8,
+  "q": "A home standby generator's disconnecting means is mounted inside the generator, behind a hinged door. What does 445.18(A) also require?",
+  "o": [
+   "A field-applied label that shows where the disconnect is",
+   "A second disconnect inside the house within sight of the panelboard",
+   "GFCI protection on the generator output conductors",
+   "A weatherproof in-use cover rated for the location"
+  ],
+  "e": "445.18(A): generators other than cord-and-plug portables need a disconnect that opens all ungrounded conductors at the same time and is lockable open (110.25). It may be inside the generator behind a hinged cover, door or panel; then a field-applied label (110.21(B)) must show its location.",
+  "r": "445.18(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC61",
+  "p": "c",
+  "t": 8,
+  "q": "A house A/C condenser nameplate shows a compressor rated-load current of 18 A and a branch-circuit selection current of 21 A. What is the minimum ampere rating of its disconnecting means?",
+  "o": [
+   "24.15 A",
+   "20.7 A",
+   "26.25 A",
+   "21 A"
+  ],
+  "e": "440.12(A)(1): the disconnect must be at least 115% of the rated-load current or the branch-circuit selection current, whichever is greater. 21 A is greater. 21 × 1.15 = 24.15 A.",
+  "r": "440.12(A)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RC62",
+  "p": "c",
+  "t": 8,
+  "q": "A fixed electric space heater in a house has resistance elements drawing 28 A and a blower motor drawing 2.4 A. What is the minimum ampere rating of its disconnecting means?",
+  "o": [
+   "38 A",
+   "30.4 A",
+   "34.96 A",
+   "35 A"
+  ],
+  "e": "424.19: the disconnect rating must be not less than 125% of the total load of the motors and heaters. 28 + 2.4 = 30.4 A. 30.4 × 1.25 = 38 A. Include the blower motor in the total.",
+  "r": "424.19",
+  "v": "v"
+ },
+ {
+  "id": "RC63",
+  "p": "c",
+  "t": 8,
+  "q": "A heat pump outdoor unit has a compressor (rated-load current 14.5 A) and a fan motor (1.1 A) on one disconnect. Using 440.12(B)(2), what is the minimum ampere rating of the disconnect?",
+  "o": [
+   "17.94 A",
+   "15.6 A",
+   "19.5 A",
+   "17.78 A"
+  ],
+  "e": "440.12(B)(2): for combination loads, the disconnect must be at least 115% of the sum of all currents at rated-load condition. 14.5 + 1.1 = 15.6 A. 15.6 × 1.15 = 17.94 A.",
+  "r": "440.12(B)(2)",
+  "v": "v"
+ },
+ {
+  "id": "RC64",
+  "p": "c",
+  "t": 8,
+  "q": "A small hermetic motor-compressor in a residential freezer has a rated-load current of 8.5 A, and no locked-rotor current is marked. For choosing its disconnecting means, what locked-rotor current is assumed?",
+  "o": [
+   "51 A",
+   "9.78 A",
+   "42.5 A",
+   "14.88 A"
+  ],
+  "e": "440.12(C): when a small motor-compressor has no marked locked-rotor current, assume it is 6 times the rated-load current. 8.5 A × 6 = 51 A.",
+  "r": "440.12(C)",
+  "v": "v"
+ },
+ {
+  "id": "RC70",
+  "p": "c",
+  "t": 9,
+  "q": "A 120/240 V triplex service drop (insulated conductors cabled with a bare grounded messenger) will pass directly over a home pool's diving platform. The top of the platform is 8.5 ft above the water level. Using Table 680.9(A), what is the minimum height of the service drop above the water level?",
+  "o": [
+   "23 ft",
+   "22.5 ft",
+   "31 ft",
+   "25 ft"
+  ],
+  "e": "For insulated cables on a solidly grounded bare messenger (0–750 V), Table 680.9(A) needs 22.5 ft above the water and 14.5 ft above a diving platform. Platform rule: 8.5 + 14.5 = 23 ft above the water. Water rule: 22.5 ft. Use the larger value: 23 ft.",
+  "r": "680.9(A); Table 680.9(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC71",
+  "p": "c",
+  "t": 9,
+  "q": "A ductless A/C indoor unit is planned in a house bathroom, 2 ft horizontally from a bathtub. The top of the tub rim is 2 ft above the finished floor. Under 440.8, up to what height above the floor does the zone the unit must stay out of extend at that location?",
+  "o": [
+   "10 ft",
+   "8 ft",
+   "11 ft",
+   "7 ft"
+  ],
+  "e": "440.8 keeps A/C equipment out of a zone 3 ft horizontally and 8 ft vertically from the top of the tub rim. The unit is 2 ft away, so it is inside the 3 ft horizontal limit. The zone goes up 2 ft + 8 ft = 10 ft above the floor.",
+  "r": "440.8",
+  "v": "v"
+ },
+ {
+  "id": "RC72",
+  "p": "c",
+  "t": 9,
+  "q": "A general-purpose patio receptacle at a house is 4 ft in a straight line from the inside wall of the pool, but a solid permanent fence is between them. A cord would have to run 7 ft along one side of the fence to its end, then 5 ft along the other side to reach the receptacle. What distance is used, and what is required?",
+  "o": [
+   "12 ft; allowed, with GFCI protection",
+   "4 ft; not allowed, closer than 6 ft",
+   "12 ft; allowed, no GFCI needed",
+   "4 ft; allowed, with GFCI protection"
+  ],
+  "e": "680.22(A)(5) measures along the shortest cord path without passing through a permanent barrier: 7 + 5 = 12 ft. Other receptacles must be at least 6 ft away, so 12 ft is allowed (680.22(A)(3)). It is within 20 ft, so it needs GFCI or SPGFCI protection (680.22(A)(4)).",
+  "r": "680.22(A)(3), (A)(4), (A)(5)",
+  "v": "v"
+ },
+ {
+  "id": "RC73",
+  "p": "c",
+  "t": 9,
+  "q": "A house has an indoor pool. A totally enclosed luminaire will hang over the pool on a GFCI-protected branch circuit. The pool deck is 6 in. above the maximum water level. What is the minimum height of the luminaire above the deck?",
+  "o": [
+   "7 ft",
+   "7 ft 6 in.",
+   "11 ft 6 in.",
+   "12 ft"
+  ],
+  "e": "Indoors, with a GFCI-protected branch circuit, a totally enclosed luminaire may be 7 ft 6 in. above the maximum water level (680.22(B)(2)). The deck is already 6 in. above the water. 7 ft 6 in. − 6 in. = 7 ft above the deck.",
+  "r": "680.22(B)(1), (B)(2)",
+  "v": "v"
+ },
+ {
+  "id": "RC74",
+  "p": "c",
+  "t": 9,
+  "q": "A wall-mounted underwater luminaire (not listed for a lesser depth) goes in a home pool. The normal water level is 5 in. below the top of the coping. What is the minimum distance from the top of the coping down to the top of the lens?",
+  "o": [
+   "23 in.",
+   "18 in.",
+   "13 in.",
+   "9 in."
+  ],
+  "e": "680.23(A)(5) puts the top of the lens at least 18 in. below the normal water level. The water level is 5 in. below the coping. 18 + 5 = 23 in. below the coping.",
+  "r": "680.23(A)(5)",
+  "v": "v"
+ },
+ {
+  "id": "RC75",
+  "p": "c",
+  "t": 9,
+  "q": "A first-floor hobby room in a house has a craft sink. The room has no food or beverage prep provisions. A receptacle is 2 ft in a straight line from the top inside edge of the bowl, but a full-height built-in cabinet wall (a fixed barrier) stands between them. A cord would have to go 5 ft along one side of the cabinet wall, then 4 ft along the other side, to reach the receptacle. Does 210.8(A)(9) require GFCI protection for this receptacle?",
+  "o": [
+   "No — the cord path is 9 ft, more than 6 ft",
+   "Yes — it is only 2 ft from the sink in a straight line",
+   "Yes — all receptacles within 15 ft of a sink need GFCI",
+   "No — the cord path is 5 ft, but only bathrooms count"
+  ],
+  "e": "210.8 measures the distance along the shortest path a cord would follow without going through a floor, wall, ceiling or fixed barrier. The cord must go around the cabinet wall: 5 + 4 = 9 ft. The sink rule, 210.8(A)(9), covers receptacles within 6 ft of the top inside edge of the bowl. At 9 ft, this receptacle is not covered.",
+  "r": "210.8; 210.8(A)(9)",
+  "v": "v"
+ },
+ {
+  "id": "RK90",
+  "p": "k",
+  "t": 9,
+  "q": "An underground circuit in PVC conduit to a detached workshop must pass beside a home's in-ground pool. Unless it supplies pool equipment, what is the minimum horizontal distance from the inside wall of the pool?",
+  "o": [
+   "5 ft",
+   "10 ft",
+   "20 ft",
+   "3 ft"
+  ],
+  "e": "680.11(A) allows underground wiring not less than 5 ft horizontally from the inside wall of the pool. PVC is one of the listed methods. 680.11(B) also says not to run it under the pool unless it supplies pool equipment.",
+  "r": "680.11(A), (B)",
+  "v": "v"
+ },
+ {
+  "id": "RK91",
+  "p": "k",
+  "t": 9,
+  "q": "A cord-and-plug-connected dishwasher in a house will get its required GFCI protection from a device built into the supply cord. Under 422.5(B), how far from the attachment plug may that device be?",
+  "o": [
+   "Not more than 12 in.",
+   "Not more than 18 in.",
+   "Not more than 3 ft",
+   "Not more than 6.5 ft"
+  ],
+  "e": "422.5(A) requires Class A GFCI protection for dishwashers. 422.5(B) lets the GFCI be in the supply cord, not more than 12 in. from the attachment plug. Other allowed places include the breaker, the outlet, the plug itself or factory installed in the appliance.",
+  "r": "422.5(A), (B)",
+  "v": "v"
+ },
+ {
+  "id": "RK92",
+  "p": "k",
+  "t": 9,
+  "q": "A house kitchen has a hard-wired wall-mounted oven on a 120/240 V, single-phase, 40 A branch circuit. Does 210.8(D) require GFCI protection?",
+  "o": [
+   "Yes, for the circuit or outlet supplying it",
+   "No, only receptacle outlets need GFCI protection",
+   "No, 240 V appliance branch circuits are exempt from GFCI",
+   "Only if the oven is installed within 6 ft of a sink"
+  ],
+  "e": "210.8(D) covers the branch circuit or outlet supplying listed appliances, including wall-mounted ovens, when rated 150 V or less to ground and 60 A or less. A 120/240 V circuit is 120 V to ground, and 40 A is under 60 A. Hard-wired outlets are included, not only receptacles.",
+  "r": "210.8(D)",
+  "v": "v"
+ },
+ {
+  "id": "RK93",
+  "p": "k",
+  "t": 9,
+  "q": "A home pool pump motor will be cord-and-plug connected. What is the maximum length of its flexible cord?",
+  "o": [
+   "3 ft",
+   "6 ft",
+   "10 ft",
+   "18 in."
+  ],
+  "e": "680.21(A)(2) allows pool-associated motors to be cord-and-plug connected. The flexible cord may not be longer than 3 ft.",
+  "r": "680.21(A)(2)",
+  "v": "v"
+ },
+ {
+  "id": "RK94",
+  "p": "k",
+  "t": 9,
+  "q": "A home pool pump uses a variable speed motor with an adjustable speed drive. Where must ground-fault protection NOT be installed?",
+  "o": [
+   "Between the drive output terminals and the motor",
+   "At the receptacle or outlet that supplies the speed drive",
+   "In the panelboard breaker that protects the branch circuit",
+   "On the line side of the drive"
+  ],
+  "e": "680.21(C)(1) needs GFCI or SPGFCI protection for outlets that supply pool motors. 680.21(C)(2) says that ground-fault protection is not installed between the output terminals of the adjustable speed drive and the motor.",
+  "r": "680.21(C)(1), (C)(2)",
+  "v": "v"
+ },
+ {
+  "id": "RK95",
+  "p": "k",
+  "t": 9,
+  "q": "At an older house, the pool pump motor fails and is replaced. The outlet serving the pump has no ground-fault protection. What does 680.21(D) require?",
+  "o": [
+   "The outlet must now meet 680.21(C), with GFCI or SPGFCI",
+   "Nothing, because the existing outlet was legal when installed",
+   "GFCI only if a new branch circuit is also run",
+   "Only a new maintenance disconnect within sight"
+  ],
+  "e": "680.21(D) says when a pool pump motor is replaced, reconditioned or repaired, the outlet that serves it must comply with 680.21(C). That means GFCI or SPGFCI protection for the outlet.",
+  "r": "680.21(C), (D)",
+  "v": "v"
+ },
+ {
+  "id": "RK96",
+  "p": "k",
+  "t": 9,
+  "q": "At an outdoor home pool, a patio luminaire is rigidly attached 7 ft horizontally from the inside wall of the pool and 4 ft above the maximum water level. What does 680.22(B) require?",
+  "o": [
+   "GFCI or SPGFCI protection",
+   "Nothing, because it is more than 5 ft away horizontally",
+   "Raising it to 12 ft above the water",
+   "Moving it more than 20 ft from the pool"
+  ],
+  "e": "The 12 ft height rule covers luminaires over the pool or within 5 ft horizontally. Between 5 ft and 10 ft, 680.22(B)(4) requires GFCI or SPGFCI protection. It is exempt only if mounted at least 5 ft above the water and rigidly attached. At 4 ft, it needs the protection.",
+  "r": "680.22(B)(1), (B)(4)",
+  "v": "v"
+ },
+ {
+  "id": "RK97",
+  "p": "k",
+  "t": 9,
+  "q": "A homeowner wants the switch for the backyard pool lights on a post 3 ft from the inside wall of the pool. There is no fence or barrier, and the switch is not listed for use within 5 ft. Is this allowed?",
+  "o": [
+   "No, it must be at least 5 ft from the inside wall",
+   "Yes, if the switch has a weatherproof cover",
+   "Yes, if the lighting circuit has GFCI protection",
+   "No, it must be at least 20 ft from the inside wall"
+  ],
+  "e": "680.22(C) puts switching devices at least 5 ft horizontally from the inside walls of a pool. The exceptions are a solid fence, wall or permanent barrier that makes a 5 ft reach path, or a switch listed for use within 5 ft. Neither applies here.",
+  "r": "680.22(C)",
+  "v": "v"
+ },
+ {
+  "id": "RK98",
+  "p": "k",
+  "t": 9,
+  "q": "Applying the exceptions to 210.8(A), which 125 V receptacle in a house basement may be installed without GFCI protection?",
+  "o": [
+   "One supplying only a permanent premises security system",
+   "One that supplies a basement chest freezer used for food storage",
+   "One mounted behind the washing machine",
+   "One placed above 6 ft 6 in. on the wall"
+  ],
+  "e": "Basement receptacles need GFCI under 210.8(A)(6). 210.8(A) Exception No. 2 allows a receptacle that supplies only a permanently installed premises security system to be without GFCI. Freezers, laundry receptacles and high-mounted receptacles have no such exception.",
+  "r": "210.8(A)(6); 210.8(A) Exception No. 2",
+  "v": "v"
+ },
+ {
+  "id": "RK99",
+  "p": "k",
+  "t": 9,
+  "q": "A 120 V lighting outlet is installed in the crawl space under a house. What protection does 210.8 require for this lighting outlet?",
+  "o": [
+   "GFCI protection",
+   "AFCI protection only",
+   "No protection, because it is not a receptacle",
+   "A weatherproof cover only"
+  ],
+  "e": "210.8(C) requires GFCI protection for lighting outlets in crawl spaces when they do not exceed 120 V. This is a lighting outlet rule, separate from the crawl space receptacle rule in 210.8(A)(5).",
+  "r": "210.8(C)",
   "v": "v"
  }
 ]

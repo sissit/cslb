@@ -1010,7 +1010,7 @@
     "Solo tapas resistentes a la manipulación",
     "Ninguna protección especial"
    ],
-   "e": "445.20 exige protección GFCI para todas las salidas de tomacorriente de 125 V y 125/250 V, de 15 A y 20 A, en los generadores portátiles de 15 kW o menos."
+   "e": "445.20 exige protección GFCI listada en todas las salidas de tomacorriente de 125 V, de 15 A y 20 A, en los generadores portátiles de 15 kW o menos."
   },
   "RK75": {
    "q": "El medio de desconexión del condensador de A/C de una casa se puede montar en la misma unidad, pero NO:",
@@ -1341,6 +1341,366 @@
     "12.25 A"
    ],
    "e": "690.8(A)(1): el 125% de la suma de las corrientes de cortocircuito en paralelo = 1.25 × (2 × 9.8) = 24.5 A. 30.63 A aplica el segundo 125% (690.8(B)), que es para dimensionar los conductores, no para la corriente máxima en sí."
+  },
+  "RK78": {
+   "q": "Un generador de reserva (standby) residencial (no un portátil conectado con cordón y clavija) alimenta una casa unifamiliar. ¿Dónde debe estar su dispositivo de apagado de emergencia?",
+   "o": [
+    "Afuera de la casa, fácilmente accesible; se permite uno en la parte de afuera del gabinete del generador",
+    "Adentro de la casa, junto al interruptor de transferencia",
+    "Dentro del gabinete del generador, detrás de un panel que necesita herramienta para abrirse",
+    "No se necesita, porque la regla aplica solo a generadores de más de 15 kW en otras ocupaciones"
+   ],
+   "e": "445.19(C) cubre las viviendas unifamiliares y bifamiliares. El dispositivo de apagado de emergencia debe estar afuera de la unidad de vivienda, ser fácilmente accesible y estar marcado \"Generator Emergency Shutdown\". Un dispositivo en el exterior del gabinete del generador cumple la regla de ubicación."
+  },
+  "RK79": {
+   "q": "En la placa de datos o en las marcas de un generador, el fabricante debe indicar si:",
+   "o": [
+    "El neutro está unido (bonded) al armazón del generador",
+    "El generador se puede instalar dentro de un garaje adjunto",
+    "El interruptor de transferencia está clasificado para usarse como equipo de acometida",
+    "El suministro de combustible dura por lo menos 24 horas a plena carga"
+   ],
+   "e": "445.11(A)(2): el fabricante marca si el neutro del generador está unido al armazón. Si la unión se cambia en campo, se requieren marcas adicionales."
+  },
+  "RK80": {
+   "q": "Un generador portátil de 7 kW tiene un neutro flotante (no unido) y tomacorrientes de 125 V y de 125/250 V. Usando la excepción de 445.20(A), no se exige protección GFCI para sus tomacorrientes de 125 V, 15 A y 20 A cuando:",
+   "o": [
+    "Están enclavados (interlocked) para que no se puedan usar mientras se usa un tomacorriente de 125/250 V",
+    "El generador se usa solo en viviendas unifamiliares que tienen un interruptor de transferencia listado",
+    "El tomacorriente de 125/250 V tiene protección GFCI",
+    "El generador tiene una capacidad de placa de 5 kW o menos"
+   ],
+   "e": "445.20(A) normalmente exige GFCI en todos los tomacorrientes de 125 V, 15 A y 20 A de un generador portátil sin unir de 15 kW o menos. La excepción: no se exige cuando esos tomacorrientes de 125 V están enclavados para que no se puedan usar mientras se usa un tomacorriente de 125/250 V."
+  },
+  "RK81": {
+   "q": "Un aire acondicionado de cuarto conectado con cordón y clavija es de 240 V. ¿Cuál es el largo máximo de su cordón flexible de alimentación?",
+   "o": [
+    "6 ft",
+    "10 ft",
+    "3 ft",
+    "8 ft"
+   ],
+   "e": "440.64: el cordón de alimentación de un A/C de cuarto no puede medir más de 10 ft a 120 V, ni más de 6 ft a 208 V o 240 V. Esta unidad es de 240 V, así que 6 ft."
+  },
+  "RK82": {
+   "q": "Un aire acondicionado de ventana monofásico tiene cordón y clavija. ¿Qué protección instalada de fábrica debe estar en la clavija o en el cordón a no más de 12 in. de la clavija?",
+   "o": [
+    "Un LCDI, AFCI o HDCI",
+    "Solo un GFCI Clase A",
+    "Un dispositivo de protección contra sobretensiones (SPD)",
+    "Un relevador de sobrecarga térmico ajustado al 140%"
+   ],
+   "e": "440.65: los A/C de cuarto monofásicos con cordón y clavija necesitan un interruptor detector de corriente de fuga (LCDI), un AFCI o un interruptor de circuito detector de calor (HDCI) instalado de fábrica. Es parte de la clavija o está en el cordón a no más de 12 in. de la clavija."
+  },
+  "RK83": {
+   "q": "Una de las condiciones para tratar un aire acondicionado de cuarto conectado con cordón y clavija como una sola unidad de motor (440.62(A)) es que su capacidad no pase de:",
+   "o": [
+    "40 A y 250 V, monofásico",
+    "60 A y 250 V, monofásico o trifásico",
+    "40 A y 600 V, trifásico",
+    "20 A y 120 V, monofásico"
+   ],
+   "e": "440.62(A): un A/C de cuarto cuenta como una sola unidad de motor cuando está conectado con cordón y clavija, su capacidad no pasa de 40 A y 250 V monofásico, tiene la corriente de carga nominal total en la placa de datos y la protección del circuito ramal no es mayor que la ampacidad del conductor o la capacidad del tomacorriente (la que sea menor)."
+  },
+  "RC57": {
+   "q": "Un generador de reserva residencial está marcado 20 kW, 120/240 V, monofásico, factor de potencia unitario. ¿Cuál es la ampacidad mínima de los conductores desde las terminales del generador hasta el primer dispositivo de sobrecorriente? (Sin diseño especial para evitar sobrecarga.)",
+   "o": [
+    "95.83 A",
+    "83.33 A",
+    "104.17 A",
+    "55.33 A"
+   ],
+   "e": "Corriente = 20,000 W ÷ 240 V = 83.33 A. 445.13(A): los conductores deben ser por lo menos el 115% de la corriente de placa. 83.33 × 1.15 = 95.83 A. No use la fórmula trifásica (√3) en un generador monofásico."
+  },
+  "RC58": {
+   "q": "Un circuito ramal de 15 A, 120 V de una recámara también alimenta el alumbrado y los tomacorrientes de uso general del cuarto. Se agrega en este circuito un aire acondicionado de cuarto con cordón y clavija (sin enclavamiento). ¿Cuál es la capacidad marcada total máxima del A/C?",
+   "o": [
+    "7.5 A",
+    "12 A",
+    "15 A",
+    "18.75 A"
+   ],
+   "e": "440.62(C): cuando el circuito también alimenta alumbrado, otros aparatos o tomacorrientes de uso general, el A/C de cuarto no puede pasar del 50% de la capacidad del circuito ramal. 15 A × 0.50 = 7.5 A. El límite del 80% (12 A) es solo para un circuito sin otras cargas (440.62(B)). La opción del 80% (con enclavamiento) no aplica aquí."
+  },
+  "RC59": {
+   "q": "El compresor de la bomba de calor de una casa tiene una corriente de carga nominal de 17.5 A. Lo protege un relevador de sobrecarga separado. ¿Cuál es la corriente máxima de disparo del relevador de sobrecarga?",
+   "o": [
+    "24.5 A",
+    "21.88 A",
+    "20.13 A",
+    "30.63 A"
+   ],
+   "e": "440.52(A)(1): un relevador de sobrecarga separado debe disparar a no más del 140% de la corriente de carga nominal del motocompresor. 17.5 A × 1.40 = 24.5 A. El 175% es el límite del dispositivo contra cortocircuito (440.22(A)), no el límite de sobrecarga."
+  },
+  "RC60": {
+   "q": "Un solo juego de conductores de circuito ramal alimenta un motocompresor separado (corriente de carga nominal de 21 A) y un motor de ventilador del condensador separado (corriente a plena carga de 1.8 A). No son una sola unidad listada, así que no tienen marcada una ampacidad mínima del circuito. Usando 440.33, ¿cuál es la ampacidad mínima del conductor?",
+   "o": [
+    "28.05 A",
+    "22.8 A",
+    "28.5 A",
+    "26.25 A"
+   ],
+   "e": "440.33: sume la corriente de carga nominal del compresor, más la FLC del otro motor, más el 25% del mayor. 21 + 1.8 + (0.25 × 21 = 5.25) = 28.05 A. No tome el 125% de cada motor."
+  },
+  "RK84": {
+   "q": "En un edificio de apartamentos, un lavaplatos empotrado tiene un interruptor integrado (unit switch) con una posición de apagado marcada que abre todos los conductores no puestos a tierra. Para que ese interruptor integrado cuente como el medio de desconexión exigido, el otro medio de desconexión debe estar:",
+   "o": [
+    "Dentro de la unidad de vivienda o en el mismo piso que la unidad",
+    "En cualquier parte del edificio, incluido un cuarto eléctrico del sótano",
+    "En el medio de desconexión principal de la acometida del edificio",
+    "A no más de 6 ft del lavaplatos"
+   ],
+   "e": "422.34(A): en una vivienda multifamiliar, el otro medio de desconexión debe estar dentro de la unidad de vivienda o en el mismo piso que la unidad de vivienda. (En una vivienda bifamiliar puede estar adentro o afuera de la unidad; en una vivienda unifamiliar puede servir el medio de desconexión de la acometida.)"
+  },
+  "RK85": {
+   "q": "En una casa unifamiliar, un calentador fijo de zócalo (baseboard) tiene un interruptor integrado (unit switch) con una posición de apagado marcada que abre todos los conductores no puestos a tierra. ¿Qué puede servir como el \"otro medio de desconexión\" que se exige junto con ese interruptor integrado?",
+   "o": [
+    "El medio de desconexión de la acometida de la casa",
+    "Cualquier interruptor de pared del mismo cuarto",
+    "Un termostato que abre solo un conductor no puesto a tierra",
+    "El limitador interno de alta temperatura del calentador"
+   ],
+   "e": "424.19(C): un interruptor integrado puede ser el medio de desconexión del calentador cuando también se proveen otros medios. En una vivienda unifamiliar, el medio de desconexión de la acometida puede ser ese otro medio."
+  },
+  "RK86": {
+   "q": "Un termostato de voltaje de línea controla un calentador de zócalo de 240 V. También puede servir como el medio de desconexión del calentador solo si:",
+   "o": [
+    "Tiene una posición de apagado marcada, abre todos los conductores no puestos a tierra cuando se pone en apagado a mano y no se puede volver a encender solo",
+    "Abre por lo menos un conductor no puesto a tierra cada vez que el cuarto llega a la temperatura fijada",
+    "Es un termostato de control remoto de bajo voltaje que muestra una posición de apagado marcada en su pantalla digital en el cuarto",
+    "Está montado a no más de 50 ft del calentador, medido a lo largo de la pared"
+   ],
+   "e": "424.20(A): un dispositivo de conmutación controlado por termostato puede ser a la vez controlador y medio de desconexión si tiene una posición de apagado marcada, abre directamente todos los conductores no puestos a tierra cuando se pone en apagado manualmente, no puede energizar el circuito automáticamente después de eso, está ubicado según 424.19 y es accesible. 424.20(B): los termostatos de control remoto y los termostatos que no abren todos los conductores no puestos a tierra no pueden ser el medio de desconexión."
+  },
+  "RK87": {
+   "q": "Un aire acondicionado de ventana de 120 V está conectado a un tomacorriente. Según 440.63, la clavija y el tomacorriente pueden servir como su medio de desconexión cuando los controles manuales de la unidad son fácilmente accesibles y están a no más de ___ sobre el piso.",
+   "o": [
+    "6 ft",
+    "4 ft",
+    "5 ft",
+    "8 ft"
+   ],
+   "e": "440.63: para un A/C de cuarto monofásico de 250 V o menos, la clavija y el tomacorriente pueden ser el medio de desconexión si los controles manuales son fácilmente accesibles y están a no más de 6 ft del piso. Si no, se puede usar un medio de desconexión manual aprobado que sea fácilmente accesible y esté a la vista."
+  },
+  "RK88": {
+   "q": "El medio de desconexión de mantenimiento del motor de la bomba de la piscina de una casa debe ser fácilmente accesible y estar a la vista de la bomba. Sin una barrera permanente, ¿a qué distancia de la pared interior de la piscina debe estar, medida horizontalmente?",
+   "o": [
+    "Por lo menos a 5 ft",
+    "Por lo menos a 10 ft",
+    "Por lo menos a 6 ft",
+    "A no más de 20 ft"
+   ],
+   "e": "680.13: el medio de desconexión de mantenimiento debe abrir todos los conductores no puestos a tierra, ser fácilmente accesible, estar a la vista del equipo y a por lo menos 5 ft horizontalmente de las paredes interiores de la piscina. También sirve una barrera permanente que forme una trayectoria de alcance de 5 ft."
+  },
+  "RK89": {
+   "q": "El medio de desconexión de un generador de reserva residencial está montado dentro del generador, detrás de una puerta con bisagras. ¿Qué más exige 445.18(A)?",
+   "o": [
+    "Una etiqueta aplicada en campo que indique dónde está el medio de desconexión",
+    "Un segundo medio de desconexión dentro de la casa, a la vista del panel",
+    "Protección GFCI en los conductores de salida del generador",
+    "Una tapa a prueba de intemperie para uso continuo (in-use) clasificada para el lugar"
+   ],
+   "e": "445.18(A): los generadores que no son portátiles con cordón y clavija necesitan un medio de desconexión que abra todos los conductores no puestos a tierra al mismo tiempo y que se pueda bloquear en posición abierta (110.25). Puede estar dentro del generador detrás de una tapa, puerta o panel con bisagras; en ese caso, una etiqueta aplicada en campo (110.21(B)) debe indicar su ubicación."
+  },
+  "RC61": {
+   "q": "La placa de datos del condensador de A/C de una casa indica una corriente de carga nominal del compresor de 18 A y una corriente de selección del circuito ramal de 21 A. ¿Cuál es la capacidad mínima en amperes de su medio de desconexión?",
+   "o": [
+    "24.15 A",
+    "20.7 A",
+    "26.25 A",
+    "21 A"
+   ],
+   "e": "440.12(A)(1): el medio de desconexión debe ser por lo menos el 115% de la corriente de carga nominal o de la corriente de selección del circuito ramal, la que sea mayor. 21 A es mayor. 21 × 1.15 = 24.15 A."
+  },
+  "RC62": {
+   "q": "Un calefactor eléctrico fijo de una casa tiene elementos de resistencia que consumen 28 A y un motor de soplador que consume 2.4 A. ¿Cuál es la capacidad mínima en amperes de su medio de desconexión?",
+   "o": [
+    "38 A",
+    "30.4 A",
+    "34.96 A",
+    "35 A"
+   ],
+   "e": "424.19: la capacidad del medio de desconexión no debe ser menor del 125% de la carga total de los motores y los calefactores. 28 + 2.4 = 30.4 A. 30.4 × 1.25 = 38 A. Incluya el motor del soplador en el total."
+  },
+  "RC63": {
+   "q": "La unidad exterior de una bomba de calor tiene un compresor (corriente de carga nominal de 14.5 A) y un motor de ventilador (1.1 A) en un solo medio de desconexión. Usando 440.12(B)(2), ¿cuál es la capacidad mínima en amperes del medio de desconexión?",
+   "o": [
+    "17.94 A",
+    "15.6 A",
+    "19.5 A",
+    "17.78 A"
+   ],
+   "e": "440.12(B)(2): para cargas combinadas, el medio de desconexión debe ser por lo menos el 115% de la suma de todas las corrientes en condición de carga nominal. 14.5 + 1.1 = 15.6 A. 15.6 × 1.15 = 17.94 A."
+  },
+  "RC64": {
+   "q": "Un motocompresor hermético pequeño de un congelador residencial tiene una corriente de carga nominal de 8.5 A y no tiene marcada la corriente de rotor bloqueado. Para escoger su medio de desconexión, ¿qué corriente de rotor bloqueado se supone?",
+   "o": [
+    "51 A",
+    "9.78 A",
+    "42.5 A",
+    "14.88 A"
+   ],
+   "e": "440.12(C): cuando un motocompresor pequeño no tiene marcada la corriente de rotor bloqueado, se supone que es 6 veces la corriente de carga nominal. 8.5 A × 6 = 51 A."
+  },
+  "RC70": {
+   "q": "Una bajada de acometida triplex de 120/240 V (conductores aislados cableados con un mensajero desnudo puesto a tierra) va a pasar directamente sobre la plataforma de clavados de la piscina de una casa. La parte de arriba de la plataforma está a 8.5 ft sobre el nivel del agua. Usando la Tabla 680.9(A), ¿cuál es la altura mínima de la bajada de acometida sobre el nivel del agua?",
+   "o": [
+    "23 ft",
+    "22.5 ft",
+    "31 ft",
+    "25 ft"
+   ],
+   "e": "Para cables aislados sobre un mensajero desnudo sólidamente puesto a tierra (0–750 V), la Tabla 680.9(A) exige 22.5 ft sobre el agua y 14.5 ft sobre una plataforma de clavados. Regla de la plataforma: 8.5 + 14.5 = 23 ft sobre el agua. Regla del agua: 22.5 ft. Use el valor mayor: 23 ft."
+  },
+  "RC71": {
+   "q": "Se planea poner la unidad interior de un A/C sin ductos en el baño de una casa, a 2 ft horizontalmente de una tina. La parte de arriba del borde de la tina está a 2 ft sobre el piso terminado. Según 440.8, ¿hasta qué altura sobre el piso llega, en ese lugar, la zona donde no puede estar la unidad?",
+   "o": [
+    "10 ft",
+    "8 ft",
+    "11 ft",
+    "7 ft"
+   ],
+   "e": "440.8 no permite equipo de A/C en una zona de 3 ft horizontalmente y 8 ft verticalmente desde la parte de arriba del borde de la tina. La unidad está a 2 ft, así que queda dentro del límite horizontal de 3 ft. La zona sube 2 ft + 8 ft = 10 ft sobre el piso."
+  },
+  "RC72": {
+   "q": "Un tomacorriente de uso general en el patio de una casa está a 4 ft en línea recta de la pared interior de la piscina, pero entre ellos hay una cerca sólida permanente. Un cordón tendría que ir 7 ft por un lado de la cerca hasta su extremo y luego 5 ft por el otro lado para llegar al tomacorriente. ¿Qué distancia se usa y qué se exige?",
+   "o": [
+    "12 ft; se permite, con protección GFCI",
+    "4 ft; no se permite, está a menos de 6 ft",
+    "12 ft; se permite, sin necesidad de GFCI",
+    "4 ft; se permite, con protección GFCI"
+   ],
+   "e": "680.22(A)(5) mide a lo largo de la trayectoria más corta del cordón sin pasar a través de una barrera permanente: 7 + 5 = 12 ft. Los demás tomacorrientes deben estar a por lo menos 6 ft, así que 12 ft se permite (680.22(A)(3)). Está a menos de 20 ft, así que necesita protección GFCI o SPGFCI (680.22(A)(4))."
+  },
+  "RC73": {
+   "q": "Una casa tiene una piscina interior. Una luminaria totalmente cerrada va a colgar sobre la piscina en un circuito ramal con protección GFCI. La cubierta (deck) de la piscina está a 6 in. sobre el nivel máximo del agua. ¿Cuál es la altura mínima de la luminaria sobre la cubierta?",
+   "o": [
+    "7 ft",
+    "7 ft 6 in.",
+    "11 ft 6 in.",
+    "12 ft"
+   ],
+   "e": "En interiores, con un circuito ramal con protección GFCI, una luminaria totalmente cerrada puede estar a 7 ft 6 in. sobre el nivel máximo del agua (680.22(B)(2)). La cubierta ya está 6 in. sobre el agua. 7 ft 6 in. − 6 in. = 7 ft sobre la cubierta."
+  },
+  "RC74": {
+   "q": "Se instala una luminaria subacuática montada en la pared (no listada para una profundidad menor) en la piscina de una casa. El nivel normal del agua está 5 in. abajo de la parte de arriba del borde de coronamiento (coping). ¿Cuál es la distancia mínima desde la parte de arriba del coronamiento hacia abajo hasta la parte de arriba del lente?",
+   "o": [
+    "23 in.",
+    "18 in.",
+    "13 in.",
+    "9 in."
+   ],
+   "e": "680.23(A)(5) pone la parte de arriba del lente a por lo menos 18 in. abajo del nivel normal del agua. El nivel del agua está 5 in. abajo del coronamiento. 18 + 5 = 23 in. abajo del coronamiento."
+  },
+  "RC75": {
+   "q": "Un cuarto de pasatiempos en el primer piso de una casa tiene un fregadero para manualidades. El cuarto no tiene instalaciones para preparar alimentos ni bebidas. Un tomacorriente está a 2 ft en línea recta del borde interior superior de la tarja, pero entre ellos hay una pared de gabinetes empotrados de altura completa (una barrera fija). Un cordón tendría que ir 5 ft por un lado de la pared de gabinetes y luego 4 ft por el otro lado para llegar al tomacorriente. ¿Exige 210.8(A)(9) protección GFCI para este tomacorriente?",
+   "o": [
+    "No — la trayectoria del cordón es de 9 ft, más de 6 ft",
+    "Sí — está a solo 2 ft del fregadero en línea recta",
+    "Sí — todos los tomacorrientes a menos de 15 ft de un fregadero necesitan GFCI",
+    "No — la trayectoria del cordón es de 5 ft, pero solo cuentan los baños"
+   ],
+   "e": "210.8 mide la distancia a lo largo de la trayectoria más corta que seguiría un cordón sin pasar a través de un piso, pared, techo o barrera fija. El cordón debe rodear la pared de gabinetes: 5 + 4 = 9 ft. La regla de fregaderos, 210.8(A)(9), cubre los tomacorrientes a no más de 6 ft del borde interior superior de la tarja. A 9 ft, este tomacorriente no está cubierto."
+  },
+  "RK90": {
+   "q": "Un circuito subterráneo en tubo (conduit) de PVC que va a un taller separado debe pasar junto a la piscina enterrada de una casa. A menos que alimente equipo de la piscina, ¿cuál es la distancia horizontal mínima desde la pared interior de la piscina?",
+   "o": [
+    "5 ft",
+    "10 ft",
+    "20 ft",
+    "3 ft"
+   ],
+   "e": "680.11(A) permite alambrado subterráneo a no menos de 5 ft horizontalmente de la pared interior de la piscina. El PVC es uno de los métodos listados. 680.11(B) también dice que no se debe pasar por debajo de la piscina a menos que alimente equipo de la piscina."
+  },
+  "RK91": {
+   "q": "Un lavaplatos de una casa conectado con cordón y clavija va a recibir la protección GFCI exigida de un dispositivo integrado en el cordón de alimentación. Según 422.5(B), ¿a qué distancia de la clavija puede estar ese dispositivo?",
+   "o": [
+    "A no más de 12 in.",
+    "A no más de 18 in.",
+    "A no más de 3 ft",
+    "A no más de 6.5 ft"
+   ],
+   "e": "422.5(A) exige protección GFCI Clase A para los lavaplatos. 422.5(B) permite que el GFCI esté en el cordón de alimentación, a no más de 12 in. de la clavija. Otros lugares permitidos incluyen el breaker, la salida, la clavija misma o instalado de fábrica en el aparato."
+  },
+  "RK92": {
+   "q": "La cocina de una casa tiene un horno de pared conectado directamente (hard-wired) en un circuito ramal de 120/240 V, monofásico, 40 A. ¿Exige 210.8(D) protección GFCI?",
+   "o": [
+    "Sí, para el circuito o la salida que lo alimenta",
+    "No, solo las salidas de tomacorriente necesitan protección GFCI",
+    "No, los circuitos ramales de aparatos de 240 V están exentos de GFCI",
+    "Solo si el horno está instalado a menos de 6 ft de un fregadero"
+   ],
+   "e": "210.8(D) cubre el circuito ramal o la salida que alimenta aparatos listados, incluidos los hornos de pared, cuando son de 150 V o menos a tierra y de 60 A o menos. Un circuito de 120/240 V es de 120 V a tierra, y 40 A es menos de 60 A. Las salidas conectadas directamente están incluidas, no solo los tomacorrientes."
+  },
+  "RK93": {
+   "q": "El motor de la bomba de la piscina de una casa va a estar conectado con cordón y clavija. ¿Cuál es el largo máximo de su cordón flexible?",
+   "o": [
+    "3 ft",
+    "6 ft",
+    "10 ft",
+    "18 in."
+   ],
+   "e": "680.21(A)(2) permite que los motores asociados a la piscina se conecten con cordón y clavija. El cordón flexible no puede medir más de 3 ft."
+  },
+  "RK94": {
+   "q": "La bomba de la piscina de una casa usa un motor de velocidad variable con un variador de velocidad ajustable. ¿Dónde NO se debe instalar la protección contra fallas a tierra?",
+   "o": [
+    "Entre las terminales de salida del variador y el motor",
+    "En el tomacorriente o la salida que alimenta el variador",
+    "En el breaker del panel que protege el circuito ramal",
+    "En el lado de línea del variador"
+   ],
+   "e": "680.21(C)(1) exige protección GFCI o SPGFCI para las salidas que alimentan motores de piscina. 680.21(C)(2) dice que la protección contra fallas a tierra no se instala entre las terminales de salida del variador de velocidad ajustable y el motor."
+  },
+  "RK95": {
+   "q": "En una casa antigua, el motor de la bomba de la piscina falla y se reemplaza. La salida que alimenta la bomba no tiene protección contra fallas a tierra. ¿Qué exige 680.21(D)?",
+   "o": [
+    "La salida ahora debe cumplir con 680.21(C), con GFCI o SPGFCI",
+    "Nada, porque la salida existente era legal cuando se instaló",
+    "GFCI solo si también se tiende un circuito ramal nuevo",
+    "Solo un medio de desconexión de mantenimiento nuevo a la vista"
+   ],
+   "e": "680.21(D) dice que cuando se reemplaza, reacondiciona o repara el motor de la bomba de una piscina, la salida que lo alimenta debe cumplir con 680.21(C). Eso significa protección GFCI o SPGFCI para la salida."
+  },
+  "RK96": {
+   "q": "En la piscina exterior de una casa, una luminaria del patio está fija rígidamente a 7 ft horizontalmente de la pared interior de la piscina y a 4 ft sobre el nivel máximo del agua. ¿Qué exige 680.22(B)?",
+   "o": [
+    "Protección GFCI o SPGFCI",
+    "Nada, porque está a más de 5 ft horizontalmente",
+    "Subirla a 12 ft sobre el agua",
+    "Moverla a más de 20 ft de la piscina"
+   ],
+   "e": "La regla de altura de 12 ft cubre las luminarias sobre la piscina o a menos de 5 ft horizontalmente. Entre 5 ft y 10 ft, 680.22(B)(4) exige protección GFCI o SPGFCI. Está exenta solo si está montada a por lo menos 5 ft sobre el agua y fija rígidamente. A 4 ft, necesita la protección."
+  },
+  "RK97": {
+   "q": "Un propietario quiere el interruptor de las luces de la piscina del patio de atrás en un poste a 3 ft de la pared interior de la piscina. No hay cerca ni barrera, y el interruptor no está listado para uso a menos de 5 ft. ¿Se permite?",
+   "o": [
+    "No, debe estar a por lo menos 5 ft de la pared interior",
+    "Sí, si el interruptor tiene una tapa a prueba de intemperie",
+    "Sí, si el circuito de alumbrado tiene protección GFCI",
+    "No, debe estar a por lo menos 20 ft de la pared interior"
+   ],
+   "e": "680.22(C) pone los dispositivos de conmutación a por lo menos 5 ft horizontalmente de las paredes interiores de una piscina. Las excepciones son una cerca sólida, una pared o una barrera permanente que forme una trayectoria de alcance de 5 ft, o un interruptor listado para uso a menos de 5 ft. Ninguna aplica aquí."
+  },
+  "RK98": {
+   "q": "Aplicando las excepciones de 210.8(A), ¿cuál tomacorriente de 125 V en el sótano de una casa se puede instalar sin protección GFCI?",
+   "o": [
+    "Uno que alimenta solo un sistema permanente de seguridad del inmueble",
+    "Uno que alimenta un congelador horizontal del sótano para guardar alimentos",
+    "Uno montado detrás de la lavadora",
+    "Uno colocado a más de 6 ft 6 in. en la pared"
+   ],
+   "e": "Los tomacorrientes del sótano necesitan GFCI según 210.8(A)(6). 210.8(A) Excepción No. 2 permite que un tomacorriente que alimenta solo un sistema de seguridad del inmueble instalado permanentemente no tenga GFCI. Los congeladores, los tomacorrientes de lavandería y los tomacorrientes montados en alto no tienen esa excepción."
+  },
+  "RK99": {
+   "q": "Se instala una salida de alumbrado de 120 V en el espacio de acceso bajo el piso (crawl space) de una casa. ¿Qué protección exige 210.8 para esta salida de alumbrado?",
+   "o": [
+    "Protección GFCI",
+    "Solo protección AFCI",
+    "Ninguna protección, porque no es un tomacorriente",
+    "Solo una tapa a prueba de intemperie"
+   ],
+   "e": "210.8(C) exige protección GFCI para las salidas de alumbrado en espacios de acceso bajo el piso (crawl spaces) cuando no pasan de 120 V. Esta es una regla para salidas de alumbrado, separada de la regla de tomacorrientes en crawl spaces de 210.8(A)(5)."
   }
  }
 }

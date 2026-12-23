@@ -194,8 +194,8 @@ k("MK49", 7, "Generators over 15 kW (other than at one- and two-family dwellings
   ["A remote emergency shutdown device outside the equipment room or on the outside of the generator enclosure", "A GFCI on the output", "A transfer switch inside the generator", "An arc-fault breaker"],
   "445.19(B): a remote emergency stop, readily accessible, outside the equipment room or on the exterior of the enclosure.", "445.19(B)", "v")
 k("MK50", 7, "Portable generators rated 15 kW or less must have GFCI protection for:",
-  ["All 125 V and 125/250 V, 15 A and 20 A receptacle outlets", "Only 240 V receptacles", "Only receptacles over 30 A", "No receptacles"],
-  "445.20: GFCI protection is required for the 125 V and 125/250 V, 15 A and 20 A receptacle outlets of portable generators of 15 kW or less.", "445.20", "v")
+  ["All 125 V, 15 A and 20 A receptacle outlets", "Only 240 V receptacles", "Only receptacles over 30 A", "No receptacles"],
+  "445.20 (2026): portable generators of 15 kW or less need listed GFCI protection on all 125 V, 15 A and 20 A receptacle outlets, whether the neutral is bonded or floating. An unbonded generator may skip it only if its 125 V outlets are interlocked off while a 125/250 V outlet is in use.", "445.20", "v")
 k("MK51", 7, "A motor feeder short-circuit and ground-fault device is calculated at 173 A. What is the maximum standard rating?",
   ["150 A (the next LOWER standard size)", "175 A (the next higher size)", "200 A", "125 A"],
   "430.62(A) says the feeder device may NOT be greater than the calculated value. Unlike branch circuits, you round down: 150 A.", "430.62(A)", "v")
