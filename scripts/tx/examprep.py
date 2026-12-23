@@ -273,6 +273,12 @@ EXAMS = [("texas-journeyman-electrician", 0), ("texas-master-electrician", 1), (
 def exname(slug, l):
     return dict((sl, SW[l][i]) for sl, i in EXAMS).get(slug, "")
 
+def _ov(o, a, l):
+    """outline cell: count, or 'practice only' for an area left out of the mock"""
+    v = (o.get(str(a), o.get(int(a))) if isinstance(o, dict) else o[int(a)])
+    return v if v is not None else {"zh": "仅练习", "es": "Solo práctica"}.get(l, "Practice only")
+
+
 def make_hub(TXd, OUT, slug, url, titles, desc, sources, bankfile, totals, jsrc, about, extra_links="", areas=None, family=None, eyebrow="TDLR · PSI · 2026 NEC", guide_href="/guides/texas-electrician-license"):
     arts, tails = [], []
     AR = areas or AREAS
@@ -293,7 +299,7 @@ def make_hub(TXd, OUT, slug, url, titles, desc, sources, bankfile, totals, jsrc,
             outline = (f'<div class="ogrid"><div class="orow oh" {gt}><span>{t["th"][0]}</span>{head}</div>{rows}'
                        f'<div class="orow ot" {gt}><span>{"合计" if l == "zh" else "Total"}</span>' + "".join(f"<b>{v}</b>" for v in OUT["tot"]) + "</div></div>")
         elif "a" in OUT:
-            rows = "".join(f'<div class="orow o1"><span>{esc(AR[l][str(a)])}</span><b>{(OUT["a"].get(str(a), OUT["a"].get(int(a))) if isinstance(OUT["a"], dict) else OUT["a"][int(a)])}</b></div>' for a in keys)
+            rows = "".join(f'<div class="orow o1"><span>{esc(AR[l][str(a)])}</span><b>{_ov(OUT["a"], a, l)}</b></div>' for a in keys)
             outline = (f'<div class="ogrid"><div class="orow o1 oh"><span>{t["th"][0]}</span><b>{t["th"][1]}</b></div>{rows}'
                        f'<div class="orow o1 ot"><span>{"合计" if l == "zh" else "Total"}</span><b>{totals[0]}</b></div></div>')
         else:
