@@ -1811,6 +1811,36 @@
     "14.4 A"
    ],
    "e": "690.8(A)(1): corriente máxima = 125% × 9.2 × 5 = 57.5 A. 690.8(B): conductores al 125% de la corriente máxima = 57.5 × 1.25 = 71.9 A (1.56 × la Isc total). 57.5 A aplica un solo 125%; 14.4 A es para una sola cadena (string)."
+  },
+  "C67": {
+   "q": "Método estándar, 120/240 V: una vivienda de 2,300 sq ft tiene 2 circuitos para pequeños artefactos, 1 circuito de lavandería, una estufa de 15 kW, una secadora de 4.5 kW, un calentador de agua de 4.5 kW fijo en su lugar, lavaplatos de 1.2 kW, triturador de desperdicios de 0.9 kW y microondas de 1.5 kW, 12 kW de calefacción eléctrica de ambiente fija y un A/C de 5 kVA (no se usan juntos). ¿Cuál es la carga de la acometida en amperes a 240 V?",
+   "o": [
+    "155.9 A",
+    "150.9 A",
+    "176.7 A",
+    "153.8 A"
+   ],
+   "e": "Alumbrado/pequeños artefactos/lavandería 4,600 + 3,000 + 1,500 = 9,100 → 3,000 + 35% × 6,100 = 5,135 VA. Estufa: Nota 1, 3 kW más de 12 → 8,000 × 1.15 = 9,200. Secadora: 5,000 (mayor que 4,500). Cuatro artefactos 8,100 × 75% = 6,075. Calefacción 12,000 (lo mayor entre calefacción o A/C). Total 37,410 VA ÷ 240 = 155.9 A. Sin la Nota 1 da 150.9 A; sumar también el A/C da 176.7 A."
+  },
+  "C68": {
+   "q": "Un motel (sin cocina en las habitaciones) tiene 24,000 sq ft de habitaciones para huéspedes y un comedor de restaurante de 3,000 sq ft donde todo el alumbrado se usa al mismo tiempo. La acometida es de 208Y/120 V, trifásica, balanceada. Usando la Tabla 120.42(A) y la Tabla 120.45, ¿cuál es la demanda de alumbrado general en amperes? (√3 ≈ 1.732)",
+   "o": [
+    "74.7 A",
+    "68.4 A",
+    "125.7 A",
+    "112.1 A"
+   ],
+   "e": "Habitaciones para huéspedes 24,000 × 1.7 = 40,800 VA (tomacorrientes incluidos, 120.44) → 20,000 × 60% + 20,800 × 50% = 22,400. Comedor 3,000 × 1.5 = 4,500 al 100% (los factores de hotel no se usan donde todo el alumbrado se enciende al mismo tiempo). Total 26,900 VA ÷ (1.732 × 208) = 74.7 A. Aplicar los factores de hotel también al comedor da 68.4 A; dividir entre 240 da 112.1 A."
+  },
+  "C69": {
+   "q": "Un alimentador de 208Y/120 V, trifásico, alimenta una suite de oficinas de 3,000 sq ft: alumbrado general según la Tabla 120.42(A), 30 tomacorrientes dobles (duplex) (180 VA cada uno), un calentador eléctrico trifásico de 15 kW y una unidad de A/C de 9 kVA que nunca funciona junto con la calefacción. Las cargas están balanceadas. ¿Cuál es la carga calculada del alimentador en amperes? (√3 ≈ 1.732)",
+   "o": [
+    "67.5 A",
+    "92.4 A",
+    "60.8 A",
+    "101.3 A"
+   ],
+   "e": "Alumbrado 3,000 × 1.3 = 3,900 VA. Tomacorrientes 30 × 180 = 5,400 (menos de 10 kVA, al 100%); mayor que 1 VA/sq ft = 3,000, así que se usa 5,400 (120.43). Calefacción 15,000 al 100%; el A/C se omite por ser una carga no coincidente. Total 24,300 VA ÷ (1.732 × 208) = 67.5 A. Sumar la calefacción y el A/C da 92.4 A."
   }
  }
 }

@@ -1438,5 +1438,350 @@
   "e": "210.8(C) requires GFCI protection for lighting outlets in crawl spaces when they do not exceed 120 V. This is a lighting outlet rule, separate from the crawl space receptacle rule in 210.8(A)(5).",
   "r": "210.8(C)",
   "v": "v"
+ },
+ {
+  "id": "RK100",
+  "p": "k",
+  "t": 9,
+  "q": "A house's pool pump and filter will be set in a below-grade pit that has no drainage. Under 680.12(A), when may this equipment be installed there?",
+  "o": [
+   "Only if it is rated and identified for submersion",
+   "Whenever the pump branch circuit has GFCI protection installed",
+   "Whenever the pit has a removable cover",
+   "Never, because pool equipment may not be put in any pit at all"
+  ],
+  "e": "680.12(A) keeps pool equipment out of rooms, vaults and pits that have no drainage. The only way around this is equipment rated and identified for submersion. A pit with drainage would be acceptable.",
+  "r": "680.12(A)",
+  "v": "v"
+ },
+ {
+  "id": "RK101",
+  "p": "k",
+  "t": 9,
+  "q": "A homeowner builds a small room to house the pool pump, filter and heater. What receptacle does 680.12(B) require in this equipment room?",
+  "o": [
+   "At least one 125 V, 15 A or 20 A receptacle with GFCI protection",
+   "At least one 250 V receptacle on the pump branch circuit",
+   "None, because receptacles are not allowed in pool equipment rooms",
+   "At least one 125 V receptacle with AFCI protection"
+  ],
+  "e": "680.12(B) requires at least one GFCI-protected 125 V, 15 A or 20 A receptacle in a pool equipment room. Any other receptacles in the room, vault or pit need GFCI or SPGFCI protection.",
+  "r": "680.12(B)",
+  "v": "v"
+ },
+ {
+  "id": "RK102",
+  "p": "k",
+  "t": 9,
+  "q": "The wiring in a home pool's chemical storage area is in a corrosive environment. Which wiring method does 680.14(A) NOT allow there?",
+  "o": [
+   "Aluminum conduit",
+   "PVC conduit",
+   "Liquidtight flexible nonmetallic conduit",
+   "Reinforced thermosetting resin conduit (RTRC)"
+  ],
+  "e": "680.14(A) lists RMC, IMC, PVC, RTRC, LFNC and LFMC as suitable in corrosive pool areas. Aluminum wiring methods are not permitted there.",
+  "r": "680.14(A)",
+  "v": "v"
+ },
+ {
+  "id": "RK103",
+  "p": "k",
+  "t": 8,
+  "q": "At a house pool, 680.13 requires a maintenance disconnect for the pool's utilization equipment. Which item is NOT covered by this rule?",
+  "o": [
+   "The underwater pool luminaire",
+   "The pool pump motor",
+   "An electric pool water heater",
+   "The booster pump for the pool cleaner"
+  ],
+  "e": "680.13 requires a maintenance disconnect for pool utilization equipment other than lighting. Pumps, heaters and similar equipment need one. Pool lighting is left out of this rule.",
+  "r": "680.13",
+  "v": "v"
+ },
+ {
+  "id": "RK104",
+  "p": "k",
+  "t": 9,
+  "q": "A single receptacle will supply only the cord-and-plug pool pump at a house. What does 680.22(A)(2) require for this receptacle?",
+  "o": [
+   "At least 6 ft from the inside wall, GFCI protected, grounding type",
+   "At least 10 ft from the inside wall, AFCI protected",
+   "Within 3 ft of the pump, with no GFCI because it is a single receptacle",
+   "At least 5 ft from the inside wall, with a weatherproof cover only"
+  ],
+  "e": "680.22(A)(2): a receptacle for a pool pump or other circulation equipment must be at least 6 ft from the inside walls of the pool. It must be GFCI protected and of the grounding type.",
+  "r": "680.22(A)(2)",
+  "v": "v"
+ },
+ {
+  "id": "RK105",
+  "p": "k",
+  "t": 7,
+  "q": "A home standby generator has live parts that can be reached by the homeowner (an unqualified person). Under 445.14, live parts must be guarded when they operate at more than:",
+  "o": [
+   "50 V ac or 60 V dc",
+   "120 V ac or 125 V dc",
+   "30 V ac or 42 V dc",
+   "150 V ac or 250 V dc"
+  ],
+  "e": "445.14 requires guarding of generator live parts over 50 V ac or 60 V dc where unqualified persons can reach them.",
+  "r": "445.14",
+  "v": "v"
+ },
+ {
+  "id": "RK106",
+  "p": "k",
+  "t": 8,
+  "q": "The A/C disconnect beside a house's outdoor condensing unit is readily accessible to the homeowner. Opening its cover would expose energized parts. What does 440.11 require?",
+  "o": [
+   "The cover must be locked or need a tool to open",
+   "A warning label on the cover is enough",
+   "The disconnect must be mounted out of reach, above 6 ft 7 in.",
+   "The disconnect must be GFCI protected"
+  ],
+  "e": "440.11: where an A/C disconnect is readily accessible to unqualified persons, any door or cover that exposes energized parts must be locked or require a tool to open.",
+  "r": "440.11",
+  "v": "v"
+ },
+ {
+  "id": "RK107",
+  "p": "k",
+  "t": 8,
+  "q": "A permanently connected 1/2 hp in-sink waste disposer is supplied from a breaker in the garage panel, out of sight from the kitchen. The disposer has no unit switch. Under 422.31(B), may that breaker serve as the disconnect?",
+  "o": [
+   "Yes, if the breaker is lockable open",
+   "No, a separate switch within sight of the disposer is always required",
+   "Yes, with no other conditions",
+   "Yes, if the breaker is a GFCI type"
+  ],
+  "e": "422.31(B): a permanently connected motor-operated appliance over 1/8 hp needs a disconnect within sight from the appliance, or one that is lockable open per 110.25. An out-of-sight breaker qualifies only if it is lockable open.",
+  "r": "422.31(B)",
+  "v": "v"
+ },
+ {
+  "id": "RK108",
+  "p": "k",
+  "t": 4,
+  "q": "A gas furnace in a house must be on an individual branch circuit (422.12). Which load may also be supplied by that circuit?",
+  "o": [
+   "A humidifier directly associated with the furnace",
+   "The kitchen small-appliance receptacle outlets on the counter",
+   "The bathroom receptacle outlet",
+   "The clothes dryer in the laundry room"
+  ],
+  "e": "422.12 puts central heating equipment (other than fixed electric space heating) on an individual branch circuit. Exception No. 1 lets directly associated auxiliary pumps, valves, humidifiers and electrostatic air cleaners share it.",
+  "r": "422.12 Exc. No. 1",
+  "v": "v"
+ },
+ {
+  "id": "RK109",
+  "p": "k",
+  "t": 6,
+  "q": "A house gets a new electric storage water heater. Besides its thermostat, what does 422.47 require?",
+  "o": [
+   "A temperature-limiting means opening all ungrounded conductors",
+   "A timer that shuts the heating elements off at night",
+   "A pressure switch that opens only the grounded (neutral) conductor",
+   "A GFCI breaker on the water heater branch circuit"
+  ],
+  "e": "422.47 requires a temperature-limiting means in addition to the thermostat. It senses maximum water temperature, opens all ungrounded conductors, and is trip-free manually reset or has a replacement element.",
+  "r": "422.47",
+  "v": "v"
+ },
+ {
+  "id": "RC76",
+  "p": "c",
+  "t": 6,
+  "q": "A permanently connected, non-motor-operated household appliance is rated 20 A. No overcurrent protective device rating is marked on it. What is the largest branch-circuit OCPD allowed by 422.11(E)?",
+  "o": [
+   "30 A",
+   "20 A",
+   "25 A",
+   "40 A"
+  ],
+  "e": "422.11(E): an unmarked appliance rated over 13.3 A may have an OCPD not over 150% of its rated current. 150% × 20 A = 30 A. The 20 A limit applies only to appliances rated 13.3 A or less.",
+  "r": "422.11(E)",
+  "v": "v"
+ },
+ {
+  "id": "RC77",
+  "p": "c",
+  "t": 6,
+  "q": "A homeowner installs a 13.5 kW, 240 V resistance-heated pottery kiln (an appliance, not a cooking unit). Under 422.11(F)(1), what is the fewest number of subdivided loads, and the largest OCPD for each?",
+  "o": [
+   "2 loads; 60 A each",
+   "2 loads; 50 A each",
+   "1 load; 70 A",
+   "3 loads; 48 A each"
+  ],
+  "e": "13,500 W ÷ 240 V = 56.25 A, which is more than 48 A. 422.11(F)(1) requires subdivided loads of not over 48 A each: 56.25 ÷ 2 = 28.1 A, so 2 loads. Each is protected at not more than 60 A.",
+  "r": "422.11(F)(1)",
+  "v": "v"
+ },
+ {
+  "id": "RC78",
+  "p": "c",
+  "t": 6,
+  "q": "A house A/C condenser nameplate shows a compressor rated-load current of 15.4 A and a branch-circuit selection current of 17.6 A. What is the minimum branch-circuit conductor ampacity under 440.32?",
+  "o": [
+   "22 A",
+   "19.25 A",
+   "17.6 A",
+   "20.24 A"
+  ],
+  "e": "440.32: conductors not less than the greater of 125% of RLC or 125% of branch-circuit selection current. 125% × 15.4 = 19.25 A; 125% × 17.6 = 22 A. Use the greater, 22 A.",
+  "r": "440.32",
+  "v": "v"
+ },
+ {
+  "id": "RC79",
+  "p": "c",
+  "t": 6,
+  "q": "A house branch circuit supplies only one hermetic refrigerant motor-compressor (no fans or other loads) with a rated-load current of 5.2 A. No branch-circuit selection current is marked. Applying 440.22(A) and its exceptions, what is the largest branch-circuit short-circuit and ground-fault protective device rating permitted?",
+  "o": [
+   "15 A",
+   "9.1 A",
+   "10 A",
+   "20 A"
+  ],
+  "e": "440.22(A): not over 175% of RLC: 1.75 × 5.2 = 9.1 A. Even the 225% starting allowance gives only 11.7 A. Exception No. 3 says the device need not be less than 15 A, so a 15 A device is permitted. 20 A exceeds 225% and is above the 15 A floor, so it is not allowed.",
+  "r": "440.22(A) Exc. No. 3",
+  "v": "v"
+ },
+ {
+  "id": "RC80",
+  "p": "c",
+  "t": 9,
+  "q": "An overhead triplex line will cross a house's rectangular pool, which is 16 ft wide, running at right angles to the pool's long sides. There is no diving structure or observation stand. Using the horizontal limit of Table 680.9(A), over what total width along the line's route must the 22.5 ft clearance be kept?",
+  "o": [
+   "36 ft",
+   "26 ft",
+   "16 ft",
+   "56 ft"
+  ],
+  "e": "Table 680.9(A): the clearance applies to an area extending at least 10 ft horizontally from the inside wall of the pool. That adds 10 ft on each side: 10 + 16 + 10 = 36 ft.",
+  "r": "Table 680.9(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC81",
+  "p": "c",
+  "t": 6,
+  "q": "A paddle fan with a 16 in. round canopy is mounted on a 4 in. round outlet box in a combustible wood-plank ceiling. The ceiling finish between the box and the canopy edge is exposed. What is that area, and must it be covered under 422.21?",
+  "o": [
+   "About 188 sq in.; yes, cover it",
+   "About 201 sq in.; yes, cover it with noncombustible material",
+   "About 113 sq in.; no cover is needed",
+   "About 188 sq in.; no, covering starts at 200 sq in."
+  ],
+  "e": "Canopy area = π × 8² ≈ 201.1 sq in.; box area = π × 2² ≈ 12.6 sq in. Exposed area ≈ 201.1 − 12.6 = 188.5 sq in. 422.21 requires noncombustible covering at 180 sq in. or more.",
+  "r": "422.21",
+  "v": "v"
+ },
+ {
+  "id": "RC82",
+  "p": "c",
+  "t": 2,
+  "q": "Existing dwelling (120.83, Table 120.83), 120/240 V single-phase: a 1,800 sq ft house has 2 small-appliance circuits, 1 laundry circuit, a 10 kW range, 5 kW dryer, 4.5 kW water heater, 1.2 kW dishwasher and a 4 kVA A/C (gas heat). The owner adds a new EVSE with a 9.6 kW nameplate and a new 1.5 kW pool pump. Apply the first 8 kVA to the existing load. What is the calculated load in amperes at 240 V?",
+  "o": [
+   "109.8 A",
+   "97.8 A",
+   "117.8 A",
+   "93.2 A"
+  ],
+  "e": "Existing: 1,800 × 2 = 3,600 + 3,000 + 1,500 + 10,000 + 5,000 + 4,500 + 1,200 + A/C 4,000 = 32,800 VA. First 8,000 at 100%; remaining existing 24,800 × 40% = 9,920. New EVSE 9,600 × 80% = 7,680. Other new load 1,500 × 50% = 750. Total 26,350 VA ÷ 240 = 109.8 A. Taking the EVSE at 50% gives 97.8 A; at 100% gives 117.8 A.",
+  "r": "120.83; Table 120.83; 120.57",
+  "v": "v"
+ },
+ {
+  "id": "RC83",
+  "p": "c",
+  "t": 2,
+  "q": "Optional method (120.82), 120/240 V: a 2,600 sq ft house has 2 small-appliance circuits, 1 laundry circuit, a 7 kW counter-mounted cooktop, a 4 kW wall oven, 5.5 kW dryer, 4.5 kW water heater and 1.2 kW dishwasher. Heating and cooling is a heat pump with a 4 kVA compressor and 10 kW of supplemental electric heat for central space heating (the compressor can run with the supplemental heat). There is also an EVSE with a 48 A, 240 V nameplate. What is the calculated load in amperes at 240 V?",
+  "o": [
+   "164.9 A",
+   "136.1 A",
+   "179.5 A",
+   "148.3 A"
+  ],
+  "e": "120.82(B): 5,200 + 3,000 + 1,500 + 7,000 + 4,000 + 5,500 + 4,500 + 1,200 = 31,900 VA → 8,000 + 40% × 23,900 = 17,560 VA. 120.82(C)(3): compressor 4,000 + 65% × 10,000 = 10,500 VA (larger than the A/C alone). 120.82(D): EVSE 48 × 240 = 11,520 VA at 100%. Total 39,580 VA ÷ 240 = 164.9 A. Putting the EVSE inside the 40% group gives 136.1 A; supplemental heat at 100% gives 179.5 A.",
+  "r": "120.82(B); 120.82(C)(3); 120.82(D); 120.57",
+  "v": "v"
+ },
+ {
+  "id": "RC84",
+  "p": "c",
+  "t": 2,
+  "q": "Standard method, 120/240 V: a 2,000 sq ft house has 2 small-appliance circuits, 1 laundry circuit, a 6 kW counter-mounted cooktop and two 4 kW wall ovens (separate circuits; use Table 120.55 Note 3), a 5.5 kW dryer, fastened-in-place 4.5 kW water heater, 1.2 kW dishwasher, 0.9 kW disposal and 1.1 kW microwave/hood, a 32 A, 240 V EVSE (nameplate) and a 5 kVA A/C (gas heat; A/C at nameplate). What is the service load in amperes at 240 V?",
+  "o": [
+   "152.4 A",
+   "144.4 A",
+   "157.0 A",
+   "160.4 A"
+  ],
+  "e": "Lighting/SA/laundry 4,000 + 3,000 + 1,500 = 8,500 → 3,000 + 35% × 5,500 = 4,925 VA. Cooking (Note 3, three Column B units): 14,000 × 55% = 7,700. Dryer 5,500. Four fastened-in-place appliances 7,700 × 75% = 5,775. EVSE 32 × 240 = 7,680 at nameplate (not in the 75% group). A/C 5,000. Total 36,580 VA ÷ 240 = 152.4 A. Putting the EVSE in the 75% group gives 144.4 A.",
+  "r": "120.41; 120.52; Table 120.45; Table 120.55 Note 3; 120.53; 120.54; 120.57",
+  "v": "v"
+ },
+ {
+  "id": "RC85",
+  "p": "c",
+  "t": 3,
+  "q": "Standard method, neutral of a 120/240 V feeder to one apartment: 1,100 sq ft, 2 small-appliance circuits, 1 laundry circuit, a 12 kW range, 5 kW dryer, 1.2 kW 120 V dishwasher, 0.8 kW 120 V disposal, a 4.5 kW 240 V water heater and a 3 kVA 240 V A/C (the 240 V-only loads have no neutral connection). Apply 120.61(B)(1). What neutral load in amperes is used?",
+  "o": [
+   "64.1 A",
+   "80.4 A",
+   "95.4 A",
+   "56.3 A"
+  ],
+  "e": "Lighting/SA/laundry 2,200 + 3,000 + 1,500 = 6,700 → 3,000 + 35% × 3,700 = 4,295 VA. Range demand 8,000 × 70% = 5,600; dryer 5,000 × 70% = 3,500. 120 V appliances 1,200 + 800 = 2,000. Water heater and A/C put no load on the neutral. Neutral 15,395 VA ÷ 240 = 64.1 A. Skipping the 70% gives 80.4 A; adding the 240 V loads gives 95.4 A.",
+  "r": "120.61(A); 120.61(B)(1); Table 120.45; Table 120.55; 120.54",
+  "v": "v"
+ },
+ {
+  "id": "RC86",
+  "p": "c",
+  "t": 3,
+  "q": "Standard method: a 120/240 V feeder supplies the entire load of one unit of a two-family dwelling: 1,400 sq ft, 2 small-appliance circuits, 1 laundry circuit, an 11 kW range, 5 kW dryer, fastened-in-place 4.5 kW water heater, 1.2 kW dishwasher and 0.9 kW disposal, 10 kW of fixed electric baseboard heat and a 4 kVA A/C (never used at the same time as the heat). The feeder is rated at the smallest Table 240.6(A) size not less than the calculated load. What are the feeder rating and the copper conductor size from Table 310.12(A) (no correction or adjustment)?",
+  "o": [
+   "150 A, 1 AWG copper",
+   "175 A, 1/0 AWG copper",
+   "125 A, 2 AWG copper",
+   "150 A, 2/0 AWG copper"
+  ],
+  "e": "Lighting/SA/laundry 2,800 + 3,000 + 1,500 = 7,300 → 3,000 + 35% × 4,300 = 4,505 VA. Range 8,000 (Column C); dryer 5,000; three appliances at 100% = 6,600; heat 10,000 at 100% (larger than the A/C, so the A/C is dropped). Total 34,105 VA ÷ 240 = 142.1 A → 150 A feeder → 1 AWG copper (2/0 is the aluminum size). Adding both heat and A/C gives 158.8 A → 175 A; using the A/C instead of the heat gives 117.1 A → 125 A.",
+  "r": "120.51; 120.6; Table 120.45; Table 120.55; 310.12(B); Table 310.12(A); Table 240.6(A)",
+  "v": "v"
+ },
+ {
+  "id": "RC87",
+  "p": "c",
+  "t": 4,
+  "q": "One 240 V branch circuit supplies a 6 kW counter-mounted cooktop and two 4.5 kW wall ovens, all in the same kitchen. Using Table 120.55 and its notes, what is the branch-circuit load in amperes?",
+  "o": [
+   "38.3 A",
+   "62.5 A",
+   "33.3 A",
+   "34.4 A"
+  ],
+  "e": "Note 6: one cooktop plus up to two wall ovens on one circuit in one room are added and treated as one range: 6 + 4.5 + 4.5 = 15 kW. Note 1: 15 kW is 3 kW over 12 kW → Column C 8 kW × 1.15 = 9,200 W ÷ 240 = 38.3 A. Using nameplate gives 62.5 A; 8 kW without the Note 1 increase gives 33.3 A.",
+  "r": "120.11(C); Table 120.55 Notes 1, 4, 6",
+  "v": "v"
+ },
+ {
+  "id": "RC88",
+  "p": "c",
+  "t": 2,
+  "q": "Optional method (120.84): a 6-unit apartment building has a 120/240 V single-phase service. Each unit (one feeder per unit) is 900 sq ft with 2 small-appliance circuits, 1 laundry circuit, a 10 kW range, 4.5 kW water heater, 5 kW dryer (not on the laundry circuit), 1.2 kW dishwasher, 6 kW electric space heat and a 3.5 kVA A/C. House loads calculated by Part III are 7,500 VA. What is the service load in amperes?",
+  "o": [
+   "394.3 A",
+   "363.0 A",
+   "432.8 A",
+   "402.5 A"
+  ],
+  "e": "Per unit: 1,800 + 3,000 + 1,500 + 10,000 + 4,500 + 5,000 + 1,200 + larger of heat or A/C 6,000 = 33,000 VA. × 6 = 198,000 VA × 44% (Table 120.84(C), 6–7 units) = 87,120. House loads added at their Part III value: + 7,500 = 94,620 VA ÷ 240 = 394.3 A. Leaving out the house load gives 363.0 A; adding both heat and A/C gives 432.8 A.",
+  "r": "120.84(A); 120.84(B); 120.84(C); Table 120.84(C)",
+  "v": "v"
  }
 ]

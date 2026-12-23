@@ -447,6 +447,12 @@ c("MC38", 10, f"Four 80 A EV chargers are controlled by a listed power control s
 import json as _json, os as _os
 Q += [dict(id=_x["id"], p=_x["p"], t=_x["t"], q=_x["q"], o=_x["o"], e=_x["e"], r=_x["r"], v=_x.get("v", "v"))
       for _x in _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "exam_tx_me_add.json"), encoding="utf-8"))]
+# 2026-12-23: corrections after re-checking questions against the 2026 NEC book (exam_tx_fix3.json)
+_fx = _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "exam_tx_fix3.json"), encoding="utf-8"))
+for _x in Q:
+    if _x["id"] in _fx["en"]: _x.update(_fx["en"][_x["id"]])
+_fx_drop = set(_fx.get("drop", []))
+Q[:] = [_x for _x in Q if _x["id"] not in _fx_drop]
 assert len({x['id'] for x in Q}) == len(Q)
 for x in Q:
     assert len(x['o']) == 4 and len(set(x['o'])) == 4, x['id']

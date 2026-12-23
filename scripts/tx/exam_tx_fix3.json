@@ -1,0 +1,637 @@
+{
+ "en": {
+  "MK04": {
+   "e": "The 2026 NEC moved energy management into new Article 130 (it was Article 750). 130.2: energy management equipment must be listed, and equipment that provides overload control under Article 130 Part II must be listed and labeled as a power control system (PCS)."
+  },
+  "MC10": {
+   "q": "Optional method (120.86): a school of 50,000 sq ft, equipped with electric space heating and air conditioning, has a connected load of 900,000 VA. What is the calculated load?"
+  },
+  "MK98": {
+   "q": "Under the 2026 NEC, the demand factors for 20 A branch circuits supplying patient care–related electrical equipment in health care facilities are in:",
+   "e": "New 120.111 (2026) lets 20 A branch circuits (not over 120 V to ground) that supply patient care–related electrical equipment use Table 120.111: the largest 10 circuits at 100%, 11 or more at 30%. 120.110 (Table 120.110) is the separate general-purpose receptacle rule (first 10,000 VA at 100%, rest at 20%). Table 120.47 is the general non-dwelling receptacle table, and 120.43 sets the 1 VA per sq ft minimum for office receptacle load."
+  },
+  "MC42": {
+   "e": "Table 120.88 (was Table 220.88 before 2026), not all-electric, 201–325 kVA: 50% of the amount over 200 kVA + 200 kVA = 50% × 60 + 200 = 230 kVA. I = 230,000 ÷ (1.732 × 208) = 638.4 A. The all-electric row (10% over 200 + 160 = 166 kVA) would give 460.8 A."
+  },
+  "MC45": {
+   "e": "Lighting: Table 120.42(A) retail 1.9 VA/sq ft × 10,000 = 19,000 VA. Show window 120.46(A): 30 × 200 = 6,000 VA. Receptacles 60 × 180 = 10,800 VA → Table 120.47 (120.47): 10,000 + 800 × 50% = 10,400 VA. (The 1 VA/sq ft minimum of 120.43 is for office buildings only, so it does not apply to this store.) Sign 120.14(F): 1,200 VA. Total 36,600 VA ÷ (1.732 × 208) = 101.6 A.",
+   "r": "Table 120.42(A); 120.46(A); 120.47; Table 120.47; 120.14(F)"
+  },
+  "MC66": {
+   "e": "120.130(A) (was 551.73 before 2026): 10 × 12,000 = 120,000 VA; 18 × 3,600 = 64,800 VA; total 184,800 VA. Table 120.130(A): 25–35 sites = 42% → 77,616 VA ÷ 240 = 323.4 A."
+  },
+  "MC67": {
+   "e": "120.141 (was 550.31 before 2026): use the larger of 16,000 VA or the calculated load per lot → 18,500 VA. 25 × 18,500 = 462,500 VA. Table 120.141: 22–40 homes = 24% → 111,000 VA ÷ 240 = 462.5 A. Using 16,000 VA gives 400 A."
+  },
+  "K08": {
+   "q": "Under the 2026 NEC, the service disconnecting means for a one- or two-family dwelling must generally be located:",
+   "e": "230.70(A)(1) (new in 2026): for one- and two-family dwellings the service disconnect must be in a readily accessible outdoor location, either on the dwelling or within sight of it (110.29). Exception: it need not be outdoors when an emergency disconnect is installed in accordance with 225.41. 230.70(B)(2) requires these disconnect enclosures to be marked EMERGENCY DISCONNECT, white letters on a red background, at least 1/2 in. high.",
+   "r": "230.70(A)(1), (B)(2)"
+  },
+  "K14": {
+   "e": "230.70(A)(2): for buildings other than one- and two-family dwellings, the service disconnect goes at a readily accessible location outside the building or inside nearest the point of entrance of the service conductors. One- and two-family dwellings have their own rule in 230.70(A)(1): the service disconnect must be outdoors, on or within sight of the dwelling."
+  },
+  "K19": {
+   "o": [
+    "At a readily accessible location outside, or inside nearest the point where the feeder conductors enter",
+    "In the main house only",
+    "Within 100 ft of the building",
+    "On a utility pole"
+   ],
+   "e": "225.31(B) (225.32 before 2026): the building disconnect may be inside or outside. Inside, it must be at a readily accessible location nearest the point of entrance of the conductors; outside, at a readily accessible location on or within sight of the building (110.29)."
+  },
+  "K32": {
+   "e": "210.23(A) limits 10 A branch circuits to lighting outlets and to dwelling unit exhaust fans on bathroom and laundry room lighting circuits. 210.18 Exception No. 2 and Table 210.24(1) state that 10 A circuits may not supply receptacle outlets. Table 210.24(1) lists 16 AWG copper as the minimum circuit conductor for a 10 A branch circuit."
+  },
+  "MK28": {
+   "e": "New 240.16 requires the overcurrent devices listed in 240.7 to have an interrupting rating of not less than 5,000 A. Under 110.9 the device must still be rated for the fault current available where it is installed."
+  },
+  "MK82": {
+   "e": "240.16 (new in 2026) sets a minimum interrupting rating of 5,000 A for the OCPDs listed in 240.7. It is a floor, not the target: 110.9 still requires an interrupting rating at least equal to the fault current available at the line terminals, here 18,000 A.",
+   "r": "240.16; 110.9"
+  },
+  "MC46": {
+   "e": "215.4(A)(1) (215.2(A)(1) before 2026): 125% × 80 + 50 = 150 A. Table 310.16, 75°C copper: 1 AWG = 130 A (too small); 1/0 AWG = 150 A (OK). Forgetting the 125% gives 130 A and the wrong 1 AWG."
+  },
+  "MC48": {
+   "e": "215.5 (215.3 before 2026): 125% × 60 + 25 = 100 A, and 100 A is a standard size (Table 240.6(A)). Table 250.122: a 100 A device requires 8 AWG copper. 6 AWG is the 200 A row."
+  },
+  "RK53": {
+   "e": "230.70(A)(1) requires the service disconnect for one- and two-family dwellings to be outdoors, on or within sight of the dwelling, and 230.70(B)(2) requires its enclosure to be marked EMERGENCY DISCONNECT on the outside front, white letters on a red background, at least 1/2 in. high."
+  },
+  "RK60": {
+   "r": "210.52(I)",
+   "e": "8 × 9 = 72 sq ft, which is greater than 60 sq ft. 210.52(I) requires a receptacle in each wall space 3 ft or more wide in a foyer that is not part of a hallway and is larger than 60 sq ft. Doorways, door-side windows that reach the floor and similar openings are not counted as wall space."
+  },
+  "K12": {
+   "e": "250.52(A)(3) requires at least 20 ft of bare copper not smaller than 4 AWG (or 20 ft of rebar at least 1/2 in. in diameter), encased by at least 2 in. of concrete, located horizontally within the part of the footing or foundation that is in direct contact with the earth, or within vertical foundations in contact with the earth."
+  },
+  "K54": {
+   "o": [
+    "Incandescent luminaire with an open or partially enclosed lamp",
+    "Surface-mounted fluorescent luminaire",
+    "Recessed fluorescent luminaire with a solid lens",
+    "Surface-mounted luminaire with a completely enclosed lamp"
+   ],
+   "e": "410.16(C) prohibits luminaires with open or partially enclosed lamps, and pendant luminaires or lampholders, in clothes closets. 410.16(B) permits surface-mounted or recessed incandescent or LED luminaires with a completely enclosed light source, and surface-mounted or recessed fluorescent luminaires (with the clearances of 410.16(D))."
+  },
+  "K55": {
+   "e": "408.4(A) requires a legible, permanent description of every circuit and circuit modification, clear, evident and specific to its purpose or use (spare positions with an unused OCPD are also described), detailed enough to avoid confusion between circuits, and not dependent on transient conditions of occupancy (such as a tenant's name)."
+  },
+  "K56": {
+   "e": "410.10(D)(1) prohibits any part of cord-connected luminaires, chain-, cable- or cord-suspended luminaires, lighting track, pendants, and ceiling-suspended (paddle) fans with a light kit within a zone 3 ft horizontally and 8 ft vertically from the top of the bathtub rim or shower stall threshold."
+  },
+  "C22": {
+   "q": "A pull box has a 2 in. conduit with 4/0 AWG conductors entering one side and leaving the opposite side (straight pull). What is the minimum length of the box?",
+   "e": "314.28(A)(1) (for conductors 4 AWG and larger): straight pulls need a box length of at least 8 times the trade size of the largest raceway. 8 × 2 in. = 16 in."
+  },
+  "K90": {
+   "e": "250.52(A)(3) allows at least 20 ft of reinforcing bar not less than 1/2 in. in diameter (one length or pieces tied together), or at least 20 ft of bare copper not smaller than 4 AWG, encased by at least 2 in. of concrete in the part of the footing or foundation that is in direct contact with the earth."
+  },
+  "C47": {
+   "e": "Single-phase VD = 2 × K × I × L ÷ CM = 2 × 21.2 × 150 × 200 ÷ 211,600 = 6.01 V (about 2.5% of 240 V; see 215.4(A)(2) Informational Note No. 2 for feeder voltage-drop guidance). 3.66 V uses the copper K; 5.21 V uses the 3-phase 1.732. Circular mils are from Chapter 9, Table 8."
+  },
+  "RK14": {
+   "o": [
+    "The calculated neutral load permits it (120.61 with 230.42 or 215.4)",
+    "Never",
+    "Only for aluminum conductors",
+    "Only if the house has no electric range"
+   ]
+  },
+  "RK41": {
+   "o": [
+    "All nonlocking receptacles in the dwelling, including attached and detached garages and accessory buildings",
+    "Only bedroom receptacles",
+    "Only kitchen and bathroom receptacles",
+    "Only outdoor receptacles"
+   ],
+   "e": "406.26(1): all 15 A and 20 A, 125 V and 250 V nonlocking receptacles in all dwelling units, boathouses, mobile and manufactured homes, including attached and detached garages, accessory buildings and common areas, must be listed tamper-resistant. Exceptions include receptacles more than 5½ ft above the floor, receptacles that are part of a luminaire or appliance, and dedicated appliance receptacles that are not readily accessible."
+  },
+  "RC11": {
+   "r": "Table 310.12(A); 310.12(A)",
+   "e": "310.12(A) and Table 310.12(A): a 200 A dwelling service may use 2/0 AWG copper or 4/0 AWG aluminum when no adjustment or correction factors are required (conductors rated 75°C or higher). That equals 83% of 200 A = 166 A; 2/0 copper at 75°C is 175 A."
+  },
+  "RK71": {
+   "q": "A homeowner wants a ceiling-suspended paddle fan with a light kit above a bathtub, 2 ft horizontally from the tub edge and 7 ft above the rim. Is this allowed?",
+   "o": [
+    "No, a paddle fan with a light kit is not allowed in that zone",
+    "Yes, if the fan is on a GFCI-protected circuit",
+    "Yes, because it is more than 6 ft above the rim",
+    "Yes, if a wall switch controls it"
+   ],
+   "e": "410.10(D)(1) prohibits cord-connected luminaires, chain-, cable- or cord-suspended luminaires, lighting track, pendants and ceiling-suspended (paddle) fans with a light kit within 3 ft horizontally and 8 ft vertically of the top of the bathtub rim. 2 ft and 7 ft are both inside that zone."
+  },
+  "K63": {
+   "e": "430.32(A)(1): a separate overload device may be set at not more than 125% of the nameplate full-load current for a motor with a marked service factor of 1.15 or more (or a marked temperature rise of 40°C or less); all other motors are limited to 115%."
+  },
+  "K68": {
+   "q": "A listed motor-circuit switch used as the motor disconnecting means under 430.109(A)(1) must be rated in:",
+   "e": "430.109(A)(1) permits a listed motor-circuit switch rated in horsepower. Other permitted types include listed molded-case circuit breakers and molded-case switches (430.109(A)(2), (3)); 430.110(A) also requires an ampere rating of at least 115% of the motor full-load current."
+  },
+  "K73": {
+   "q": "When solid copper is used as the equipotential bonding conductor for a swimming pool, it must be no smaller than:",
+   "e": "680.26(B)(1): solid copper or 40% copper-clad steel conductors, insulated, covered or bare, not smaller than 8 AWG (680.26(B)(2) also allows rigid metal conduit of brass or other identified corrosion-resistant metal)."
+  },
+  "K109": {
+   "q": "A continuous-duty motor has a marked service factor of 1.0 and a marked temperature rise of 50°C. Its separate overload device may be rated at no more than ___ of the nameplate full-load current.",
+   "e": "430.32(A)(1) allows 125% for motors with a marked service factor of 1.15 or more or a marked temperature rise of 40°C or less. All other motors, such as this one (service factor 1.0, 50°C rise), are limited to 115% of nameplate current."
+  },
+  "C59": {
+   "q": "A motor with a service factor of 1.0 and a marked temperature rise of 50°C has a nameplate full-load current of 20 A. What is the maximum rating of its separate overload device?",
+   "e": "430.32(A)(1): motors with a marked service factor of 1.15 or more, or a marked temperature rise of 40°C or less, get 125% of nameplate; all other motors get 115%. This motor (SF 1.0, 50°C rise) gets 115%: 20 × 1.15 = 23 A. Overloads use the nameplate current, not the table value. 25 A would be the 125% answer."
+  },
+  "MK47": {
+   "q": "Under 430.53(D)(2), a tap not over 10 ft long runs from a branch circuit supplying several motors to a listed manual motor controller marked \"Suitable for Tap Conductor Protection in Group Installations.\" The tap conductors must have an ampacity of at least:",
+   "e": "430.53(D)(2)(1): for a tap not over 10 ft to such a listed manual motor controller (or to a branch-circuit protective device), the tap ampacity must be at least 1/10 of the rating of the branch-circuit short-circuit and ground-fault protective device, and the conductors from the controller to the motor must meet 430.22. A 25-ft tap needs at least 1/3 of the branch-circuit conductor ampacity (430.53(D)(1) and (D)(2)(2)).",
+   "r": "430.53(D)(2)"
+  },
+  "MK58": {
+   "q": "With the fire pump motor running at 115% of its full-load current rating, the voltage at the controller contactor load terminals (where the motor connects) may not drop more than:",
+   "e": "695.8(D): the voltage at the contactor load terminals to which the motor is connected must not drop more than 5% below the motor voltage rating when the motor operates at 115% of its full-load current rating. (695.8(A) separately limits starting voltage drop at the controller line terminals to 15%.)"
+  },
+  "MK60": {
+   "e": "695.7(A)(2)(d): inside a building, fire pump supply conductors must be protected from fire for 2 hours — for example concrete encasement at least 2 in. thick with a 2-hour rating documented by a qualified licensed professional engineer, concrete encasement at least 5 in. thick, a listed fire-resistive cable system, or a listed electrical circuit protective system."
+  },
+  "MC27": {
+   "q": "For the same three 460 V motors (40 hp, 25 hp, 10 hp), each protected by an inverse-time breaker, what is the maximum standard feeder breaker under 430.62(A)?",
+   "o": [
+    "175 A",
+    "200 A",
+    "150 A",
+    "225 A"
+   ],
+   "e": "430.62(A) uses the largest maximum permitted branch-circuit device for the device type under 430.52. 40 hp at 460 V = 52 A; Table 430.52(C)(1) inverse-time breaker 250% = 130 A, and 430.52(C)(1)(a) allows the next higher standard size, 150 A. Feeder: 150 + 34 + 14 = 198 A. The feeder device may not be greater than this, so round down: 175 A. 200 A rounds up (not allowed); 150 A uses a 125 A branch breaker instead of the maximum permitted value."
+  },
+  "MC31": {
+   "q": "A 50 hp, 460 V, 3-phase motor is protected by an inverse-time breaker. What is the minimum branch-circuit conductor ampacity and the maximum breaker rating permitted by 430.52(C)(1)?",
+   "o": [
+    "81.25 A; 175 A",
+    "81.25 A; 150 A",
+    "65 A; 150 A",
+    "74.75 A; 110 A"
+   ],
+   "e": "Table 430.250: 50 hp at 460 V = 65 A. 430.22: 65 × 1.25 = 81.25 A. Table 430.52(C)(1): inverse-time breaker 250% = 162.5 A. 162.5 A is not a standard size, and 430.52(C)(1)(a) permits the next higher standard rating: 175 A. (In 2026 this allowance is item (a) of the rule, not an exception.) 150 A rounds down unnecessarily."
+  },
+  "MK94": {
+   "e": "430.53(D)(1): a motor tap not over 25 ft needs at least 1/3 of the ampacity of the branch-circuit conductors (and not less than the motor's 430.22 ampacity), protected from physical damage. The 1/10-of-device-rating value applies only to 10-ft taps to a listed manual motor controller marked for tap conductor protection, or to a branch-circuit protective device (430.53(D)(2)(1)). \"1/3 of the device rating\" is not a 430.53(D) rule."
+  },
+  "MC57": {
+   "e": "I = 18,000 ÷ (1.732 × 208) = 49.96 A. 424.5 (was 424.4(B) before 2026) treats fixed space heating as a continuous load: 49.96 × 1.25 = 62.45 A → next standard size 70 A (Table 240.6(A)). The single-phase formula gives 86.5 × 1.25 = 108.2 A → 110 A, which is wrong."
+  },
+  "MC59": {
+   "q": "A feeder supplies only three 460 V, 3-phase motors: 50 hp, 30 hp and 7.5 hp, each protected by an inverse-time breaker. Using the maximum branch-circuit device rating permitted by 430.52, what is the maximum standard feeder breaker under 430.62(A)?",
+   "o": [
+    "225 A",
+    "250 A",
+    "200 A",
+    "175 A"
+   ],
+   "e": "Table 430.250 at 460 V: 50 hp = 65 A, 30 hp = 40 A, 7.5 hp = 11 A. Largest branch device: 65 × 250% = 162.5 A → next higher standard size 175 A (430.52(C)(1)(a)). 430.62(A): 175 + 40 + 11 = 226 A. The feeder device may not be greater than this, so round DOWN to 225 A. 250 A rounds up (not allowed); 200 A uses a 150 A branch breaker, which is below the maximum 430.52 permits."
+  },
+  "MC60": {
+   "q": "A 25 hp, 460 V, 3-phase squirrel-cage motor is protected by non-time-delay fuses. What is the maximum fuse rating permitted by 430.52(C)(1)?",
+   "o": [
+    "110 A",
+    "100 A",
+    "85 A",
+    "60 A"
+   ],
+   "e": "Table 430.250: 25 hp at 460 V = 34 A. Table 430.52(C)(1): non-time-delay fuse 300% → 34 × 3 = 102 A. 102 A is not a standard size; 430.52(C)(1)(a) permits the next higher standard rating, 110 A. (In 2026 this is item (a) of the rule, not an exception.) 100 A rounds down unnecessarily; 85 A is 250%."
+  },
+  "MC62": {
+   "q": "A 40 hp, 460 V, 3-phase motor has a nameplate full-load current of 49 A, a service factor of 1.0 and a marked temperature rise of 50°C. The table FLC is 52 A. What is the maximum rating of a separate overload device?",
+   "e": "430.32(A)(1): overloads are sized from the NAMEPLATE current (430.6(A)(2)). A motor with a service factor below 1.15 and a temperature rise over 40°C gets 115%: 49 × 1.15 = 56.35 A. Using the table 52 A gives 59.80 A; using 125% gives 61.25 A."
+  },
+  "MC63": {
+   "q": "A 5 hp, 230 V, single-phase motor is protected by dual-element time-delay fuses. What is the maximum fuse rating permitted by 430.52(C)(1)?",
+   "o": [
+    "50 A",
+    "45 A",
+    "70 A",
+    "80 A"
+   ],
+   "e": "Table 430.248: 5 hp, 230 V single-phase = 28 A. Table 430.52(C)(1): dual-element fuse 175% → 28 × 1.75 = 49 A. 49 A is not a standard size; 430.52(C)(1)(a) permits the next higher standard rating, 50 A. (In 2026 this is item (a) of the rule, not an exception.) 45 A rounds down unnecessarily; 70 A is the 250% breaker value."
+  }
+ },
+ "es": {
+  "MK04": {
+   "e": "El NEC 2026 pasó el manejo de energía al nuevo Artículo 130 (antes era el Artículo 750). 130.2: el equipo de manejo de energía debe estar listado, y el equipo que da control de sobrecarga según la Parte II del Artículo 130 debe estar listado y etiquetado como sistema de control de potencia (PCS)."
+  },
+  "MC10": {
+   "q": "Método opcional (120.86): una escuela de 50,000 sq ft, equipada con calefacción eléctrica de ambiente y aire acondicionado, tiene una carga conectada de 900,000 VA. ¿Cuál es la carga calculada?"
+  },
+  "MK98": {
+   "q": "Según el NEC 2026, los factores de demanda para los circuitos ramales de 20 A que alimentan equipo eléctrico relacionado con la atención al paciente en centros de atención médica están en:",
+   "e": "La nueva sección 120.111 (2026) permite que los circuitos ramales de 20 A (de no más de 120 V a tierra) que alimentan equipo eléctrico relacionado con la atención al paciente usen la Tabla 120.111: los 10 circuitos más grandes al 100%, del 11 en adelante al 30%. 120.110 (Tabla 120.110) es la regla aparte de tomacorrientes de uso general (los primeros 10,000 VA al 100%, el resto al 20%). La Tabla 120.47 es la tabla general de tomacorrientes que no son de vivienda, y 120.43 fija el mínimo de 1 VA por sq ft para la carga de tomacorrientes de oficinas."
+  },
+  "MC42": {
+   "e": "Tabla 120.88 (antes Tabla 220.88, antes de 2026), no totalmente eléctrico, 201–325 kVA: 50% de la cantidad arriba de 200 kVA + 200 kVA = 50% × 60 + 200 = 230 kVA. I = 230,000 ÷ (1.732 × 208) = 638.4 A. La fila de totalmente eléctrico (10% arriba de 200 + 160 = 166 kVA) daría 460.8 A."
+  },
+  "MC45": {
+   "e": "Alumbrado: Tabla 120.42(A), tiendas 1.9 VA/sq ft × 10,000 = 19,000 VA. Escaparate, 120.46(A): 30 × 200 = 6,000 VA. Tomacorrientes 60 × 180 = 10,800 VA → Tabla 120.47 (120.47): 10,000 + 800 × 50% = 10,400 VA. (El mínimo de 1 VA/sq ft de 120.43 es solo para edificios de oficinas, así que no aplica a esta tienda.) Anuncio, 120.14(F): 1,200 VA. Total 36,600 VA ÷ (1.732 × 208) = 101.6 A."
+  },
+  "MC66": {
+   "e": "120.130(A) (antes 551.73, antes de 2026): 10 × 12,000 = 120,000 VA; 18 × 3,600 = 64,800 VA; total 184,800 VA. Tabla 120.130(A): 25–35 sitios = 42% → 77,616 VA ÷ 240 = 323.4 A."
+  },
+  "MC67": {
+   "e": "120.141 (antes 550.31, antes de 2026): se usa lo mayor entre 16,000 VA o la carga calculada por lote → 18,500 VA. 25 × 18,500 = 462,500 VA. Tabla 120.141: 22–40 casas = 24% → 111,000 VA ÷ 240 = 462.5 A. Usar 16,000 VA da 400 A."
+  },
+  "K08": {
+   "q": "Según el NEC 2026, el medio de desconexión de la acometida de una vivienda de una o dos familias por lo general debe estar ubicado:",
+   "e": "230.70(A)(1) (nueva en 2026): en viviendas de una y dos familias, el medio de desconexión de la acometida debe estar en un lugar exterior fácilmente accesible, en la vivienda o a la vista de ella (110.29). Excepción: no tiene que estar afuera cuando se instala un medio de desconexión de emergencia de acuerdo con 225.41. 230.70(B)(2) exige que las envolventes de estos medios de desconexión estén marcadas EMERGENCY DISCONNECT, con letras blancas sobre fondo rojo, de por lo menos 1/2 in. de alto."
+  },
+  "K14": {
+   "e": "230.70(A)(2): en edificios que no son viviendas de una o dos familias, el medio de desconexión de la acometida va en un lugar fácilmente accesible afuera del edificio, o adentro lo más cerca del punto de entrada de los conductores de acometida. Las viviendas de una y dos familias tienen su propia regla en 230.70(A)(1): el medio de desconexión de la acometida debe estar afuera, en la vivienda o a la vista de ella."
+  },
+  "K19": {
+   "o": [
+    "En un lugar fácilmente accesible afuera, o adentro lo más cerca del punto donde entran los conductores del alimentador",
+    "Solo en la casa principal",
+    "A no más de 100 ft del edificio",
+    "En un poste de la compañía eléctrica"
+   ],
+   "e": "225.31(B) (225.32 antes de 2026): el medio de desconexión del edificio puede estar adentro o afuera. Adentro, debe estar en un lugar fácilmente accesible lo más cerca del punto de entrada de los conductores; afuera, en un lugar fácilmente accesible en el edificio o a la vista de él (110.29)."
+  },
+  "K32": {
+   "e": "210.23(A) limita los circuitos ramales de 10 A a salidas de iluminación y a extractores de aire de baño y lavandería de viviendas que estén en circuitos de iluminación. La Excepción No. 2 de 210.18 y la Tabla 210.24(1) dicen que los circuitos de 10 A no pueden alimentar salidas de tomacorriente. La Tabla 210.24(1) da el cobre de 16 AWG como el conductor mínimo del circuito para un circuito ramal de 10 A."
+  },
+  "MK28": {
+   "e": "La nueva sección 240.16 exige que los dispositivos de sobrecorriente de la lista de 240.7 tengan una capacidad de interrupción de no menos de 5,000 A. Según 110.9, el dispositivo todavía debe tener capacidad para la corriente de falla disponible donde se instala."
+  },
+  "MK82": {
+   "e": "240.16 (nueva en 2026) fija una capacidad de interrupción mínima de 5,000 A para los OCPD de la lista de 240.7. Es un mínimo, no la meta: 110.9 todavía exige una capacidad de interrupción por lo menos igual a la corriente de falla disponible en las terminales de línea, aquí 18,000 A."
+  },
+  "MC46": {
+   "e": "215.4(A)(1) (215.2(A)(1) antes de 2026): 125% × 80 + 50 = 150 A. Tabla 310.16, cobre a 75°C: 1 AWG = 130 A (muy chico); 1/0 AWG = 150 A (sirve). Si se olvida el 125% se obtiene 130 A y el 1 AWG equivocado."
+  },
+  "MC48": {
+   "e": "215.5 (215.3 antes de 2026): 125% × 60 + 25 = 100 A, y 100 A es un tamaño estándar (Tabla 240.6(A)). Tabla 250.122: un dispositivo de 100 A exige cobre de 8 AWG. El 6 AWG es la fila de 200 A."
+  },
+  "RK53": {
+   "e": "230.70(A)(1) exige que el medio de desconexión de la acometida de viviendas de una y dos familias esté afuera, en la vivienda o a la vista de ella, y 230.70(B)(2) exige que su envolvente esté marcada EMERGENCY DISCONNECT en el frente exterior, con letras blancas sobre fondo rojo, de por lo menos 1/2 in. de alto."
+  },
+  "RK60": {
+   "e": "8 × 9 = 72 sq ft, que es más de 60 sq ft. 210.52(I) exige un tomacorriente en cada espacio de pared de 3 ft o más de ancho en un vestíbulo que no es parte de un pasillo y que mide más de 60 sq ft. Las puertas, las ventanas junto a la puerta que llegan hasta el piso y aberturas parecidas no cuentan como espacio de pared."
+  },
+  "K12": {
+   "e": "La sección 250.52(A)(3) exige por lo menos 20 ft de cobre desnudo no menor de 4 AWG (o 20 ft de varilla de refuerzo de por lo menos 1/2 in. de diámetro), empotrado en por lo menos 2 in. de concreto, colocado horizontalmente dentro de la parte de la zapata o cimentación que está en contacto directo con la tierra, o dentro de cimentaciones verticales en contacto con la tierra."
+  },
+  "K54": {
+   "o": [
+    "Luminaria incandescente con lámpara abierta o parcialmente encerrada",
+    "Luminaria fluorescente montada en superficie",
+    "Luminaria fluorescente empotrada con lente sólido",
+    "Luminaria montada en superficie con lámpara completamente encerrada"
+   ],
+   "e": "La sección 410.16(C) prohíbe en los clósets de ropa las luminarias con lámparas abiertas o parcialmente encerradas, y las luminarias colgantes o portalámparas colgantes. La sección 410.16(B) permite luminarias incandescentes o LED montadas en superficie o empotradas con la fuente de luz completamente encerrada, y luminarias fluorescentes montadas en superficie o empotradas (con las distancias de 410.16(D))."
+  },
+  "K55": {
+   "e": "La sección 408.4(A) exige una descripción legible y permanente de cada circuito y de cada modificación de circuito, clara, evidente y específica en cuanto a su propósito o uso (también se describen las posiciones de reserva con un OCPD sin usar), con suficiente detalle para que no se confundan los circuitos, y que no dependa de condiciones pasajeras de ocupación (como el nombre de un inquilino)."
+  },
+  "K56": {
+   "e": "La sección 410.10(D)(1) prohíbe cualquier parte de luminarias conectadas con cordón, luminarias suspendidas con cadena, cable o cordón, iluminación de riel, colgantes y ventiladores de techo suspendidos (paddle fans) con juego de luces dentro de una zona de 3 ft horizontalmente y 8 ft verticalmente desde la parte de arriba del borde de la bañera o del umbral de la ducha."
+  },
+  "C22": {
+   "q": "Una caja de paso tiene un tubo conduit de 2 in. con conductores de 4/0 AWG que entra por un lado y sale por el lado opuesto (halado recto). ¿Cuál es el largo mínimo de la caja?",
+   "e": "314.28(A)(1) (para conductores de 4 AWG y mayores): los halados rectos necesitan un largo de caja de por lo menos 8 veces el tamaño comercial de la canalización más grande. 8 × 2 in. = 16 in."
+  },
+  "K90": {
+   "e": "La sección 250.52(A)(3) permite por lo menos 20 ft de varilla de refuerzo de no menos de 1/2 in. de diámetro (un solo tramo o piezas amarradas entre sí), o por lo menos 20 ft de cobre desnudo no menor de 4 AWG, empotrado en por lo menos 2 in. de concreto en la parte de la zapata o cimentación que está en contacto directo con la tierra."
+  },
+  "C47": {
+   "e": "VD monofásica = 2 × K × I × L ÷ CM = 2 × 21.2 × 150 × 200 ÷ 211,600 = 6.01 V (aproximadamente 2.5% de 240 V; vea la Nota Informativa No. 2 de 215.4(A)(2) para la guía de caída de voltaje en alimentadores). 3.66 V usa la K del cobre; 5.21 V usa el 1.732 trifásico. Los mils circulares son de la Tabla 8 del Capítulo 9."
+  },
+  "RK14": {
+   "o": [
+    "Cuando la carga calculada del neutro lo permite (120.61 con 230.42 o 215.4)",
+    "Nunca",
+    "Solo para conductores de aluminio",
+    "Solo si la casa no tiene estufa eléctrica"
+   ]
+  },
+  "RK41": {
+   "o": [
+    "Todos los tomacorrientes sin seguro (nonlocking) de la vivienda, incluidos los garajes adjuntos y separados y los edificios accesorios",
+    "Solo los tomacorrientes de las recámaras",
+    "Solo los tomacorrientes de la cocina y del baño",
+    "Solo los tomacorrientes exteriores"
+   ],
+   "e": "406.26(1): todos los tomacorrientes sin seguro de 15 A y 20 A, de 125 V y 250 V, en todas las unidades de vivienda, casas para botes y casas móviles y prefabricadas, incluidos los garajes adjuntos y separados, los edificios accesorios y las áreas comunes, deben estar listados como resistentes a la manipulación. Entre las excepciones están los tomacorrientes a más de 5½ ft sobre el piso, los que forman parte de una luminaria o de un artefacto, y los tomacorrientes dedicados a un artefacto que no son fácilmente accesibles."
+  },
+  "RC11": {
+   "e": "310.12(A) y Tabla 310.12(A): una acometida de vivienda de 200 A puede usar cobre de 2/0 AWG o aluminio de 4/0 AWG cuando no se exigen factores de ajuste ni de corrección (conductores de 75°C o más). Eso equivale al 83% de 200 A = 166 A; el cobre 2/0 a 75°C es de 175 A."
+  },
+  "RK71": {
+   "q": "Un propietario quiere un ventilador de techo suspendido (paddle fan) con juego de luces arriba de una tina, a 2 ft horizontalmente del borde de la tina y a 7 ft arriba del borde. ¿Se permite?",
+   "o": [
+    "No, un ventilador de techo suspendido con juego de luces no se permite en esa zona",
+    "Sí, si el ventilador está en un circuito con protección GFCI",
+    "Sí, porque está a más de 6 ft arriba del borde",
+    "Sí, si lo controla un interruptor de pared"
+   ],
+   "e": "410.10(D)(1) prohíbe las luminarias conectadas con cordón, las luminarias suspendidas con cadena, cable o cordón, los rieles de iluminación, los colgantes y los ventiladores de techo suspendidos (paddle fans) con juego de luces dentro de 3 ft horizontalmente y 8 ft verticalmente de la parte de arriba del borde de la tina. 2 ft y 7 ft quedan los dos dentro de esa zona."
+  },
+  "K63": {
+   "e": "430.32(A)(1): un dispositivo de sobrecarga separado se puede ajustar a no más del 125% de la corriente a plena carga de la placa de datos para un motor con factor de servicio marcado de 1.15 o más (o con aumento de temperatura marcado de 40°C o menos); todos los demás motores están limitados al 115%."
+  },
+  "K68": {
+   "q": "Un interruptor de circuito de motor listado que se usa como medio de desconexión del motor según 430.109(A)(1) debe tener su capacidad nominal en:",
+   "e": "430.109(A)(1) permite un interruptor de circuito de motor listado con capacidad nominal en caballos de fuerza. Otros tipos permitidos incluyen breakers de caja moldeada listados e interruptores de caja moldeada listados (430.109(A)(2), (3)); 430.110(A) también exige una capacidad en amperes de por lo menos el 115% de la corriente a plena carga del motor."
+  },
+  "K73": {
+   "q": "Cuando se usa cobre sólido como conductor de unión equipotencial de una piscina, no debe ser menor de:",
+   "e": "680.26(B)(1): conductores de cobre sólido o de acero revestido de cobre al 40%, aislados, cubiertos o desnudos, no menores de 8 AWG (680.26(B)(2) también permite tubo conduit metálico rígido de latón o de otro metal resistente a la corrosión identificado)."
+  },
+  "K109": {
+   "q": "Un motor de servicio continuo tiene marcado un factor de servicio de 1.0 y un aumento de temperatura de 50°C. Su dispositivo separado de sobrecarga puede tener una capacidad de no más del ___ de la corriente a plena carga de la placa de datos.",
+   "e": "La sección 430.32(A)(1) permite el 125% para motores con factor de servicio marcado de 1.15 o más o con aumento de temperatura marcado de 40°C o menos. Todos los demás motores, como este (factor de servicio de 1.0, aumento de 50°C), están limitados al 115% de la corriente de la placa de datos."
+  },
+  "C59": {
+   "q": "Un motor con factor de servicio de 1.0 y un aumento de temperatura marcado de 50°C tiene una corriente a plena carga de placa de datos de 20 A. ¿Cuál es la capacidad máxima de su dispositivo separado de sobrecarga?",
+   "e": "430.32(A)(1): los motores con factor de servicio marcado de 1.15 o más, o con aumento de temperatura marcado de 40°C o menos, reciben el 125% de la placa de datos; todos los demás motores reciben el 115%. Este motor (FS 1.0, aumento de 50°C) recibe el 115%: 20 × 1.15 = 23 A. Las sobrecargas usan la corriente de la placa de datos, no el valor de la tabla. 25 A sería la respuesta del 125%."
+  },
+  "MK47": {
+   "q": "Según 430.53(D)(2), una derivación (tap) de no más de 10 ft sale de un circuito ramal que alimenta varios motores y va a un controlador manual de motor listado marcado \"Suitable for Tap Conductor Protection in Group Installations\". Los conductores de la derivación deben tener una ampacidad de por lo menos:",
+   "e": "430.53(D)(2)(1): para una derivación de no más de 10 ft a ese controlador manual de motor listado (o a un dispositivo de protección del circuito ramal), la ampacidad de la derivación debe ser por lo menos 1/10 de la capacidad del dispositivo de protección contra cortocircuito y falla a tierra del circuito ramal, y los conductores del controlador al motor deben cumplir con 430.22. Una derivación de 25 ft necesita por lo menos 1/3 de la ampacidad de los conductores del circuito ramal (430.53(D)(1) y (D)(2)(2))."
+  },
+  "MK58": {
+   "q": "Con el motor de la bomba contra incendios funcionando al 115% de su corriente a plena carga nominal, el voltaje en las terminales de carga del contactor del controlador (donde se conecta el motor) no puede bajar más de:",
+   "e": "695.8(D): el voltaje en las terminales de carga del contactor a las que se conecta el motor no debe bajar más del 5% debajo del voltaje nominal del motor cuando el motor funciona al 115% de su corriente a plena carga nominal. (695.8(A) limita aparte la caída de voltaje al arranque en las terminales de línea del controlador al 15%.)"
+  },
+  "MK60": {
+   "e": "695.7(A)(2)(d): dentro de un edificio, los conductores de suministro de la bomba contra incendios deben estar protegidos contra el fuego por 2 horas; por ejemplo, ahogados en concreto de por lo menos 2 in. de espesor con una clasificación de 2 horas documentada por un ingeniero profesional calificado con licencia, ahogados en concreto de por lo menos 5 in. de espesor, un sistema de cable resistente al fuego listado, o un sistema listado de protección de circuitos eléctricos."
+  },
+  "MC27": {
+   "q": "Para los mismos tres motores de 460 V (40 hp, 25 hp, 10 hp), cada uno protegido con un breaker de tiempo inverso, ¿cuál es el breaker estándar máximo del alimentador según 430.62(A)?",
+   "o": [
+    "175 A",
+    "200 A",
+    "150 A",
+    "225 A"
+   ],
+   "e": "430.62(A) usa el dispositivo de circuito ramal máximo permitido más grande para el tipo de dispositivo según 430.52. 40 hp a 460 V = 52 A; Tabla 430.52(C)(1), breaker de tiempo inverso al 250% = 130 A, y 430.52(C)(1)(a) permite el siguiente tamaño estándar más alto, 150 A. Alimentador: 150 + 34 + 14 = 198 A. El dispositivo del alimentador no puede ser mayor que esto, así que se redondea hacia abajo: 175 A. 200 A redondea hacia arriba (no se permite); 150 A usa un breaker de circuito ramal de 125 A en lugar del valor máximo permitido."
+  },
+  "MC31": {
+   "q": "Un motor trifásico de 50 hp, 460 V está protegido con un breaker de tiempo inverso. ¿Cuál es la ampacidad mínima de los conductores del circuito ramal y la capacidad máxima del breaker que permite 430.52(C)(1)?",
+   "o": [
+    "81.25 A; 175 A",
+    "81.25 A; 150 A",
+    "65 A; 150 A",
+    "74.75 A; 110 A"
+   ],
+   "e": "Tabla 430.250: 50 hp a 460 V = 65 A. 430.22: 65 × 1.25 = 81.25 A. Tabla 430.52(C)(1): breaker de tiempo inverso al 250% = 162.5 A. 162.5 A no es un tamaño estándar, y 430.52(C)(1)(a) permite el siguiente tamaño estándar más alto: 175 A. (En 2026 esta concesión es el inciso (a) de la regla, no una excepción.) 150 A redondea hacia abajo sin necesidad."
+  },
+  "MK94": {
+   "e": "430.53(D)(1): una derivación de motor de no más de 25 ft necesita por lo menos 1/3 de la ampacidad de los conductores del circuito ramal (y no menos que la ampacidad de 430.22 para el motor), protegida contra daño físico. El valor de 1/10 de la capacidad del dispositivo aplica solo a derivaciones de 10 ft a un controlador manual de motor listado marcado para protección de conductores de derivación, o a un dispositivo de protección del circuito ramal (430.53(D)(2)(1)). \"1/3 de la capacidad del dispositivo\" no es una regla de 430.53(D)."
+  },
+  "MC57": {
+   "e": "I = 18,000 ÷ (1.732 × 208) = 49.96 A. 424.5 (antes 424.4(B), antes de 2026) trata la calefacción de ambiente fija como carga continua: 49.96 × 1.25 = 62.45 A → siguiente tamaño estándar 70 A (Tabla 240.6(A)). La fórmula monofásica da 86.5 × 1.25 = 108.2 A → 110 A, que es incorrecto."
+  },
+  "MC59": {
+   "q": "Un alimentador alimenta solo tres motores de 460 V, trifásicos: 50 hp, 30 hp y 7.5 hp, cada uno protegido con un breaker de tiempo inverso. Usando la capacidad máxima del dispositivo de circuito ramal que permite 430.52, ¿cuál es el breaker estándar máximo del alimentador según 430.62(A)?",
+   "o": [
+    "225 A",
+    "250 A",
+    "200 A",
+    "175 A"
+   ],
+   "e": "Tabla 430.250 a 460 V: 50 hp = 65 A, 30 hp = 40 A, 7.5 hp = 11 A. Dispositivo de circuito ramal más grande: 65 × 250% = 162.5 A → siguiente tamaño estándar más alto 175 A (430.52(C)(1)(a)). 430.62(A): 175 + 40 + 11 = 226 A. El dispositivo del alimentador no puede ser mayor que esto, así que se redondea HACIA ABAJO a 225 A. 250 A redondea hacia arriba (no se permite); 200 A usa un breaker de circuito ramal de 150 A, que está por debajo del máximo que permite 430.52."
+  },
+  "MC60": {
+   "q": "Un motor de jaula de ardilla de 25 hp, 460 V, trifásico, está protegido con fusibles sin retardo de tiempo. ¿Cuál es la capacidad máxima del fusible que permite 430.52(C)(1)?",
+   "o": [
+    "110 A",
+    "100 A",
+    "85 A",
+    "60 A"
+   ],
+   "e": "Tabla 430.250: 25 hp a 460 V = 34 A. Tabla 430.52(C)(1): fusible sin retardo de tiempo al 300% → 34 × 3 = 102 A. 102 A no es un tamaño estándar; 430.52(C)(1)(a) permite el siguiente tamaño estándar más alto, 110 A. (En 2026 esto es el inciso (a) de la regla, no una excepción.) 100 A redondea hacia abajo sin necesidad; 85 A es el 250%."
+  },
+  "MC62": {
+   "q": "Un motor de 40 hp, 460 V, trifásico, tiene una corriente a plena carga de placa de datos de 49 A, un factor de servicio de 1.0 y un aumento de temperatura marcado de 50°C. La FLC de la tabla es de 52 A. ¿Cuál es la capacidad máxima de un dispositivo de sobrecarga separado?",
+   "e": "430.32(A)(1): las sobrecargas se dimensionan con la corriente de la PLACA DE DATOS (430.6(A)(2)). Un motor con factor de servicio menor de 1.15 y aumento de temperatura de más de 40°C lleva 115%: 49 × 1.15 = 56.35 A. Usar los 52 A de la tabla da 59.80 A; usar 125% da 61.25 A."
+  },
+  "MC63": {
+   "q": "Un motor monofásico de 5 hp, 230 V, está protegido con fusibles de doble elemento con retardo de tiempo. ¿Cuál es la capacidad máxima del fusible que permite 430.52(C)(1)?",
+   "o": [
+    "50 A",
+    "45 A",
+    "70 A",
+    "80 A"
+   ],
+   "e": "Tabla 430.248: 5 hp, 230 V monofásico = 28 A. Tabla 430.52(C)(1): fusible de doble elemento al 175% → 28 × 1.75 = 49 A. 49 A no es un tamaño estándar; 430.52(C)(1)(a) permite el siguiente tamaño estándar más alto, 50 A. (En 2026 esto es el inciso (a) de la regla, no una excepción.) 45 A redondea hacia abajo sin necesidad; 70 A es el valor del breaker al 250%."
+  }
+ },
+ "zh": {
+  "MK04": {
+   "e": "2026 版 NEC 把能源管理移到了新的 Article 130（原来是 Article 750）。130.2：能源管理设备必须是列名（listed）产品；按 Article 130 Part II 提供过载控制的设备，必须作为功率控制系统（PCS）列名并加标签（labeled）。"
+  },
+  "MC10": {
+   "q": "选用算法（120.86）：一所 50,000 sq ft 的学校，装有电采暖和空调，连接负荷 900,000 VA。计算负荷是多少？"
+  },
+  "MK98": {
+   "q": "按 2026 版 NEC，医疗设施（health care facility）中，给病人护理相关电气设备（patient care–related electrical equipment）供电的 20 A 分支回路（branch circuit），其需用系数在：",
+   "e": "新增的 120.111（2026 版）允许：给病人护理相关电气设备供电的 20 A 分支回路（对地电压不超过 120 V）用 Table 120.111，最大的 10 路按 100%，第 11 路起按 30%。120.110（Table 120.110）是另一条通用插座规定（前 10,000 VA 按 100%，其余按 20%）。Table 120.47 是一般非住宅插座表，120.43 规定办公楼插座负荷每 sq ft 至少 1 VA。"
+  },
+  "MC42": {
+   "e": "Table 120.88（新编号；2026 年以前是 Table 220.88），非全电气，201–325 kVA：超过 200 kVA 部分的 50% + 200 kVA = 50% × 60 + 200 = 230 kVA。I = 230,000 ÷ (1.732 × 208) = 638.4 A。如果按全电气那一行（超过 200 部分的 10% + 160 = 166 kVA）会得到 460.8 A。"
+  },
+  "MC45": {
+   "e": "照明：Table 120.42(A) 零售店每 sq ft 1.9 VA × 10,000 = 19,000 VA。橱窗 120.46(A)：30 × 200 = 6,000 VA。插座 60 × 180 = 10,800 VA → Table 120.47（120.47）：10,000 + 800 × 50% = 10,400 VA。（120.43 每 sq ft 1 VA 的最低值只适用于办公楼，所以这家商店不适用。）招牌 120.14(F)：1,200 VA。合计 36,600 VA ÷ (1.732 × 208) = 101.6 A。"
+  },
+  "MC66": {
+   "e": "120.130(A)（新编号；2026 年以前是 551.73）：10 × 12,000 = 120,000 VA；18 × 3,600 = 64,800 VA；合计 184,800 VA。Table 120.130(A)：25–35 个车位 = 42% → 77,616 VA ÷ 240 = 323.4 A。"
+  },
+  "MC67": {
+   "e": "120.141（新编号；2026 年以前是 550.31）：每个地块取 16,000 VA 和计算负荷中较大者 → 18,500 VA。25 × 18,500 = 462,500 VA。Table 120.141：22–40 户 = 24% → 111,000 VA ÷ 240 = 462.5 A。用 16,000 VA 会得到 400 A。"
+  },
+  "K08": {
+   "q": "按 2026 版 NEC，一户和两户住宅的进户断开装置（service disconnecting means）一般必须装在：",
+   "e": "230.70(A)(1)（2026 版新增）：一户和两户住宅的进户断开装置必须装在室外、易于接近（readily accessible）的位置，装在房子上或在房子视线范围内（110.29）。例外：如果按 225.41 装了紧急断开装置（emergency disconnect），进户断开装置可以不在室外。230.70(B)(2) 要求这些断开装置的外壳标明 EMERGENCY DISCONNECT，红底白字，字高至少 1/2 in.。"
+  },
+  "K14": {
+   "e": "230.70(A)(2)：一户和两户住宅以外的建筑，进户断开装置装在易于接近的位置：在建筑物室外，或在室内离进户导线进入点最近的地方。一户和两户住宅另有规定，见 230.70(A)(1)：进户断开装置必须在室外，装在房子上或在房子视线范围内。"
+  },
+  "K19": {
+   "o": [
+    "室外易于接近的位置，或室内离馈线导线进入点最近的位置",
+    "只能在主屋里",
+    "离该建筑 100 ft 以内",
+    "电线杆上"
+   ],
+   "e": "225.31(B)（2026 年以前是 225.32）：建筑物的断开装置可以装在室内或室外。装在室内时，必须在易于接近（readily accessible）、离导线进入点最近的位置；装在室外时，必须在易于接近、装在建筑物上或在建筑物视线范围内的位置（110.29）。"
+  },
+  "K32": {
+   "e": "210.23(A) 规定：10 A 分支回路只能接照明出线口，以及接在浴室和洗衣房照明回路上的住宅排风扇。210.18 Exception No. 2 和 Table 210.24(1) 规定：10 A 回路不能接插座出线口（receptacle outlet）。Table 210.24(1) 列出 10 A 分支回路导线最小为 16 AWG 铜线。",
+   "q": "按 NEC，10 A 分支回路（branch circuit）可以用来供电给："
+  },
+  "MK28": {
+   "e": "新增的 240.16 规定：240.7 所列的过流保护装置，分断能力（interrupting rating）不得低于 5,000 A。按 110.9，装置仍然必须够得上安装处可能出现的短路电流（available fault current）。"
+  },
+  "MK82": {
+   "e": "240.16（2026 版新增）规定 240.7 所列过流保护装置（OCPD）的最低分断能力为 5,000 A。这是下限，不是目标：110.9 仍然要求分断能力至少等于线路端子处可能出现的短路电流，这里是 18,000 A。"
+  },
+  "MC46": {
+   "e": "215.4(A)(1)（新编号；2026 年以前是 215.2(A)(1)）：125% × 80 + 50 = 150 A。Table 310.16，75°C 铜：1 AWG = 130 A（不够）；1/0 AWG = 150 A（可以）。忘了乘 125% 会得到 130 A，错选 1 AWG。"
+  },
+  "MC48": {
+   "e": "215.5（新编号；2026 年以前是 215.3）：125% × 60 + 25 = 100 A，100 A 是标准规格（Table 240.6(A)）。Table 250.122：100 A 装置要 8 AWG 铜。6 AWG 是 200 A 那一行。"
+  },
+  "RK53": {
+   "e": "230.70(A)(1) 要求一户和两户住宅的进户断开装置装在室外，装在房子上或在房子视线范围内；230.70(B)(2) 要求它的外壳正面外侧标上 EMERGENCY DISCONNECT，红底白字，字高至少 1/2 in.。"
+  },
+  "RK60": {
+   "e": "8 × 9 = 72 sq ft，超过 60 sq ft。210.52(I) 要求：不属于走廊、面积超过 60 sq ft 的门厅（foyer），每段 3 ft 或更宽的墙面都要装插座。门洞、门旁落地窗和类似开口不算墙面。"
+  },
+  "K12": {
+   "e": "250.52(A)(3) 要求：至少 20 ft 不小于 4 AWG 的裸铜线（或 20 ft、直径至少 1/2 in. 的钢筋），外面至少包 2 in. 混凝土，水平放在基础（footing 或 foundation）直接接触土壤的部分里，或放在接触土壤的竖向基础里。"
+  },
+  "K54": {
+   "o": [
+    "灯泡外露或半封闭的白炽灯具",
+    "明装荧光灯具",
+    "带实心灯罩的嵌入式荧光灯具",
+    "灯泡全封闭的明装灯具"
+   ],
+   "e": "410.16(C) 禁止在衣帽间装灯泡外露或半封闭的灯具，也禁止装吊灯（pendant）或吊装灯座（lampholder）。410.16(B) 允许装：光源全封闭的明装或嵌入式白炽灯具或 LED 灯具，以及明装或嵌入式荧光灯具（间距要符合 410.16(D)）。"
+  },
+  "K55": {
+   "e": "408.4(A) 要求：每路回路以及每次回路改动，都要有清楚可读、永久的说明，清楚、明确、具体地写出它的用途（装了未用 OCPD 的备用位置也要说明）；写得足够详细，不会和其他回路混淆；并且不能依赖临时的使用情况（比如租户姓名）。"
+  },
+  "K56": {
+   "e": "410.10(D)(1) 禁止：在浴缸边缘顶部或淋浴门槛水平 3 ft、垂直 8 ft 范围内，装软线连接的灯具，用链条、钢缆或软线吊挂的灯具，照明轨道，吊灯（pendant），以及带灯具套件（light kit）的吊扇（paddle fan）的任何部分。"
+  },
+  "C22": {
+   "q": "拉线盒（pull box）一侧进一根 2 in. 线管，内穿 4/0 AWG 导线，从对面一侧出（直通拉线，straight pull）。拉线盒最小长度是多少？",
+   "e": "314.28(A)(1)（适用于 4 AWG 及更粗的导线）：直通拉线时，拉线盒长度至少为最大线管/线槽（raceway）商用尺寸（trade size）的 8 倍。8 × 2 in. = 16 in.（英寸）。"
+  },
+  "K90": {
+   "e": "250.52(A)(3) 允许：至少 20 ft、直径不小于 1/2 in. 的钢筋（一整根，或几段绑扎在一起），或者至少 20 ft、不小于 4 AWG 的裸铜线，外面至少包 2 in. 混凝土，放在基础直接接触土壤的部分里。"
+  },
+  "C47": {
+   "e": "单相 VD = 2 × K × I × L ÷ CM = 2 × 21.2 × 150 × 200 ÷ 211,600 = 6.01 V（约为 240 V 的 2.5%；馈线电压降的建议见 215.4(A)(2) Informational Note No. 2）。3.66 V 用了铜线的 K；5.21 V 用了三相的 1.732。圆密耳数取自 Chapter 9, Table 8。"
+  },
+  "RK14": {
+   "o": [
+    "计算出的中性线负荷允许时（120.61，配合 230.42 或 215.4）",
+    "任何时候都不行",
+    "只有用铝线时",
+    "只有房子没有电灶时"
+   ]
+  },
+  "RK41": {
+   "o": [
+    "住宅里所有非锁定型插座，包括附属车库、独立车库和附属建筑",
+    "只有卧室插座",
+    "只有厨房和浴室插座",
+    "只有室外插座"
+   ],
+   "e": "406.26(1)：所有住宅单元、船屋、移动住房和预制房屋（mobile and manufactured homes）里的 15 A 和 20 A、125 V 和 250 V 非锁定型插座，包括附属车库、独立车库、附属建筑和公共区域，都必须是列名的防插入（tamper-resistant）插座。例外包括：离地面超过 5½ ft 的插座、属于灯具或电器一部分的插座，以及不易于接近的专用电器插座。"
+  },
+  "RC11": {
+   "e": "310.12(A) 和 Table 310.12(A)：不需要调整或校正系数时（导线额定 75°C 或更高），200 A 住宅进户可以用 2/0 AWG 铜线或 4/0 AWG 铝线。这相当于 200 A 的 83% = 166 A；2/0 铜线 75°C 载流量是 175 A。"
+  },
+  "RK71": {
+   "q": "房主想在浴缸上方装一台带灯具套件（light kit）的吊扇（paddle fan），水平距浴缸边 2 ft，高出浴缸边缘 7 ft。可以吗？",
+   "o": [
+    "不可以，这个区域不允许装带灯具套件的吊扇",
+    "可以，只要吊扇接在有 GFCI 保护的回路上",
+    "可以，因为高出边缘超过 6 ft",
+    "可以，只要用墙上开关控制"
+   ],
+   "e": "410.10(D)(1) 规定：浴缸边缘顶部水平 3 ft、垂直 8 ft 范围内，不允许装软线连接的灯具，用链条、钢缆或软线吊挂的灯具，照明轨道，吊灯，以及带灯具套件的吊扇。2 ft 和 7 ft 都在这个范围内。"
+  },
+  "K63": {
+   "e": "430.32(A)(1)：单独的过载保护装置，对标有服务系数 1.15 或以上（或标有温升 40°C 或以下）的电动机，设定值不超过铭牌满载电流的 125%；其他电动机都限制在 115%。"
+  },
+  "K68": {
+   "q": "按 430.109(A)(1)，用作电动机断开装置（disconnecting means）的列名电动机电路开关（motor-circuit switch），必须用什么单位标额定值？",
+   "e": "430.109(A)(1) 允许用按马力（hp）标定的列名电动机电路开关。其他允许的类型包括列名塑壳断路器（molded-case circuit breaker）和塑壳开关（molded-case switch）（430.109(A)(2)、(3)）；430.110(A) 还要求电流额定值至少为电动机满载电流的 115%。"
+  },
+  "K73": {
+   "q": "游泳池的等电位连接导体（equipotential bonding conductor）用实心铜线时，不得小于：",
+   "e": "680.26(B)(1)：用实心铜线或 40% 铜包钢导线，绝缘、有护层或裸线都可以，不小于 8 AWG（680.26(B)(2) 还允许用黄铜或其他认可的耐腐蚀金属做的刚性金属管）。"
+  },
+  "K109": {
+   "q": "一台持续工作的电动机，标的服务系数（service factor）是 1.0，标的温升是 50°C。它单独的过载保护装置（overload）额定值不得超过铭牌满载电流的 ___。",
+   "e": "430.32(A)(1)：标有服务系数 1.15 或以上、或标有温升 40°C 或以下的电动机，允许 125%。其他电动机，比如这一台（服务系数 1.0，温升 50°C），限制在铭牌电流的 115%。"
+  },
+  "C59": {
+   "q": "一台服务系数（service factor）1.0、标的温升 50°C 的电动机，铭牌满载电流为 20 A。它单独的过载保护装置（overload）最大额定值是多少？",
+   "e": "430.32(A)(1)：标有服务系数 1.15 或以上、或标有温升 40°C 或以下的电动机，按铭牌值的 125%；其他电动机按 115%。这台电动机（服务系数 1.0，温升 50°C）按 115%：20 × 1.15 = 23 A。过载保护用铭牌电流，不用表格值。25 A 是按 125% 算的答案。"
+  },
+  "MK47": {
+   "q": "按 430.53(D)(2)，从供多台电动机的分支回路（branch circuit）上引一根不超过 10 ft 的抽头（tap），接到标有“Suitable for Tap Conductor Protection in Group Installations”的列名手动电动机控制器（manual motor controller）。抽头导线载流量至少为：",
+   "e": "430.53(D)(2)(1)：不超过 10 ft 的抽头接到这种列名手动电动机控制器（或接到分支回路保护装置）时，抽头载流量至少为分支回路短路和接地故障保护装置额定值的 1/10，控制器到电动机的导线要符合 430.22。25 ft 抽头至少要分支回路导线载流量的 1/3（430.53(D)(1) 和 (D)(2)(2)）。"
+  },
+  "MK58": {
+   "q": "消防泵电动机按 115% 满载电流运行时，控制器接触器负载端子（接电动机的地方）的电压降不得超过：",
+   "e": "695.8(D)：电动机按 115% 满载电流运行时，接电动机的接触器负载端子处的电压，比电动机额定电压最多只能低 5%。（695.8(A) 另外规定，起动时控制器电源端子处的电压降不超过 15%。）"
+  },
+  "MK60": {
+   "e": "695.7(A)(2)(d)：在建筑物内，消防泵供电导线必须有 2 小时防火保护，例如：至少 2 in. 厚的混凝土包封，并由合格的持证专业工程师（licensed professional engineer）出具 2 小时耐火证明；至少 5 in. 厚的混凝土包封；列名的耐火电缆系统（fire-resistive cable system）；或列名的电路保护系统（electrical circuit protective system）。"
+  },
+  "MC27": {
+   "q": "同样这三台 460 V 电动机（40 hp、25 hp、10 hp），每台都用反时限断路器（inverse-time breaker）保护。按 430.62(A)，馈线（feeder）最大标准断路器是多少？",
+   "o": [
+    "175 A",
+    "200 A",
+    "150 A",
+    "225 A"
+   ],
+   "e": "430.62(A) 用 430.52 对该类保护装置允许的最大分支回路保护装置额定值。40 hp、460 V = 52 A；Table 430.52(C)(1) 反时限断路器 250% = 130 A，430.52(C)(1)(a) 允许往上取下一个标准规格 150 A。馈线：150 + 34 + 14 = 198 A。馈线保护装置不得大于这个值，所以往下取：175 A。200 A 是往上取（不允许）；150 A 是用了 125 A 的分支断路器，而不是允许的最大值。"
+  },
+  "MC31": {
+   "q": "一台 50 hp、460 V、三相电动机，用反时限断路器（inverse-time breaker）保护。分支回路导线最小载流量，以及 430.52(C)(1) 允许的最大断路器额定值各是多少？",
+   "o": [
+    "81.25 A；175 A",
+    "81.25 A；150 A",
+    "65 A；150 A",
+    "74.75 A；110 A"
+   ],
+   "e": "Table 430.250：50 hp、460 V = 65 A。430.22：65 × 1.25 = 81.25 A。Table 430.52(C)(1)：反时限断路器 250% = 162.5 A。162.5 A 不是标准规格，430.52(C)(1)(a) 允许往上取下一个标准规格：175 A。（2026 版里，这个放宽是这条规定的 (a) 项，不是例外条款。）150 A 是不必要地往下取。"
+  },
+  "MK94": {
+   "e": "430.53(D)(1)：不超过 25 ft 的电动机抽头，载流量至少为分支回路导线载流量的 1/3（并且不小于该电动机按 430.22 算出的载流量），还要防止物理损伤。保护装置额定值的 1/10 只适用于 10 ft 抽头，接到标明可做抽头导线保护的列名手动电动机控制器，或接到分支回路保护装置（430.53(D)(2)(1)）。“保护装置额定值的 1/3”不是 430.53(D) 的规定。"
+  },
+  "MC57": {
+   "e": "I = 18,000 ÷ (1.732 × 208) = 49.96 A。424.5（新编号；2026 年以前是 424.4(B)）把固定式电采暖当作持续负荷：49.96 × 1.25 = 62.45 A → 往上取下一个标准规格 70 A（Table 240.6(A)）。用单相公式得 86.5 × 1.25 = 108.2 A → 110 A，这是错的。"
+  },
+  "MC59": {
+   "q": "一条馈线只给三台 460 V 三相电动机供电：50 hp、30 hp 和 7.5 hp，每台都用反时限断路器（inverse-time breaker）保护。分支回路保护装置用 430.52 允许的最大额定值，按 430.62(A)，馈线断路器最大标准规格是多少？",
+   "o": [
+    "225 A",
+    "250 A",
+    "200 A",
+    "175 A"
+   ],
+   "e": "Table 430.250，460 V：50 hp = 65 A，30 hp = 40 A，7.5 hp = 11 A。最大的分支保护装置：65 × 250% = 162.5 A → 往上取下一个标准规格 175 A（430.52(C)(1)(a)）。430.62(A)：175 + 40 + 11 = 226 A。馈线保护装置不得大于这个值，所以往下取到 225 A。250 A 是往上取（不允许）；200 A 用的是 150 A 分支断路器，低于 430.52 允许的最大值。"
+  },
+  "MC60": {
+   "q": "一台 25 hp、460 V 三相鼠笼式电动机（squirrel-cage motor）用非延时熔断器（non-time-delay fuse）保护。430.52(C)(1) 允许的熔断器最大额定值是多少？",
+   "o": [
+    "110 A",
+    "100 A",
+    "85 A",
+    "60 A"
+   ],
+   "e": "Table 430.250：25 hp、460 V = 34 A。Table 430.52(C)(1)：非延时熔断器 300% → 34 × 3 = 102 A。102 A 不是标准规格；430.52(C)(1)(a) 允许往上取下一个标准规格 110 A。（2026 版里，这是这条规定的 (a) 项，不是例外条款。）100 A 是不必要地往下取；85 A 是 250%。"
+  },
+  "MC62": {
+   "q": "一台 40 hp、460 V 三相电动机，铭牌满载电流 49 A，服务系数（service factor）1.0，标的温升 50°C。查表满载电流（FLC）是 52 A。单独过载保护装置（overload device）最大额定值是多少？",
+   "e": "430.32(A)(1)：过载保护按铭牌电流选（430.6(A)(2)）。服务系数低于 1.15、温升超过 40°C 的电动机按 115%：49 × 1.15 = 56.35 A。用查表的 52 A 得 59.80 A；用 125% 得 61.25 A。"
+  },
+  "MC63": {
+   "q": "一台 5 hp、230 V 单相电动机用双元件延时熔断器（dual-element time-delay fuse）保护。430.52(C)(1) 允许的熔断器最大额定值是多少？",
+   "o": [
+    "50 A",
+    "45 A",
+    "70 A",
+    "80 A"
+   ],
+   "e": "Table 430.248：5 hp、230 V 单相 = 28 A。Table 430.52(C)(1)：双元件熔断器 175% → 28 × 1.75 = 49 A。49 A 不是标准规格；430.52(C)(1)(a) 允许往上取下一个标准规格 50 A。（2026 版里，这是这条规定的 (a) 项，不是例外条款。）45 A 是不必要地往下取；70 A 是断路器 250% 的值。"
+  }
+ },
+ "drop": []
+}

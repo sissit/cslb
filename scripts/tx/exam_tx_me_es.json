@@ -1681,6 +1681,46 @@
     "45 A"
    ],
    "e": "690.8(A)(1): corriente máxima = 125% × 4 × 11.2 = 56 A. 690.9(B): OCPD de por lo menos 125% de la corriente máxima = 70 A, un tamaño estándar (Tabla 240.6(A)). Quedarse en 56 A da 60 A, que es muy chico."
+  },
+  "MC69": {
+   "q": "Un edificio de oficinas de 15,000 sq ft, 208Y/120 V, trifásico, con todas las cargas balanceadas: alumbrado general según la Tabla 120.42(A); 80 tomacorrientes dobles (duplex) y 10 dispositivos de cuatro tomacorrientes (cada uno en un solo yugo); un circuito ramal de anuncio exigido; y un A/C de 30 kVA (use la placa de datos). ¿Cuál es la carga de la acometida en amperes? (√3 ≈ 1.732)",
+   "o": [
+    "182.4 A",
+    "179.6 A",
+    "190.7 A",
+    "195.9 A"
+   ],
+   "e": "Alumbrado 15,000 × 1.3 = 19,500 VA (Tabla 120.45: 100%). Tomacorrientes 80 × 180 = 14,400 + 10 × 4 × 90 = 3,600 = 18,000 → Tabla 120.47: 10,000 + 50% × 8,000 = 14,000; 1 VA/sq ft = 15,000 es mayor, así que se usa 15,000 (120.43). Anuncio 1,200. A/C 30,000. Total 65,700 VA ÷ (1.732 × 208) = 182.4 A. Usar 14,000 para los tomacorrientes da 179.6 A."
+  },
+  "MC70": {
+   "q": "Método estándar, acometida de 120/240 V monofásica a un edificio de 10 apartamentos. Cada unidad es de 900 sq ft con 2 circuitos para pequeños artefactos, 1 circuito de lavandería, una estufa de 12 kW y una secadora de 5 kW. Los calentadores de agua y las unidades de A/C son de 240 V sin conexión al neutro; no hay otras cargas de 120 V. Aplicando 120.61(B)(1) y (B)(2), ¿qué carga del neutro en amperes se usa?",
+   "o": [
+    "232.1 A",
+    "245.8 A",
+    "275.8 A",
+    "172.1 A"
+   ],
+   "e": "Alumbrado/pequeños artefactos/lavandería 10 × 6,300 = 63,000 → 3,000 + 35% × 60,000 = 24,000 VA. Estufas: 10 en la Columna C = 25,000 × 70% = 17,500. Secadoras: 10 × 5,000 × 50% (Tabla 120.54) = 25,000 × 70% = 17,500. Neutro 59,000 VA ÷ 240 = 245.8 A. Más de 200 A: 200 + 70% × 45.8 = 232.1 A. Detenerse antes del paso de más de 200 A da 245.8 A."
+  },
+  "MC71": {
+   "q": "Una vivienda bifamiliar tiene una acometida de 120/240 V (cada unidad en su propio alimentador). Cada unidad: 1,200 sq ft, 2 circuitos para pequeños artefactos, 1 circuito de lavandería, una estufa de 12 kW, secadora de 5 kW (que no está en el circuito de lavandería), calentador de agua de 4.5 kW, lavaplatos de 1.2 kW, 9 kW de calefacción eléctrica de ambiente fija y un A/C de 4 kVA (no se usa junto con la calefacción). Compare el cálculo estándar de la Parte III con 120.85 y use la carga menor permitida. ¿Cuál es la carga de la acometida en amperes?",
+   "o": [
+    "217.1 A",
+    "226.4 A",
+    "144.8 A",
+    "239.6 A"
+   ],
+   "e": "Parte III: alumbrado 2 × 6,900 = 13,800 → 3,000 + 35% × 10,800 = 6,780; 2 estufas Columna C 11,000; 2 secadoras al 100% 10,000; 4 artefactos 11,400 × 75% = 8,550; calefacción 18,000 → 54,330 VA. 120.85: una unidad según 120.84(C) = 38,600 VA; tres unidades idénticas = 115,800 × 45% = 52,110. La Parte III es mayor, así que 52,110 VA ÷ 240 = 217.1 A. Dos unidades al 45% da 144.8 A (no es el método de 120.85)."
+  },
+  "MC72": {
+   "q": "Un alimentador de 208Y/120 V, trifásico, alimenta un taller de 4,000 sq ft: alumbrado general según la Tabla 120.42(A), 30 ft de alumbrado de riel, 70 tomacorrientes dobles (duplex) (180 VA cada uno, Tabla 120.47) y dos motores trifásicos con corrientes a plena carga de 30 A y 16 A (use estos valores). Todas las cargas son no continuas y balanceadas. ¿Cuál es la carga mínima del alimentador en amperes? (√3 ≈ 1.732)",
+   "o": [
+    "110.0 A",
+    "102.5 A",
+    "113.6 A",
+    "103.7 A"
+   ],
+   "e": "Alumbrado 4,000 × 1.7 = 6,800 VA. Riel: 30 ft ÷ 2 = 15 × 150 = 2,250. Tomacorrientes 70 × 180 = 12,600 → 10,000 + 50% × 2,600 = 11,300. Suma 20,350 VA ÷ (1.732 × 208) = 56.5 A. Motores: 125% × 30 + 16 = 53.5 A. Alimentador 110.0 A. Sin el 125% del motor más grande: 102.5 A; sin el riel: 103.7 A."
   }
  }
 }

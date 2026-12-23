@@ -26,6 +26,12 @@ except ImportError:
 for _l, _items in PATCH.items():
     for _id, _f in _items.items():
         TR[_l]["q"][_id].update(_f)
+import json as _j3, os as _o3
+_FX3 = _j3.load(open(_o3.path.join(_o3.path.dirname(_o3.path.abspath(__file__)), "exam_tx_fix3.json"), encoding="utf-8"))
+for _l in ("es", "zh"):
+    for _id, _f in _FX3.get(_l, {}).items():
+        if _id in TR[_l]["q"]: TR[_l]["q"][_id].update(_f)
+    for _id in _FX3.get("drop", []): TR[_l]["q"].pop(_id, None)
 for _l in TR:
     assert set(TR[_l]["q"]) == {x["id"] for x in B.Q}, _l
     for _x in B.Q:

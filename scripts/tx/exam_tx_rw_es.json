@@ -1701,6 +1701,236 @@
     "Solo una tapa a prueba de intemperie"
    ],
    "e": "210.8(C) exige protección GFCI para las salidas de alumbrado en espacios de acceso bajo el piso (crawl spaces) cuando no pasan de 120 V. Esta es una regla para salidas de alumbrado, separada de la regla de tomacorrientes en crawl spaces de 210.8(A)(5)."
+  },
+  "RK100": {
+   "q": "La bomba y el filtro de la piscina de una casa se van a colocar en una fosa bajo el nivel del suelo que no tiene drenaje. Según 680.12(A), ¿cuándo se puede instalar este equipo ahí?",
+   "o": [
+    "Solo si tiene capacidad nominal y está identificado para estar sumergido",
+    "Siempre que el circuito ramal de la bomba tenga protección GFCI instalada",
+    "Siempre que la fosa tenga una tapa removible",
+    "Nunca, porque el equipo de piscina no se puede poner en ninguna fosa"
+   ],
+   "e": "680.12(A) no permite el equipo de piscina en cuartos, bóvedas y fosas que no tienen drenaje. La única salida es equipo con capacidad nominal e identificado para estar sumergido. Una fosa con drenaje sería aceptable."
+  },
+  "RK101": {
+   "q": "Un propietario construye un cuarto pequeño para la bomba, el filtro y el calentador de la piscina. ¿Qué tomacorriente exige 680.12(B) en este cuarto de equipo?",
+   "o": [
+    "Por lo menos un tomacorriente de 125 V, 15 A o 20 A con protección GFCI",
+    "Por lo menos un tomacorriente de 250 V en el circuito ramal de la bomba",
+    "Ninguno, porque no se permiten tomacorrientes en los cuartos de equipo de piscina",
+    "Por lo menos un tomacorriente de 125 V con protección AFCI"
+   ],
+   "e": "680.12(B) exige por lo menos un tomacorriente de 125 V, 15 A o 20 A con protección GFCI en un cuarto de equipo de piscina. Cualquier otro tomacorriente en el cuarto, bóveda o fosa necesita protección GFCI o SPGFCI."
+  },
+  "RK102": {
+   "q": "El alambrado del área de almacenamiento de químicos de la piscina de una casa está en un ambiente corrosivo. ¿Qué método de alambrado NO permite ahí 680.14(A)?",
+   "o": [
+    "Tubo conduit de aluminio",
+    "Tubo conduit de PVC",
+    "Tubo conduit flexible no metálico hermético a los líquidos (LFNC)",
+    "Tubo conduit de resina termoestable reforzada (RTRC)"
+   ],
+   "e": "680.14(A) da RMC, IMC, PVC, RTRC, LFNC y LFMC como adecuados en áreas corrosivas de piscinas. Los métodos de alambrado de aluminio no se permiten ahí."
+  },
+  "RK103": {
+   "q": "En la piscina de una casa, 680.13 exige un medio de desconexión de mantenimiento para el equipo de utilización de la piscina. ¿Qué elemento NO cubre esta regla?",
+   "o": [
+    "La luminaria subacuática de la piscina",
+    "El motor de la bomba de la piscina",
+    "Un calentador eléctrico de agua de la piscina",
+    "La bomba de refuerzo (booster) del limpiador de la piscina"
+   ],
+   "e": "680.13 exige un medio de desconexión de mantenimiento para el equipo de utilización de la piscina que no sea de iluminación. Las bombas, los calentadores y equipo parecido necesitan uno. La iluminación de la piscina queda fuera de esta regla."
+  },
+  "RK104": {
+   "q": "Un solo tomacorriente va a alimentar solamente la bomba de la piscina de una casa, conectada con cordón y clavija. ¿Qué exige 680.22(A)(2) para este tomacorriente?",
+   "o": [
+    "A por lo menos 6 ft de la pared interior, con protección GFCI y del tipo con conexión a tierra",
+    "A por lo menos 10 ft de la pared interior, con protección AFCI",
+    "A no más de 3 ft de la bomba, sin GFCI porque es un tomacorriente sencillo",
+    "A por lo menos 5 ft de la pared interior, solo con una tapa a prueba de intemperie"
+   ],
+   "e": "680.22(A)(2): un tomacorriente para una bomba de piscina u otro equipo de circulación debe estar a por lo menos 6 ft de las paredes interiores de la piscina. Debe tener protección GFCI y ser del tipo con conexión a tierra."
+  },
+  "RK105": {
+   "q": "Un generador de reserva de una casa tiene partes energizadas que el propietario (una persona no calificada) puede alcanzar. Según 445.14, las partes energizadas deben estar resguardadas cuando operan a más de:",
+   "o": [
+    "50 V ca o 60 V cd",
+    "120 V ca o 125 V cd",
+    "30 V ca o 42 V cd",
+    "150 V ca o 250 V cd"
+   ],
+   "e": "445.14 exige resguardar las partes energizadas del generador de más de 50 V ca o 60 V cd donde las personas no calificadas las pueden alcanzar."
+  },
+  "RK106": {
+   "q": "El medio de desconexión del A/C junto a la unidad condensadora exterior de una casa es fácilmente accesible para el propietario. Al abrir su tapa quedarían expuestas partes energizadas. ¿Qué exige 440.11?",
+   "o": [
+    "La tapa debe tener candado o necesitar una herramienta para abrirse",
+    "Basta con una etiqueta de advertencia en la tapa",
+    "El medio de desconexión debe montarse fuera del alcance, a más de 6 ft 7 in.",
+    "El medio de desconexión debe tener protección GFCI"
+   ],
+   "e": "440.11: donde el medio de desconexión de un A/C es fácilmente accesible para personas no calificadas, cualquier puerta o tapa que deje expuestas partes energizadas debe tener candado o necesitar una herramienta para abrirse."
+  },
+  "RK107": {
+   "q": "Un triturador de desperdicios de fregadero de 1/2 hp, conectado permanentemente, se alimenta de un breaker del panel del garaje, que no está a la vista desde la cocina. El triturador no tiene interruptor integrado (unit switch). Según 422.31(B), ¿puede ese breaker servir como medio de desconexión?",
+   "o": [
+    "Sí, si el breaker se puede bloquear en posición abierta",
+    "No, siempre se exige un interruptor aparte a la vista del triturador",
+    "Sí, sin ninguna otra condición",
+    "Sí, si el breaker es de tipo GFCI"
+   ],
+   "e": "422.31(B): un artefacto operado por motor de más de 1/8 hp conectado permanentemente necesita un medio de desconexión a la vista desde el artefacto, o uno que se pueda bloquear en posición abierta según 110.25. Un breaker que no está a la vista sirve solo si se puede bloquear en posición abierta."
+  },
+  "RK108": {
+   "q": "La calefacción central de gas (furnace) de una casa debe estar en un circuito ramal individual (422.12). ¿Qué carga también puede alimentar ese circuito?",
+   "o": [
+    "Un humidificador asociado directamente con la calefacción central",
+    "Las salidas de tomacorriente para pequeños artefactos de la encimera de la cocina",
+    "La salida de tomacorriente del baño",
+    "La secadora de ropa del cuarto de lavandería"
+   ],
+   "e": "422.12 pone el equipo de calefacción central (que no sea calefacción eléctrica de ambiente fija) en un circuito ramal individual. La Excepción No. 1 permite que lo compartan las bombas auxiliares, válvulas, humidificadores y filtros electrostáticos de aire asociados directamente."
+  },
+  "RK109": {
+   "q": "Se instala en una casa un calentador de agua eléctrico nuevo de almacenamiento. Además de su termostato, ¿qué exige 422.47?",
+   "o": [
+    "Un medio limitador de temperatura que abra todos los conductores no puestos a tierra",
+    "Un temporizador que apague los elementos de calentamiento en la noche",
+    "Un interruptor de presión que abra solo el conductor puesto a tierra (neutro)",
+    "Un breaker GFCI en el circuito ramal del calentador de agua"
+   ],
+   "e": "422.47 exige un medio limitador de temperatura además del termostato. Detecta la temperatura máxima del agua, abre todos los conductores no puestos a tierra, y es de disparo libre con restablecimiento manual o tiene un elemento de reemplazo."
+  },
+  "RC76": {
+   "q": "Un artefacto doméstico conectado permanentemente que no es operado por motor tiene una capacidad nominal de 20 A. No tiene marcada la capacidad de un dispositivo de protección contra sobrecorriente. ¿Cuál es el OCPD de circuito ramal más grande que permite 422.11(E)?",
+   "o": [
+    "30 A",
+    "20 A",
+    "25 A",
+    "40 A"
+   ],
+   "e": "422.11(E): un artefacto sin marca con capacidad nominal de más de 13.3 A puede tener un OCPD de no más del 150% de su corriente nominal. 150% × 20 A = 30 A. El límite de 20 A aplica solo a artefactos de 13.3 A o menos."
+  },
+  "RC77": {
+   "q": "Un propietario instala un horno para cerámica de 13.5 kW, 240 V, calentado por resistencias (un artefacto, no una unidad de cocción). Según 422.11(F)(1), ¿cuál es el menor número de cargas subdivididas y el OCPD más grande para cada una?",
+   "o": [
+    "2 cargas; 60 A cada una",
+    "2 cargas; 50 A cada una",
+    "1 carga; 70 A",
+    "3 cargas; 48 A cada una"
+   ],
+   "e": "13,500 W ÷ 240 V = 56.25 A, que es más de 48 A. 422.11(F)(1) exige cargas subdivididas de no más de 48 A cada una: 56.25 ÷ 2 = 28.1 A, así que 2 cargas. Cada una se protege a no más de 60 A."
+  },
+  "RC78": {
+   "q": "La placa de datos del condensador de A/C de una casa muestra una corriente de carga nominal del compresor de 15.4 A y una corriente de selección del circuito ramal de 17.6 A. ¿Cuál es la ampacidad mínima de los conductores del circuito ramal según 440.32?",
+   "o": [
+    "22 A",
+    "19.25 A",
+    "17.6 A",
+    "20.24 A"
+   ],
+   "e": "440.32: los conductores no deben ser menores que lo mayor entre el 125% de la RLC o el 125% de la corriente de selección del circuito ramal. 125% × 15.4 = 19.25 A; 125% × 17.6 = 22 A. Se usa el mayor, 22 A."
+  },
+  "RC79": {
+   "q": "Un circuito ramal de una casa alimenta solo un motocompresor hermético de refrigerante (sin ventiladores ni otras cargas) con una corriente de carga nominal de 5.2 A. No tiene marcada una corriente de selección del circuito ramal. Aplicando 440.22(A) y sus excepciones, ¿cuál es la capacidad más grande permitida del dispositivo de protección contra cortocircuito y falla a tierra del circuito ramal?",
+   "o": [
+    "15 A",
+    "9.1 A",
+    "10 A",
+    "20 A"
+   ],
+   "e": "440.22(A): no más del 175% de la RLC: 1.75 × 5.2 = 9.1 A. Incluso la concesión del 225% para el arranque da solo 11.7 A. La Excepción No. 3 dice que el dispositivo no tiene que ser menor de 15 A, así que se permite un dispositivo de 15 A. 20 A pasa del 225% y está por encima del mínimo de 15 A, así que no se permite."
+  },
+  "RC80": {
+   "q": "Una línea aérea triplex va a cruzar la piscina rectangular de una casa, que tiene 16 ft de ancho, en ángulo recto con los lados largos de la piscina. No hay plataforma de clavados ni torre de observación. Usando el límite horizontal de la Tabla 680.9(A), ¿en qué ancho total a lo largo del recorrido de la línea se debe mantener el espacio libre de 22.5 ft?",
+   "o": [
+    "36 ft",
+    "26 ft",
+    "16 ft",
+    "56 ft"
+   ],
+   "e": "Tabla 680.9(A): el espacio libre aplica a un área que se extiende por lo menos 10 ft horizontalmente desde la pared interior de la piscina. Eso agrega 10 ft de cada lado: 10 + 16 + 10 = 36 ft."
+  },
+  "RC81": {
+   "q": "Un ventilador de techo (paddle fan) con una cubierta (canopy) redonda de 16 in. está montado en una caja de salida redonda de 4 in. en un techo combustible de tablas de madera. El acabado del techo entre la caja y la orilla de la cubierta queda expuesto. ¿Cuál es esa área, y se debe cubrir según 422.21?",
+   "o": [
+    "Unas 188 sq in.; sí, se debe cubrir",
+    "Unas 201 sq in.; sí, se debe cubrir con material no combustible",
+    "Unas 113 sq in.; no se necesita cubrir",
+    "Unas 188 sq in.; no, hay que cubrir a partir de 200 sq in."
+   ],
+   "e": "Área de la cubierta = π × 8² ≈ 201.1 sq in.; área de la caja = π × 2² ≈ 12.6 sq in. Área expuesta ≈ 201.1 − 12.6 = 188.5 sq in. 422.21 exige una cubierta no combustible a partir de 180 sq in."
+  },
+  "RC82": {
+   "q": "Vivienda existente (120.83, Tabla 120.83), 120/240 V monofásica: una casa de 1,800 sq ft tiene 2 circuitos para pequeños artefactos, 1 circuito de lavandería, una estufa de 10 kW, secadora de 5 kW, calentador de agua de 4.5 kW, lavaplatos de 1.2 kW y un A/C de 4 kVA (calefacción de gas). El propietario agrega un EVSE nuevo con placa de datos de 9.6 kW y una bomba de piscina nueva de 1.5 kW. Aplique los primeros 8 kVA a la carga existente. ¿Cuál es la carga calculada en amperes a 240 V?",
+   "o": [
+    "109.8 A",
+    "97.8 A",
+    "117.8 A",
+    "93.2 A"
+   ],
+   "e": "Existente: 1,800 × 2 = 3,600 + 3,000 + 1,500 + 10,000 + 5,000 + 4,500 + 1,200 + A/C 4,000 = 32,800 VA. Los primeros 8,000 al 100%; el resto de lo existente 24,800 × 40% = 9,920. EVSE nuevo 9,600 × 80% = 7,680. Otra carga nueva 1,500 × 50% = 750. Total 26,350 VA ÷ 240 = 109.8 A. Tomar el EVSE al 50% da 97.8 A; al 100% da 117.8 A."
+  },
+  "RC83": {
+   "q": "Método opcional (120.82), 120/240 V: una casa de 2,600 sq ft tiene 2 circuitos para pequeños artefactos, 1 circuito de lavandería, una parrilla (cooktop) montada en la encimera de 7 kW, un horno de pared de 4 kW, secadora de 5.5 kW, calentador de agua de 4.5 kW y lavaplatos de 1.2 kW. La calefacción y el enfriamiento son una bomba de calor con un compresor de 4 kVA y 10 kW de calefacción eléctrica suplementaria para la calefacción central de ambiente (el compresor puede funcionar junto con la calefacción suplementaria). También hay un EVSE con placa de datos de 48 A, 240 V. ¿Cuál es la carga calculada en amperes a 240 V?",
+   "o": [
+    "164.9 A",
+    "136.1 A",
+    "179.5 A",
+    "148.3 A"
+   ],
+   "e": "120.82(B): 5,200 + 3,000 + 1,500 + 7,000 + 4,000 + 5,500 + 4,500 + 1,200 = 31,900 VA → 8,000 + 40% × 23,900 = 17,560 VA. 120.82(C)(3): compresor 4,000 + 65% × 10,000 = 10,500 VA (mayor que el A/C solo). 120.82(D): EVSE 48 × 240 = 11,520 VA al 100%. Total 39,580 VA ÷ 240 = 164.9 A. Poner el EVSE dentro del grupo del 40% da 136.1 A; la calefacción suplementaria al 100% da 179.5 A."
+  },
+  "RC84": {
+   "q": "Método estándar, 120/240 V: una casa de 2,000 sq ft tiene 2 circuitos para pequeños artefactos, 1 circuito de lavandería, una parrilla (cooktop) montada en la encimera de 6 kW y dos hornos de pared de 4 kW (en circuitos separados; use la Nota 3 de la Tabla 120.55), una secadora de 5.5 kW, un calentador de agua de 4.5 kW fijo en su lugar, lavaplatos de 1.2 kW, triturador de desperdicios de 0.9 kW y microondas/campana de 1.1 kW, un EVSE de 32 A, 240 V (placa de datos) y un A/C de 5 kVA (calefacción de gas; A/C según placa de datos). ¿Cuál es la carga de la acometida en amperes a 240 V?",
+   "o": [
+    "152.4 A",
+    "144.4 A",
+    "157.0 A",
+    "160.4 A"
+   ],
+   "e": "Alumbrado/pequeños artefactos/lavandería 4,000 + 3,000 + 1,500 = 8,500 → 3,000 + 35% × 5,500 = 4,925 VA. Cocina (Nota 3, tres unidades de la Columna B): 14,000 × 55% = 7,700. Secadora 5,500. Cuatro artefactos fijos en su lugar 7,700 × 75% = 5,775. EVSE 32 × 240 = 7,680 según placa de datos (no va en el grupo del 75%). A/C 5,000. Total 36,580 VA ÷ 240 = 152.4 A. Poner el EVSE en el grupo del 75% da 144.4 A."
+  },
+  "RC85": {
+   "q": "Método estándar, neutro de un alimentador de 120/240 V a un apartamento: 1,100 sq ft, 2 circuitos para pequeños artefactos, 1 circuito de lavandería, una estufa de 12 kW, secadora de 5 kW, lavaplatos de 1.2 kW a 120 V, triturador de desperdicios de 0.8 kW a 120 V, un calentador de agua de 4.5 kW a 240 V y un A/C de 3 kVA a 240 V (las cargas solo de 240 V no tienen conexión al neutro). Aplique 120.61(B)(1). ¿Qué carga del neutro en amperes se usa?",
+   "o": [
+    "64.1 A",
+    "80.4 A",
+    "95.4 A",
+    "56.3 A"
+   ],
+   "e": "Alumbrado/pequeños artefactos/lavandería 2,200 + 3,000 + 1,500 = 6,700 → 3,000 + 35% × 3,700 = 4,295 VA. Demanda de la estufa 8,000 × 70% = 5,600; secadora 5,000 × 70% = 3,500. Artefactos de 120 V 1,200 + 800 = 2,000. El calentador de agua y el A/C no ponen carga en el neutro. Neutro 15,395 VA ÷ 240 = 64.1 A. Omitir el 70% da 80.4 A; sumar las cargas de 240 V da 95.4 A."
+  },
+  "RC86": {
+   "q": "Método estándar: un alimentador de 120/240 V alimenta toda la carga de una unidad de una vivienda bifamiliar: 1,400 sq ft, 2 circuitos para pequeños artefactos, 1 circuito de lavandería, una estufa de 11 kW, secadora de 5 kW, calentador de agua de 4.5 kW fijo en su lugar, lavaplatos de 1.2 kW y triturador de desperdicios de 0.9 kW, 10 kW de calefacción eléctrica fija de zócalo (baseboard) y un A/C de 4 kVA (nunca se usa al mismo tiempo que la calefacción). El alimentador tiene la capacidad del tamaño más pequeño de la Tabla 240.6(A) que no sea menor que la carga calculada. ¿Cuáles son la capacidad del alimentador y el calibre del conductor de cobre según la Tabla 310.12(A) (sin corrección ni ajuste)?",
+   "o": [
+    "150 A, cobre de 1 AWG",
+    "175 A, cobre de 1/0 AWG",
+    "125 A, cobre de 2 AWG",
+    "150 A, cobre de 2/0 AWG"
+   ],
+   "e": "Alumbrado/pequeños artefactos/lavandería 2,800 + 3,000 + 1,500 = 7,300 → 3,000 + 35% × 4,300 = 4,505 VA. Estufa 8,000 (Columna C); secadora 5,000; tres artefactos al 100% = 6,600; calefacción 10,000 al 100% (mayor que el A/C, así que el A/C se omite). Total 34,105 VA ÷ 240 = 142.1 A → alimentador de 150 A → cobre de 1 AWG (2/0 es el calibre de aluminio). Sumar la calefacción y el A/C da 158.8 A → 175 A; usar el A/C en lugar de la calefacción da 117.1 A → 125 A."
+  },
+  "RC87": {
+   "q": "Un circuito ramal de 240 V alimenta una parrilla (cooktop) montada en la encimera de 6 kW y dos hornos de pared de 4.5 kW, todos en la misma cocina. Usando la Tabla 120.55 y sus notas, ¿cuál es la carga del circuito ramal en amperes?",
+   "o": [
+    "38.3 A",
+    "62.5 A",
+    "33.3 A",
+    "34.4 A"
+   ],
+   "e": "Nota 6: una parrilla más hasta dos hornos de pared en un circuito en el mismo cuarto se suman y se tratan como una estufa: 6 + 4.5 + 4.5 = 15 kW. Nota 1: 15 kW es 3 kW más de 12 kW → Columna C 8 kW × 1.15 = 9,200 W ÷ 240 = 38.3 A. Usar la placa de datos da 62.5 A; 8 kW sin el aumento de la Nota 1 da 33.3 A."
+  },
+  "RC88": {
+   "q": "Método opcional (120.84): un edificio de 6 apartamentos tiene una acometida de 120/240 V monofásica. Cada unidad (un alimentador por unidad) es de 900 sq ft con 2 circuitos para pequeños artefactos, 1 circuito de lavandería, una estufa de 10 kW, calentador de agua de 4.5 kW, secadora de 5 kW (que no está en el circuito de lavandería), lavaplatos de 1.2 kW, calefacción eléctrica de ambiente de 6 kW y un A/C de 3.5 kVA. Las cargas del edificio calculadas según la Parte III son de 7,500 VA. ¿Cuál es la carga de la acometida en amperes?",
+   "o": [
+    "394.3 A",
+    "363.0 A",
+    "432.8 A",
+    "402.5 A"
+   ],
+   "e": "Por unidad: 1,800 + 3,000 + 1,500 + 10,000 + 4,500 + 5,000 + 1,200 + lo mayor entre calefacción o A/C 6,000 = 33,000 VA. × 6 = 198,000 VA × 44% (Tabla 120.84(C), 6–7 unidades) = 87,120. Las cargas del edificio se suman con su valor de la Parte III: + 7,500 = 94,620 VA ÷ 240 = 394.3 A. Omitir la carga del edificio da 363.0 A; sumar la calefacción y el A/C da 432.8 A."
   }
  }
 }

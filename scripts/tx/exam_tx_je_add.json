@@ -898,5 +898,50 @@
   "e": "690.8(A)(1): maximum current = 125% × 9.2 × 5 = 57.5 A. 690.8(B): conductors at 125% of the maximum current = 57.5 × 1.25 = 71.9 A (1.56 × total Isc). 57.5 A applies only one 125%; 14.4 A is for one string only.",
   "r": "690.8(A)(1); 690.8(B)",
   "v": "v"
+ },
+ {
+  "id": "C67",
+  "p": "c",
+  "t": 2,
+  "q": "Standard method, 120/240 V: a 2,300 sq ft dwelling has 2 small-appliance circuits, 1 laundry circuit, a 15 kW range, a 4.5 kW dryer, fastened-in-place 4.5 kW water heater, 1.2 kW dishwasher, 0.9 kW disposal and 1.5 kW microwave, 12 kW of fixed electric space heat and a 5 kVA A/C (not used together). What is the service load in amperes at 240 V?",
+  "o": [
+   "155.9 A",
+   "150.9 A",
+   "176.7 A",
+   "153.8 A"
+  ],
+  "e": "Lighting/SA/laundry 4,600 + 3,000 + 1,500 = 9,100 → 3,000 + 35% × 6,100 = 5,135 VA. Range: Note 1, 3 kW over 12 → 8,000 × 1.15 = 9,200. Dryer: 5,000 (larger than 4,500). Four appliances 8,100 × 75% = 6,075. Heat 12,000 (larger of heat or A/C). Total 37,410 VA ÷ 240 = 155.9 A. Without Note 1 gives 150.9 A; adding the A/C too gives 176.7 A.",
+  "r": "Table 120.45; Table 120.55 Note 1; 120.54; 120.53; 120.51; 120.6",
+  "v": "v"
+ },
+ {
+  "id": "C68",
+  "p": "c",
+  "t": 2,
+  "q": "A motel (no cooking in guest rooms) has 24,000 sq ft of guest rooms and a 3,000 sq ft restaurant dining room where all lighting is used at once. Service is 208Y/120 V, 3-phase, balanced. Using Table 120.42(A) and Table 120.45, what is the general lighting demand in amperes? (√3 ≈ 1.732)",
+  "o": [
+   "74.7 A",
+   "68.4 A",
+   "125.7 A",
+   "112.1 A"
+  ],
+  "e": "Guest rooms 24,000 × 1.7 = 40,800 VA (receptacles included, 120.44) → 20,000 × 60% + 20,800 × 50% = 22,400. Dining room 3,000 × 1.5 = 4,500 at 100% (hotel factors not used where all lighting is on at once). Total 26,900 VA ÷ (1.732 × 208) = 74.7 A. Applying hotel factors to the dining room too gives 68.4 A; dividing by 240 gives 112.1 A.",
+  "r": "Table 120.42(A); 120.44; 120.45; Table 120.45",
+  "v": "v"
+ },
+ {
+  "id": "C69",
+  "p": "c",
+  "t": 3,
+  "q": "A 208Y/120 V, 3-phase feeder supplies a 3,000 sq ft office suite: general lighting from Table 120.42(A), 30 duplex receptacles (180 VA each), a 15 kW 3-phase electric heater and a 9 kVA A/C unit that never runs with the heat. Loads are balanced. What is the calculated feeder load in amperes? (√3 ≈ 1.732)",
+  "o": [
+   "67.5 A",
+   "92.4 A",
+   "60.8 A",
+   "101.3 A"
+  ],
+  "e": "Lighting 3,000 × 1.3 = 3,900 VA. Receptacles 30 × 180 = 5,400 (under 10 kVA, 100%); larger than 1 VA/sq ft = 3,000, so use 5,400 (120.43). Heat 15,000 at 100%; the A/C is dropped as a noncoincident load. Total 24,300 VA ÷ (1.732 × 208) = 67.5 A. Adding both heat and A/C gives 92.4 A.",
+  "r": "Table 120.42(A); 120.43; Table 120.47; 120.51; 120.6",
+  "v": "v"
  }
 ]
