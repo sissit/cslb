@@ -212,6 +212,20 @@
     "80 A"
    ],
    "e": "Table 430.248: 5 hp, 230 V single-phase = 28 A. Table 430.52(C)(1): dual-element fuse 175% → 28 × 1.75 = 49 A. 49 A is not a standard size; 430.52(C)(1)(a) permits the next higher standard rating, 50 A. (In 2026 this is item (a) of the rule, not an exception.) 45 A rounds down unnecessarily; 70 A is the 250% breaker value."
+  },
+  "C61": {
+   "q": "A 30 hp, 460 V, 3-phase squirrel-cage motor (Table 430.250 FLC 40 A) is protected by an inverse-time breaker that will carry the starting current. What is the maximum breaker rating based on the Table 430.52(C)(1) percentage?",
+   "e": "Table 430.52(C)(1): inverse-time breaker = 250% of the table FLC. 40 × 2.5 = 100 A, which is already a standard size (Table 240.6(A)), so the next-higher-size allowance of 430.52(C)(1)(a) does not change it. (The higher limits of 430.52(C)(1)(b) apply only if the motor will not start.) 70 A is the 175% dual-element fuse value; 50 A is the 125% conductor value."
+  },
+  "MK21": {
+   "e": "240.21(B)(3): primary conductors at least 1/3 of the feeder OCPD rating; secondary conductors at least (primary-to-secondary voltage ratio) × 1/3 of that rating; the total length of one primary plus one secondary conductor, not counting any part of the primary that is protected at its ampacity, may not exceed 25 ft. The conductors must be protected from physical damage, and the secondary must end in a single breaker or set of fuses that limits the load to its ampacity."
+  },
+  "MK66": {
+   "e": "625.40: each outlet installed to supply EVSE rated more than 16 A or more than 120 V must be on an individual branch circuit. Exception: a branch circuit may feed more than one EVSE where permitted by 625.42(A) (a power control system) or 625.42(B) (EVSE with restricted adjustable current settings)."
+  },
+  "MC30": {
+   "q": "A 30 hp, 460 V, 3-phase squirrel-cage motor is protected by dual-element time-delay fuses that will carry the starting current. What is the maximum fuse rating based on the Table 430.52(C)(1) percentage?",
+   "e": "Table 430.250: 30 hp at 460 V = 40 A. Table 430.52(C)(1): dual-element fuse 175% → 70.0 A, which is already a standard size (Table 240.6(A)), so the next-higher-size allowance of 430.52(C)(1)(a) does not change it. (The higher limit of 430.52(C)(1)(b), up to 225% for these fuses, applies only if the motor will not start.) 100 A is the 250% breaker value; 110 A would be about 275%."
   }
  },
  "es": {
@@ -421,6 +435,20 @@
     "80 A"
    ],
    "e": "Tabla 430.248: 5 hp, 230 V monofásico = 28 A. Tabla 430.52(C)(1): fusible de doble elemento al 175% → 28 × 1.75 = 49 A. 49 A no es un tamaño estándar; 430.52(C)(1)(a) permite el siguiente tamaño estándar más alto, 50 A. (En 2026 esto es el inciso (a) de la regla, no una excepción.) 45 A redondea hacia abajo sin necesidad; 70 A es el valor del breaker al 250%."
+  },
+  "C61": {
+   "q": "Un motor de jaula de ardilla de 30 hp, 460 V, trifásico (corriente a plena carga de la Tabla 430.250 = 40 A) está protegido por un breaker de tiempo inverso que soporta la corriente de arranque. ¿Cuál es la capacidad máxima del breaker según el porcentaje de la Tabla 430.52(C)(1)?",
+   "e": "Tabla 430.52(C)(1): breaker de tiempo inverso = 250% de la corriente a plena carga de la tabla. 40 × 2.5 = 100 A, que ya es un tamaño estándar (Tabla 240.6(A)), así que la tolerancia del siguiente tamaño mayor de 430.52(C)(1)(a) no lo cambia. (Los límites más altos de 430.52(C)(1)(b) aplican solo si el motor no arranca.) 70 A es el valor de 175% para fusibles de doble elemento; 50 A es el valor de 125% para conductores."
+  },
+  "MK21": {
+   "e": "240.21(B)(3): conductores del primario de por lo menos 1/3 del OCPD del alimentador; conductores del secundario de por lo menos (relación de voltaje primario a secundario) × 1/3 de ese valor; el largo total de un conductor del primario más un conductor del secundario, sin contar ninguna parte del primario que esté protegida a su ampacidad, no puede exceder 25 ft. Los conductores deben estar protegidos contra daño físico, y el secundario debe terminar en un solo breaker o juego de fusibles que limite la carga a su ampacidad."
+  },
+  "MK66": {
+   "e": "625.40: cada salida instalada para alimentar un EVSE de más de 16 A o de más de 120 V debe estar en un circuito ramal individual. Excepción: un circuito ramal puede alimentar más de un EVSE donde lo permita 625.42(A) (un sistema de control de potencia) o 625.42(B) (EVSE con ajustes de corriente ajustables restringidos)."
+  },
+  "MC30": {
+   "q": "Un motor trifásico de jaula de ardilla de 30 hp, 460 V está protegido con fusibles de doble elemento con retardo de tiempo que soportan la corriente de arranque. ¿Cuál es la capacidad máxima del fusible según el porcentaje de la Tabla 430.52(C)(1)?",
+   "e": "Tabla 430.250: 30 hp a 460 V = 40 A. Tabla 430.52(C)(1): fusible de doble elemento al 175% → 70.0 A, que ya es un tamaño estándar (Tabla 240.6(A)), así que la tolerancia del siguiente tamaño mayor de 430.52(C)(1)(a) no lo cambia. (El límite más alto de 430.52(C)(1)(b), hasta 225% para estos fusibles, aplica solo si el motor no arranca.) 100 A es el valor de 250% para breakers; 110 A sería aproximadamente 275%."
   }
  },
  "zh": {
@@ -631,6 +659,20 @@
     "80 A"
    ],
    "e": "Table 430.248：5 hp、230 V 单相 = 28 A。Table 430.52(C)(1)：双元件熔断器 175% → 28 × 1.75 = 49 A。49 A 不是标准规格；430.52(C)(1)(a) 允许往上取下一个标准规格 50 A。（2026 版里，这是这条规定的 (a) 项，不是例外条款。）45 A 是不必要地往下取；70 A 是断路器 250% 的值。"
+  },
+  "C61": {
+   "q": "一台 30 hp、460 V 三相鼠笼式电动机（squirrel-cage motor，Table 430.250 满载电流 FLC 40 A），用能承受起动电流的反时限断路器（inverse-time breaker）保护。按 Table 430.52(C)(1) 的百分比，断路器最大额定值是多少？",
+   "e": "Table 430.52(C)(1)：反时限断路器 = 表格 FLC 的 250%。40 × 2.5 = 100 A，已经是标准规格（Table 240.6(A)），所以 430.52(C)(1)(a) 允许取上一级规格的规定不改变结果。（430.52(C)(1)(b) 的更高上限只在电动机无法起动时才适用。）70 A 是双元件熔断器（dual-element fuse）175% 的值；50 A 是导线 125% 的值。"
+  },
+  "MK21": {
+   "e": "240.21(B)(3)：一次侧导线至少为馈线 OCPD 额定值的 1/3；二次侧导线至少为（一次对二次电压比）× 该额定值的 1/3；一根一次侧导线加一根二次侧导线的总长度不得超过 25 ft，一次侧中已按其载流量（ampacity）保护的部分不计入。导线必须有防物理损伤的保护，二次侧必须接到一个断路器或一组熔断器上，把负荷限制在其载流量以内。"
+  },
+  "MK66": {
+   "e": "625.40：每个为额定超过 16 A 或超过 120 V 的 EVSE 供电的出线口，都必须由单独分支回路（individual branch circuit）供电。例外：在 625.42(A)（功率控制系统）或 625.42(B)（可调电流设定受限的 EVSE）允许的情况下，一个分支回路可以供多台 EVSE。"
+  },
+  "MC30": {
+   "q": "一台 30 hp、460 V、三相鼠笼电动机，用能承受起动电流的双元件延时熔断器（dual-element time-delay fuse）保护。按 Table 430.52(C)(1) 的百分比，最大熔断器额定值是多少？",
+   "e": "Table 430.250：30 hp、460 V = 40 A。Table 430.52(C)(1)：双元件熔断器 175% → 70.0 A，已经是标准规格（Table 240.6(A)），所以 430.52(C)(1)(a) 允许取上一级规格的规定不改变结果。（430.52(C)(1)(b) 的更高上限——这类熔断器最高 225%——只在电动机无法起动时才适用。）100 A 是断路器 250% 的值；110 A 约为 275%。"
   }
  },
  "drop": []

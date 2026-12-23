@@ -16,6 +16,15 @@ esc = J.esc
 def load_tr(cfg):
     B = cfg["bank"]
     TR = {l: json.load(open(p)) for l, p in cfg["tr"].items()}
+    # 2026-12-23: corrections after re-checking each bank against its primary sources (exam_fix_others.json, keyed by bank module)
+    _fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "exam_fix_others.json")
+    if os.path.exists(_fp):
+        _fx = json.load(open(_fp, encoding="utf-8")).get(B.__name__, {})
+        for x in B.Q:
+            if x["id"] in _fx.get("en", {}): x.update(_fx["en"][x["id"]])
+        for l in TR:
+            for _id, _f in _fx.get(l, {}).items():
+                if _id in TR[l]["q"]: TR[l]["q"][_id].update(_f)
     for l in TR:
         assert set(TR[l]["q"]) == {x["id"] for x in B.Q}, l
         for x in B.Q:

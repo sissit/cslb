@@ -1,0 +1,394 @@
+{
+ "exam_az": {
+  "en": {
+   "AZB08": {
+    "e": "The surety's total liability is limited to the face amount of the bond, no matter how many years the bond stays in force or how many claims are filed: $15,000, not $15,000 × 5 years = $75,000. A corporate surety pays claims in the order it receives the written claims."
+   },
+   "AZP10": {
+    "q": "A contractor is building a new single-family home for an owner who will live in it as a primary residence (an owner-occupant). When does the owner's prompt payment duty in A.R.S. 32-1182 apply to this job?",
+    "e": "Under A.R.S. 32-1188(A), section 32-1182 does not apply to a construction contract for the construction of a dwelling for an owner-occupant unless the contractor puts the statutory notice on the front page of each billing or estimate, telling the owner that payments are subject to the prompt pay act (14 days to object in writing, 7 days to pay). 'Dwelling' and 'owner-occupant' have the meanings in A.R.S. 33-1002 (32-1188(B))."
+   }
+  },
+  "zh": {
+   "AZB08": {
+    "e": "无论保证金有效多少年、提出多少项索赔，担保公司的总责任都以保证金面额为限：$15,000，而不是 $15,000 × 5 年 = $75,000。公司担保人（corporate surety）按收到书面索赔的先后顺序赔付。"
+   },
+   "AZP10": {
+    "q": "某承包商为一位将作为主要住所自住的业主（自住业主，owner-occupant）新建一栋独户住宅。A.R.S. 32-1182 规定的业主及时付款义务在什么情况下适用于这项工程？",
+    "e": "按 A.R.S. 32-1188(A)，第 32-1182 条不适用于为自住业主建造住宅（dwelling）的施工合同，除非承包商在每份账单或估价单的首页印上法定告知，告诉业主这些付款受及时付款法（prompt pay act）约束（14 天内书面提出异议，7 天内付款）。“住宅”和“自住业主”的含义按 A.R.S. 33-1002（32-1188(B)）。"
+   }
+  },
+  "es": {
+   "AZB08": {
+    "e": "La responsabilidad total de la afianzadora se limita al monto nominal de la fianza, sin importar cuántos años esté vigente la fianza ni cuántos reclamos se presenten: $15,000, no $15,000 × 5 años = $75,000. Una afianzadora corporativa (corporate surety) paga los reclamos en el orden en que recibe los reclamos por escrito."
+   },
+   "AZP10": {
+    "q": "Un contratista está construyendo una casa unifamiliar nueva para un dueño que vivirá en ella como su residencia principal (dueño-ocupante, owner-occupant). ¿Cuándo aplica a este trabajo la obligación de pago oportuno del dueño de la A.R.S. 32-1182?",
+    "e": "Según la A.R.S. 32-1188(A), la sección 32-1182 no aplica a un contrato de construcción de una vivienda para un dueño-ocupante, a menos que el contratista incluya el aviso que exige la ley en la primera página de cada factura o estimado, informando al dueño que los pagos están sujetos a la ley de pago oportuno (14 días para objetar por escrito, 7 días para pagar). \"Vivienda\" (dwelling) y \"dueño-ocupante\" (owner-occupant) tienen el significado que les da la A.R.S. 33-1002 (32-1188(B))."
+   }
+  }
+ },
+ "exam_epa608": {
+  "en": {
+   "EC10": {
+    "o": [
+     "Nitrogen used to pressure-test a system",
+     "R-410A recovered from a system being scrapped",
+     "R-22 from a fully charged system during a leak check",
+     "R-134a from a cylinder heel"
+    ],
+    "e": "Nitrogen, carbon dioxide and water are exempt from the venting prohibition (82.154(a)(1)(i)-(iii)). Regulated refrigerant recovered from a system, left in a cylinder, or released from a fully charged system while leak checking must not be vented."
+   },
+   "EC27": {
+    "e": "A manifold compound gauge cannot read a deep vacuum accurately. A micron gauge measures vacuum in microns of mercury. This is field practice; EPA's Table 1 recovery levels are written in inches of Hg vacuum (and 25 mm Hg absolute for low-pressure appliances)."
+   },
+   "EC29": {
+    "q": "A few ounces of HCFC-22 are mixed with nitrogen as a trace gas to leak-test an appliance whose refrigerant was already recovered. Releasing that test mixture afterward:",
+    "o": [
+     "Is allowed, because the trace gas is not being used as a refrigerant",
+     "Is always a violation, even in trace amounts",
+     "Is allowed only if the appliance holds less than 5 lb",
+     "Is allowed only for HFC trace gases"
+    ],
+    "e": "A trace gas used only for leak detection is not serving as a refrigerant (the 82.152 definition covers substances used for heat transfer), so the small amount mixed with nitrogen may be released. This does not cover adding nitrogen to a fully charged system: releasing a nitrogen-refrigerant mix from a charged appliance is venting.",
+    "r": "40 CFR 82.152 (refrigerant); 82.154(a); EPA test topics (leak-test gas)"
+   }
+  },
+  "zh": {
+   "EC10": {
+    "o": [
+     "用来给系统打压试漏的氮气",
+     "从报废系统中回收的 R-410A",
+     "试漏时从充满冷媒的系统中放出的 R-22",
+     "钢瓶里剩下的 R-134a"
+    ],
+    "e": "氮气、二氧化碳和水不受排放禁令（venting prohibition）限制（82.154(a)(1)(i)-(iii)）。从系统中回收的、留在钢瓶里的，或试漏时从充满冷媒的系统中放出的受管制冷媒，都不能排放。"
+   },
+   "EC27": {
+    "e": "压力表组上的复合表读不准深度真空。微米表（micron gauge）以汞柱微米为单位测量真空。这是现场做法；EPA 表 1（Table 1）的回收真空度用 in. Hg 真空表示（低压设备为 25 mm Hg 绝对压力）。"
+   },
+   "EC29": {
+    "q": "某设备的冷媒已经回收，用几盎司 HCFC-22 混入氮气作为示踪气体（trace gas）给它试漏。试漏后释放这种试验混合气：",
+    "o": [
+     "允许，因为示踪气体不是作为冷媒使用",
+     "一律违规，即使是微量",
+     "只有设备充注量少于 5 lb 时才允许",
+     "只有 HFC 示踪气体才允许"
+    ],
+    "e": "只用于检漏的示踪气体不是作为冷媒使用（82.152 的冷媒定义指用于传热的物质），所以混在氮气里的少量冷媒可以释放。这不包括往充满冷媒的系统里加氮气：从已充注的设备中释放氮气和冷媒的混合气属于排放（venting）。"
+   }
+  },
+  "es": {
+   "EC10": {
+    "o": [
+     "Nitrógeno usado para hacer la prueba de presión a un sistema",
+     "R-410A recuperado de un sistema que se va a desechar",
+     "R-22 de un sistema con carga completa durante una prueba de fugas",
+     "R-134a del residuo (heel) de un cilindro"
+    ],
+    "e": "El nitrógeno, el dióxido de carbono y el agua están exentos de la prohibición de ventear (82.154(a)(1)(i)-(iii)). El refrigerante regulado que se recupera de un sistema, que queda en un cilindro o que se libera de un sistema con carga completa durante una prueba de fugas no se debe ventear."
+   },
+   "EC27": {
+    "e": "El manómetro compuesto del manifold no puede leer con precisión un vacío profundo. Un vacuómetro de micrones mide el vacío en micrones de mercurio. Esta es práctica de campo; los niveles de evacuación de la Tabla 1 de la EPA están escritos en pulgadas de Hg de vacío (y 25 mm Hg absolutos para aparatos de baja presión)."
+   },
+   "EC29": {
+    "q": "Se mezclan unas pocas onzas de HCFC-22 con nitrógeno como gas trazador para hacer la prueba de fugas a un aparato cuyo refrigerante ya se recuperó. Liberar esa mezcla de prueba después:",
+    "o": [
+     "Está permitido, porque el gas trazador no se está usando como refrigerante",
+     "Siempre es una violación, aun en cantidades mínimas",
+     "Está permitido solo si el aparato contiene menos de 5 lb",
+     "Está permitido solo para gases trazadores HFC"
+    ],
+    "e": "Un gas trazador que se usa solo para detectar fugas no está funcionando como refrigerante (la definición de 82.152 cubre las sustancias usadas para la transferencia de calor), así que la pequeña cantidad mezclada con nitrógeno se puede liberar. Esto no cubre agregar nitrógeno a un sistema con carga completa: liberar una mezcla de nitrógeno y refrigerante de un aparato cargado es ventear."
+   }
+  }
+ },
+ "exam_ga": {
+  "en": {
+   "GAT03": {
+    "e": "O.C.G.A. 48-13-32 requires a nonresident contractor to give a performance tax bond of at least 10% of the contract price on contracts of more than $10,000, and Georgia DOR charges a $10 fee per contract: $480,000 x 10% = $48,000. DOR treats a contractor without a permanent place of business in Georgia for at least one year as nonresident.",
+    "r": "O.C.G.A. 48-13-32(c)(1); GA DOR Contractor FAQs"
+   },
+   "GAT04": {
+    "r": "O.C.G.A. 48-8-63(e)(1), (f); GA DOR Contractor FAQs"
+   },
+   "GAC06": {
+    "e": "Termination-for-default clauses typically require written notice describing the default and a stated period to cure it; the length of the cure period depends on the contract form. Terminating without following the clause can turn the termination into a breach by the GC."
+   }
+  },
+  "zh": {
+   "GAT03": {
+    "e": "O.C.G.A. 48-13-32 要求非居民承包商对超过 $10,000 的合同提供不低于合同价 10% 的履约税款保函（performance tax bond），佐治亚州税务局每份合同另收 $10 费用：$480,000 × 10% = $48,000。税务局把在佐治亚州没有至少一年固定营业场所的承包商视为非居民。"
+   },
+   "GAC06": {
+    "e": "违约终止（termination for default）条款通常要求书面通知，说明违约事项，并给出补救（cure）期限；期限长短取决于合同范本。不按条款终止，可能反而变成总包违约。"
+   }
+  },
+  "es": {
+   "GAT03": {
+    "e": "La O.C.G.A. 48-13-32 exige que un contratista no residente presente una fianza de garantía de impuestos (performance tax bond) de al menos el 10% del precio del contrato en contratos de más de $10,000, y el Departamento de Ingresos de Georgia (DOR) cobra una cuota de $10 por contrato: $480,000 × 10% = $48,000. El DOR considera no residente a un contratista que no ha tenido un establecimiento permanente de negocios en Georgia por al menos un año."
+   },
+   "GAC06": {
+    "e": "Las cláusulas de terminación por incumplimiento normalmente exigen un aviso por escrito que describa el incumplimiento y un plazo determinado para corregirlo; la duración del plazo para corregir depende del formato del contrato. Rescindir sin seguir la cláusula puede convertir la rescisión en un incumplimiento del GC."
+   }
+  }
+ },
+ "exam_nascla": {
+  "en": {
+   "NS02": {
+    "q": "A cohesive soil has an unconfined compressive strength of 1.8 tons per square foot, is not fissured, has never been disturbed, and is not subject to vibration from traffic or pile driving. How is it classified under OSHA Subpart P Appendix A?"
+   },
+   "NS15": {
+    "e": "2022 EPA CGP (as modified in 2025), Part 2.2.3: after installation, remove sediment before it has accumulated to one-half of the above-ground height of any perimeter control."
+   },
+   "NM03": {
+    "e": "29 CFR 1926.706(a): the limited access zone is set up before the wall is started (a)(1), is as wide as the wall height plus 4 ft and runs the entire length of the wall (a)(2), is on the side of the wall that will not be scaffolded (a)(3), and only employees actively building the wall may enter it (a)(4). 14 ft + 4 ft = 18 ft."
+   },
+   "NL03": {
+    "q": "During final placing of a solid web steel beam, what is the minimum connection OSHA requires before the load may be released from the crane's hoisting line?"
+   }
+  },
+  "zh": {
+   "NS02": {
+    "q": "一种黏性土的无侧限抗压强度为 1.8 tsf（吨/平方英尺），没有裂隙，从未扰动过，也不受交通或打桩振动影响。按 OSHA Subpart P 附录 A，它属于哪一类？"
+   },
+   "NS15": {
+    "e": "2022 年 EPA CGP（2025 年修订版）第 2.2.3 部分：安装后，在泥沙淤积到任一周边控制措施地面以上高度的一半之前予以清除。"
+   },
+   "NM03": {
+    "e": "29 CFR 1926.706(a)：限制进入区要在开始砌墙前设置（(a)(1)），宽度等于墙高加 4 ft，并沿墙全长设置（(a)(2)），设在墙体不搭脚手架的一侧（(a)(3)），只有正在砌这面墙的人员才能进入（(a)(4)）。14 ft + 4 ft = 18 ft。"
+   },
+   "NL03": {
+    "q": "实腹钢梁最终就位时，OSHA 要求至少做到什么样的连接，才可以从吊车吊索上松开荷载？"
+   }
+  },
+  "es": {
+   "NS02": {
+    "q": "Un suelo cohesivo tiene una resistencia a la compresión no confinada de 1.8 toneladas por pie cuadrado, no está fisurado, nunca ha sido alterado y no está sujeto a vibración del tráfico ni del hincado de pilotes. ¿Cómo se clasifica según el Apéndice A de la Subparte P de OSHA?"
+   },
+   "NS15": {
+    "e": "CGP 2022 de la EPA (modificado en 2025), Parte 2.2.3: después de la instalación, quite el sedimento antes de que se acumule hasta la mitad de la altura sobre el suelo de cualquier control perimetral."
+   },
+   "NM03": {
+    "e": "29 CFR 1926.706(a): la zona de acceso limitado (limited access zone) se establece antes de empezar el muro (a)(1), su ancho es igual a la altura del muro más 4 ft y corre a lo largo de todo el muro (a)(2), está del lado del muro que no tendrá andamio (a)(3), y solo pueden entrar los empleados que están construyendo activamente el muro (a)(4). 14 ft + 4 ft = 18 ft."
+   },
+   "NL03": {
+    "q": "Durante la colocación final de una viga de acero de alma llena, ¿cuál es la conexión mínima que exige OSHA antes de que se pueda soltar la carga de la línea de izaje de la grúa?"
+   }
+  }
+ },
+ "exam_nc": {
+  "en": {
+   "NCL01": {
+    "e": "G.S. 87-1(a) defines a general contractor as one who bids on or undertakes a project where the cost of the undertaking is $40,000 or more. Older study materials show the former $30,000 threshold."
+   },
+   "NCL12": {
+    "q": "G.S. 87-10(e) requires a renewal received on or after January 1 to include a late payment of $10 for each month or part of a month after January. A licensee's renewal reaches the Board on March 15. What late payment applies?",
+    "o": [
+     "$20",
+     "$10",
+     "$30",
+     "$0"
+    ],
+    "e": "Months after January are counted: all of February plus part of March = 2 months, so 2 x $10 = $20. January itself is not counted.",
+    "r": "G.S. 87-10(e)"
+   },
+   "NCL23": {
+    "e": "NASCLA states that North Carolina accepts the NASCLA exam for the Commercial Building Construction and Residential Building classifications if it was passed within the past 2 years. Passing NASCLA alone is not enough: 21 NCAC 12A .0402(b) requires all applicants to be tested on the Board's laws and rules.",
+    "r": "NASCLA NC agency page; 21 NCAC 12A .0402(b)"
+   },
+   "NCO04": {
+    "e": "G.S. 87-122(c)(9)a bars mechanized equipment, other than noninvasive equipment, inside the marked tolerance zone until the excavator has visually identified the facility's precise location or confirmed its absence to the depth of excavation, and has taken reasonable precautions against weakening its support or damaging it or its coating (pavement may be broken mechanically down to its own depth).",
+    "r": "N.C.G.S. 87-122(c)(9)a"
+   }
+  },
+  "zh": {
+   "NCL01": {
+    "e": "G.S. 87-1(a) 将总承包商（general contractor）定义为投标或承揽造价 $40,000 或以上工程的人。较旧的备考资料写的是原来的 $30,000 门槛。"
+   },
+   "NCL12": {
+    "q": "G.S. 87-10(e) 规定，1 月 1 日当天或之后收到的续期申请，1 月之后每个月或不足一个月须加交滞纳金 $10。某持照人的续期申请于 3 月 15 日送达执照委员会。应交多少滞纳金？",
+    "o": [
+     "$20",
+     "$10",
+     "$30",
+     "$0"
+    ],
+    "e": "按 1 月之后的月份计算：2 月整月加 3 月的一部分 = 2 个月，所以 2 × $10 = $20。1 月本身不计。"
+   },
+   "NCL23": {
+    "e": "NASCLA 称，北卡对商业建筑施工（Commercial Building Construction）和住宅建筑（Residential Building）类别认可过去 2 年内通过的 NASCLA 考试。但只通过 NASCLA 并不够：21 NCAC 12A .0402(b) 要求所有申请人都须考执照委员会的法律和规则。"
+   },
+   "NCO04": {
+    "e": "G.S. 87-122(c)(9)a 规定，在标记的容许区（tolerance zone）内，开挖方须先目视确认管线的确切位置，或确认开挖深度内没有管线，并采取合理措施防止削弱管线支撑或损坏管线及其防腐层，否则不得使用机械设备（非侵入式设备除外）（路面可用机械破除到路面本身的厚度）。"
+   }
+  },
+  "es": {
+   "NCL01": {
+    "e": "La G.S. 87-1(a) define como contratista general a quien presenta ofertas o se encarga de un proyecto cuyo costo es de $40,000 o más. Los materiales de estudio más antiguos muestran el umbral anterior de $30,000."
+   },
+   "NCL12": {
+    "q": "La G.S. 87-10(e) exige que una renovación recibida el 1 de enero o después incluya un pago tardío de $10 por cada mes o fracción de mes después de enero. La renovación de un titular de licencia llega a la Junta el 15 de marzo. ¿Qué pago tardío aplica?",
+    "o": [
+     "$20",
+     "$10",
+     "$30",
+     "$0"
+    ],
+    "e": "Se cuentan los meses después de enero: todo febrero más parte de marzo = 2 meses, así que 2 x $10 = $20. Enero mismo no se cuenta."
+   },
+   "NCL23": {
+    "e": "NASCLA indica que Carolina del Norte acepta el examen de NASCLA para las clasificaciones de Construcción de Edificios Comerciales (Commercial Building Construction) y de Edificación Residencial (Residential Building) si se aprobó dentro de los últimos 2 años. Aprobar NASCLA no basta por sí solo: la regla 21 NCAC 12A .0402(b) exige que todos los solicitantes sean examinados sobre las leyes y reglamentos de la Junta."
+   },
+   "NCO04": {
+    "e": "La G.S. 87-122(c)(9)a prohíbe el equipo mecanizado, salvo el equipo no invasivo, dentro de la zona de tolerancia marcada hasta que el excavador haya identificado visualmente la ubicación precisa de la instalación o haya confirmado que no está, hasta la profundidad de la excavación, y haya tomado precauciones razonables para no debilitar su soporte ni dañarla a ella o a su recubrimiento (el pavimento se puede romper con equipo mecanizado solo hasta su propia profundidad)."
+   }
+  }
+ },
+ "exam_nv": {
+  "en": {
+   "NVL08": {
+    "q": "Under Nevada's restricted contractor's license (NRS 624.244, added in 2025), unless the Board sets a higher amount, what is the maximum value of a project the holder may perform, including labor and materials?"
+   }
+  },
+  "zh": {
+   "NVL08": {
+    "q": "按内华达州的限制性承包商执照（restricted contractor's license，NRS 624.244，2025 年增设），除非委员会另定更高金额，持有人可承做的项目最高价值（含人工和材料）是多少？"
+   }
+  },
+  "es": {
+   "NVL08": {
+    "q": "Con la licencia restringida de contratista de Nevada (NRS 624.244, agregada en 2025), a menos que la Junta fije un monto más alto, ¿cuál es el valor máximo de un proyecto que puede hacer el titular, incluyendo mano de obra y materiales?"
+   }
+  }
+ },
+ "exam_tx_acr": {
+  "en": {
+   "TX03": {
+    "e": "A registered technician must be at least 16; no experience and no exam are needed. A CERTIFIED technician must be at least 18, must have completed a certification training program or 24 months of supervised ACR work, and must pass a competency exam administered, recognized or accepted by TDLR."
+   }
+  },
+  "zh": {
+   "TX03": {
+    "e": "注册技工只要年满 16 岁；不要求经验，也不用考试。「认证」（CERTIFIED）技工必须年满 18 岁，完成认证培训课程或有 24 个月受监督的 ACR 工作经验，并通过由 TDLR 主办、认可或接受的能力考试。"
+   }
+  },
+  "es": {
+   "TX03": {
+    "e": "Un técnico registrado debe tener por lo menos 16 años; no se necesita experiencia ni examen. Un técnico CERTIFICADO (certified) debe tener por lo menos 18 años, debe haber completado un programa de capacitación para la certificación o 24 meses de trabajo de ACR supervisado, y debe aprobar un examen de competencia aplicado, reconocido o aceptado por TDLR."
+   }
+  }
+ },
+ "exam_tx_plumb": {
+  "en": {
+   "GR14": {
+    "e": "The code bars air testing of plastic piping: 312.3 says plastic DWV piping shall not be tested with air, and 312.5 allows the 50 psi air test only for water piping other than plastic. Metallic systems may be tested with water or air."
+   },
+   "WS10": {
+    "e": "Quick-closing valves (such as washer and dishwasher solenoid valves) cause water hammer, so the code requires a water-hammer arrestor wherever quick-closing valves are used."
+   },
+   "SD10": {
+    "r": "IPC 2018 708.1.9; IPC 2021 708.1.10"
+   },
+   "SD11": {
+    "r": "IPC 2018 708.1.9; IPC 2021 708.1.10"
+   },
+   "SD24": {
+    "q": "A drainage stack with 2 branch intervals receives 15 dfu in each interval (30 dfu total, no water closets). What is the minimum stack size?",
+    "e": "Table 710.1(2), stacks of 3 or fewer branch intervals: 2 in. carries 10 dfu total and 6 dfu per interval; 3 in. carries 48 dfu total and 20 dfu per interval. 30 dfu total and 15 dfu per interval exceed the 2 in. limits but fit 3 in., so 3 in. is required."
+   },
+   "FG08": {
+    "q": "An appliance shutoff valve located in the same room as the appliance must be upstream of the union or connector it serves and within what distance of the appliance?",
+    "e": "IFGC 409.5.1: the shutoff valve must be in the same room as the appliance, within 6 ft of the appliance, upstream of the union, connector or quick-disconnect it serves, and provided with access."
+   }
+  },
+  "zh": {
+   "GR14": {
+    "e": "规范禁止对塑料管道做空气试验：312.3 规定塑料 DWV 管道不得用空气试验，312.5 只允许对塑料以外的给水管道做 50 psi 空气试验。金属管道系统可以用水或空气试验。"
+   },
+   "WS10": {
+    "e": "快闭阀（例如洗衣机和洗碗机的电磁阀）会产生水锤，所以规范要求凡是使用快闭阀的地方都要安装水锤消除器（water-hammer arrestor）。"
+   },
+   "SD24": {
+    "q": "一根有 2 个支管间隔（branch interval）的排水立管（stack），每个间隔承担 15 dfu（合计 30 dfu，没有坐便器）。立管最小尺寸是多少？",
+    "e": "表 710.1(2)，支管间隔不超过 3 个的立管：2 in. 合计承担 10 dfu、每个间隔 6 dfu；3 in. 合计承担 48 dfu、每个间隔 20 dfu。合计 30 dfu、每个间隔 15 dfu 超过 2 in. 的限值，但在 3 in. 范围内，所以需要 3 in.。"
+   },
+   "FG08": {
+    "q": "与器具在同一房间内的器具关断阀（shutoff valve），必须位于其所服务的活接头或连接软管上游，并且距器具不超过多远？",
+    "e": "IFGC 409.5.1：关断阀必须与器具在同一房间内，距器具 6 ft 以内，位于其所服务的活接头、连接软管或快速接头上游，并且便于接近（access）。"
+   }
+  },
+  "es": {
+   "GR14": {
+    "e": "El código prohíbe la prueba de aire en tubería de plástico: la 312.3 dice que la tubería DWV de plástico no se debe probar con aire, y la 312.5 permite la prueba de aire de 50 psi solo para tubería de agua que no sea de plástico. Los sistemas metálicos pueden probarse con agua o con aire."
+   },
+   "WS10": {
+    "e": "Las válvulas de cierre rápido (como los solenoides de lavadoras y lavavajillas) causan golpe de ariete (water hammer), por eso el código exige un amortiguador de golpe de ariete donde se usen válvulas de cierre rápido."
+   },
+   "SD24": {
+    "q": "Un bajante (stack) de drenaje con 2 intervalos de ramal (branch intervals) recibe 15 unidades de accesorio de drenaje (dfu) en cada intervalo (30 dfu en total, sin inodoros). ¿Cuál es el tamaño mínimo del bajante?",
+    "e": "Tabla 710.1(2), bajantes con 3 o menos intervalos de ramal: 2 in. lleva 10 dfu en total y 6 dfu por intervalo; 3 in. lleva 48 dfu en total y 20 dfu por intervalo. 30 dfu en total y 15 dfu por intervalo exceden los límites de 2 in. pero caben en 3 in., así que se requiere 3 in."
+   },
+   "FG08": {
+    "q": "¿Una válvula de cierre (shutoff valve) de un aparato ubicada en el mismo cuarto que el aparato debe estar aguas arriba de la unión (union) o conector que sirve y a no más de qué distancia del aparato?",
+    "e": "IFGC 409.5.1: la válvula de cierre debe estar en el mismo cuarto que el aparato, a no más de 6 ft del aparato, aguas arriba de la unión, conector o desconexión rápida (quick-disconnect) que sirve, y con acceso."
+   }
+  }
+ },
+ "exam_tx_trd": {
+  "en": {
+   "TG04": {
+    "e": "The IRC does not allow the DWV air (pressure) test on plastic pipe. Plastic DWV is rough-tested with water; the 2021 IRC also allows a vacuum test for plastic piping."
+   },
+   "TW02": {
+    "e": "The IRC allows a plastic pan under a gas-fired water heater only when the pan material has a flame spread index of 25 or less and a smoke-developed index of 450 or less (ASTM E84 or UL 723). A plastic pan must also be at least 0.036 in. thick."
+   },
+   "TD01": {
+    "e": "IRC Table P3004.1 gives a 1.6 gpf water closet 3 dfu. 4 dfu is for a water closet that uses more than 1.6 gpf."
+   },
+   "TD02": {
+    "e": "In the IRC a floor drain itself adds no hydraulic load (0 dfu). Where it is used as a receptor, the dfu value of the fixture discharging into it is counted (Table P3004.1, note b)."
+   },
+   "TD20": {
+    "e": "Full-bath group 5 + kitchen group 2 + laundry group 3 + bar sink 1 + floor drain 0 = 11 dfu. Giving the floor drain its own load (2 dfu) gives 13, but under the IRC a floor drain itself adds no load."
+   },
+   "TFG02": {
+    "r": "IRC 2018/2021 G2407.5"
+   }
+  },
+  "zh": {
+   "TG04": {
+    "e": "IRC 不允许对塑料管做 DWV 空气（压力）试验。塑料 DWV 的粗装试验用水做；2021 版 IRC 也允许对塑料管道做真空试验。"
+   },
+   "TW02": {
+    "e": "IRC 只有在接水盘材料的火焰蔓延指数（flame spread index）不大于 25、烟气生成指数（smoke-developed index）不大于 450（按 ASTM E84 或 UL 723）时，才允许在燃气热水器下面装塑料接水盘。塑料接水盘厚度还必须至少 0.036 in.。"
+   },
+   "TD01": {
+    "e": "IRC 表 P3004.1 规定 1.6 gpf 坐便器为 3 dfu。4 dfu 用于超过 1.6 gpf 的坐便器。"
+   },
+   "TD02": {
+    "e": "在 IRC 中，地漏本身不增加水力负荷（0 dfu）。地漏用作承接器（receptor）时，计入排入它的器具的 dfu 值（表 P3004.1 注 b）。"
+   },
+   "TD20": {
+    "e": "全卫生间组 5 + 厨房组 2 + 洗衣组 3 + 吧台水槽 1 + 地漏 0 = 11 dfu。如果给地漏单独计负荷（2 dfu），会得到 13，但按 IRC，地漏本身不增加负荷。"
+   }
+  },
+  "es": {
+   "TG04": {
+    "e": "El IRC no permite la prueba de aire (presión) del sistema DWV en tubo de plástico. El DWV de plástico se prueba en la instalación preliminar (rough-in) con agua; el IRC 2021 también permite una prueba de vacío para tubería de plástico."
+   },
+   "TW02": {
+    "e": "El IRC permite una bandeja de plástico debajo de un calentador de gas solo cuando el material de la bandeja tiene un índice de propagación de llama (flame spread index) de 25 o menos y un índice de desarrollo de humo (smoke-developed index) de 450 o menos (ASTM E84 o UL 723). Una bandeja de plástico también debe tener por lo menos 0.036 in. de espesor."
+   },
+   "TD01": {
+    "e": "La Tabla P3004.1 del IRC le da 3 dfu a un inodoro de 1.6 gpf. 4 dfu es para un inodoro que usa más de 1.6 gpf."
+   },
+   "TD02": {
+    "e": "En el IRC una coladera de piso por sí misma no agrega carga hidráulica (0 dfu). Donde se usa como receptor, se cuenta el valor en dfu del mueble sanitario que descarga en ella (Tabla P3004.1, nota b)."
+   },
+   "TD20": {
+    "e": "Grupo de baño completo 5 + grupo de cocina 2 + grupo de lavandería 3 + fregadero de bar 1 + coladera de piso 0 = 11 dfu. Darle a la coladera de piso su propia carga (2 dfu) da 13, pero según el IRC una coladera de piso por sí misma no agrega carga."
+   }
+  }
+ }
+}
