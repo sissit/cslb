@@ -15,7 +15,7 @@
 <main id="main" class="wrap narrow band">
   <h1><span class="l-zh">模拟考试</span><span class="l-en">Mock exam</span><span class="l-es">Examen de prueba</span></h1>
   <div id="setup">
-    <p class="lead"><span class="l-zh">和真实考试一样：限时、交卷前不显示答案，可以跳题和标记。按每题约 2 分钟计时。</span><span class="l-en">Like the real thing: timed, no answers until you submit, and you can skip and flag questions. About 2 minutes per question.</span><span class="l-es">Como el examen real: con tiempo, sin respuestas hasta entregar, y puede saltar y marcar preguntas. Unos 2 minutos por pregunta.</span></p>
+    <p class="lead"><span class="l-zh">和真实考试一样：限时、交卷前不显示答案，可以跳题和标记。每次按 CSLB 官方大纲的比例抽 80 题，限时 160 分钟，题数是本站自定的。</span><span class="l-en">Like the real thing: timed, no answers until you submit, and you can skip and flag questions. Each test draws 80 questions in the proportions of the official CSLB outline, with 160 minutes; the length is our own.</span><span class="l-es">Como el examen real: con tiempo, sin respuestas hasta entregar, y puede saltar y marcar preguntas. Cada examen toma 80 preguntas en las proporciones del temario oficial de CSLB, con 160 minutos; la extensión es nuestra.</span></p>
     <div class="label"><span class="l-zh">选择试卷</span><span class="l-en">Choose a test</span><span class="l-es">Escoja un examen</span></div>
     <div class="chips" id="papers"></div>
     <div class="row"><label class="chk"><input type="checkbox" data-zh><span class="l-zh">中文对照</span><span class="l-en">Show Chinese</span><span class="l-es">Mostrar español</span></label></div>
@@ -38,18 +38,25 @@
 const {store,shuffle,exam,bindZh,EN,ES}=window.CSLB,Q=window.QUESTIONS;
 const P=ES?[['law','Leyes y Negocios'],['b','Construcción General (B)'],['all','Combinado']]:EN?[['law','Law & Business'],['b','General Building (B)'],['all','Combined']]:[['law','法律与商务'],['b','B 类专业'],['all','综合（两门混合）']];
 let pick=store.get('e-paper','law');
-const list=k=>Q.filter(q=>k==='all'||q.x===k);
+/* section weights from the CSLB study guides (content/outline.json); N questions per mock */
+const N=80,WT={law:{org:13,fin:15,emp:20,ins:12,con:21,pub:5,safe:14},b:{plan:15,frame:20,core:30,finish:20,bsafe:15}};
+function part(x,n){
+  const k=Object.keys(WT[x]),sh=k.map(t=>n*WT[x][t]/100),c=sh.map(Math.floor);
+  k.map((_,i)=>i).sort((a,b)=>(sh[b]-c[b])-(sh[a]-c[a])).slice(0,n-c.reduce((a,b)=>a+b,0)).forEach(i=>c[i]++);
+  return k.flatMap((t,i)=>shuffle(Q.filter(q=>q.x===x&&q.t===t)).slice(0,c[i]));
+}
+const drawTest=k=>shuffle(k==='all'?[...part('law',N/2),...part('b',N/2)]:part(k,N));
 function draw(){
-  document.getElementById('papers').innerHTML=P.map(([k,n])=>`<button class="chip" data-p="${k}" aria-pressed="${pick===k}">${n}<small>${list(k).length}</small></button>`).join('');
+  document.getElementById('papers').innerHTML=P.map(([k,n])=>`<button class="chip" data-p="${k}" aria-pressed="${pick===k}">${n}<small>${N}</small></button>`).join('');
   document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{pick=b.dataset.p;store.set('e-paper',pick);draw()});
-  const n=list(pick).length;
+  const n=N;
   document.getElementById('info').textContent=ES?`${n} preguntas, ${n*2} minutos.`:EN?`${n} questions, ${n*2} minutes.`:`${n} 题，限时 ${n*2} 分钟。`;
 }
 document.getElementById('go').onclick=()=>{
-  const qs=shuffle(list(pick));
+  const paper=pick;
   document.getElementById('setup').hidden=true;document.getElementById('run').hidden=false;
   document.getElementById('pname').textContent=P.find(p=>p[0]===pick)[1];
-  exam(document.getElementById('app'),qs,qs.length*2,document.getElementById('timer'));
+  exam(document.getElementById('app'),()=>drawTest(paper),N*2,document.getElementById('timer'));
   window.scrollTo({top:0});
 };
 bindZh();draw();

@@ -59,12 +59,620 @@
     "q": "A few ounces of HCFC-22 are mixed with nitrogen as a trace gas to leak-test an appliance whose refrigerant was already recovered. Releasing that test mixture afterward:",
     "o": [
      "Is allowed, because the trace gas is not being used as a refrigerant",
-     "Is always a violation, even in trace amounts",
+     "Is always a violation, even when only a trace amount of HCFC-22 was mixed in",
      "Is allowed only if the appliance holds less than 5 lb",
      "Is allowed only for HFC trace gases"
     ],
     "e": "A trace gas used only for leak detection is not serving as a refrigerant (the 82.152 definition covers substances used for heat transfer), so the small amount mixed with nitrogen may be released. This does not cover adding nitrogen to a fully charged system: releasing a nitrogen-refrigerant mix from a charged appliance is venting.",
     "r": "40 CFR 82.152 (refrigerant); 82.154(a); EPA test topics (leak-test gas)"
+   },
+   "EC08": {
+    "o": [
+     "Knowingly vent refrigerant while servicing, repairing or disposing of an appliance",
+     "Recover refrigerant into a DOT-approved cylinder",
+     "Return recovered refrigerant to the same owner's equipment without having it reclaimed first",
+     "Use a certified recovery machine made after 1993"
+    ]
+   },
+   "EC09": {
+    "o": [
+     "A small release that happens while recovering refrigerant properly with certified equipment",
+     "Any release of less than 1 pound during a repair, whether or not recovery equipment was used",
+     "A release made by an apprentice",
+     "A release from a small appliance"
+    ]
+   },
+   "EC11": {
+    "o": [
+     "A certified technician, or an employer that shows proof it employs one",
+     "Anyone over 18",
+     "Any licensed contractor, whether or not anyone on staff is 608 certified",
+     "Only an EPA-certified reclaimer"
+    ]
+   },
+   "EC13": {
+    "o": [
+     "Reprocess it to the purity standard based on AHRI 700 and verify it by chemical analysis",
+     "Pass it through filter-driers on the job site until the moisture indicator shows it is dry",
+     "Store it in a gray and yellow cylinder",
+     "Pump it into the system receiver"
+    ]
+   },
+   "EC15": {
+    "o": [
+     "Certified by an EPA-approved equipment testing organization",
+     "Painted gray and yellow",
+     "Registered with the state",
+     "Retested every 5 years by a DOT-approved cylinder shop"
+    ]
+   },
+   "EC24": {
+    "o": [
+     "Metering device (TXV, capillary tube or fixed orifice)",
+     "Compressor",
+     "Condenser fan motor and its pressure control switch",
+     "Filter-drier"
+    ]
+   },
+   "EC25": {
+    "o": [
+     "The temperature of a vapor above its saturation (boiling) temperature at that pressure",
+     "The temperature of a liquid below its saturation (condensing) temperature at that pressure",
+     "The difference between head pressure and suction pressure",
+     "The temperature rise across the condenser"
+    ]
+   },
+   "EC26": {
+    "o": [
+     "To remove air and moisture, which cause high pressures, acids and sludge",
+     "To raise the boiling point of the refrigerant so it leaves the oil faster",
+     "To test the compressor valves",
+     "To recover the refrigerant faster"
+    ]
+   },
+   "EC30": {
+    "o": [
+     "It is heavier than air and can push out the oxygen, causing suffocation",
+     "It is lighter than air and collects at the ceiling, where it can ignite on light fixtures",
+     "It always ignites at room temperature",
+     "It turns into ozone"
+    ]
+   },
+   "EC31": {
+    "o": [
+     "Toxic gases such as phosgene and hydrofluoric acid",
+     "Harmless water vapor and carbon dioxide gas only",
+     "Pure nitrogen",
+     "Ozone"
+    ]
+   },
+   "EC32": {
+    "o": [
+     "Liquid refrigerant boils off quickly and can freeze skin and eyes",
+     "Refrigerant is radioactive",
+     "Refrigerant conducts electricity",
+     "Gloves and glasses keep skin oils from contaminating the refrigerant"
+    ]
+   },
+   "EC38": {
+    "o": [
+     "Removing the compressor, condenser, evaporator or an auxiliary heat-exchange coil",
+     "Replacing a condenser fan motor, a contactor, a run capacitor or a low-voltage thermostat",
+     "Adding refrigerant",
+     "Changing an air filter"
+    ]
+   },
+   "EC41": {
+    "o": [
+     "A mixture may be impossible to reclaim and may have to be destroyed",
+     "Mixing lowers the cylinder's test pressure and shortens its service life",
+     "Mixed refrigerant is exempt from venting",
+     "Mixing is required before shipping"
+    ]
+   },
+   "EC42": {
+    "o": [
+     "Using short, large-diameter hoses and removing Schrader valve cores",
+     "Using long, small-diameter hoses and leaving Schrader valve cores in place",
+     "Evacuating through the low side only with cores in place",
+     "Heating the recovery cylinder"
+    ]
+   },
+   "EC44": {
+    "o": [
+     "The final processor (for example the scrap recycler), by recovering it or getting a signed statement",
+     "Only the person who sold the refrigerator new, by keeping the original sales invoice for five years",
+     "EPA inspectors",
+     "Nobody; small appliances are exempt"
+    ]
+   },
+   "E107": {
+    "o": [
+     "Uses the appliance's own compressor or system pressure to move the refrigerant",
+     "Has its own compressor and can pull a deep vacuum on any size of appliance",
+     "Is not allowed on small appliances",
+     "Must be used only on chillers"
+    ]
+   },
+   "E108": {
+    "o": [
+     "Heating the compressor and tapping it with a mallet, and accessing both high and low sides",
+     "Adding nitrogen to the low side until the pressure is equal on both sides, then waiting one hour",
+     "Cooling the compressor with ice",
+     "Opening the line with a tubing cutter"
+    ]
+   },
+   "E109": {
+    "o": [
+     "Run the appliance compressor to help push refrigerant into the recovery container",
+     "Leave the compressor off and wait at least one hour for the high and low sides to equalize",
+     "Pierce only the low side",
+     "Disconnect the condenser fan permanently"
+    ]
+   },
+   "E110": {
+    "o": [
+     "Has its own compressor and stores refrigerant in a pressurized container",
+     "Can only recover from small appliances whose own compressor still runs normally",
+     "Uses the appliance compressor",
+     "Is prohibited for small appliances"
+    ]
+   },
+   "E111": {
+    "o": [
+     "Should be leak-tested and not left on as a permanent fitting",
+     "Never leak, so they can stay on as a permanent fitting",
+     "May only be used on the high side",
+     "Must be brazed on"
+    ]
+   },
+   "E113": {
+    "o": [
+     "No, but the refrigerant must still be recovered before final disposal",
+     "Yes, Type I certification is required for anyone who picks up the unit",
+     "Yes, Universal certification",
+     "No, and the refrigerant may be vented"
+    ]
+   },
+   "E114": {
+    "o": [
+     "A signed statement saying who recovered the refrigerant and when, kept 3 years",
+     "Nothing",
+     "A dated photo of the appliance and its nameplate, kept for 1 year with the scrap weight ticket",
+     "A copy of the technician's driver's license"
+    ]
+   },
+   "E115": {
+    "o": [
+     "Requires 84% to pass and cannot be counted toward Universal certification",
+     "Requires 70% to pass and counts toward Universal certification after one year of work",
+     "Is not allowed by EPA",
+     "Is only for apprentices"
+    ]
+   },
+   "E116": {
+    "o": [
+     "Not required by the federal leak-repair rule",
+     "Required when the leak rate is over 10% a year",
+     "Required within 10 days",
+     "Required only for R-12 units"
+    ]
+   },
+   "E118": {
+    "o": [
+     "Is exempt from the federal venting prohibition, but it is flammable and must be handled safely",
+     "Is a violation of the federal venting prohibition, the same as releasing R-12 or R-134a",
+     "Is allowed only outdoors at night",
+     "Requires a reclaimer"
+    ]
+   },
+   "E121": {
+    "o": [
+     "Medium-pressure HFC with an ODP of 0",
+     "High-pressure HCFC with an ODP of 0.05",
+     "Low-pressure CFC",
+     "Hydrocarbon"
+    ]
+   },
+   "E125": {
+    "o": [
+     "Check proof of the buyer's 608 certification (or that the buyer employs a certified technician) and keep the invoice 3 years",
+     "Nothing; R-134a is an HFC and is not restricted",
+     "Check the buyer's state contractor license and business address and keep a copy of both for 3 years",
+     "Report the sale to EPA within 30 days"
+    ]
+   },
+   "E126": {
+    "o": [
+     "Evacuate the appliance to 4 in. Hg vacuum",
+     "Vent the rest",
+     "Recover 70% and note the reason on the invoice",
+     "Add nitrogen and vent"
+    ]
+   },
+   "E129": {
+    "o": [
+     "Certified by an EPA-approved testing organization",
+     "Rated for 1,000 psig and retested every five years",
+     "Painted gray and yellow",
+     "Made in the USA"
+    ]
+   },
+   "E131": {
+    "o": [
+     "No; a split system is not a small appliance and needs Type II",
+     "Yes; it is under 5 tons",
+     "Yes; any appliance that holds less than 15 lb is a small appliance",
+     "Yes, with supervision"
+    ]
+   },
+   "E132": {
+    "o": [
+     "Heat raises the pressure and can make the cylinder burst",
+     "Heat lowers the cylinder pressure and makes recovery much slower",
+     "Heat damages the paint only",
+     "It is allowed if the cylinder is under 80% full"
+    ]
+   },
+   "E133": {
+    "o": [
+     "Some refrigerant mixed in the compressor oil that needs extra time to recover",
+     "No refrigerant left to recover, so the lines may be cut open right away",
+     "Only nitrogen in the system",
+     "The 90% rule no longer applies"
+    ]
+   },
+   "E210": {
+    "o": [
+     "Isolate leaking components and evacuate them to the lowest level attainable, not above 0 psig",
+     "Vent the rest of the charge",
+     "Stop the recovery, open the system to the air and note the leak on the service invoice",
+     "Add nitrogen and vent the mixture"
+    ]
+   },
+   "E213": {
+    "o": [
+     "Vapor drawn from the recovery cylinder and pushed back into the system by the recovery machine",
+     "Nitrogen from a cylinder, regulated to a pressure slightly above the system's saturation pressure",
+     "The appliance's own compressor only",
+     "Heat from a torch"
+    ]
+   },
+   "E215": {
+    "o": [
+     "The refrigerant in that part can be isolated to a system receiver",
+     "The repair takes less than one hour",
+     "The whole system holds less than 15 lb of any refrigerant, by nameplate",
+     "Nitrogen is added first"
+    ]
+   },
+   "E218": {
+    "o": [
+     "10 days of a successful initial verification test",
+     "30 days of the date the leak was first discovered",
+     "1 year",
+     "24 hours"
+    ]
+   },
+   "E219": {
+    "o": [
+     "Reported to EPA by March 1 of the next year",
+     "Destroyed immediately",
+     "Retrofitted or retired within 10 days of the last leak",
+     "Moved to a machinery room"
+    ]
+   },
+   "E221": {
+    "o": [
+     "Commercial refrigeration or industrial process systems with 1,500 lb or more",
+     "All commercial and residential appliances that contain more than 15 lb",
+     "Residential split systems",
+     "Only small appliances"
+    ]
+   },
+   "E223": {
+    "o": [
+     "Oil traces at joints and low suction pressure with high superheat",
+     "High head pressure with low superheat and a full, clear sight glass",
+     "Frost on the discharge line",
+     "Too much liquid in the sight glass"
+    ]
+   },
+   "E224": {
+    "o": [
+     "As a liquid, to keep the blend's makeup correct",
+     "As a vapor only",
+     "As a vapor only, to keep liquid out of the oil",
+     "Through a heated hose"
+    ]
+   },
+   "E225": {
+    "o": [
+     "The blend boils and condenses over a range of temperatures at one pressure",
+     "The blend stays at one fixed temperature while it boils and condenses at one pressure",
+     "The blend is a single pure compound",
+     "The blend has no oil"
+    ]
+   },
+   "E226": {
+    "o": [
+     "A refrigerant detector that sounds an alarm and starts mechanical ventilation",
+     "A purge unit",
+     "A rupture disc on the door",
+     "A water spray system that starts when the room temperature goes above 104 °F"
+    ]
+   },
+   "E227": {
+    "o": [
+     "Use a pressure regulator and a relief valve on the nitrogen cylinder setup",
+     "Connect the nitrogen cylinder directly without a regulator",
+     "Use oxygen if nitrogen is not available",
+     "Raise the pressure to 50% above the system's design pressure and hold it"
+    ]
+   },
+   "E230": {
+    "o": [
+     "Refrigerant is still in the system (often in the oil), so recovery must continue",
+     "The system is fully evacuated and only the temperature of the metal has changed",
+     "Nitrogen has leaked in",
+     "The recovery machine is broken"
+    ]
+   },
+   "E231": {
+    "o": [
+     "Quarterly until it shows four quarters in a row below the threshold",
+     "Once a year for as long as the system stays in service at the same location",
+     "Monthly forever",
+     "Never after a successful repair"
+    ]
+   },
+   "E234": {
+    "o": [
+     "It reduces the cylinder space and may carry acids and contaminants",
+     "Oil lowers the cylinder's test date",
+     "Oil makes refrigerant exempt from reclamation",
+     "Oil raises the ozone depletion potential of the refrigerant in the cylinder"
+    ]
+   },
+   "E236": {
+    "o": [
+     "EPA-approved certifying organizations give technician tests; EPA-approved equipment testing organizations certify recovery equipment; EPA certifies reclaimers",
+     "The state licensing board gives technician tests and certifies recovery equipment; the refrigerant manufacturers certify the reclaimers for their own products",
+     "The refrigerant manufacturer",
+     "The local building department"
+    ]
+   },
+   "E238": {
+    "o": [
+     "The refrigerant and oil may be acidic; use filter-driers and avoid contact with skin",
+     "Burnout refrigerant may be vented",
+     "No recovery is needed after a burnout",
+     "The refrigerant may be sold to a new owner without reclaiming if it looks clear"
+    ]
+   },
+   "E304": {
+    "o": [
+     "Remove air and other non-condensables from the system",
+     "Add refrigerant automatically",
+     "Drain the water from the tubes",
+     "Raise the chiller pressure for annual leak testing"
+    ]
+   },
+   "E308": {
+    "o": [
+     "Controlled hot water circulated through the tubes, or heating blankets",
+     "Running the compressor at full load with the condenser water turned off",
+     "Adding R-22 as a trace gas and venting it",
+     "An open flame on the shell"
+    ]
+   },
+   "E311": {
+    "o": [
+     "Removing the liquid refrigerant, then recovering the vapor",
+     "Draining the purge unit, then pressurizing with nitrogen to 50 psig",
+     "Recovering the vapor first, then removing the liquid",
+     "Draining the water"
+    ]
+   },
+   "E312": {
+    "o": [
+     "The falling refrigerant temperature could freeze the water and burst the tubes",
+     "Water speeds up the purge unit",
+     "EPA requires at least 30 minutes of water flow before and after every recovery job",
+     "It prevents the rupture disc from opening"
+    ]
+   },
+   "E313": {
+    "o": [
+     "Refrigerant remains, so recovery must be repeated",
+     "The chiller is clean and may now be opened",
+     "Nitrogen was added",
+     "The water side is leaking"
+    ]
+   },
+   "E314": {
+    "o": [
+     "Vapor, until the pressure is high enough that the water will not freeze",
+     "Liquid, as fast as possible, so that air cannot enter through the seals",
+     "Nitrogen",
+     "Oil"
+    ]
+   },
+   "E315": {
+    "o": [
+     "16.9 in. Hg vacuum (about 36 °F saturation)",
+     "29 in. Hg vacuum (about 0 °F saturation)",
+     "0 psig",
+     "15 psig"
+    ]
+   },
+   "E316": {
+    "o": [
+     "Warm oil holds less refrigerant, so less refrigerant is lost with the oil",
+     "Hot oil is easier to sell",
+     "It kills bacteria",
+     "EPA requires used oil to be sterilized before it is taken off the site"
+    ]
+   },
+   "E317": {
+    "o": [
+     "Pressurized to no higher than 0 psig before it is opened",
+     "Evacuated to 25 mm Hg absolute and held for one hour",
+     "Pressurized to 10 psig",
+     "Opened without any preparation"
+    ]
+   },
+   "E318": {
+    "o": [
+     "Use methods such as nitrogen that require purging afterward",
+     "Use a certified recovery machine that was built after November 1993",
+     "Cover the openings",
+     "Use controlled heat applied to the shell or the water"
+    ]
+   },
+   "E321": {
+    "o": [
+     "A refrigerant monitor that alarms and starts ventilation before exposure limits are reached",
+     "No special equipment",
+     "A fire extinguisher and a sign on the door, but no refrigerant monitoring or extra ventilation",
+     "A purge unit outside the room"
+    ]
+   },
+   "E324": {
+    "o": [
+     "Drums or containers rated for low-pressure refrigerant, or the chiller's own storage tank",
+     "Disposable (nonrefillable) cylinders that once held the same refrigerant and were emptied",
+     "Open buckets",
+     "Nitrogen cylinders"
+    ]
+   },
+   "E325": {
+    "o": [
+     "Introduce nitrogen to raise the pressure",
+     "Run the evacuation faster",
+     "Lower the chilled-water temperature",
+     "Open the rupture disc"
+    ]
+   },
+   "E326": {
+    "o": [
+     "Gaskets, fittings and tube ends where the shell is under vacuum",
+     "Only in the condenser water pump, its seals and its piping",
+     "Only in the control panel",
+     "Nowhere; they cannot leak"
+    ]
+   },
+   "E327": {
+    "o": [
+     "Draining the water and checking the tube side with an electronic detector or a hydrostatic test",
+     "Adding dye to the cooling tower and checking the refrigerant sight glass for color a week later",
+     "Reading the purge hours only",
+     "Smelling the water"
+    ]
+   },
+   "E328": {
+    "o": [
+     "See the refrigerant level so the chiller is not over- or under-charged",
+     "Measure the water pressure",
+     "Set the rupture disc",
+     "Read how much moisture and acid are in the compressor oil at any time"
+    ]
+   },
+   "E330": {
+    "o": [
+     "It can overheat the shell, burst the rupture disc and decompose refrigerant into toxic gases",
+     "It cools the refrigerant",
+     "It is required by the IMC",
+     "It dries out the shell gaskets and lowers the pressure too slowly for a leak test to work"
+    ]
+   },
+   "EC07": {
+    "o": [
+     "An international agreement to phase out ozone-depleting substances",
+     "The federal law that created the Section 608 EPA technician certification program",
+     "An ASHRAE safety standard for machinery rooms",
+     "A DOT rule for shipping refrigerant cylinders"
+    ]
+   },
+   "EC12": {
+    "o": [
+     "Remove it in any condition from an appliance and store it in an outside container",
+     "Clean it with oil separators and filter-driers so it can be charged back into the same system",
+     "Process it to new-product purity and confirm by chemical analysis",
+     "Release it slowly through a filter"
+    ]
+   },
+   "EC37": {
+    "o": [
+     "Connecting a gauge manifold to read pressures",
+     "Removing the compressor",
+     "Cutting a refrigerant line",
+     "Replacing a leaking evaporator coil after recovery"
+    ]
+   },
+   "EC39": {
+    "o": [
+     "Closely and continually supervised by a certified technician",
+     "The apprentice has passed the Core section",
+     "The system holds less than 5 lb",
+     "The employer is a licensed contractor who carries liability insurance"
+    ]
+   },
+   "E112": {
+    "o": [
+     "Identify the refrigerant from the nameplate",
+     "Cut the suction line",
+     "Release the pressure slowly until it reaches 0 psig",
+     "Add nitrogen"
+    ]
+   },
+   "E124": {
+    "o": [
+     "A strong burnt odor and acid in the oil",
+     "Frost on the evaporator and on the suction line",
+     "Low head pressure only",
+     "A clean, clear oil sample"
+    ]
+   },
+   "E229": {
+    "o": [
+     "The full refrigerant charge of the appliance",
+     "The weight of the recovery machine",
+     "The gross weight of the recovery cylinder when it is full",
+     "The tonnage of the system"
+    ]
+   },
+   "E233": {
+    "o": [
+     "Rated for R-410A's higher pressures",
+     "Rated for R-22, with a new set of hose gaskets",
+     "Made of copper",
+     "Painted pink"
+    ]
+   },
+   "E237": {
+    "o": [
+     "Air or other non-condensables in the system",
+     "A refrigerant charge that is well below normal",
+     "A dirty indoor filter",
+     "A stuck-open TXV"
+    ]
+   },
+   "E305": {
+    "o": [
+     "The chiller has a leak letting air in",
+     "The chiller is overcharged",
+     "The chilled water flow rate is set too high",
+     "The rupture disc is set too low"
+    ]
+   },
+   "E323": {
+    "o": [
+     "Air (non-condensables) in the system",
+     "A refrigerant charge that is well below normal",
+     "Too much water flow",
+     "A new rupture disc"
+    ]
    }
   },
   "zh": {
@@ -84,11 +692,619 @@
     "q": "某设备的冷媒已经回收，用几盎司 HCFC-22 混入氮气作为示踪气体（trace gas）给它试漏。试漏后释放这种试验混合气：",
     "o": [
      "允许，因为示踪气体不是作为冷媒使用",
-     "一律违规，即使是微量",
+     "始终违法，即使只混入微量 HCFC-22",
      "只有设备充注量少于 5 lb 时才允许",
      "只有 HFC 示踪气体才允许"
     ],
     "e": "只用于检漏的示踪气体不是作为冷媒使用（82.152 的冷媒定义指用于传热的物质），所以混在氮气里的少量冷媒可以释放。这不包括往充满冷媒的系统里加氮气：从已充注的设备中释放氮气和冷媒的混合气属于排放（venting）。"
+   },
+   "EC08": {
+    "o": [
+     "在保养、维修或报废设备时故意把冷媒排放到大气",
+     "把冷媒回收（recover）到 DOT 认可的钢瓶里",
+     "把回收的冷媒不经再生处理就充回同一业主的设备",
+     "使用 1993 年以后生产的认证回收机"
+    ]
+   },
+   "EC09": {
+    "o": [
+     "用认证设备按规定正确回收冷媒时发生的少量释放",
+     "维修中任何少于 1 磅的排放，不论是否用了回收设备",
+     "学徒造成的释放",
+     "小型设备（small appliance）的释放"
+    ]
+   },
+   "EC11": {
+    "o": [
+     "认证技工，或能出示证明其雇有认证技工的雇主",
+     "任何年满 18 岁的人",
+     "任何持照承包商，不论员工有没有 608 证",
+     "只有 EPA 认证的再生商（reclaimer）"
+    ]
+   },
+   "EC13": {
+    "o": [
+     "把它重新处理到以 AHRI 700 为基础的纯度标准，并通过化学分析验证",
+     "在现场用干燥过滤器反复过滤，直到湿度指示显示干燥",
+     "把它存在灰身黄顶的钢瓶里",
+     "把它打进系统的储液器"
+    ]
+   },
+   "EC15": {
+    "o": [
+     "经 EPA 认可的设备检测机构认证",
+     "漆成灰色和黄色",
+     "在州政府登记",
+     "每 5 年由 DOT 认可的钢瓶检验站重新检测"
+    ]
+   },
+   "EC24": {
+    "o": [
+     "节流装置（TXV、毛细管或固定节流孔）",
+     "压缩机",
+     "冷凝器风扇电机及其压力控制开关",
+     "干燥过滤器"
+    ]
+   },
+   "EC25": {
+    "o": [
+     "气体温度高于该压力下饱和（沸点）温度的度数",
+     "液体低于该压力下饱和（冷凝）温度的度数",
+     "高压和低压之间的差值",
+     "通过冷凝器的温升"
+    ]
+   },
+   "EC26": {
+    "o": [
+     "为了除去空气和水分，它们会造成高压、酸和油泥",
+     "提高冷媒沸点，让它更快从油中析出",
+     "为了测试压缩机阀片",
+     "为了更快地回收冷媒"
+    ]
+   },
+   "EC30": {
+    "o": [
+     "它比空气重，会把氧气挤走，造成窒息",
+     "它比空气轻，会聚在天花板，可能被灯具点燃",
+     "它在室温下一定会着火",
+     "它会变成臭氧"
+    ]
+   },
+   "EC31": {
+    "o": [
+     "光气和氢氟酸等有毒气体",
+     "只有无害的水蒸气和二氧化碳",
+     "纯氮气",
+     "臭氧"
+    ]
+   },
+   "EC32": {
+    "o": [
+     "液态冷媒蒸发很快，会冻伤皮肤和眼睛",
+     "冷媒有放射性",
+     "冷媒导电",
+     "手套和眼镜可防止皮肤油脂污染冷媒"
+    ]
+   },
+   "EC38": {
+    "o": [
+     "拆下压缩机、冷凝器、蒸发器或辅助换热盘管",
+     "更换冷凝风扇电机、接触器、运行电容或低压温控器",
+     "补充冷媒",
+     "更换空气过滤网"
+    ]
+   },
+   "EC41": {
+    "o": [
+     "混合冷媒可能无法再生，可能只能销毁",
+     "混合会降低钢瓶试验压力并缩短使用寿命",
+     "混合冷媒不受排放禁令限制",
+     "运输前必须混合"
+    ]
+   },
+   "EC42": {
+    "o": [
+     "用又短又粗的管子，并拆掉 Schrader 阀芯",
+     "用细长的软管，并保留 Schrader 阀芯",
+     "只从低压侧抽，阀芯不拆",
+     "加热回收钢瓶"
+    ]
+   },
+   "EC44": {
+    "o": [
+     "最终处理者（例如废品回收商），自己回收冷媒或取得签字声明",
+     "只有当初出售新冰箱的人，保存原始发票五年即可",
+     "EPA 检查员",
+     "没有人负责；小型设备豁免"
+    ]
+   },
+   "E107": {
+    "o": [
+     "利用设备自身的压缩机或系统压力来转移冷媒",
+     "自带压缩机，可把任何大小的设备抽到高真空",
+     "不允许用于小型设备",
+     "只能用于冷水机组"
+    ]
+   },
+   "E108": {
+    "o": [
+     "加热压缩机并用橡胶锤敲击，同时从高压侧和低压侧两边接入",
+     "往低压侧加氮气至两侧压力相等，再等一小时",
+     "用冰冷却压缩机",
+     "用割管器切开管子"
+    ]
+   },
+   "E109": {
+    "o": [
+     "开动设备的压缩机，帮助把冷媒推进回收容器",
+     "让压缩机停机，至少等一小时使高低压侧平衡",
+     "只在低压侧穿刺",
+     "把冷凝器风扇永久断开"
+    ]
+   },
+   "E110": {
+    "o": [
+     "有自己的压缩机，把冷媒存放在承压容器里",
+     "只能从自身压缩机仍正常运转的小型设备回收",
+     "使用被维修设备的压缩机",
+     "禁止用于小型设备"
+    ]
+   },
+   "E111": {
+    "o": [
+     "应做检漏，且不应作为永久接头留在设备上",
+     "不会漏，可以作为永久接头留着",
+     "只能用在高压侧",
+     "必须焊接安装"
+    ]
+   },
+   "E113": {
+    "o": [
+     "不需要，但最终报废前仍必须回收冷媒",
+     "需要，凡搬运该设备的人都要有第一类证书",
+     "需要，全类（Universal）认证",
+     "不需要，而且冷媒可以排放到大气"
+    ]
+   },
+   "E114": {
+    "o": [
+     "一份签字声明，写明谁在什么时候回收的冷媒，保存 3 年",
+     "什么都不用保存",
+     "带日期的设备和铭牌照片，与废料过磅单一起保存 1 年",
+     "一份技工驾照复印件"
+    ]
+   },
+   "E115": {
+    "o": [
+     "需要 84% 才能通过，且不能算入全类（Universal）认证",
+     "70% 及格，工作满一年后可计入 Universal 证书",
+     "EPA 不允许",
+     "只限学徒"
+    ]
+   },
+   "E116": {
+    "o": [
+     "联邦修漏规定不要求",
+     "年泄漏率超过 10% 时必须修",
+     "要求 10 天内完成",
+     "只有 R-12 的机组要求"
+    ]
+   },
+   "E118": {
+    "o": [
+     "不受联邦排放禁令限制，但它可燃，必须安全处理",
+     "违反联邦排放禁令，和排放 R-12、R-134a 一样",
+     "只允许夜间在室外进行",
+     "需要再生商处理"
+    ]
+   },
+   "E121": {
+    "o": [
+     "中压 HFC，ODP 为 0",
+     "ODP 为 0.05 的高压 HCFC",
+     "低压 CFC",
+     "碳氢化合物"
+    ]
+   },
+   "E125": {
+    "o": [
+     "查看买家的 608 认证证明（或买家雇有认证技工的证明），并把发票保存 3 年",
+     "什么都不用做；R-134a 是 HFC，不受限制",
+     "检查买方的州承包商执照和营业地址，两者留底 3 年",
+     "30 天内向 EPA 报告这笔销售"
+    ]
+   },
+   "E126": {
+    "o": [
+     "把设备抽到 4 in. Hg 真空",
+     "把剩下的排放到大气",
+     "回收 70% 并在账单上注明原因",
+     "加氮气后排放"
+    ]
+   },
+   "E129": {
+    "o": [
+     "经 EPA 认可的检测机构认证",
+     "额定 1,000 psig，每五年复检",
+     "漆成灰色和黄色",
+     "美国制造"
+    ]
+   },
+   "E131": {
+    "o": [
+     "不够；分体机不是小型设备，需要第二类（Type II）",
+     "够；它小于 5 冷吨",
+     "够；充注量少于 15 lb 的都算小型设备",
+     "够，有人监督就行"
+    ]
+   },
+   "E132": {
+    "o": [
+     "加热会使压力升高，可能导致钢瓶爆裂",
+     "加热会降低钢瓶压力，使回收变慢",
+     "加热只会损坏油漆",
+     "钢瓶充装不到 80% 时允许"
+    ]
+   },
+   "E133": {
+    "o": [
+     "压缩机油里还混有一些冷媒，需要多花时间回收",
+     "没有冷媒可回收，可以马上割开管路",
+     "系统里只有氮气",
+     "90% 的规定不再适用"
+    ]
+   },
+   "E210": {
+    "o": [
+     "把漏的部件隔离，抽到能达到的最低程度，不高于 0 psig",
+     "把剩下的冷媒排放到大气",
+     "停止回收，把系统敞开，并在维修单上注明泄漏",
+     "加氮气后把混合气排放"
+    ]
+   },
+   "E213": {
+    "o": [
+     "回收机从回收钢瓶抽出气体，再推回系统",
+     "氮气瓶供气，压力调到略高于系统饱和压力",
+     "只靠设备自身的压缩机",
+     "焊枪的热量"
+    ]
+   },
+   "E215": {
+    "o": [
+     "那一部分的冷媒能够隔离到系统储液器里",
+     "维修时间少于一小时",
+     "按铭牌，整个系统的冷媒少于 15 lb",
+     "先加氮气"
+    ]
+   },
+   "E218": {
+    "o": [
+     "初次验证测试成功后 10 天内",
+     "首次发现泄漏之日起 30 天",
+     "1 年",
+     "24 小时"
+    ]
+   },
+   "E219": {
+    "o": [
+     "在次年 3 月 1 日前向 EPA 报告",
+     "立即销毁",
+     "最后一次泄漏后 10 天内改造或停用",
+     "搬进机房"
+    ]
+   },
+   "E221": {
+    "o": [
+     "冷媒量 1,500 lb 或以上的商用制冷或工业工艺系统",
+     "充注量超过 15 lb 的所有商用和住宅设备",
+     "住宅分体系统",
+     "只有小型设备"
+    ]
+   },
+   "E223": {
+    "o": [
+     "接头处有油迹，低压偏低且过热度偏高",
+     "排气压力高、过热度低、视液镜满而清澈",
+     "排气管结霜",
+     "视液镜里液体太多"
+    ]
+   },
+   "E224": {
+    "o": [
+     "以液态取出，保持混合冷媒的成分正确",
+     "只能以气态取出",
+     "只能以气态取出，避免液体进入油中",
+     "通过加热的管子取出"
+    ]
+   },
+   "E225": {
+    "o": [
+     "在同一压力下，混合冷媒在一个温度范围内沸腾和冷凝",
+     "混合冷媒在同一压力下沸腾和冷凝时温度始终不变",
+     "混合冷媒是单一纯物质",
+     "混合冷媒里没有油"
+    ]
+   },
+   "E226": {
+    "o": [
+     "能发出警报并启动机械通风的冷媒检测器",
+     "排气装置（purge unit）",
+     "门上装爆破片",
+     "室温超过 104 °F 就启动的喷水系统"
+    ]
+   },
+   "E227": {
+    "o": [
+     "在氮气瓶的接法上使用压力调节器和泄压阀",
+     "不加调节器直接接上氮气瓶",
+     "没有氮气时用氧气",
+     "把压力升到系统设计压力的 1.5 倍并保持"
+    ]
+   },
+   "E230": {
+    "o": [
+     "系统里还有冷媒（常常在油里），必须继续回收",
+     "系统已完全抽空，只是金属温度变化",
+     "有氮气漏进去了",
+     "回收机坏了"
+    ]
+   },
+   "E231": {
+    "o": [
+     "每季度检查一次，直到连续四个季度低于门槛",
+     "只要系统还在原处使用，每年一次",
+     "永远每月检查",
+     "修好后就不用再查"
+    ]
+   },
+   "E234": {
+    "o": [
+     "它占用钢瓶空间，还可能带有酸和杂质",
+     "油会使钢瓶的检测日期提前",
+     "有油的冷媒可以不用再生",
+     "油会提高瓶内冷媒的臭氧消耗潜能"
+    ]
+   },
+   "E236": {
+    "o": [
+     "EPA 认可的认证机构负责技工考试；EPA 认可的设备检测机构认证回收设备；EPA 认证再生商",
+     "州执照委员会负责技师考试并认证回收设备；冷媒制造商为自己的产品认证再生商",
+     "冷媒生产厂家",
+     "当地建筑部门"
+    ]
+   },
+   "E238": {
+    "o": [
+     "冷媒和油可能带酸；要用干燥过滤器，并避免接触皮肤",
+     "烧毁后的冷媒可以排放到大气",
+     "烧毁后不需要回收",
+     "冷媒看起来清澈，就可以不经再生卖给新业主"
+    ]
+   },
+   "E304": {
+    "o": [
+     "把空气和其他不凝性气体从系统中排出",
+     "自动补充冷媒",
+     "把管子里的水放掉",
+     "升高冷水机压力，做年度检漏"
+    ]
+   },
+   "E308": {
+    "o": [
+     "在管内循环温度受控的热水，或用加热毯",
+     "关掉冷凝水并满负荷运行压缩机",
+     "加 R-22 作示踪气体再排放",
+     "用明火烤筒体"
+    ]
+   },
+   "E311": {
+    "o": [
+     "抽出液态冷媒，再回收气体",
+     "先排空排气装置，再用氮气加压到 50 psig",
+     "先回收气态，再抽出液态",
+     "放水"
+    ]
+   },
+   "E312": {
+    "o": [
+     "冷媒温度下降可能把水冻住，把管子胀裂",
+     "水能加快排气装置",
+     "EPA 要求每次回收前后至少通水 30 分钟",
+     "能防止爆破片打开"
+    ]
+   },
+   "E313": {
+    "o": [
+     "还有冷媒残留，必须再回收",
+     "冷水机已干净，可以打开",
+     "加了氮气",
+     "水侧在漏"
+    ]
+   },
+   "E314": {
+    "o": [
+     "气态，直到压力高到水不会结冰",
+     "液态，越快越好，以免空气从密封处进入",
+     "氮气",
+     "油"
+    ]
+   },
+   "E315": {
+    "o": [
+     "16.9 in. Hg 真空（饱和温度约 36 °F）",
+     "29 in. Hg 真空（饱和温度约 0 °F）",
+     "0 psig",
+     "15 psig"
+    ]
+   },
+   "E316": {
+    "o": [
+     "温油里溶的冷媒少，随油损失的冷媒就少",
+     "热油更好卖",
+     "能杀菌",
+     "EPA 要求废油运离现场前先消毒"
+    ]
+   },
+   "E317": {
+    "o": [
+     "打开前加压到不高于 0 psig",
+     "抽到 25 mm Hg 绝对压力并保持一小时",
+     "加压到 10 psig",
+     "不做任何准备直接打开"
+    ]
+   },
+   "E318": {
+    "o": [
+     "使用氮气这类之后需要排气的方法",
+     "使用 1993 年 11 月以后制造的认证回收机",
+     "封住开口",
+     "对壳体或水侧进行受控加热"
+    ]
+   },
+   "E321": {
+    "o": [
+     "冷媒监测器，在达到接触限值之前报警并启动通风",
+     "不需要特别设备",
+     "门上贴警示牌并备灭火器，但不需冷媒监测或加强通风",
+     "房间外装一个排气装置"
+    ]
+   },
+   "E324": {
+    "o": [
+     "额定适用于低压冷媒的桶或容器，或冷水机组自带的储液罐",
+     "装过同种冷媒、已用空的一次性钢瓶",
+     "敞口桶",
+     "氮气瓶"
+    ]
+   },
+   "E325": {
+    "o": [
+     "充入氮气提高压力",
+     "加快抽真空速度",
+     "降低冷冻水温度",
+     "打开爆破片"
+    ]
+   },
+   "E326": {
+    "o": [
+     "垫片、接头和管端等筒体处于真空的部位",
+     "只在冷凝水泵及其密封和管路",
+     "只在控制柜",
+     "哪里都没有；它们不会漏"
+    ]
+   },
+   "E327": {
+    "o": [
+     "放掉水，用电子检漏仪或水压试验检查管程",
+     "往冷却塔加染料，一周后看冷媒视液镜是否变色",
+     "只看排气装置运行时数",
+     "闻水的气味"
+    ]
+   },
+   "E328": {
+    "o": [
+     "看到冷媒液位，避免冷水机组充多或充少",
+     "测量水压",
+     "设定爆破片",
+     "随时读出压缩机油里的水分和酸度"
+    ]
+   },
+   "E330": {
+    "o": [
+     "会使筒体过热、爆破片爆开，并把冷媒分解成有毒气体",
+     "会让冷媒降温",
+     "IMC 要求这样做",
+     "会烤干壳体垫片，而且降压太慢，检漏无效"
+    ]
+   },
+   "EC07": {
+    "o": [
+     "逐步淘汰消耗臭氧层物质的国际协议",
+     "设立 EPA 608 技师认证制度的联邦法律",
+     "关于机房的 ASHRAE 安全标准",
+     "关于运输冷媒钢瓶的 DOT 规定"
+    ]
+   },
+   "EC12": {
+    "o": [
+     "把任何状态的冷媒从设备中抽出，存到外部容器里",
+     "用油分离器和干燥过滤器净化，以便充回同一系统",
+     "把它处理到新品纯度，并通过化学分析确认",
+     "通过过滤器慢慢释放"
+    ]
+   },
+   "EC37": {
+    "o": [
+     "接上压力表组读压力",
+     "拆下压缩机",
+     "切断冷媒管",
+     "回收后更换泄漏的蒸发器盘管"
+    ]
+   },
+   "EC39": {
+    "o": [
+     "由认证技工近距离、全程持续监督",
+     "学徒已经通过通用部分（Core）考试",
+     "系统冷媒量少于 5 lb",
+     "雇主是有责任保险的持照承包商"
+    ]
+   },
+   "E112": {
+    "o": [
+     "从铭牌上确认冷媒种类",
+     "切断回气管",
+     "慢慢放掉压力直到 0 psig",
+     "加氮气"
+    ]
+   },
+   "E124": {
+    "o": [
+     "强烈的焦糊味，油里有酸",
+     "蒸发器和吸气管结霜",
+     "只有高压偏低",
+     "油样干净透明"
+    ]
+   },
+   "E229": {
+    "o": [
+     "设备的满充冷媒量",
+     "回收机的重量",
+     "回收钢瓶装满时的总重",
+     "系统的冷吨数"
+    ]
+   },
+   "E233": {
+    "o": [
+     "额定能承受 R-410A 较高的压力",
+     "按 R-22 额定，换一套新软管垫片",
+     "用铜做",
+     "漆成粉红色"
+    ]
+   },
+   "E237": {
+    "o": [
+     "系统里有空气或其他不凝性气体",
+     "冷媒充注量远低于正常",
+     "室内过滤网脏",
+     "TXV 卡在全开位置"
+    ]
+   },
+   "E305": {
+    "o": [
+     "冷水机组有漏点，空气在漏进来",
+     "冷水机组冷媒充多了",
+     "冷冻水流量设得太高",
+     "爆破片设定太低"
+    ]
+   },
+   "E323": {
+    "o": [
+     "系统里有空气（不凝性气体）",
+     "冷媒充注量远低于正常",
+     "水流量太大",
+     "爆破片是新的"
+    ]
    }
   },
   "es": {
@@ -108,11 +1324,619 @@
     "q": "Se mezclan unas pocas onzas de HCFC-22 con nitrógeno como gas trazador para hacer la prueba de fugas a un aparato cuyo refrigerante ya se recuperó. Liberar esa mezcla de prueba después:",
     "o": [
      "Está permitido, porque el gas trazador no se está usando como refrigerante",
-     "Siempre es una violación, aun en cantidades mínimas",
+     "Siempre es una infracción, aunque solo se haya mezclado una traza de HCFC-22",
      "Está permitido solo si el aparato contiene menos de 5 lb",
      "Está permitido solo para gases trazadores HFC"
     ],
     "e": "Un gas trazador que se usa solo para detectar fugas no está funcionando como refrigerante (la definición de 82.152 cubre las sustancias usadas para la transferencia de calor), así que la pequeña cantidad mezclada con nitrógeno se puede liberar. Esto no cubre agregar nitrógeno a un sistema con carga completa: liberar una mezcla de nitrógeno y refrigerante de un aparato cargado es ventear."
+   },
+   "EC08": {
+    "o": [
+     "Ventear refrigerante a sabiendas al dar mantenimiento, reparar o desechar un equipo",
+     "Recuperar refrigerante en un cilindro aprobado por el DOT",
+     "Devolver refrigerante recuperado al equipo del mismo dueño sin regenerarlo primero",
+     "Usar una máquina de recuperación certificada fabricada después de 1993"
+    ]
+   },
+   "EC09": {
+    "o": [
+     "Una liberación pequeña que ocurre al recuperar refrigerante correctamente con equipo certificado",
+     "Cualquier fuga de menos de 1 libra durante una reparación, se haya usado o no equipo de recuperación",
+     "Una liberación hecha por un aprendiz",
+     "Una liberación de un aparato pequeño"
+    ]
+   },
+   "EC11": {
+    "o": [
+     "Un técnico certificado, o un empleador que demuestre que emplea a uno",
+     "Cualquier persona mayor de 18 años",
+     "Cualquier contratista con licencia, tenga o no personal certificado 608",
+     "Solo un regenerador (reclaimer) certificado por la EPA"
+    ]
+   },
+   "EC13": {
+    "o": [
+     "Reprocesarlo hasta la norma de pureza basada en AHRI 700 y verificarlo con un análisis químico",
+     "Pasarlo por filtros secadores en la obra hasta que el indicador de humedad marque seco",
+     "Guardarlo en un cilindro gris y amarillo",
+     "Bombearlo al recibidor del sistema"
+    ]
+   },
+   "EC15": {
+    "o": [
+     "Certificado por una organización de pruebas de equipo aprobada por la EPA",
+     "Pintado de gris y amarillo",
+     "Registrado ante el estado",
+     "Reprobado cada 5 años por un taller de cilindros aprobado por el DOT"
+    ]
+   },
+   "EC24": {
+    "o": [
+     "El dispositivo de expansión (TXV, tubo capilar u orificio fijo)",
+     "El compresor",
+     "Motor del ventilador del condensador y su interruptor de presión",
+     "El filtro deshidratador"
+    ]
+   },
+   "EC25": {
+    "o": [
+     "La temperatura de un vapor por encima de su temperatura de saturación (ebullición) a esa presión",
+     "La temperatura de un líquido por debajo de su temperatura de saturación (condensación) a esa presión",
+     "La diferencia entre la presión de descarga y la presión de succión",
+     "El aumento de temperatura a través del condensador"
+    ]
+   },
+   "EC26": {
+    "o": [
+     "Para sacar el aire y la humedad, que causan presiones altas, ácidos y lodo",
+     "Para subir el punto de ebullición del refrigerante y que salga más rápido del aceite",
+     "Para probar las válvulas del compresor",
+     "Para recuperar el refrigerante más rápido"
+    ]
+   },
+   "EC30": {
+    "o": [
+     "Es más pesado que el aire y puede desplazar el oxígeno, causando asfixia",
+     "Es más ligero que el aire y se junta en el techo, donde puede encenderse con las lámparas",
+     "Siempre se enciende a temperatura ambiente",
+     "Se convierte en ozono"
+    ]
+   },
+   "EC31": {
+    "o": [
+     "Gases tóxicos como el fosgeno y el ácido fluorhídrico",
+     "Solo vapor de agua y dióxido de carbono inofensivos",
+     "Nitrógeno puro",
+     "Ozono"
+    ]
+   },
+   "EC32": {
+    "o": [
+     "El refrigerante líquido se evapora rápido y puede congelar la piel y los ojos",
+     "El refrigerante es radiactivo",
+     "El refrigerante conduce electricidad",
+     "Los guantes y lentes evitan que la grasa de la piel contamine el refrigerante"
+    ]
+   },
+   "EC38": {
+    "o": [
+     "Quitar el compresor, el condensador, el evaporador o un serpentín auxiliar de intercambio de calor",
+     "Cambiar el motor del ventilador, un contactor, un capacitor o un termostato de bajo voltaje",
+     "Agregar refrigerante",
+     "Cambiar un filtro de aire"
+    ]
+   },
+   "EC41": {
+    "o": [
+     "Puede ser imposible regenerar la mezcla y tal vez haya que destruirla",
+     "La mezcla baja la presión de prueba del cilindro y acorta su vida útil",
+     "El refrigerante mezclado está exento de la prohibición de ventear",
+     "Se requiere mezclar antes de enviarlo"
+    ]
+   },
+   "EC42": {
+    "o": [
+     "Usar mangueras cortas de diámetro grande y quitar los núcleos (cores) de las válvulas Schrader",
+     "Usar mangueras largas y delgadas y dejar puestos los núcleos Schrader",
+     "Evacuar solo por el lado de baja con los núcleos puestos",
+     "Calentar el cilindro de recuperación"
+    ]
+   },
+   "EC44": {
+    "o": [
+     "El procesador final (por ejemplo, el reciclador de chatarra), recuperándolo u obteniendo una declaración firmada",
+     "Solo quien vendió el refrigerador nuevo, guardando la factura original por cinco años",
+     "Los inspectores de la EPA",
+     "Nadie; los aparatos pequeños están exentos"
+    ]
+   },
+   "E107": {
+    "o": [
+     "Usa el propio compresor del equipo o la presión del sistema para mover el refrigerante",
+     "Tiene su propio compresor y puede lograr vacío profundo en equipos de cualquier tamaño",
+     "No está permitido en aparatos pequeños",
+     "Se debe usar solo en enfriadores (chillers)"
+    ]
+   },
+   "E108": {
+    "o": [
+     "Calentar el compresor y golpearlo con un mazo, y tener acceso a los lados de alta y de baja",
+     "Agregar nitrógeno al lado de baja hasta igualar las presiones y esperar una hora",
+     "Enfriar el compresor con hielo",
+     "Abrir la línea con un cortatubos"
+    ]
+   },
+   "E109": {
+    "o": [
+     "Hacer funcionar el compresor del aparato para ayudar a empujar el refrigerante al recipiente de recuperación",
+     "Dejar el compresor apagado y esperar al menos una hora a que se igualen los lados de alta y baja",
+     "Perforar solo el lado de baja",
+     "Desconectar el ventilador del condensador de forma permanente"
+    ]
+   },
+   "E110": {
+    "o": [
+     "Tiene su propio compresor y almacena el refrigerante en un recipiente presurizado",
+     "Solo recupera de aparatos pequeños cuyo propio compresor todavía funciona bien",
+     "Usa el compresor del aparato",
+     "Está prohibido para aparatos pequeños"
+    ]
+   },
+   "E111": {
+    "o": [
+     "Se deben revisar por fugas y no dejarse como conexión permanente",
+     "Nunca tienen fugas y pueden quedarse como conexión permanente",
+     "Solo se pueden usar en el lado de alta",
+     "Se deben soldar (braze)"
+    ]
+   },
+   "E113": {
+    "o": [
+     "No, pero aun así se debe recuperar el refrigerante antes del desecho final",
+     "Sí, quien recoja el aparato necesita certificación Tipo I",
+     "Sí, la certificación Universal",
+     "No, y el refrigerante se puede ventear"
+    ]
+   },
+   "E114": {
+    "o": [
+     "Una declaración firmada que diga quién recuperó el refrigerante y cuándo, guardada 3 años",
+     "Nada",
+     "Una foto con fecha del aparato y su placa, guardada 1 año con el recibo de peso",
+     "Una copia de la licencia de manejo del técnico"
+    ]
+   },
+   "E115": {
+    "o": [
+     "Requiere 84% para aprobar y no puede contar para la certificación Universal",
+     "Requiere 70% para aprobar y cuenta para la certificación Universal tras un año de trabajo",
+     "No está permitido por la EPA",
+     "Es solo para aprendices"
+    ]
+   },
+   "E116": {
+    "o": [
+     "No es requerida por la regla federal de reparación de fugas",
+     "Obligatoria si la fuga pasa del 10% al año",
+     "Es requerida dentro de 10 días",
+     "Es requerida solo para unidades de R-12"
+    ]
+   },
+   "E118": {
+    "o": [
+     "Está exento de la prohibición federal de ventear, pero es inflamable y se debe manejar con seguridad",
+     "Viola la prohibición federal de liberar refrigerante, igual que con R-12 o R-134a",
+     "Solo se permite afuera y de noche",
+     "Requiere un regenerador (reclaimer)"
+    ]
+   },
+   "E121": {
+    "o": [
+     "Un HFC de presión media con un ODP de 0",
+     "HCFC de alta presión con ODP de 0.05",
+     "Un CFC de baja presión",
+     "Un hidrocarburo"
+    ]
+   },
+   "E125": {
+    "o": [
+     "Revisar el comprobante de la certificación 608 del comprador (o de que el comprador emplea a un técnico certificado) y guardar la factura 3 años",
+     "Nada; el R-134a es un HFC y no tiene restricciones",
+     "Revisar la licencia estatal de contratista y la dirección del comprador y guardar copia de ambas 3 años",
+     "Reportar la venta a la EPA dentro de 30 días"
+    ]
+   },
+   "E126": {
+    "o": [
+     "Evacuar el aparato a un vacío de 4 in. Hg",
+     "Ventear el resto",
+     "Recuperar 70% y anotar la razón en la factura",
+     "Agregar nitrógeno y ventear"
+    ]
+   },
+   "E129": {
+    "o": [
+     "Certificado por una organización de pruebas aprobada por la EPA",
+     "Clasificado para 1,000 psig y reprobado cada cinco años",
+     "Pintado de gris y amarillo",
+     "Hecho en EE. UU."
+    ]
+   },
+   "E131": {
+    "o": [
+     "No; un sistema dividido no es un aparato pequeño y necesita Tipo II",
+     "Sí; es de menos de 5 toneladas",
+     "Sí; todo equipo con menos de 15 lb es aparato pequeño",
+     "Sí, con supervisión"
+    ]
+   },
+   "E132": {
+    "o": [
+     "El calor sube la presión y puede hacer que el cilindro reviente",
+     "El calor baja la presión del cilindro y hace más lenta la recuperación",
+     "El calor solo daña la pintura",
+     "Está permitido si el cilindro está a menos del 80%"
+    ]
+   },
+   "E133": {
+    "o": [
+     "Algo de refrigerante mezclado en el aceite del compresor que necesita más tiempo para recuperarse",
+     "Que no queda refrigerante por recuperar y se pueden cortar las líneas de inmediato",
+     "Solo nitrógeno en el sistema",
+     "Que la regla del 90% ya no aplique"
+    ]
+   },
+   "E210": {
+    "o": [
+     "Aislar los componentes con fuga y evacuarlos al nivel más bajo que se pueda alcanzar, no por encima de 0 psig",
+     "Ventear el resto de la carga",
+     "Detener la recuperación, abrir el sistema al aire y anotar la fuga en la factura",
+     "Agregar nitrógeno y ventear la mezcla"
+    ]
+   },
+   "E213": {
+    "o": [
+     "Vapor que la máquina de recuperación saca del cilindro de recuperación y empuja de regreso al sistema",
+     "Nitrógeno de un cilindro, regulado un poco arriba de la presión de saturación del sistema",
+     "Solo el propio compresor del equipo",
+     "Calor de un soplete"
+    ]
+   },
+   "E215": {
+    "o": [
+     "El refrigerante de esa parte se puede aislar en un recibidor del sistema",
+     "La reparación toma menos de una hora",
+     "Todo el sistema tiene menos de 15 lb de cualquier refrigerante, según la placa",
+     "Primero se agrega nitrógeno"
+    ]
+   },
+   "E218": {
+    "o": [
+     "10 días después de una prueba de verificación inicial exitosa",
+     "30 días desde que se descubrió la fuga",
+     "1 año",
+     "24 horas"
+    ]
+   },
+   "E219": {
+    "o": [
+     "Reportarse a la EPA a más tardar el 1 de marzo del año siguiente",
+     "Destruirse de inmediato",
+     "Convertido o retirado en 10 días desde la última fuga",
+     "Moverse a un cuarto de máquinas"
+    ]
+   },
+   "E221": {
+    "o": [
+     "Sistemas de refrigeración comercial o de procesos industriales con 1,500 lb o más",
+     "Todos los equipos comerciales y residenciales con más de 15 lb",
+     "Los sistemas divididos (split) residenciales",
+     "Solo los aparatos pequeños"
+    ]
+   },
+   "E223": {
+    "o": [
+     "Rastros de aceite en las uniones y presión de succión baja con sobrecalentamiento alto",
+     "Presión de descarga alta, bajo sobrecalentamiento y mirilla llena y clara",
+     "Escarcha en la línea de descarga",
+     "Demasiado líquido en la mirilla"
+    ]
+   },
+   "E224": {
+    "o": [
+     "Como líquido, para mantener correcta la composición de la mezcla",
+     "Solo como vapor",
+     "Solo como vapor, para que no entre líquido al aceite",
+     "Por una manguera calentada"
+    ]
+   },
+   "E225": {
+    "o": [
+     "La mezcla hierve y se condensa en un rango de temperaturas a una misma presión",
+     "La mezcla mantiene una sola temperatura fija al hervir y condensarse a una presión",
+     "La mezcla es un solo compuesto puro",
+     "La mezcla no tiene aceite"
+    ]
+   },
+   "E226": {
+    "o": [
+     "Un detector de refrigerante que suene una alarma y arranque la ventilación mecánica",
+     "Una unidad de purga",
+     "Un disco de ruptura en la puerta",
+     "Un sistema de rociado de agua que arranca cuando el cuarto pasa de 104 °F"
+    ]
+   },
+   "E227": {
+    "o": [
+     "Usar un regulador de presión y una válvula de alivio en el arreglo del cilindro de nitrógeno",
+     "Conectar el cilindro de nitrógeno directamente sin regulador",
+     "Usar oxígeno si no hay nitrógeno",
+     "Subir la presión 50% arriba de la presión de diseño y mantenerla"
+    ]
+   },
+   "E230": {
+    "o": [
+     "Todavía hay refrigerante en el sistema (a menudo en el aceite), así que se debe seguir recuperando",
+     "El sistema está totalmente evacuado y solo cambió la temperatura del metal",
+     "Entró nitrógeno por una fuga",
+     "La máquina de recuperación está descompuesta"
+    ]
+   },
+   "E231": {
+    "o": [
+     "Cada trimestre hasta que muestre cuatro trimestres seguidos por debajo del límite",
+     "Una vez al año mientras el sistema siga en servicio en el mismo lugar",
+     "Cada mes para siempre",
+     "Nunca después de una reparación exitosa"
+    ]
+   },
+   "E234": {
+    "o": [
+     "Reduce el espacio del cilindro y puede llevar ácidos y contaminantes",
+     "El aceite baja la fecha de prueba del cilindro",
+     "El aceite hace que el refrigerante quede exento de regeneración",
+     "El aceite aumenta el potencial de agotamiento de ozono del refrigerante"
+    ]
+   },
+   "E236": {
+    "o": [
+     "Las organizaciones certificadoras aprobadas por la EPA aplican los exámenes de técnico; las organizaciones de pruebas de equipo aprobadas por la EPA certifican el equipo de recuperación; la EPA certifica a los regeneradores",
+     "La junta estatal da los exámenes a técnicos y certifica el equipo de recuperación; los fabricantes certifican a los regeneradores de sus propios productos",
+     "El fabricante del refrigerante",
+     "El departamento de construcción local"
+    ]
+   },
+   "E238": {
+    "o": [
+     "El refrigerante y el aceite pueden estar ácidos; use filtros deshidratadores y evite el contacto con la piel",
+     "El refrigerante de una quemadura se puede ventear",
+     "No se necesita recuperar después de una quemadura",
+     "El refrigerante puede venderse a otro dueño sin regenerarlo si se ve claro"
+    ]
+   },
+   "E304": {
+    "o": [
+     "Sacar el aire y otros gases no condensables del sistema",
+     "Agregar refrigerante automáticamente",
+     "Drenar el agua de los tubos",
+     "Subir la presión del enfriador para la prueba anual de fugas"
+    ]
+   },
+   "E308": {
+    "o": [
+     "Agua caliente controlada circulando por los tubos, o mantas térmicas",
+     "Operar el compresor a plena carga con el agua del condensador cerrada",
+     "Agregar R-22 como gas trazador y ventearlo",
+     "Una flama abierta en la coraza"
+    ]
+   },
+   "E311": {
+    "o": [
+     "Sacar el refrigerante líquido y luego recuperar el vapor",
+     "Drenar la unidad de purga y luego presurizar con nitrógeno a 50 psig",
+     "Recuperar primero el vapor y luego sacar el líquido",
+     "Drenar el agua"
+    ]
+   },
+   "E312": {
+    "o": [
+     "Al bajar la temperatura del refrigerante, el agua se podría congelar y reventar los tubos",
+     "El agua acelera la unidad de purga",
+     "EPA exige al menos 30 minutos de flujo de agua antes y después de cada recuperación",
+     "Evita que se abra el disco de ruptura"
+    ]
+   },
+   "E313": {
+    "o": [
+     "Todavía queda refrigerante, así que se debe repetir la recuperación",
+     "El enfriador está limpio y ya se puede abrir",
+     "Se agregó nitrógeno",
+     "El lado del agua tiene una fuga"
+    ]
+   },
+   "E314": {
+    "o": [
+     "Como vapor, hasta que la presión sea lo bastante alta para que el agua no se congele",
+     "Líquido, lo más rápido posible, para que no entre aire por los sellos",
+     "Nitrógeno",
+     "Aceite"
+    ]
+   },
+   "E315": {
+    "o": [
+     "Un vacío de 16.9 in. Hg (unos 36 °F de saturación)",
+     "29 in. Hg de vacío (saturación de unos 0 °F)",
+     "0 psig",
+     "15 psig"
+    ]
+   },
+   "E316": {
+    "o": [
+     "El aceite tibio retiene menos refrigerante, así que se pierde menos refrigerante con el aceite",
+     "El aceite caliente es más fácil de vender",
+     "Mata las bacterias",
+     "EPA exige esterilizar el aceite usado antes de sacarlo del sitio"
+    ]
+   },
+   "E317": {
+    "o": [
+     "Presurizarse a no más de 0 psig antes de abrirlo",
+     "Evacuado a 25 mm Hg absolutos y mantenido una hora",
+     "Presurizarse a 10 psig",
+     "Abrirse sin ninguna preparación"
+    ]
+   },
+   "E318": {
+    "o": [
+     "Usar métodos como el nitrógeno que requieran purgar después",
+     "Usar una máquina de recuperación certificada fabricada después de noviembre de 1993",
+     "Tapar las aberturas",
+     "Usar calor controlado en la carcasa o el agua"
+    ]
+   },
+   "E321": {
+    "o": [
+     "Un monitor de refrigerante que dé alarma y arranque la ventilación antes de llegar a los límites de exposición",
+     "Ningún equipo especial",
+     "Un extintor y un letrero en la puerta, pero sin monitoreo de refrigerante ni ventilación adicional",
+     "Una unidad de purga fuera del cuarto"
+    ]
+   },
+   "E324": {
+    "o": [
+     "Tambores o recipientes clasificados para refrigerante de baja presión, o en el tanque de almacenamiento del propio enfriador",
+     "Cilindros desechables (no recargables) ya vacíos que tuvieron el mismo refrigerante",
+     "Cubetas abiertas",
+     "Cilindros de nitrógeno"
+    ]
+   },
+   "E325": {
+    "o": [
+     "Introducir nitrógeno para subir la presión",
+     "Hacer la evacuación más rápido",
+     "Bajar la temperatura del agua helada",
+     "Abrir el disco de ruptura"
+    ]
+   },
+   "E326": {
+    "o": [
+     "Empaques, conexiones y extremos de los tubos donde la coraza está en vacío",
+     "Solo en la bomba de agua del condensador, sus sellos y su tubería",
+     "Solo en el tablero de control",
+     "En ningún lado; no pueden fugar"
+    ]
+   },
+   "E327": {
+    "o": [
+     "Drenando el agua y revisando el lado de los tubos con un detector electrónico o una prueba hidrostática",
+     "Agregar tinte a la torre de enfriamiento y ver una semana después si la mirilla cambió de color",
+     "Leyendo solo las horas de la purga",
+     "Oliendo el agua"
+    ]
+   },
+   "E328": {
+    "o": [
+     "Ver el nivel de refrigerante para que el enfriador no quede sobrecargado ni con falta de carga",
+     "Medir la presión del agua",
+     "Ajustar el disco de ruptura",
+     "Leer cuánta humedad y ácido hay en el aceite del compresor en todo momento"
+    ]
+   },
+   "E330": {
+    "o": [
+     "Puede sobrecalentar la coraza, reventar el disco de ruptura y descomponer el refrigerante en gases tóxicos",
+     "Enfría el refrigerante",
+     "Lo exige el IMC",
+     "Reseca los empaques y baja la presión tan lento que la prueba de fugas no funciona"
+    ]
+   },
+   "EC07": {
+    "o": [
+     "Un acuerdo internacional para eliminar gradualmente las sustancias que agotan el ozono",
+     "La ley federal que creó el programa de certificación de técnicos de la Sección 608",
+     "Una norma de seguridad de ASHRAE para cuartos de máquinas",
+     "Una regla del DOT para transportar cilindros de refrigerante"
+    ]
+   },
+   "EC12": {
+    "o": [
+     "Sacarlo de un equipo en cualquier condición y almacenarlo en un recipiente externo",
+     "Limpiarlo con separadores de aceite y filtros secadores para volver a cargarlo en el mismo sistema",
+     "Procesarlo hasta la pureza de producto nuevo y confirmarlo con un análisis químico",
+     "Liberarlo despacio a través de un filtro"
+    ]
+   },
+   "EC37": {
+    "o": [
+     "Conectar un juego de manómetros (manifold) para leer presiones",
+     "Quitar el compresor",
+     "Cortar una línea de refrigerante",
+     "Cambiar un serpentín evaporador con fuga después de recuperar"
+    ]
+   },
+   "EC39": {
+    "o": [
+     "Está bajo la supervisión cercana y continua de un técnico certificado",
+     "El aprendiz ya aprobó la sección Núcleo (Core)",
+     "El sistema contiene menos de 5 lb",
+     "El patrón es un contratista con licencia y seguro de responsabilidad"
+    ]
+   },
+   "E112": {
+    "o": [
+     "Identificar el refrigerante por la placa de datos",
+     "Cortar la línea de succión",
+     "Liberar la presión poco a poco hasta llegar a 0 psig",
+     "Agregar nitrógeno"
+    ]
+   },
+   "E124": {
+    "o": [
+     "Un olor fuerte a quemado y ácido en el aceite",
+     "Escarcha en el evaporador y en la línea de succión",
+     "Solo presión de descarga baja",
+     "Una muestra de aceite limpia y clara"
+    ]
+   },
+   "E229": {
+    "o": [
+     "La carga completa de refrigerante del equipo",
+     "El peso de la máquina de recuperación",
+     "El peso bruto del cilindro de recuperación lleno",
+     "El tonelaje del sistema"
+    ]
+   },
+   "E233": {
+    "o": [
+     "Clasificados para las presiones más altas del R-410A",
+     "Clasificados para R-22, con empaques de manguera nuevos",
+     "Hechos de cobre",
+     "Pintados de rosa"
+    ]
+   },
+   "E237": {
+    "o": [
+     "Aire u otros gases no condensables en el sistema",
+     "Una carga de refrigerante muy por debajo de lo normal",
+     "Un filtro interior sucio",
+     "Una TXV pegada en posición abierta"
+    ]
+   },
+   "E305": {
+    "o": [
+     "El enfriador tiene una fuga que deja entrar aire",
+     "El enfriador tiene sobrecarga",
+     "El flujo de agua helada está demasiado alto",
+     "El disco de ruptura está ajustado demasiado bajo"
+    ]
+   },
+   "E323": {
+    "o": [
+     "Aire (gases no condensables) en el sistema",
+     "Una carga de refrigerante muy por debajo de lo normal",
+     "Demasiado flujo de agua",
+     "Un disco de ruptura nuevo"
+    ]
    }
   }
  },

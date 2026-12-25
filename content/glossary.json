@@ -382,9 +382,9 @@
    "en": "fall protection",
    "zh": "防坠落保护",
    "es": "protección contra caídas",
-   "def_zh": "护栏、安全网或个人防坠系统；施工中一般7.5英尺以上需要。",
-   "def_en": "Guardrails, nets or personal fall arrest; generally required above 7.5 feet in California construction.",
-   "def_es": "Barandales, redes o sistema personal anticaídas; generalmente requerido arriba de 7.5 pies en construcción en California."
+   "def_zh": "护栏、安全网或个人防坠系统；一般施工7.5英尺以上需要，住宅框架和屋面为6英尺。",
+   "def_en": "Guardrails, nets or personal fall arrest; generally required above 7.5 feet in California construction, 6 feet for residential framing and roofing.",
+   "def_es": "Barandales, redes o sistema personal anticaídas; generalmente requerido arriba de 7.5 pies en construcción en California, 6 pies en estructura y techos residenciales."
   },
   {
    "g": "safe",

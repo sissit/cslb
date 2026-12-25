@@ -198,8 +198,9 @@ function practice(el,list,onEmpty){
 }
 
 /* exam: timed, no feedback until submit */
-function exam(el,list,minutes,timerEl){
-  list=mix(list);
+/* src: a list, or a function that draws a new test (called again for "Try again") */
+function exam(el,src,minutes,timerEl){
+  const list=mix(typeof src==='function'?src():shuffle(src));
   track({type:'ev',name:'exam_start',detail:store.get('e-paper','law'),n:list.length});
   let i=0,left=minutes*60,tid=null;const ans=new Array(list.length).fill(null),flag=new Set();
   const pg=document.getElementById('pg');
@@ -208,7 +209,7 @@ function exam(el,list,minutes,timerEl){
   const submit=auto=>{clearInterval(tid);timerEl.textContent=auto?t.timeup:t.done;
     list.forEach((x,k)=>markWrong(x.id,ans[k]!==x.a));if(pg)pg.style.width='100%';
     track({type:'exam',page:'exam',paper:store.get('e-paper','law'),score:Math.round(list.filter((x,k)=>ans[k]===x.a).length/list.length*100),n:list.length});
-    results(el,list,ans,()=>exam(el,shuffle(list),minutes,timerEl))};
+    results(el,list,ans,()=>exam(el,src,minutes,timerEl))};
   const show=()=>{
     const x=list[i],nA=ans.filter(v=>v!==null).length;
     if(pg)pg.style.width=(nA/list.length*100)+'%';
