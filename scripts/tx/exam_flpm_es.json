@@ -1,0 +1,779 @@
+{
+ "areas": {
+  "1": "Métodos, materiales, herramientas y equipos de construcción",
+  "2": "Seguridad",
+  "3": "Lectura de planos y especificaciones, códigos y ADA"
+ },
+ "q": {
+  "FPB01": {
+   "q": "Un edificio comercial tiene muros interiores de montantes de madera con espacios ocultos entre montantes que corren dos pisos. Según el Código de Construcción de Florida 2023, Edificación, además del bloqueo en cada nivel de cielo raso y de piso, ¿cada cuánto se deben bloquear contra fuego (fireblocking) horizontalmente estos espacios ocultos del muro?",
+   "o": [
+    "A intervalos de no más de 10 pies",
+    "A intervalos de no más de 8 pies",
+    "A intervalos de no más de 16 pies",
+    "A intervalos de no más de 20 pies"
+   ],
+   "e": "La sección 718.2.2 del FBC 2023, Edificación exige bloqueo contra fuego en los espacios ocultos de muros de montantes, verticalmente en los niveles de cielo raso y de piso, y horizontalmente a intervalos de 10 ft o menos. Según 718.2.1.1, las colchonetas (batts) de lana mineral o de fibra pueden servir como ese bloqueo horizontal de 10 ft en muros con hileras de montantes paralelas o alternadas."
+  },
+  "FPB02": {
+   "q": "Una cuadrilla de estructura necesita bloquear contra fuego (fireblocking) un espacio oculto en un muro con estructura de madera. ¿Qué material aparece como bloqueo contra fuego aceptable en el Código de Construcción de Florida 2023, Edificación?",
+   "o": [
+    "Panel de yeso de 1/2 pulgada",
+    "Panel estructural de madera de 3/8 pulgada",
+    "Una sola capa de madera de 1 pulgada nominal",
+    "Tablero a base de cemento (millboard) de 1/8 pulgada"
+   ],
+   "e": "La sección 718.2.1 del FBC 2023, Edificación enumera materiales de bloqueo contra fuego como madera de 2 in nominal, dos capas de madera de 1 in nominal con juntas traslapadas alternadas, panel estructural de madera de 23/32 in con juntas respaldadas, panel de yeso de 1/2 in y tablero a base de cemento de 1/4 in. Un panel estructural de madera de 3/8 in o una capa de madera de 1 in aparecen solo para barreras contra corrientes de aire (draftstopping) (718.3.1), y el tablero de 1/8 in es demasiado delgado."
+  },
+  "FPB03": {
+   "q": "Un edificio comercial de un piso usará zapatas aisladas superficiales, y los planos no indican un tamaño de zapata mayor que el mínimo del código. Según el Código de Construcción de Florida 2023, Edificación, ¿cuál es la profundidad mínima de la zapata por debajo del terreno no alterado y el ancho mínimo de la zapata?",
+   "o": [
+    "12 pulgadas de profundidad y 12 pulgadas de ancho",
+    "8 pulgadas de profundidad y 12 pulgadas de ancho",
+    "12 pulgadas de profundidad y 8 pulgadas de ancho",
+    "18 pulgadas de profundidad y 16 pulgadas de ancho"
+   ],
+   "e": "La sección 1809.4 del FBC 2023, Edificación exige que las zapatas estén por lo menos 12 in por debajo de la superficie del terreno no alterado y que tengan por lo menos 12 in de ancho. Aun así, el diseño puede requerir un tamaño mayor para las cargas reales."
+  },
+  "FPB04": {
+   "q": "Un tubo de acero de 4 pulgadas pasa por un muro de concreto colado en sitio con clasificación de 2 horas, en una abertura de 10 por 10 pulgadas. Según el Código de Construcción de Florida 2023, Edificación, ¿qué método se puede usar para sellar el espacio anular sin un sistema cortafuego (firestop) listado?",
+   "o": [
+    "Llenarlo con concreto, grout o mortero en todo el espesor del muro",
+    "Empacarlo con lana mineral y calafatear solo la cara expuesta del muro",
+    "Llenarlo con sellador de espuma expansiva en toda la profundidad del muro",
+    "Envolver el tubo con aislamiento y dejar un espacio de aire de 1/2 pulgada alrededor"
+   ],
+   "e": "La excepción de la sección 714.4.1 del FBC 2023, Edificación permite que los tubos de acero, ferrosos o de cobre de hasta 6 in nominales, que pasan por aberturas de hasta 144 sq in en muros de concreto o mampostería, se sellen con concreto, grout o mortero en todo el espesor del muro (o en el espesor necesario para la clasificación). Aquí el tubo es de 4 in y la abertura es de 10 × 10 = 100 sq in, así que la excepción se aplica."
+  },
+  "FPB05": {
+   "q": "Un tubo de drenaje de plástico pasa por un muro con clasificación de resistencia al fuego de 2 horas, y el contratista usará un sistema cortafuego (firestop) listado para penetraciones pasantes. Según el Código de Construcción de Florida 2023, Edificación, ¿qué clasificación debe tener el sistema?",
+   "o": [
+    "Una clasificación F de por lo menos 2 horas",
+    "Una clasificación F de por lo menos 1 hora",
+    "Una clasificación T de por lo menos 2 horas",
+    "Una clasificación F de por lo menos 3 horas"
+   ],
+   "e": "La sección 714.4.1.2 del FBC 2023, Edificación permite un sistema cortafuego listado, probado según ASTM E814 o UL 1479 a una presión positiva de 0.01 in de columna de agua. Para una penetración en un muro, el sistema necesita una clasificación F por lo menos igual a la clasificación del muro, así que un muro de 2 horas necesita por lo menos una clasificación F de 2 horas."
+  },
+  "FPB06": {
+   "q": "Un edificio comercial pequeño se apoyará en zapatas superficiales sobre 10 pulgadas de relleno compactado nuevo, y no hay informe geotécnico para el relleno. Según el Código de Construcción de Florida 2023, Edificación, ¿qué compactación mínima debe alcanzar el relleno?",
+   "o": [
+    "90% de la densidad seca máxima según ASTM D1557",
+    "95% de la densidad seca máxima según ASTM D698",
+    "85% de la densidad seca máxima según ASTM D1557",
+    "98% de la densidad seca máxima según ASTM D698"
+   ],
+   "e": "La sección 1804.6 del FBC 2023, Edificación normalmente exige que el relleno compactado bajo cimentaciones superficiales siga un informe geotécnico aprobado. Su excepción permite aceptar un relleno de 12 in de profundidad o menos si la densidad seca en sitio es por lo menos el 90% de la densidad seca máxima según ASTM D1557 (Proctor modificado). El relleno de 10 in de este caso califica para esa excepción."
+  },
+  "FPB08": {
+   "q": "Un edificio de oficinas nuevo tiene una losa de concreto sobre el terreno, sobre una base preparada. ¿Qué detalle de losa cumple con los requisitos mínimos del Código de Construcción de Florida 2023, Edificación?",
+   "o": [
+    "Losa de 3-1/2 pulgadas sobre polietileno de 6 mil traslapado 6 pulgadas",
+    "Losa de 3 pulgadas sobre polietileno de 6 mil traslapado 6 pulgadas",
+    "Losa de 3-1/2 pulgadas sobre polietileno de 4 mil traslapado 4 pulgadas",
+    "Losa de 4 pulgadas sobre polietileno de 6 mil con juntas a tope"
+   ],
+   "e": "La sección 1907.1 del FBC 2023, Edificación exige que una losa sobre el terreno tenga por lo menos 3-1/2 in de espesor. También exige un retardador de vapor de polietileno de 6 mil, con juntas traslapadas por lo menos 6 in, entre la base o subrasante y la losa, salvo en casos enumerados como edificios accesorios R-3 separados y sin calefacción."
+  },
+  "FPB09": {
+   "q": "Un edificio en Florida recibirá un termiticida aplicado al suelo dentro del perímetro de la cimentación antes de colar la losa. Según el Código de Construcción de Florida 2023, Edificación, ¿cuándo se debe hacer ese tratamiento del suelo?",
+   "o": [
+    "Después de terminar toda la excavación, el relleno y la compactación",
+    "Antes de excavar las zapatas, para que no se pierda suelo tratado",
+    "Justo después de colar la losa, perforando a través de ella",
+    "Antes de la última capa de relleno, para que la capa superior quede limpia"
+   ],
+   "e": "Las secciones 1816.1.1 a 1816.1.3 del FBC 2023, Edificación exigen tratar el suelo dentro del perímetro de la cimentación después de terminar toda la excavación, el relleno y la compactación. El suelo que se altere después del tratamiento se debe volver a tratar, y las cajas (box-outs) para plomería deben usar cimbras permanentes de plástico o metal."
+  },
+  "FPB10": {
+   "q": "Un edificio en Florida usa protección química contra termitas aplicada al suelo. Según el Código de Construcción de Florida 2023, Edificación, ¿qué área exterior también se debe tratar?",
+   "o": [
+    "El suelo bajo el concreto exterior o el terreno a menos de 1 ft de los muros laterales",
+    "El suelo bajo todo el pavimento exterior a menos de 10 ft de los muros del edificio",
+    "Solo el suelo directamente debajo de las zapatas de los muros exteriores",
+    "El suelo bajo las losas exteriores a menos de 5 ft de los muros laterales del edificio"
+   ],
+   "e": "La sección 1816.1.6 del FBC 2023, Edificación exige tratar el suelo bajo el concreto exterior o el terreno a menos de 1 ft de los muros laterales de la estructura. También se debe aplicar una barrera química vertical después de terminar la construcción, incluidos el paisajismo y el riego."
+  },
+  "FPB11": {
+   "q": "Los albañiles están por llenar con grout las celdas de un muro de mampostería de concreto reforzado en Florida. Han caído en algunas celdas pedazos de madera de cimbra sin tratar y cartón. ¿Qué exige el Código de Construcción de Florida 2023, Edificación?",
+   "o": [
+    "Quitar los restos de madera y de celulosa antes de colar el grout",
+    "Dejarlos, porque el grout los cubrirá y protegerá por completo",
+    "Rociar las celdas con termiticida y luego colar el grout",
+    "Quitar solo los pedazos más largos que el espesor del muro"
+   ],
+   "e": "La sección 2114.1 del FBC 2023, Edificación es una regla de Florida para protección contra termitas. Antes de colar el concreto (grout), las celdas, cavidades y espacios de aire de la chapa deben limpiarse de madera sin tratar y de otro material de celulosa, porque la madera enterrada puede alimentar a las termitas."
+  },
+  "FPB13": {
+   "q": "Una cuadrilla va a fijar revestimiento estructural (sheathing) a madera tratada con preservativo usando grapas. Según el Código de Construcción de Florida 2023, Edificación, ¿de qué material deben ser las grapas?",
+   "o": [
+    "Acero inoxidable",
+    "Acero galvanizado por inmersión en caliente",
+    "Acero electrogalvanizado",
+    "Bronce al silicio o cobre"
+   ],
+   "e": "La sección 2304.10.5.1 del FBC 2023, Edificación permite que los sujetadores en contacto con madera tratada con preservativo sean de acero galvanizado por inmersión en caliente, acero inoxidable, bronce al silicio o cobre. Sin embargo, las grapas deben ser de acero inoxidable."
+  },
+  "FPB14": {
+   "q": "Se va a colocar loseta cerámica en los muros de la regadera de un hotel, y se instala un retardador de vapor de polietileno detrás del respaldo. ¿Qué respaldo para loseta es aceptable según el Código de Construcción de Florida 2023, Edificación?",
+   "o": [
+    "Panel de respaldo de yeso con malla de fibra de vidrio (ASTM C1178)",
+    "Panel de respaldo de yeso resistente al agua sobre el retardador",
+    "Panel de yeso regular con todas las juntas encintadas",
+    "Panel de yeso Tipo X con una capa de sellador aplicada"
+   ],
+   "e": "La sección 2509.2 del FBC 2023, Edificación enumera respaldos para loseta en áreas de tina y regadera, entre ellos el yeso con malla de fibra de vidrio (ASTM C1178), el yeso reforzado con fibra, el fibrocemento y las placas de respaldo cementosas. La sección 2509.3 prohíbe el panel de respaldo de yeso resistente al agua sobre un retardador de vapor en compartimientos de regadera o tina, y el panel de yeso regular o Tipo X no es un respaldo de regadera aceptado."
+  },
+  "FPM01": {
+   "q": "Mientras se excava una zanja para una línea pluvial comercial, el agua subterránea empieza a filtrarse libremente por las paredes de la zanja, que son de arcilla firme. Según el sistema de clasificación de suelos de OSHA para excavaciones, ¿cómo se debe clasificar este suelo?",
+   "o": [
+    "Tipo C",
+    "Tipo A",
+    "Tipo B",
+    "Roca estable"
+   ],
+   "e": "El Apéndice A de la Subparte P coloca en el Tipo C el suelo sumergido y el suelo del que se filtra agua libremente, sin importar qué tan firme haya resultado la arcilla en las pruebas. Los Tipos A y B necesitan condiciones secas y estables. Por lo tanto, las paredes se deben tratar como Tipo C."
+  },
+  "FPM02": {
+   "q": "Una excavación de 10 ft de profundidad en suelo Tipo A tendrá taludes simples y estará abierta solo 18 horas. Usando la excepción de corto plazo del apéndice de taludes de OSHA, ¿cuál es la menor distancia horizontal que puede extenderse cada talud hacia atrás desde el pie?",
+   "o": [
+    "5 ft",
+    "7.5 ft",
+    "10 ft",
+    "15 ft"
+   ],
+   "e": "El Apéndice B permite un talud de 1/2:1 en suelo Tipo A para una excavación con talud simple de 12 ft de profundidad o menos que esté abierta 24 horas o menos. 10 ft × 0.5 = 5 ft. El talud normal del Tipo A (3/4:1) daría 7.5 ft."
+  },
+  "FPM03": {
+   "q": "Se han colocado puntales bajo las cimbras de una losa elevada de concreto colado en sitio. Según las reglas de concreto de OSHA, ¿cuándo se debe inspeccionar el apuntalamiento ya colocado?",
+   "o": [
+    "Justo antes, durante y justo después del colado",
+    "Solo una vez, después de colar y dar acabado al concreto",
+    "Solo antes de colocarlo, comparándolo con los planos de cimbra",
+    "Una vez al día mientras los puntales sigan colocados"
+   ],
+   "e": "El apuntalamiento se debe revisar contra los planos de cimbra antes de colocarlo, y el apuntalamiento ya colocado también se debe inspeccionar inmediatamente antes, durante e inmediatamente después del colado. Si después de colocarlo se encuentra apuntalamiento dañado o debilitado, se debe reforzar de inmediato."
+  },
+  "FPM04": {
+   "q": "Un panel de muro de concreto tilt-up pesa 24,000 lb y se levantará con 4 insertos de izaje empotrados que comparten la carga por igual. Según OSHA, ¿cuál es la capacidad mínima que debe tener cada inserto?",
+   "o": [
+    "12,000 lb",
+    "24,000 lb",
+    "30,000 lb",
+    "6,000 lb"
+   ],
+   "e": "Cada inserto carga 24,000 ÷ 4 = 6,000 lb. Los insertos de izaje empotrados en elementos tilt-up deben soportar al menos 2 veces la carga máxima prevista, así que 6,000 × 2 = 12,000 lb. El factor de 4 veces es para otros elementos prefabricados, y el de 5 veces es para los herrajes de izaje."
+  },
+  "FPM05": {
+   "q": "Una grúa va a izar trabajadores en una plataforma de personal suspendida. Al radio y la configuración planeados, la tabla de carga da a la grúa una capacidad de 6,000 lb. La plataforma vacía pesa 1,150 lb, y el bloque del gancho, el cable de carga y los aparejos pesan 400 lb. ¿Cuánto pueden pesar como máximo, en conjunto, los trabajadores, las herramientas y los materiales?",
+   "o": [
+    "1,450 lb",
+    "1,850 lb",
+    "2,950 lb",
+    "4,450 lb"
+   ],
+   "e": "En una plataforma suspendida, la plataforma cargada más el gancho, el cable de carga y los aparejos no pueden pasar del 50% de la capacidad nominal: 6,000 × 0.50 = 3,000 lb. 3,000 − 1,150 − 400 = 1,450 lb para personas, herramientas y materiales."
+  },
+  "FPM06": {
+   "q": "Un montador de acero revisa los detalles de las bases de columnas de un edificio comercial nuevo. Según las reglas de montaje de acero de OSHA, ¿cuál es el número mínimo de varillas de anclaje (pernos de anclaje) por columna?",
+   "o": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "e": "La Subparte R exige que cada columna se ancle con al menos 4 varillas de anclaje. El conjunto también debe resistir una carga excéntrica de 300 lb aplicada a 18 pulg. de la cara de la columna. Cualquier reparación o cambio en campo de las varillas de anclaje necesita la aprobación del ingeniero estructural responsable del proyecto (engineer of record)."
+  },
+  "FPM07": {
+   "q": "Una estructura de acero de varios pisos tiene una altura de piso a piso de 14 ft. El diseño no da estabilidad adicional durante el montaje. Según OSHA, ¿hasta qué altura sobre el piso asegurado más alto puede llegar el atornillado o la soldadura sin terminar?",
+   "o": [
+    "48 ft",
+    "56 ft",
+    "42 ft",
+    "112 ft"
+   ],
+   "e": "El atornillado o la soldadura sin terminar no puede pasar de 4 pisos o 48 ft, lo que sea menor, sobre la cimentación o el piso asegurado más alto. Aquí, cuatro pisos = 4 × 14 = 56 ft, así que rige el límite de 48 ft."
+  },
+  "FPM08": {
+   "q": "Antes de empezar el montaje de acero estructural sobre zapatas y pilares de concreto, ¿qué debe entregar el contratista que controla la obra (controlling contractor) al montador de acero según OSHA?",
+   "o": [
+    "Aviso por escrito de que el concreto llegó al 75% de la resistencia de diseño",
+    "Aprobación verbal del técnico de campo del proveedor de concreto",
+    "Una copia del diseño de la mezcla con la resistencia de diseño a 28 días",
+    "Aviso por escrito de que el concreto ha curado por al menos 28 días"
+   ],
+   "e": "El contratista que controla la obra debe avisar por escrito al montador que el concreto de zapatas, pilares y muros ha llegado al 75% de su resistencia mínima de diseño a la compresión prevista (o a una resistencia suficiente para las cargas de montaje), según pruebas ASTM de muestras curadas en campo. El montador no puede empezar hasta tener ese aviso."
+  },
+  "FPM09": {
+   "q": "Se construirá una casa unifamiliar nueva en la zona de inundación AE de una comunidad que participa en el Programa Nacional de Seguro contra Inundaciones (NFIP). Según las reglas federales de llanuras de inundación, ¿qué parte de la casa debe estar a la elevación de inundación base (BFE) o por encima?",
+   "o": [
+    "El piso más bajo, incluido cualquier sótano",
+    "Solo la parte superior del piso terminado de la planta baja",
+    "La parte inferior del elemento estructural horizontal más bajo",
+    "La parte superior de la zapata de cimentación"
+   ],
+   "e": "En las Zonas A1-30, AE y AH, el piso más bajo de los edificios residenciales nuevos o con mejoras sustanciales, incluido el sótano, debe estar al nivel de inundación base o por encima. La referencia a la parte inferior del elemento horizontal más bajo se usa en las zonas V."
+  },
+  "FPM10": {
+   "q": "Se construirá una casa de playa en la zona costera de inundación VE. Según las reglas federales de llanuras de inundación, ¿qué tipo de cimentación cumple con los requisitos?",
+   "o": [
+    "Pilotes o columnas, con el elemento estructural más bajo a la BFE o por encima",
+    "Relleno estructural compactado que eleva la losa sobre el terreno por encima de la BFE",
+    "Un muro de arranque con espacio de acceso (crawlspace), respiraderos contra inundación y el piso a la BFE",
+    "Una losa y muros a prueba de agua (impermeabilización en seco) hasta la BFE"
+   ],
+   "e": "En las zonas V, el edificio debe estar elevado sobre pilotes o columnas para que la parte inferior del elemento estructural horizontal más bajo quede al nivel de inundación base o por encima, anclado contra flotación, colapso y movimiento lateral. Ahí no se puede usar relleno como soporte estructural. Un ingeniero profesional (PE) o arquitecto debe certificar el diseño."
+  },
+  "FPM11": {
+   "q": "El área debajo de una casa elevada en la zona de inundación VE se cerrará para estacionamiento con muros desprendibles (breakaway walls). Sin una certificación especial de un ingeniero o arquitecto, ¿qué resistencia de carga segura de diseño deben tener estos muros?",
+   "o": [
+    "No menos de 10 ni más de 20 psf",
+    "No menos de 20 ni más de 30 psf",
+    "Al menos 30 psf, para resistir el viento de diseño",
+    "No más de 5 psf, para que fallen pronto"
+   ],
+   "e": "Los muros desprendibles debajo del piso más bajo en las zonas V deben tener una resistencia de carga segura de diseño de 10 a 20 libras por pie cuadrado (psf). Los muros con más de 20 psf necesitan la certificación de un ingeniero profesional o arquitecto registrado. El espacio cerrado solo se puede usar para estacionamiento, acceso o almacenamiento."
+  },
+  "FPM12": {
+   "q": "Una casa elevada en la zona AE tiene un área cerrada de almacenamiento y estacionamiento de 28 ft × 36 ft debajo del piso más bajo. No se usan aberturas diseñadas por ingeniería. Cada respiradero contra inundación da 82 pulg. cuadradas de área libre neta. ¿Cuál es el número mínimo de respiraderos?",
+   "o": [
+    "13",
+    "12",
+    "7",
+    "25"
+   ],
+   "e": "Las aberturas no diseñadas por ingeniería necesitan al menos 1 pulg. cuadrada de área neta por cada pie cuadrado de área cerrada, con al menos dos aberturas y con su parte inferior a no más de 1 ft sobre el terreno. 28 × 36 = 1,008 pies cuadrados → 1,008 pulg. cuadradas. 1,008 ÷ 82 = 12.3, así que se redondea hacia arriba a 13 respiraderos."
+  },
+  "FPM13": {
+   "q": "Una cimentación tiene 12 pilas perforadas, cada una de 18 pulg. de diámetro y 10 ft de profundidad. Agregando 10% por desperdicio, ¿aproximadamente cuántas yardas cúbicas de concreto se deben pedir?",
+   "o": [
+    "8.6 yardas cúbicas",
+    "7.9 yardas cúbicas",
+    "11.0 yardas cúbicas",
+    "34.6 yardas cúbicas"
+   ],
+   "e": "Una pila: π × (0.75 ft)² × 10 ft = 17.67 pies cúbicos. Doce pilas = 212.1 pies cúbicos ÷ 27 = 7.85 yardas cúbicas. Con 10% de desperdicio: 7.85 × 1.10 = 8.6 yardas cúbicas. Si se usa 1.5 ft como radio, se obtiene la cifra de 34.6."
+  },
+  "FPM14": {
+   "q": "La tabla de carga de una grúa da 13,500 lb al radio planeado. La carga es una unidad de HVAC de 9,200 lb, la barra separadora y las eslingas pesan 650 lb, y el bloque del gancho pesa 480 lb. ¿Qué porcentaje de la capacidad de la tabla usa este izaje?",
+   "o": [
+    "76.5%",
+    "68.1%",
+    "73.0%",
+    "130.7%"
+   ],
+   "e": "Carga bruta = 9,200 + 650 + 480 = 10,330 lb. 10,330 ÷ 13,500 = 0.765, o 76.5%. Si se dejan fuera los aparejos y el bloque del gancho (68.1%), se subestima el izaje, lo cual importa cuando un plan de izaje tiene un límite de porcentaje de capacidad."
+  },
+  "FPR01": {
+   "q": "Una casa de un piso se diseña según el Código de Construcción de Florida 2023, Residencial. El muro exterior de carga pone 3,000 lb por pie lineal sobre su zapata corrida, y el suelo del sitio es una arena limosa (SM) sin informe de suelos, así que se usa el valor presunto de capacidad de carga. ¿Cuál es el ancho mínimo de la zapata que mantiene la presión de apoyo dentro de ese valor?",
+   "o": [
+    "18 in",
+    "12 in",
+    "24 in",
+    "30 in"
+   ],
+   "e": "La Tabla R401.4.1 del FBC 2023, Residencial da a las arenas limosas y arcillosas (SM, SC, SP, SW) un valor presunto de capacidad de carga de 2,000 psf. Ancho = 3,000 plf ÷ 2,000 psf = 1.5 ft = 18 in. Usar el valor de 1,500 psf de la arcilla daría 24 in, y el valor de 3,000 psf de la grava daría 12 in."
+  },
+  "FPR02": {
+   "q": "Según el Código de Construcción de Florida 2023, Residencial, ¿cuál es la profundidad mínima de una zapata exterior por debajo del nivel del terreno terminado en una casa unifamiliar?",
+   "o": [
+    "12 in",
+    "6 in",
+    "18 in",
+    "24 in"
+   ],
+   "e": "La sección R403.1.4 del FBC 2023, Residencial exige que las zapatas exteriores estén por lo menos 12 in por debajo del nivel del terreno terminado. Puede necesitarse más profundidad cuando el diseño o el suelo lo pidan, pero 12 in es el mínimo del código."
+  },
+  "FPR03": {
+   "q": "Un contratista de Florida va a pedir concreto premezclado para las zapatas y la losa interior de una casa nueva. Según el Código de Construcción de Florida 2023, Residencial, ¿cuál es la resistencia mínima especificada a la compresión a 28 días del concreto para cimentaciones y losas interiores?",
+   "o": [
+    "2,500 psi",
+    "3,000 psi",
+    "3,500 psi",
+    "4,000 psi"
+   ],
+   "e": "La Tabla R402.2 del FBC 2023, Residencial fija 2,500 psi para cimentaciones y losas interiores no expuestas a la intemperie. Los valores más altos (3,000 o 3,500 psi) se aplican al trabajo expuesto a la intemperie, como porches, escalones, losas de cochera abierta (carport) y pisos de garaje en condiciones de intemperie moderadas o severas."
+  },
+  "FPR04": {
+   "q": "Se construye una casa con estructura de madera acabada con estuco (sin chapa de mampostería) según el Código de Construcción de Florida 2023, Residencial. ¿Cuánto debe sobresalir el muro de cimentación por encima del nivel del terreno terminado?",
+   "o": [
+    "Por lo menos 6 in",
+    "Por lo menos 4 in",
+    "Por lo menos 8 in",
+    "Por lo menos 2 in"
+   ],
+   "e": "La sección R404.1.6 del FBC 2023, Residencial exige que la cimentación sobresalga por lo menos 6 in por encima del nivel del terreno terminado. La altura reducida de 4 in se aplica solo donde se usa chapa de mampostería (masonry veneer), así que no sirve para un muro acabado con estuco."
+  },
+  "FPR05": {
+   "q": "Se va a aplicar revoque de cemento exterior (estuco) directamente sobre un muro de bloques de concreto (CMU) de una casa en Florida, sin malla (lath). Según el Código de Construcción de Florida 2023, Residencial, ¿cuál es el número mínimo de capas?",
+   "o": [
+    "Dos capas",
+    "Una capa",
+    "Tres capas",
+    "Cuatro capas"
+   ],
+   "e": "La sección R703.7.2 del FBC 2023, Residencial exige por lo menos tres capas cuando el revoque de cemento va sobre cualquier malla aprobada por el código. Aplicado directamente sobre mampostería, concreto, ladrillo de arcilla, piedra o loseta, se exigen por lo menos dos capas, así que un muro de CMU sin malla necesita dos."
+  },
+  "FPR06": {
+   "q": "En una casa de estuco en Florida, la tira de goteo de la cimentación (weep screed) corre a lo largo de una entrada de autos (driveway) de concreto. Según el Código de Construcción de Florida 2023, Residencial, ¿cuál es la altura mínima de la tira de goteo por encima de esa superficie pavimentada?",
+   "o": [
+    "2 in",
+    "4 in",
+    "6 in",
+    "1 in"
+   ],
+   "e": "La sección R703.7.2.1 del FBC 2023, Residencial coloca la tira de goteo a la altura de la línea de la solera de cimentación (foundation plate line) o por debajo de ella. Debe estar por lo menos 4 in por encima de la tierra o por lo menos 2 in por encima de áreas pavimentadas. Junto a una entrada de autos se aplica el valor de 2 in para áreas pavimentadas."
+  },
+  "FPR07": {
+   "q": "Se va a instalar estuco sobre un revestimiento estructural (sheathing) de OSB en una casa nueva de Florida. Según el Código de Construcción de Florida 2023, Residencial, ¿qué barrera resistente al agua (WRB) se exige detrás del estuco (sin usar la excepción del código)?",
+   "o": [
+    "Dos capas separadas equivalentes a papel Grado D",
+    "Una capa de fieltro saturado de asfalto No. 15",
+    "Una capa de lámina de polietileno de 6 mil",
+    "Dos capas Grado D unidas como una sola lámina"
+   ],
+   "e": "La sección R703.7.3 del FBC 2023, Residencial exige, sobre revestimiento a base de madera, una barrera resistente al agua equivalente a dos capas de papel Grado D, y cada capa debe formar su propio plano continuo. La excepción permite una sola capa tipo Grado D de 60 minutos solo cuando va acompañada de una capa que no absorba agua o de un espacio de drenaje."
+  },
+  "FPR08": {
+   "q": "Una casa en Florida tiene un pequeño techo de porche con una pendiente de 1-1/2:12. Según el Código de Construcción de Florida 2023, Residencial, ¿cuál de estas cubiertas de techo está permitida con esa pendiente?",
+   "o": [
+    "Paneles metálicos de techo de junta alzada (standing seam)",
+    "Tejas asfálticas en tiras (strip shingles)",
+    "Tejas metálicas (metal roof shingles)",
+    "Paneles metálicos traslapados sin sellador en los traslapes"
+   ],
+   "e": "La sección R905.10.2 del FBC 2023, Residencial permite paneles metálicos de junta alzada hasta una pendiente de 1/4:12. Las tejas asfálticas necesitan por lo menos 2:12 (R905.2.2), las tejas metálicas por lo menos 3:12 (R905.4.2), y los paneles traslapados no soldados sin sellador por lo menos 3:12. Solo los paneles de junta alzada sirven con 1-1/2:12."
+  },
+  "FPR09": {
+   "q": "Un techador de Florida usará el segundo método de cubierta de techo sellada (sealed roof deck) del Código de Construcción de Florida 2023, Residencial: tiras de membrana autoadherible o cinta sobre las juntas de la cubierta, y luego una capa base (underlayment) aprobada sobre todo el techo. ¿Cuál es el ancho mínimo de esas tiras?",
+   "o": [
+    "3-3/4 in",
+    "2 in",
+    "6 in",
+    "12 in"
+   ],
+   "e": "El Método 2 de la sección R905.1.1.1 del FBC 2023, Residencial pide tiras de por lo menos 3-3/4 in de ancho de membrana ASTM D1970 o de cinta AAMA 711 Nivel 3 sobre todas las juntas del revestimiento. Después se instala la capa base aprobada sobre todo el techo."
+  },
+  "FPR10": {
+   "q": "Un retechado en Florida usa dos capas de fieltro ASTM D226 Tipo II como capa base (underlayment) (el tercer método del Código de Construcción de Florida 2023, Residencial). ¿A qué separación se deben colocar los clavos con arandela (cap nails)?",
+   "o": [
+    "12 in a centros en el campo y 6 in a centros en los traslapes",
+    "6 in a centros en el campo y 12 in a centros en los traslapes",
+    "24 in a centros en el campo y 12 in a centros en los traslapes",
+    "18 in a centros en el campo y 9 in a centros en los traslapes"
+   ],
+   "e": "El Método 3 de la sección R905.1.1.1 del FBC 2023, Residencial limita la separación de los sujetadores a 12 in a centros en el campo y 6 in a centros en los traslapes. Los sujetadores son clavos de vástago anillado o deformado con arandelas de por lo menos 1 in de diámetro, y se exigen arandelas metálicas donde Vult es de 170 mph o más."
+  },
+  "FPR11": {
+   "q": "Una casa de un piso en Florida, en una región de escombros arrastrados por el viento (windborne debris region) (Vult 150 mph, altura media del techo 15 ft), usará la excepción del código para contraventanas de paneles estructurales de madera sobre sus aberturas con vidrio. Según el Código de Construcción de Florida 2023, Residencial, ¿cuál es el espesor mínimo del panel?",
+   "o": [
+    "7/16 in",
+    "3/8 in",
+    "5/16 in",
+    "5/8 in"
+   ],
+   "e": "La sección R301.2.1.2 del FBC 2023, Residencial permite paneles estructurales de madera en lugar de protección probada en edificios con una altura media del techo de 33 ft o menos donde Vult es de 180 mph o menos. Los paneles deben tener por lo menos 7/16 in de espesor, con un claro de no más de 44 in entre las líneas de sujetadores."
+  },
+  "FPX01": {
+   "q": "Una plataforma de personal suspendida de una grúa tiene una capacidad nominal de 1,200 lb. Antes de usarla para izar trabajadores, se le debe hacer una prueba de carga según la norma de grúas de OSHA. ¿Qué carga de prueba y qué tiempo de sostenimiento se exigen?",
+   "o": [
+    "1,500 lb, sostenida durante 5 minutos",
+    "1,800 lb, sostenida durante 5 minutos",
+    "1,500 lb, sostenida durante 1 minuto",
+    "6,000 lb, sostenida durante 10 minutos"
+   ],
+   "e": "OSHA exige que la plataforma de personal se pruebe con el 125% de su capacidad nominal y que la carga se sostenga durante 5 minutos. 1,200 lb × 1.25 = 1,500 lb. La cifra de 5 veces (6,000 lb) es el requisito de diseño estructural de la plataforma para su carga máxima prevista, no la prueba de carga."
+  },
+  "FPX02": {
+   "q": "Una sección de losa de piso postensada que pesa 180,000 lb se va a subir a su lugar por el método de losas izadas (lift-slab). Según las reglas de concreto y mampostería de OSHA, ¿qué carga total mínima debe poder soportar el equipo de gatos?",
+   "o": [
+    "450,000 lb",
+    "360,000 lb",
+    "900,000 lb",
+    "270,000 lb"
+   ],
+   "e": "En el trabajo de losas izadas, OSHA exige que el equipo de gatos pueda soportar por lo menos 2-1/2 veces la carga que se levanta. 180,000 lb × 2.5 = 450,000 lb. Las otras respuestas usan factores de 2, 5 y 1.5."
+  },
+  "FPX03": {
+   "q": "Una grúa hidráulica montada en camión se instala junto a un edificio, y su contrapeso giratorio podría golpear a un trabajador o atraparlo contra el muro. Según la norma de grúas de OSHA, ¿cómo se debe controlar normalmente esta área de peligro del radio de giro?",
+   "o": [
+    "Delimitarla con líneas de advertencia, líneas de control o barandas",
+    "Asignar a un señalero para que esté dentro del área de giro durante los izajes",
+    "Impedir que la grúa gire más de 90 grados durante el turno",
+    "Atar una cuerda guía al contrapeso para que un trabajador lo guíe"
+   ],
+   "e": "OSHA exige que los empleados reciban capacitación sobre el peligro del radio de giro y que el área se delimite con líneas de control, líneas de advertencia, barandas o barreras similares. Solo se pueden usar letreros o marcas donde esas barreras no sean factibles. Además, el operador no puede girar mientras haya alguien en el área hasta que una comunicación acordada de antemano confirme que la persona ya salió."
+  },
+  "FPX04": {
+   "q": "En la Zona de Huracanes de Alta Velocidad (HVHZ), un muro exterior recto de mampostería de concreto de 70 ft corre entre dos columnas de amarre de esquina. El muro no tiene aberturas ni extremos libres. Según el Código de Construcción de Florida 2023, Edificación, ¿cuál es el número mínimo de columnas de amarre intermedias que se necesitan entre las esquinas?",
+   "o": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "e": "La sección 2121.2.2 del FBC 2023, Edificación (HVHZ) exige columnas de amarre de concreto en las esquinas y a no más de 16 ft a centros. 70 ft ÷ 16 ft = 4.375, así que se necesitan 5 espacios, lo que requiere 4 columnas intermedias (separación de 14 ft). Con tres columnas intermedias quedarían espacios de 17.5 ft, que están demasiado separados."
+  },
+  "FPX05": {
+   "q": "Una cuadrilla instala tejas asfálticas en tiras (strip shingles) en una casa de Florida, y las instrucciones del fabricante no piden más sujetadores que el mínimo del código. Según el Código de Construcción de Florida 2023, Residencial, ¿qué clavado cumple con el mínimo?",
+   "o": [
+    "4 clavos por tira, vástago calibre 12, cabeza de 3/8 in",
+    "3 clavos por tira, vástago calibre 12, cabeza de 3/8 in",
+    "4 clavos por tira, vástago calibre 14, cabeza de 5/16 in",
+    "2 clavos por tira, vástago calibre 11, cabeza de 7/16 in"
+   ],
+   "e": "La sección R905.2.6 exige por lo menos cuatro sujetadores por teja en tira (dos por teja individual), o más cuando el fabricante lo pida. La sección R905.2.5 exige clavos resistentes a la corrosión con vástago de por lo menos calibre 12 (0.105 in) y cabeza de 3/8 in, que penetren por lo menos 3/4 in en el revestimiento (sheathing) o lo atraviesen. Un vástago calibre 14 es más delgado de lo permitido."
+  },
+  "FPX06": {
+   "q": "Un muro de cimentación de mampostería de concreto encierra un cuarto de almacenamiento bajo el nivel del terreno en una casa construida según el Código de Construcción de Florida 2023, Residencial. Las condiciones de agua en el suelo son normales, y el exterior del muro llevará una capa bituminosa de protección contra la humedad (dampproofing). ¿Cuál es el espesor mínimo de repello (parging) de cemento portland que se exige sobre el bloque antes de la capa?",
+   "o": [
+    "3/8 in",
+    "1/4 in",
+    "1/8 in",
+    "1/2 in"
+   ],
+   "e": "La sección R406.1 exige que los muros de cimentación bajo el nivel del terreno que encierran espacio interior tengan protección contra la humedad hasta el nivel del terreno terminado. En muros de mampostería, primero se aplica por lo menos 3/8 in de repello de cemento portland y luego un material de protección contra la humedad, como una capa bituminosa. Donde hay agua subterránea alta o condiciones severas de agua en el suelo, la sección R406.2 exige impermeabilización (waterproofing) en su lugar."
+  },
+  "FPX07": {
+   "q": "Un retechado comercial en Florida incluye una cubierta de techo de concreto aislante liviano. Según el Código de Construcción de Florida 2023, Edificación, ¿con cuánta anticipación debe avisar el titular del permiso al funcionario de construcción antes de colar la cubierta?",
+   "o": [
+    "48 horas",
+    "24 horas",
+    "72 horas",
+    "7 días"
+   ],
+   "e": "La sección 1917.2 del FBC 2023, Edificación exige que el titular del permiso avise al funcionario de construcción 48 horas antes de colar una cubierta de techo de concreto aislante liviano. La misma sección exige la aprobación del producto y un aplicador aprobado por el fabricante de la cubierta."
+  },
+  "FPX08": {
+   "q": "Un corte de muro de un pequeño edificio comercial muestra revestimiento exterior (siding) de madera sin tratar sobre una estructura sin tratar (que no es de una especie naturalmente durable). La parte inferior del revestimiento está a 4 in sobre el suelo terminado de un lado y a 3 in sobre un patio de concreto del otro lado. Según el Código de Construcción de Florida 2023, Edificación, ¿qué es correcto?",
+   "o": [
+    "Solo el lado del suelo no cumple; necesita por lo menos 6 in",
+    "Ambos lugares cumplen con las distancias mínimas",
+    "Solo el lado del patio no cumple; necesita por lo menos 4 in",
+    "Ambos lugares no cumplen; cada uno necesita por lo menos 8 in"
+   ],
+   "e": "La sección 2304.12.1.5 del FBC 2023, Edificación exige que el revestimiento exterior de madera esté por lo menos 6 in sobre la tierra y por lo menos 2 in sobre escalones, porches y patios de concreto expuestos, a menos que se use madera naturalmente durable o tratada con preservativo. La distancia de 4 in sobre el suelo es muy poca, mientras que 3 in sobre el patio es suficiente."
+  },
+  "FPS01": {
+   "q": "Durante la renovación de una escuela, una cuadrilla va a quitar aislamiento térmico que contiene asbesto de las tuberías de calefacción en el cuarto de calderas. Según la norma de asbesto para la construcción de OSHA, ¿cómo se clasifica este trabajo?",
+   "o": [
+    "Trabajo con asbesto Clase I",
+    "Trabajo con asbesto Clase II",
+    "Trabajo con asbesto Clase III",
+    "Trabajo con asbesto Clase IV"
+   ],
+   "e": "La 29 CFR 1926.1101(b) coloca en la Clase I la remoción de aislamiento térmico de sistemas (TSI) y de material de superficie que contiene asbesto (ACM). La Clase II es la remoción de otro ACM, como losetas de piso o techado; la Clase III es el trabajo de reparación y mantenimiento que altera el ACM, y la Clase IV es el contacto de limpieza y custodia sin alterarlo."
+  },
+  "FPS02": {
+   "q": "Un contratista de remoción de asbesto revisa muestras de aire de corta duración tomadas durante el trabajo con asbesto. Además del límite de 8 horas, OSHA fija un límite de excursión. ¿Cuál es?",
+   "o": [
+    "1.0 f/cc promediado en 30 minutos",
+    "0.1 f/cc promediado en 30 minutos",
+    "1.0 f/cc promediado en 15 minutos",
+    "0.5 f/cc promediado en 60 minutos"
+   ],
+   "e": "La 29 CFR 1926.1101(c)(2) limita la exposición de corta duración a 1.0 fibra por centímetro cúbico, promediada en un período de muestreo de 30 minutos. La cifra de 0.1 f/cc es el promedio ponderado en el tiempo de 8 horas, que es aparte, en (c)(1)."
+  },
+  "FPS03": {
+   "q": "Los pintores de un trabajo de repintado de un puente están expuestos a plomo en el aire a nivel de acción o por encima. Según la norma de plomo para la construcción de OSHA, ¿en qué momento debe el empleador incluir a estos trabajadores en el programa completo de vigilancia médica?",
+   "o": [
+    "Exposición en más de 30 días en cualquier período de 12 meses consecutivos",
+    "Exposición en más de 10 días en cualquier período de 6 meses consecutivos",
+    "Solo después de que el nivel de plomo en sangre de un trabajador llegue a 40 µg/dl",
+    "Solo cuando la exposición supere el PEL en 60 días de un año"
+   ],
+   "e": "La 29 CFR 1926.62(j)(1)(ii) exige un programa completo de vigilancia médica para los trabajadores expuestos a nivel de acción o por encima durante más de 30 días en cualquier período de 12 meses consecutivos. Los trabajadores expuestos a nivel de acción o por encima en cualquier día aislado igual reciben el muestreo inicial de sangre según (j)(1)(i)."
+  },
+  "FPS04": {
+   "q": "Un trabajador de un proyecto de remoción de plomo tiene una prueba de sangre periódica y una prueba de seguimiento que muestran 52 µg/dl de plomo. ¿Qué exige la norma de plomo para la construcción de OSHA?",
+   "o": [
+    "Retirarlo de la exposición hasta que dos pruebas seguidas den menos de 40 µg/dl",
+    "Mantener al trabajador en el trabajo y repetir la prueba de sangre en seis meses",
+    "Retirar al trabajador hasta que una sola prueba dé menos de 50 µg/dl",
+    "Darle un respirador y mantener al trabajador en la misma tarea con plomo"
+   ],
+   "e": "Según la 29 CFR 1926.62(k)(1)(i), un trabajador cuyas pruebas de sangre periódica y de seguimiento estén en 50 µg/dl o más debe ser retirado de la exposición. Según (k)(1)(iii)(A)(1), el trabajador puede regresar cuando dos pruebas de sangre consecutivas den menos de 40 µg/dl."
+  },
+  "FPS05": {
+   "q": "Dentro de un estacionamiento cerrado, un albañil corta bloques de concreto (CMU) con una sierra eléctrica de mano que tiene un suministro de agua integrado al disco. El corte toma unas 3 horas del turno. Según la Tabla 1 de la norma de sílice para la construcción de OSHA, ¿qué protección respiratoria se requiere?",
+   "o": [
+    "Un respirador con un factor de protección asignado de al menos 10",
+    "Ningún respirador, porque la tarea dura 4 horas o menos por turno",
+    "Un respirador con un factor de protección asignado de al menos 25",
+    "Ningún respirador, porque la sierra usa agua para controlar el polvo"
+   ],
+   "e": "La Tabla 1 de la 29 CFR 1926.1153 permite usar una sierra de mano con agua al aire libre hasta 4 horas por turno sin respirador. En interiores o en un área cerrada, la misma tarea necesita un respirador con un factor de protección asignado (APF) de 10, sin importar cuánto dure. Un estacionamiento cuenta como área cerrada, así que se aplica el APF 10."
+  },
+  "FPS06": {
+   "q": "Un superintendente necesita saber qué guantes y respirador requiere un sellador nuevo. Según la norma de Comunicación de Peligros de OSHA (que la 29 CFR 1926.59 aplica a la construcción), ¿qué sección de la hoja de datos de seguridad (SDS) de 16 secciones cubre esto?",
+   "o": [
+    "Sección 8, Controles de exposición/EPP",
+    "Sección 7, Manejo y almacenamiento",
+    "Sección 2, Identificación de peligros",
+    "Sección 11, Información toxicológica"
+   ],
+   "e": "La 29 CFR 1910.1200(g)(2) fija un orden de 16 secciones para la SDS. La Sección 8 cubre los controles de exposición y la protección personal, y ahí se indica el equipo de protección personal (EPP), como guantes y respiradores. La Sección 7 cubre el manejo y almacenamiento, y la Sección 2 identifica los peligros."
+  },
+  "FPS07": {
+   "q": "Una cuadrilla de pisos usa unos 12 galones de solvente adhesivo inflamable en un área de un edificio en construcción. Según OSHA, ¿qué extintor adicional se debe proporcionar para esta área?",
+   "o": [
+    "Uno con clasificación de al menos 10B, a no más de 50 ft",
+    "Uno con clasificación de al menos 2A, a no más de 100 ft",
+    "Uno con clasificación de al menos 10B, a no más de 100 ft",
+    "Uno con clasificación de al menos 2A, a no más de 25 ft"
+   ],
+   "e": "La 29 CFR 1926.150(c)(1)(vi) exige un extintor con clasificación no menor de 10B a no más de 50 ft dondequiera que se usen más de 5 galones de líquidos inflamables o combustibles (o 5 libras de gas inflamable). Las reglas de un extintor 2A por cada 3,000 pies cuadrados y de 100 ft de recorrido son el requisito general del edificio, no este."
+  },
+  "FPS08": {
+   "q": "En lugar de GFCI, un contratista eléctrico usa un programa asegurado de conductores de puesta a tierra del equipo para sus extensiones y herramientas. ¿Cada cuánto tiempo, como máximo, se deben probar las extensiones que están expuestas a daños?",
+   "o": [
+    "Al menos cada 3 meses",
+    "Al menos cada 6 meses",
+    "Al menos cada 12 meses",
+    "Solo antes del primer uso"
+   ],
+   "e": "Según la 29 CFR 1926.404(b)(1)(iii)(E), las pruebas de continuidad y de terminales se hacen antes del primer uso, después de reparaciones, después de un incidente que pudo haber causado daño y a intervalos que no pasen de 3 meses. Solo los juegos de cables fijos y los tomacorrientes no expuestos a daños pueden esperar 6 meses."
+  },
+  "FPS09": {
+   "q": "Un contratista de soldadura guarda cilindros de repuesto de oxígeno y de acetileno en el mismo patio. Si no se construye una barrera contra incendios entre ellos, ¿a qué distancia deben mantenerse?",
+   "o": [
+    "Al menos 20 ft",
+    "Al menos 10 ft",
+    "Al menos 25 ft",
+    "Al menos 50 ft"
+   ],
+   "e": "La 29 CFR 1926.350(a)(10) exige que los cilindros de oxígeno almacenados estén al menos a 20 ft de los cilindros de gas combustible, como el acetileno. La alternativa es una barrera no combustible de al menos 5 ft de altura con una clasificación de resistencia al fuego de al menos media hora."
+  },
+  "FPS10": {
+   "q": "Se construye una escalera fija temporal de madera para llegar a un entrepiso durante la construcción. Según OSHA, ¿a partir de qué tamaño debe la escalera tener al menos un pasamanos y una baranda de escalera en cada lado sin protección?",
+   "o": [
+    "4 o más contrahuellas, o una altura de más de 30 pulgadas, lo que sea menor",
+    "3 o más contrahuellas, o una altura de más de 24 pulgadas, lo que sea menor",
+    "5 o más contrahuellas, o una altura de más de 36 pulgadas, lo que sea menor",
+    "4 o más contrahuellas, o una altura de más de 48 pulgadas, lo que sea menor"
+   ],
+   "e": "La 29 CFR 1926.1052(c)(1) exige al menos un pasamanos y una baranda de escalera a lo largo de cada lado o borde sin protección cuando una escalera fija tiene cuatro o más contrahuellas o sube más de 30 pulgadas, lo que sea menor. Como referencia, la 1926.1051(a) exige una escalera fija o de mano dondequiera que haya un desnivel de 19 pulgadas o más en un punto de acceso del personal."
+  },
+  "FPS11": {
+   "q": "Un electricista trabaja desde la canastilla de una plataforma elevadora de pluma articulada. ¿Qué práctica es correcta según las reglas de OSHA para elevadores aéreos?",
+   "o": [
+    "Usar una cuerda de seguridad (lanyard) sujeta a la pluma o a la canastilla",
+    "Amarrarse a una columna de acero cercana para alcanzar más lejos",
+    "Pararse en el travesaño intermedio de la canastilla para alcanzar el techo",
+    "Mover el camión mientras la pluma está levantada"
+   ],
+   "e": "La 29 CFR 1926.453(b)(2)(v) exige una cuerda de seguridad sujeta a la pluma o a la canastilla, y (b)(2)(iii) prohíbe amarrarse a una estructura adyacente. Según (b)(2)(iv), los trabajadores deben pararse en el piso de la canastilla, no en las barandas, y (b)(2)(viii) prohíbe mover el camión con la pluma levantada y trabajadores en la canastilla, a menos que el equipo esté diseñado para eso."
+  },
+  "FPS12": {
+   "q": "Un contratista va a demoler un edificio comercial viejo de dos pisos. Según la Subparte T de OSHA, ¿qué debe hacerse antes de que los empleados empiecen el trabajo de demolición?",
+   "o": [
+    "Que una persona competente lo inspeccione por riesgo de colapso, por escrito",
+    "Que un ingeniero registrado selle un plan de demolición y lo presente a OSHA",
+    "Que el funcionario de construcción inspeccione la estructura y emita un permiso de demolición",
+    "Que el dueño certifique que se quitaron todos los materiales peligrosos"
+   ],
+   "e": "La 29 CFR 1926.850(a) exige que, antes de empezar la demolición, una persona competente haga un estudio de ingeniería de la estructura, los pisos y los muros, y de las estructuras adyacentes, para evaluar la posibilidad de un colapso no planeado. El empleador debe tener constancia por escrito de que se hizo el estudio. OSHA no exige para este paso un plan sellado por un ingeniero ni presentarlo a OSHA."
+  },
+  "FPS13": {
+   "q": "Durante la entrada a un pozo de registro que es un espacio confinado que requiere permiso en una obra, un trabajador que entró se desploma. El vigilante (attendant) es la única persona afuera y el programa no permite que el vigilante entre. ¿Qué debe hacer el vigilante?",
+   "o": [
+    "Quedarse afuera, pedir rescate y usar el rescate sin entrada si está planeado",
+    "Entrar al espacio de inmediato y sacar al trabajador al aire fresco",
+    "Dejar la abertura e ir a buscar al supervisor de entrada a la oficina de la obra",
+    "Bajar a un segundo trabajador al espacio para ayudar al que entró"
+   ],
+   "e": "La 29 CFR 1926.1209(d) mantiene al vigilante fuera del espacio hasta que lo releven, y permite la entrada de rescate solo si el programa lo permite y el vigilante está capacitado y equipado. Según (g) e (i), el vigilante llama a los servicios de rescate y hace el rescate sin entrada como lo indique el procedimiento del empleador."
+  },
+  "FPS14": {
+   "q": "Una grúa va a levantar armaduras (trusses) cerca de una línea eléctrica aérea de transmisión que, según confirma la compañía de electricidad, está energizada a 138 kV. El empleador usa la opción de distancias de la Tabla A. ¿Qué distancia mínima deben mantener la grúa, el cable de carga y la carga respecto a la línea?",
+   "o": [
+    "15 ft",
+    "10 ft",
+    "20 ft",
+    "25 ft"
+   ],
+   "e": "La Tabla A de la 29 CFR 1926.1408 fija 15 ft para líneas de más de 50 kV hasta 200 kV, así que una línea de 138 kV necesita 15 ft. Hasta 50 kV se necesitan 10 ft, y de más de 200 a 350 kV se necesitan 20 ft. Según (b), el empleador también debe hacer una reunión de planificación y colocar una línea de advertencia o barricada a esa distancia."
+  },
+  "FPB07": {
+   "q": "Un plano de nivelación de un edificio comercial (sin cunetas (swales), drenes ni obstrucciones en ese lado, y sin que aplique la excepción del código que reduce la pendiente por clima o suelo) muestra el terreno terminado junto al muro de cimentación en la elevación 101.00 ft y el terreno terminado a 10 ft del muro en 100.65 ft. Según el Código de Construcción de Florida 2023, Edificación, ¿cuál es la elevación más alta permitida en el punto a 10 ft?",
+   "o": [
+    "100.50 ft",
+    "100.80 ft",
+    "100.90 ft",
+    "100.00 ft"
+   ],
+   "e": "La sección 1804.4 del FBC 2023, Edificación exige que el terreno junto a la cimentación tenga una pendiente hacia afuera de por lo menos 1 vertical en 20 horizontal (5%) en por lo menos 10 ft. La caída exigida es 10 ft × 0.05 = 0.50 ft, así que el terreno a 10 ft debe estar en 101.00 − 0.50 = 100.50 ft o más abajo. Los 100.65 ft del plano dan solo 0.35 ft de caída. (La cifra de 100.80 ft saldría de la excepción del 2%, que se aplica solo donde las condiciones de clima o de suelo lo justifican.)"
+  },
+  "FPB12": {
+   "q": "Un corte de muro de un edificio comercial con espacio de acceso bajo el piso (crawl space) muestra la parte inferior de las viguetas de madera del piso a 16 pulgadas sobre el suelo expuesto y la parte inferior de las vigas maestras (girders) de madera a 14 pulgadas sobre el suelo expuesto. Según el Código de Construcción de Florida 2023, Edificación, ¿qué miembros deben ser de madera naturalmente durable o tratada con preservativo?",
+   "o": [
+    "Solo las viguetas",
+    "Solo las vigas maestras",
+    "Tanto las viguetas como las vigas maestras",
+    "Ninguno, porque ambos quedan a más de 12 pulgadas"
+   ],
+   "e": "La sección 2304.12.1.1 del FBC 2023, Edificación exige madera naturalmente durable o tratada con preservativo para las viguetas a menos de 18 in, y para las vigas maestras a menos de 12 in, del suelo expuesto en un espacio de acceso bajo el piso. Las viguetas a 16 in están a menos de 18 in, así que lo necesitan. Las vigas maestras a 14 in están a más de 12 in, así que no lo necesitan."
+  },
+  "FPB15": {
+   "q": "Un corte de muro de un edificio comercial con acabado de estuco muestra la tira de goteo (weep screed) a 3 pulgadas sobre el suelo terminado de un lado y a 1-1/2 pulgadas sobre un patio de concreto del otro lado. Según el Código de Construcción de Florida 2023, Edificación, ¿cuál es el resultado?",
+   "o": [
+    "Ambos lugares no cumplen con las distancias mínimas",
+    "Solo el lado del suelo no cumple con la distancia mínima",
+    "Solo el lado del patio no cumple con la distancia mínima",
+    "Ambos lugares cumplen con las distancias mínimas"
+   ],
+   "e": "La sección 2512.1.2 del FBC 2023, Edificación exige que la tira de goteo esté por lo menos 4 in sobre la tierra y por lo menos 2 in sobre áreas pavimentadas. Con 3 in sobre el suelo y 1-1/2 in sobre el patio, ambos lugares quedan cortos, y hay que subir la tira de goteo o bajar el terreno."
+  },
+  "FPG01": {
+   "q": "El plano del sitio de un edificio de oficinas nuevo en Florida muestra una rampa exterior con una elevación total de 24 pulgadas. Según las Normas ADA de 2010, ¿cuál es el recorrido horizontal más corto que puede tener la rampa, sin contar los descansos?",
+   "o": [
+    "24 ft",
+    "40 ft",
+    "16 ft",
+    "20 ft"
+   ],
+   "e": "La sección 405.2 limita la pendiente de recorrido de una rampa a 1:12, así que cada pulgada de elevación necesita por lo menos 12 pulgadas de recorrido. 24 in × 12 = 288 in = 24 ft. El Código de Construcción de Florida, Accesibilidad (2023) se basa en las Normas ADA de 2010, con adiciones de Florida."
+  },
+  "FPG02": {
+   "q": "Una rampa de entrada accesible de un edificio comercial debe subir un total de 45 pulgadas con una pendiente de 1:12. Según las Normas ADA de 2010, ¿cómo se debe distribuir la rampa?",
+   "o": [
+    "Dos tramos, con un descanso intermedio de por lo menos 60 in de largo",
+    "Un solo tramo continuo sin descanso intermedio",
+    "Dos tramos, con un descanso intermedio de por lo menos 36 in de largo",
+    "Tres tramos, con descansos de por lo menos 48 in de largo"
+   ],
+   "e": "La sección 405.6 limita la elevación de cualquier tramo de rampa a 30 in, así que 45 in necesitan por lo menos 2 tramos (45 ÷ 30 = 1.5, se redondea hacia arriba). La sección 405.7.3 exige descansos con un largo libre de por lo menos 60 in, y la 405.8 exige pasamanos en los tramos que suben más de 6 in. El Código de Construcción de Florida, Accesibilidad (2023) se basa en las Normas ADA de 2010, con adiciones de Florida."
+  },
+  "FPG03": {
+   "q": "El plano del sitio de un proyecto comercial nuevo muestra un estacionamiento descubierto con 80 espacios en total. Según las Normas ADA de 2010, ¿cuál es el número mínimo de espacios accesibles y cuántos de ellos deben ser espacios para camioneta (van)?",
+   "o": [
+    "4 espacios accesibles, por lo menos 1 de ellos para camioneta",
+    "3 espacios accesibles, por lo menos 1 de ellos para camioneta",
+    "4 espacios accesibles, por lo menos 2 de ellos para camioneta",
+    "2 espacios accesibles, por lo menos 1 de ellos para camioneta"
+   ],
+   "e": "La Tabla 208.2 exige 4 espacios accesibles para un estacionamiento de 76 a 100 espacios en total. La sección 208.2.4 exige un espacio para camioneta por cada seis (o fracción de seis) espacios accesibles, así que 4 espacios necesitan 1 espacio para camioneta. El Código de Construcción de Florida, Accesibilidad (2023) se basa en las Normas ADA de 2010, con adiciones de Florida."
+  },
+  "FPG04": {
+   "q": "El plano del sitio de una tienda nueva en Florida muestra los espacios de estacionamiento accesibles. Según los Estatutos de Florida, s. 553.5041, ¿cuál es el tamaño mínimo de cada espacio accesible y de su pasillo de acceso?",
+   "o": [
+    "Espacio de 12 ft de ancho con un pasillo de acceso de 5 ft de ancho",
+    "Espacio de 8 ft de ancho con un pasillo de acceso de 5 ft de ancho",
+    "Espacio de 11 ft de ancho con un pasillo de acceso de 5 ft de ancho",
+    "Espacio de 8 ft de ancho con un pasillo de acceso de 8 ft de ancho"
+   ],
+   "e": "Los Estatutos de Florida, s. 553.5041(5)(c)1 exigen que cada espacio de estacionamiento accesible tenga por lo menos 12 ft de ancho, con un pasillo de acceso de por lo menos 5 ft de ancho. Eso es más estricto que las Normas ADA de 2010 (502.2), que permiten un espacio para auto de 8 ft con un pasillo de 5 ft, o un espacio para camioneta de 11 ft (o de 8 ft con un pasillo de 8 ft). En proyectos de Florida, use la regla de Florida."
+  },
+  "FPG05": {
+   "q": "Un inspector de la lista de pendientes (punch list) revisa una puerta abatible en una ruta accesible de un edificio comercial nuevo. Según las Normas ADA de 2010, ¿qué abertura libre mínima se exige y cómo se mide?",
+   "o": [
+    "32 in, de la cara de la puerta al tope opuesto, con la puerta abierta a 90 grados",
+    "32 in, medida como el ancho de la hoja de la puerta",
+    "36 in, de la cara de la puerta al tope opuesto, con la puerta abierta a 90 grados",
+    "30 in, entre las dos jambas, con la puerta quitada"
+   ],
+   "e": "La sección 404.2.3 exige una abertura libre de por lo menos 32 in. En una puerta abatible se mide con la puerta abierta a 90 grados, desde la cara de la puerta hasta el tope del otro lado, así que una hoja de 32 in no es suficiente. El ancho libre de 36 in se aplica solo a aberturas de más de 24 in de profundidad. El Código de Construcción de Florida, Accesibilidad (2023) se basa en las Normas ADA de 2010, con adiciones de Florida."
+  },
+  "FPG06": {
+   "q": "Un plano de instalaciones hidráulicas (rough-in de plomería) para un baño accesible de un solo usuario coloca el eje del inodoro a 15 pulgadas del muro lateral. Según las Normas ADA de 2010 (para silla de ruedas, no ambulatorio), ¿qué rango se exige?",
+   "o": [
+    "De 16 a 18 in del muro lateral",
+    "De 17 a 19 in del muro lateral",
+    "De 15 a 17 in del muro lateral",
+    "De 18 a 20 in del muro lateral"
+   ],
+   "e": "La sección 604.2 coloca el eje del inodoro a un mínimo de 16 in y un máximo de 18 in del muro lateral o de la mampara, así que 15 in no cumple y hay que mover la preparación (rough-in). El rango de 17 a 19 in se aplica solo a los compartimientos ambulatorios (604.8.2). El Código de Construcción de Florida, Accesibilidad (2023) se basa en las Normas ADA de 2010, con adiciones de Florida."
+  },
+  "FPG07": {
+   "q": "En un plano de planta dibujado a 1/4\" = 1'-0\", un muro que no está acotado mide 6-3/8 pulgadas con un escalímetro de arquitecto. ¿Cuál es el largo real del muro?",
+   "o": [
+    "25'-6\"",
+    "51'-0\"",
+    "12'-9\"",
+    "25'-3\""
+   ],
+   "e": "A 1/4\" = 1'-0\", cada pulgada en el papel equivale a 4 ft. 6.375 in × 4 = 25.5 ft = 25'-6\". 51'-0\" sería la respuesta a escala de 1/8\" y 12'-9\" la respuesta a escala de 1/2\"."
+  },
+  "FPG08": {
+   "q": "Una cadena de cotas en un plano de cimentación tiene una cota total de 48'-0\". Los segmentos dicen 12'-6\", 15'-9\", un segmento faltante y 8'-4\". ¿Cuál es la cota faltante?",
+   "o": [
+    "11'-5\"",
+    "11'-7\"",
+    "12'-5\"",
+    "10'-5\""
+   ],
+   "e": "Sume los segmentos conocidos: 12'-6\" + 15'-9\" + 8'-4\" = 36'-7\". Réstelos de la cota total: 48'-0\" − 36'-7\" = 11'-5\". Antes de trazar, siempre compruebe que los segmentos sumen la cota total."
+  },
+  "FPG09": {
+   "q": "Los planos de estructura del techo piden una pendiente de 6:12. ¿Cuál es la pendiente del techo expresada como ángulo desde la horizontal, redondeada a la décima de grado más cercana?",
+   "o": [
+    "26.6°",
+    "30.0°",
+    "50.0°",
+    "63.4°"
+   ],
+   "e": "Una pendiente de 6:12 sube 6 in por cada 12 in de recorrido. El ángulo es arctan(6 ÷ 12) = arctan(0.5) = 26.6°. Como porcentaje, la pendiente es 50%, que no es lo mismo que 50 grados; 63.4° es el ángulo medido desde la vertical."
+  },
+  "FPG10": {
+   "q": "Un plano de nivelación muestra una elevación puntual de 102.50 ft en la entrada del edificio y de 98.75 ft en la guarnición (curb), a 75 ft de distancia a lo largo de una banqueta recta. ¿Cuál es la pendiente promedio de recorrido de la banqueta, en porcentaje?",
+   "o": [
+    "5.0%",
+    "3.75%",
+    "2.0%",
+    "20.0%"
+   ],
+   "e": "Diferencia de elevación = 102.50 − 98.75 = 3.75 ft. Pendiente en porcentaje = 3.75 ÷ 75 × 100 = 5.0%, que es 1:20. Como referencia, la sección 403.3 de las Normas ADA de 2010 trata como rampa una superficie para caminar con pendiente mayor de 1:20."
+  },
+  "FPG11": {
+   "q": "En la hoja A-201 de planos arquitectónicos de planta, una burbuja de referencia de detalle (callout) muestra \"5\" arriba de la línea y \"A-501\" debajo de la línea. ¿Qué le indica al lector?",
+   "o": [
+    "El detalle 5 está dibujado en la hoja A-501",
+    "Lo muestra la hoja 5 de la serie A-501",
+    "El detalle 501 está dibujado en la hoja A-5",
+    "El detalle 5 está dibujado en esta hoja, A-201"
+   ],
+   "e": "En una referencia estándar, el número de arriba identifica el detalle y el de abajo identifica la hoja donde está dibujado. Así que el lector va a la hoja A-501 y busca el detalle 5. El prefijo A indica una hoja arquitectónica (S estructural, M mecánica, P plomería, E eléctrica)."
+  },
+  "FPR12": {
+   "q": "Un plano de casa según el Código de Construcción de Florida 2023, Residencial muestra una escalera recta con una elevación total de 9 ft 4 in de piso terminado a piso terminado. Todas las contrahuellas serán iguales. ¿Cuál es el menor número de contrahuellas que cumple con la altura máxima de contrahuella del código?",
+   "o": [
+    "15",
+    "14",
+    "16",
+    "13"
+   ],
+   "e": "La sección R311.7.5.1 del FBC 2023, Residencial limita las contrahuellas a 7-3/4 in. Elevación total = 112 in; 112 ÷ 7.75 = 14.45, así que se redondea hacia arriba a 15 contrahuellas. Cada contrahuella queda entonces en 112 ÷ 15 ≈ 7.47 in, que está dentro del límite; con 14 contrahuellas serían 8 in cada una."
+  },
+  "FPR13": {
+   "q": "Durante la revisión de planos de una casa en Florida diseñada según el Código de Construcción de Florida 2023, Residencial, un corte muestra una viga descolgada sobre la escalera con solo 6 ft 6 in de altura libre, medida verticalmente desde la línea inclinada de las narices de los escalones (nosings). ¿Cuánto debe aumentarse, como mínimo, esa altura libre para cumplir?",
+   "o": [
+    "2 in",
+    "4 in",
+    "6 in",
+    "10 in"
+   ],
+   "e": "La sección R311.7.2 del FBC 2023, Residencial exige una altura libre en escaleras de por lo menos 6 ft 8 in (80 in), medida verticalmente desde la línea de las narices o desde la superficie del descanso. El plano muestra 78 in, así que le faltan 80 − 78 = 2 in."
+  },
+  "FPR14": {
+   "q": "Una recámara del segundo piso de una casa en Florida tiene una ventana abatible (casement) como su abertura de escape y rescate de emergencia. La tabla de ventanas muestra una abertura libre neta de 22 in de ancho por 36 in de alto, con el antepecho a 42 in sobre el piso. Según el Código de Construcción de Florida 2023, Residencial, ¿qué está mal en esta ventana?",
+   "o": [
+    "Su área libre neta es menor de 5.7 sq ft",
+    "Su antepecho está demasiado alto sobre el piso",
+    "Su ancho libre neto está por debajo del mínimo",
+    "Su altura libre neta está por debajo del mínimo"
+   ],
+   "e": "Área libre neta = 22 × 36 ÷ 144 = 5.5 sq ft, menos de los 5.7 sq ft exigidos para una abertura que no está al nivel del terreno (R310.2.1). El ancho (mín. 20 in) y la altura (mín. 24 in) cumplen con R310.2.2, y el antepecho de 42 in cumple con el máximo de 44 in de R310.2.3."
+  },
+  "FPR15": {
+   "q": "Un plano de casa en Florida muestra una recámara construida sobre el garaje adosado. Según el Código de Construcción de Florida 2023, Residencial, ¿qué recubrimiento mínimo de cielo raso se exige del lado del garaje debajo de ese cuarto habitable?",
+   "o": [
+    "Panel de yeso Tipo X de 5/8 in",
+    "Panel de yeso regular de 1/2 in",
+    "Panel de yeso Tipo X de 1/2 in",
+    "Panel de yeso de 3/8 in, dos capas"
+   ],
+   "e": "La Tabla R302.6 del FBC 2023, Residencial exige por lo menos panel de yeso Tipo X de 5/8 in donde hay cuartos habitables encima de un garaje. El panel de 1/2 in del lado del garaje se aplica a la separación común respecto a la casa y al ático, no a un cielo raso debajo de un espacio habitable."
+  }
+ }
+}

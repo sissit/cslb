@@ -20,6 +20,7 @@ EXAMS = [
     ("ga", "ga-bank.js", None, {"en": "Georgia · Business and Law", "zh": "Georgia · 商务与法律", "es": "Georgia · Negocios y Leyes"}, "ga/business-law.html"),
     ("nc", "nc-bank.js", None, {"en": "North Carolina · Business and Law", "zh": "North Carolina · 商务与法律", "es": "Carolina del Norte · Negocios y Leyes"}, "nc/business-law.html"),
     ("fl", "fl-bank.js", None, {"en": "Florida · Business and Finance", "zh": "Florida · 商务与财务", "es": "Florida · Negocios y Finanzas"}, "fl/business-finance.html"),
+    ("flpm", "flpm-bank.js", None, {"en": "Florida · Project Management", "zh": "Florida · 项目管理", "es": "Florida · Administración de Proyectos"}, "fl/project-management.html"),
     ("tx-je", "tx-je-bank.js", None, {"en": "Texas · Journeyman Electrician", "zh": "德州 · 学徒电工", "es": "Texas · Journeyman Electrician"}, "tx/journeyman-electrician.html"),
     ("tx-me", "tx-me-bank.js", None, {"en": "Texas · Master Electrician", "zh": "德州 · 电工师傅", "es": "Texas · Master Electrician"}, "tx/master-electrician.html"),
     ("tx-plumb", "tx-plumb-bank.js", None, {"en": "Texas · Journeyman Plumber", "zh": "德州 · 水管工", "es": "Texas · Journeyman Plumber"}, "tx/journeyman-plumber.html"),

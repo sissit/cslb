@@ -1,0 +1,1003 @@
+[
+ {
+  "id": "FPB01",
+  "t": 1,
+  "q": "A commercial building has wood-stud interior walls with concealed stud spaces running two stories. Under the 2023 Florida Building Code, Building, besides blocking at each ceiling and floor level, how often must these concealed wall spaces be fireblocked horizontally?",
+  "o": [
+   "At intervals not over 10 feet",
+   "At intervals not over 8 feet",
+   "At intervals not over 16 feet",
+   "At intervals not over 20 feet"
+  ],
+  "e": "FBC 2023 Building 718.2.2 requires fireblocking in concealed stud-wall spaces vertically at ceiling and floor levels and horizontally at intervals of 10 ft or less. Under 718.2.1.1, mineral wool or fiber batts may serve as that 10 ft horizontal fireblocking in walls with parallel or staggered stud rows.",
+  "r": "FBC 2023 Building 718.2.2, 718.2.1.1"
+ },
+ {
+  "id": "FPB02",
+  "t": 1,
+  "q": "A framing crew needs to fireblock a concealed space in a wood-framed wall. Which material is listed as acceptable fireblocking in the 2023 Florida Building Code, Building?",
+  "o": [
+   "1/2-inch gypsum board",
+   "3/8-inch wood structural panel",
+   "A single layer of 1-inch nominal lumber",
+   "1/8-inch cement-based millboard"
+  ],
+  "e": "FBC 2023 Building 718.2.1 lists fireblocking materials such as 2 in nominal lumber, two layers of 1 in nominal lumber with broken lap joints, 23/32 in wood structural panel with backed joints, 1/2 in gypsum board and 1/4 in cement-based millboard. A 3/8 in wood structural panel or one layer of 1 in lumber is listed only for draftstopping (718.3.1), and 1/8 in millboard is too thin.",
+  "r": "FBC 2023 Building 718.2.1, 718.3.1"
+ },
+ {
+  "id": "FPB03",
+  "t": 1,
+  "q": "A one-story commercial building will use shallow spread footings, and the plans do not give a footing size larger than the code minimum. Under the 2023 Florida Building Code, Building, what is the minimum footing depth below undisturbed ground and the minimum footing width?",
+  "o": [
+   "12 inches deep and 12 inches wide",
+   "8 inches deep and 12 inches wide",
+   "12 inches deep and 8 inches wide",
+   "18 inches deep and 16 inches wide"
+  ],
+  "e": "FBC 2023 Building 1809.4 requires footings to be at least 12 in below undisturbed ground surface and at least 12 in wide. A larger size may still be needed by design for the actual loads.",
+  "r": "FBC 2023 Building 1809.4"
+ },
+ {
+  "id": "FPB04",
+  "t": 1,
+  "q": "A 4-inch steel pipe passes through a 2-hour-rated cast-in-place concrete wall in a 10-inch by 10-inch opening. Under the 2023 Florida Building Code, Building, which method can be used to seal the annular space without a listed firestop system?",
+  "o": [
+   "Fill it with concrete, grout or mortar for the full wall thickness",
+   "Pack it with mineral wool and caulk only the exposed face of the wall",
+   "Fill it with expanding foam sealant across the full depth of the wall",
+   "Wrap the pipe with insulation and leave a 1/2-inch air gap around it"
+  ],
+  "e": "The exception in FBC 2023 Building 714.4.1 allows steel, ferrous or copper pipes up to 6 in nominal, through openings up to 144 sq in in concrete or masonry walls, to be sealed with concrete, grout or mortar for the full wall thickness (or the thickness needed for the rating). Here the pipe is 4 in and the opening is 10 × 10 = 100 sq in, so the exception applies.",
+  "r": "FBC 2023 Building 714.4.1 Exception"
+ },
+ {
+  "id": "FPB05",
+  "t": 1,
+  "q": "A plastic drain pipe passes through a 2-hour fire-resistance-rated wall, and the contractor will use a listed through-penetration firestop system. Under the 2023 Florida Building Code, Building, what must the system's rating be?",
+  "o": [
+   "An F rating of at least 2 hours",
+   "An F rating of at least 1 hour",
+   "A T rating of at least 2 hours",
+   "An F rating of at least 3 hours"
+  ],
+  "e": "FBC 2023 Building 714.4.1.2 allows a listed firestop system tested to ASTM E814 or UL 1479 at a positive pressure of 0.01 in of water column. For a wall penetration, the system needs an F rating at least equal to the rating of the wall, so a 2-hour wall needs at least a 2-hour F rating.",
+  "r": "FBC 2023 Building 714.4.1.1, 714.4.1.2"
+ },
+ {
+  "id": "FPB06",
+  "t": 1,
+  "q": "A small commercial building will sit on shallow footings over 10 inches of new compacted fill, and there is no geotechnical report for the fill. Under the 2023 Florida Building Code, Building, what minimum compaction must the fill reach?",
+  "o": [
+   "90% of maximum dry density by ASTM D1557",
+   "95% of maximum dry density by ASTM D698",
+   "85% of maximum dry density by ASTM D1557",
+   "98% of maximum dry density by ASTM D698"
+  ],
+  "e": "FBC 2023 Building 1804.6 normally requires compacted fill under shallow foundations to follow an approved geotechnical report. Its exception lets fill 12 in deep or less be accepted if the in-place dry density is at least 90% of the maximum dry density from ASTM D1557 (modified Proctor). The 10 in fill here qualifies for that exception.",
+  "r": "FBC 2023 Building 1804.6 Exception"
+ },
+ {
+  "id": "FPB08",
+  "t": 1,
+  "q": "A new office building has a concrete slab on ground over a prepared base. Which slab detail meets the minimum requirements of the 2023 Florida Building Code, Building?",
+  "o": [
+   "3-1/2-inch slab over 6-mil polyethylene lapped 6 inches",
+   "3-inch slab over 6-mil polyethylene lapped 6 inches",
+   "3-1/2-inch slab over 4-mil polyethylene lapped 4 inches",
+   "4-inch slab over 6-mil polyethylene with butted joints"
+  ],
+  "e": "FBC 2023 Building 1907.1 requires a slab on ground to be at least 3-1/2 in thick. It also requires a 6-mil polyethylene vapor retarder with joints lapped at least 6 in between the base or subgrade and the slab, except in listed cases such as detached unheated R-3 accessory buildings.",
+  "r": "FBC 2023 Building 1907.1"
+ },
+ {
+  "id": "FPB09",
+  "t": 1,
+  "q": "A Florida building will receive a soil-applied termiticide inside the foundation perimeter before the slab is poured. Under the 2023 Florida Building Code, Building, when should that soil treatment be done?",
+  "o": [
+   "After all excavation, backfill and compaction are finished",
+   "Before the footings are excavated, so treated soil is not lost",
+   "Right after the slab is poured, by drilling through it",
+   "Before the final backfill lift, so the top lift stays clean"
+  ],
+  "e": "FBC 2023 Building 1816.1.1 through 1816.1.3 require soil treatment inside the foundation perimeter after all excavation, backfill and compaction are complete. Soil disturbed after treatment must be retreated, and box-outs for plumbing must use permanent plastic or metal forms.",
+  "r": "FBC 2023 Building 1816.1.1–1816.1.3"
+ },
+ {
+  "id": "FPB10",
+  "t": 1,
+  "q": "A Florida building uses soil-applied chemical termite protection. Under the 2023 Florida Building Code, Building, which exterior area must also be treated?",
+  "o": [
+   "Soil under exterior concrete or grade within 1 ft of the sidewalls",
+   "Soil under all exterior paving within 10 ft of the building's walls",
+   "Only the soil directly beneath the exterior wall footings themselves",
+   "Soil under exterior slabs within 5 ft of the sidewalls of the building"
+  ],
+  "e": "FBC 2023 Building 1816.1.6 requires soil treatment under exterior concrete or grade within 1 ft of the structure's sidewalls. A vertical chemical barrier must also be applied after construction is finished, including landscaping and irrigation.",
+  "r": "FBC 2023 Building 1816.1.6"
+ },
+ {
+  "id": "FPB11",
+  "t": 1,
+  "q": "Masons are about to grout the cells of a reinforced concrete masonry wall in Florida. Scraps of untreated wood form material and cardboard have fallen into some cells. What does the 2023 Florida Building Code, Building require?",
+  "o": [
+   "Remove the wood and cellulose debris before grouting",
+   "Leave it, since the grout will fully encase and protect it",
+   "Spray the cells with termiticide and then place the grout",
+   "Remove only pieces longer than the thickness of the wall"
+  ],
+  "e": "FBC 2023 Building 2114.1 is a Florida termite-protection rule. Before concrete (grout) is placed, cells, cavities and veneer air spaces must be cleaned of untreated wood and other cellulose material, because buried wood can feed termites.",
+  "r": "FBC 2023 Building 2114.1"
+ },
+ {
+  "id": "FPB13",
+  "t": 1,
+  "q": "A crew will attach sheathing to preservative-treated lumber with staples. Under the 2023 Florida Building Code, Building, what must the staples be made of?",
+  "o": [
+   "Stainless steel",
+   "Hot-dip galvanized steel",
+   "Electro-galvanized steel",
+   "Silicon bronze or copper"
+  ],
+  "e": "FBC 2023 Building 2304.10.5.1 allows fasteners in contact with preservative-treated wood to be hot-dip galvanized, stainless steel, silicon bronze or copper. Staples, however, must be stainless steel.",
+  "r": "FBC 2023 Building 2304.10.5.1"
+ },
+ {
+  "id": "FPB14",
+  "t": 1,
+  "q": "Ceramic tile will be set on the walls of a hotel shower compartment, and a polyethylene vapor retarder is installed behind the backer. Which tile backer is acceptable under the 2023 Florida Building Code, Building?",
+  "o": [
+   "Glass-mat gypsum backing panel (ASTM C1178)",
+   "Water-resistant gypsum backing board over the retarder",
+   "Regular gypsum wallboard with all joints taped",
+   "Type X gypsum board with a sealer coat applied"
+  ],
+  "e": "FBC 2023 Building 2509.2 lists tile backers for tub and shower areas, including glass-mat gypsum (ASTM C1178), fiber-reinforced gypsum, fiber-cement and cementitious backer units. Section 2509.3 bars water-resistant gypsum backing board over a vapor retarder in shower or tub compartments, and plain or Type X wallboard is not a listed shower backer.",
+  "r": "FBC 2023 Building 2509.2, 2509.3"
+ },
+ {
+  "id": "FPM01",
+  "t": 1,
+  "q": "While a trench is being dug for a commercial storm line, groundwater begins seeping freely out of the trench walls, which are a stiff clay. Under OSHA's soil classification system for excavations, how must this soil be classified?",
+  "o": [
+   "Type C",
+   "Type A",
+   "Type B",
+   "Stable rock"
+  ],
+  "e": "Appendix A to Subpart P puts submerged soil and soil from which water is freely seeping in Type C, no matter how stiff the clay tested. Type A and Type B need dry, stable conditions. So the walls must be treated as Type C.",
+  "r": "29 CFR 1926 Subpart P App. A (b) (Type C)"
+ },
+ {
+  "id": "FPM02",
+  "t": 1,
+  "q": "A 10-ft-deep excavation in Type A soil will be simple-sloped and will stay open for only 18 hours. Using the short-term exception in OSHA's sloping appendix, what is the least horizontal distance each slope may extend back from the toe?",
+  "o": [
+   "5 ft",
+   "7.5 ft",
+   "10 ft",
+   "15 ft"
+  ],
+  "e": "Appendix B allows a 1/2:1 slope in Type A soil for a simple-slope excavation 12 ft deep or less that is open 24 hours or less. 10 ft × 0.5 = 5 ft. The normal Type A slope (3/4:1) would give 7.5 ft.",
+  "r": "29 CFR 1926 Subpart P App. B, B-1.1 exception"
+ },
+ {
+  "id": "FPM03",
+  "t": 1,
+  "q": "Shores have been erected under the forms for an elevated cast-in-place concrete slab. Under OSHA's concrete rules, when must the erected shoring be inspected?",
+  "o": [
+   "Just before, during, and just after the placement",
+   "Only once, after the concrete has been placed and finished",
+   "Before erection only, against the formwork drawings",
+   "Once a day while the shores remain in place"
+  ],
+  "e": "Shoring must be checked against the formwork drawings before it is erected, and the erected shoring must also be inspected immediately before, during, and immediately after placement. Shoring found damaged or weakened after erection must be reinforced at once.",
+  "r": "29 CFR 1926.703(b)(1), (b)(3), (b)(4)"
+ },
+ {
+  "id": "FPM04",
+  "t": 1,
+  "q": "A tilt-up concrete wall panel weighs 24,000 lb and will be lifted using 4 embedded lifting inserts that share the load equally. Under OSHA, what is the minimum capacity each insert must have?",
+  "o": [
+   "12,000 lb",
+   "24,000 lb",
+   "30,000 lb",
+   "6,000 lb"
+  ],
+  "e": "Each insert carries 24,000 ÷ 4 = 6,000 lb. Lifting inserts embedded in tilt-up members must support at least 2 times the maximum intended load, so 6,000 × 2 = 12,000 lb. The 4-times factor is for other precast members, and 5 times is for lifting hardware.",
+  "r": "29 CFR 1926.704(b)-(d)"
+ },
+ {
+  "id": "FPM05",
+  "t": 1,
+  "q": "A crane will hoist workers in a suspended personnel platform. At the planned radius and configuration the load chart rates the crane at 6,000 lb. The empty platform weighs 1,150 lb, and the hook block, load line and rigging weigh 400 lb. What is the most the workers, tools and materials together may weigh?",
+  "o": [
+   "1,450 lb",
+   "1,850 lb",
+   "2,950 lb",
+   "4,450 lb"
+  ],
+  "e": "For a suspended platform, the loaded platform plus hook, load line and rigging may not exceed 50% of rated capacity: 6,000 × 0.50 = 3,000 lb. 3,000 − 1,150 − 400 = 1,450 lb for people, tools and materials.",
+  "r": "29 CFR 1926.1431(d)(1)"
+ },
+ {
+  "id": "FPM06",
+  "t": 1,
+  "q": "A steel erector is checking the column base details on a new commercial building. Under OSHA's steel erection rules, what is the minimum number of anchor rods (anchor bolts) for each column?",
+  "o": [
+   "4",
+   "2",
+   "3",
+   "6"
+  ],
+  "e": "Subpart R requires every column to be anchored with at least 4 anchor rods. The assembly must also resist a 300-lb eccentric load applied 18 in from the column face. Any repair or field change to anchor rods needs the structural engineer of record's approval.",
+  "r": "29 CFR 1926.755(a)(1)-(2), (b)(1)"
+ },
+ {
+  "id": "FPM07",
+  "t": 1,
+  "q": "A multi-story steel frame has a 14-ft floor-to-floor height. The design does not provide extra stability during erection. Under OSHA, how high may unfinished bolting or welding extend above the uppermost secured floor?",
+  "o": [
+   "48 ft",
+   "56 ft",
+   "42 ft",
+   "112 ft"
+  ],
+  "e": "Unfinished bolting or welding may not go more than 4 floors or 48 ft, whichever is less, above the foundation or uppermost secured floor. Four floors here = 4 × 14 = 56 ft, so the 48-ft limit governs.",
+  "r": "29 CFR 1926.754(b)(2)"
+ },
+ {
+  "id": "FPM08",
+  "t": 1,
+  "q": "Before structural steel erection starts on concrete footings and piers, what must the controlling contractor give the steel erector under OSHA?",
+  "o": [
+   "Written notice the concrete reached 75% of design strength",
+   "Oral approval from the concrete supplier's field technician",
+   "A copy of the mix design showing the 28-day design strength",
+   "Written notice that the concrete has cured for at least 28 days"
+  ],
+  "e": "The controlling contractor must notify the erector in writing that the footing, pier and wall concrete has reached 75% of its intended minimum compressive design strength (or enough strength for erection loads), based on ASTM tests of field-cured samples. The erector may not start until it has that notice.",
+  "r": "29 CFR 1926.752(a)(1), (b)"
+ },
+ {
+  "id": "FPM09",
+  "t": 1,
+  "q": "A new single-family home will be built in flood zone AE in a community in the National Flood Insurance Program. Under the federal floodplain rules, which part of the house must be at or above the base flood elevation?",
+  "o": [
+   "The lowest floor, including any basement",
+   "The top of the first-floor finished flooring only",
+   "The bottom of the lowest horizontal structural member",
+   "The top of the foundation footing"
+  ],
+  "e": "In Zones A1-30, AE and AH, the lowest floor of new or substantially improved residential buildings, including the basement, must be at or above the base flood level. The bottom-of-lowest-horizontal-member reference is used in V zones.",
+  "r": "44 CFR 60.3(c)(2)"
+ },
+ {
+  "id": "FPM10",
+  "t": 1,
+  "q": "A beach house will be built in coastal flood zone VE. Under the federal floodplain rules, which foundation approach meets the requirements?",
+  "o": [
+   "Piles or columns, lowest structural member at or above BFE",
+   "Compacted structural fill raising the slab on grade above BFE",
+   "A crawlspace stem wall with flood vents and the floor at BFE",
+   "A watertight dry-floodproofed slab and walls up to the BFE"
+  ],
+  "e": "In V zones the building must be elevated on piles or columns so the bottom of the lowest horizontal structural member is at or above base flood level, anchored against flotation, collapse and lateral movement. Fill may not be used for structural support there. A PE or architect must certify the design.",
+  "r": "44 CFR 60.3(e)(4), (e)(6)"
+ },
+ {
+  "id": "FPM11",
+  "t": 1,
+  "q": "The area under an elevated house in flood zone VE will be enclosed for parking with breakaway walls. Without a special engineer's or architect's certification, what design safe loading resistance must these walls have?",
+  "o": [
+   "Not less than 10 and not more than 20 psf",
+   "Not less than 20 and not more than 30 psf",
+   "At least 30 psf, to resist design wind",
+   "Not more than 5 psf, so they fail early"
+  ],
+  "e": "Breakaway walls below the lowest floor in V zones must have a design safe loading resistance of 10 to 20 pounds per square foot. Walls stronger than 20 psf need certification by a registered professional engineer or architect. The enclosed space may only be used for parking, access or storage.",
+  "r": "44 CFR 60.3(e)(5)"
+ },
+ {
+  "id": "FPM12",
+  "t": 1,
+  "q": "An elevated house in zone AE has a 28 ft × 36 ft enclosed storage and parking area below the lowest floor. Engineered openings are not used. Each flood vent provides 82 sq in of net open area. What is the minimum number of vents?",
+  "o": [
+   "13",
+   "12",
+   "7",
+   "25"
+  ],
+  "e": "Non-engineered openings need at least 1 sq in of net area per sq ft of enclosed area, with at least two openings and bottoms no higher than 1 ft above grade. 28 × 36 = 1,008 sq ft → 1,008 sq in. 1,008 ÷ 82 = 12.3, so round up to 13 vents.",
+  "r": "44 CFR 60.3(c)(5)"
+ },
+ {
+  "id": "FPM13",
+  "t": 1,
+  "q": "A foundation has 12 drilled piers, each 18 in in diameter and 10 ft deep. Adding 10% for waste, about how many cubic yards of concrete should be ordered?",
+  "o": [
+   "8.6 cubic yards",
+   "7.9 cubic yards",
+   "11.0 cubic yards",
+   "34.6 cubic yards"
+  ],
+  "e": "One pier: π × (0.75 ft)² × 10 ft = 17.67 cu ft. Twelve piers = 212.1 cu ft ÷ 27 = 7.85 cu yd. With 10% waste: 7.85 × 1.10 = 8.6 cu yd. Using 1.5 ft as the radius gives the 34.6 figure.",
+  "r": "Common practice (concrete quantity estimating)"
+ },
+ {
+  "id": "FPM14",
+  "t": 1,
+  "q": "A crane's load chart gives 13,500 lb at the planned radius. The load is a 9,200-lb HVAC unit, the spreader bar and slings weigh 650 lb, and the hook block weighs 480 lb. What percent of chart capacity does this lift use?",
+  "o": [
+   "76.5%",
+   "68.1%",
+   "73.0%",
+   "130.7%"
+  ],
+  "e": "Gross load = 9,200 + 650 + 480 = 10,330 lb. 10,330 ÷ 13,500 = 0.765, or 76.5%. Leaving out the rigging and hook block (68.1%) understates the lift, which matters when a lift plan has a percent-of-capacity limit.",
+  "r": "Common practice (crane lift planning, gross load vs. load chart)"
+ },
+ {
+  "id": "FPR01",
+  "t": 1,
+  "q": "A one-story house is designed under the 2023 Florida Building Code, Residential. The exterior bearing wall puts 3,000 lb per linear foot on its continuous footing, and the site soil is a silty sand (SM) with no soils report, so the presumptive bearing value is used. What is the least footing width that keeps the bearing pressure within that value?",
+  "o": [
+   "18 in",
+   "12 in",
+   "24 in",
+   "30 in"
+  ],
+  "e": "FBC 2023 Residential Table R401.4.1 gives silty and clayey sands (SM, SC, SP, SW) a presumptive bearing value of 2,000 psf. Width = 3,000 plf ÷ 2,000 psf = 1.5 ft = 18 in. Using the 1,500 psf clay value would give 24 in, and the 3,000 psf gravel value 12 in.",
+  "r": "FBC 2023 Residential Table R401.4.1"
+ },
+ {
+  "id": "FPR02",
+  "t": 1,
+  "q": "Under the 2023 Florida Building Code, Residential, what is the minimum depth of an exterior footing below finished grade for a single-family home?",
+  "o": [
+   "12 in",
+   "6 in",
+   "18 in",
+   "24 in"
+  ],
+  "e": "FBC 2023 Residential R403.1.4 requires exterior footings to be at least 12 in below the finished grade. Deeper footings may be needed where the design or soil calls for it, but 12 in is the code minimum.",
+  "r": "FBC 2023 Residential R403.1.4"
+ },
+ {
+  "id": "FPR03",
+  "t": 1,
+  "q": "A Florida contractor is ordering ready-mix for the footings and interior slab of a new house. Under the 2023 Florida Building Code, Residential, what is the minimum specified 28-day compressive strength for concrete in foundations and interior slabs?",
+  "o": [
+   "2,500 psi",
+   "3,000 psi",
+   "3,500 psi",
+   "4,000 psi"
+  ],
+  "e": "FBC 2023 Residential Table R402.2 sets 2,500 psi for foundations and interior slabs not exposed to the weather. Higher values (3,000 or 3,500 psi) apply to weather-exposed work such as porches, steps, carport slabs and garage floors in moderate or severe weathering.",
+  "r": "FBC 2023 Residential Table R402.2"
+ },
+ {
+  "id": "FPR04",
+  "t": 1,
+  "q": "A wood-frame house finished with stucco (no masonry veneer) is being built under the 2023 Florida Building Code, Residential. How far above finished grade must the foundation wall extend?",
+  "o": [
+   "At least 6 in",
+   "At least 4 in",
+   "At least 8 in",
+   "At least 2 in"
+  ],
+  "e": "FBC 2023 Residential R404.1.6 requires the foundation to extend at least 6 in above finished grade. The reduced 4 in height applies only where masonry veneer is used, so it does not help a stucco-finished wall.",
+  "r": "FBC 2023 Residential R404.1.6"
+ },
+ {
+  "id": "FPR05",
+  "t": 1,
+  "q": "Exterior cement plaster (stucco) will be applied directly to a concrete masonry unit wall of a Florida home, with no lath. Under the 2023 Florida Building Code, Residential, what is the minimum number of coats?",
+  "o": [
+   "Two coats",
+   "One coat",
+   "Three coats",
+   "Four coats"
+  ],
+  "e": "FBC 2023 Residential R703.7.2 requires at least three coats when cement plaster goes over any code-approved lath. Applied directly over masonry, concrete, clay brick, stone or tile, at least two coats are required, so a CMU wall with no lath needs two.",
+  "r": "FBC 2023 Residential R703.7.2"
+ },
+ {
+  "id": "FPR06",
+  "t": 1,
+  "q": "On a stucco house in Florida, the foundation weep screed runs along a concrete driveway. Under the 2023 Florida Building Code, Residential, what is the minimum height of the weep screed above that paved surface?",
+  "o": [
+   "2 in",
+   "4 in",
+   "6 in",
+   "1 in"
+  ],
+  "e": "FBC 2023 Residential R703.7.2.1 places the weep screed at or below the foundation plate line. It must be at least 4 in above earth or at least 2 in above paved areas. Next to a driveway, the paved-area value of 2 in applies.",
+  "r": "FBC 2023 Residential R703.7.2.1"
+ },
+ {
+  "id": "FPR07",
+  "t": 1,
+  "q": "Stucco will be installed over OSB wall sheathing on a new Florida home. Under the 2023 Florida Building Code, Residential, what water-resistive barrier is required behind the stucco (without using the code's exception)?",
+  "o": [
+   "Two separate layers equal to Grade D paper",
+   "One layer of No. 15 asphalt-saturated felt",
+   "One layer of 6-mil polyethylene sheeting",
+   "Two Grade D layers bonded as a single ply"
+  ],
+  "e": "FBC 2023 Residential R703.7.3 requires a water-resistive barrier equal to two layers of Grade D paper over wood-based sheathing, with each layer forming its own continuous plane. The exception allows one 60-minute Grade D-type layer only when it is paired with a non-water-absorbing layer or a drainage space.",
+  "r": "FBC 2023 Residential R703.7.3"
+ },
+ {
+  "id": "FPR08",
+  "t": 1,
+  "q": "A Florida home has a small porch roof with a slope of 1-1/2:12. Under the 2023 Florida Building Code, Residential, which of these roof coverings is permitted at that slope?",
+  "o": [
+   "Standing-seam metal roof panels",
+   "Asphalt strip shingles",
+   "Metal roof shingles",
+   "Lapped metal panels without lap sealant"
+  ],
+  "e": "FBC 2023 Residential R905.10.2 allows standing-seam metal panels down to 1/4:12. Asphalt shingles need at least 2:12 (R905.2.2), metal roof shingles at least 3:12 (R905.4.2), and lapped non-soldered panels without sealant at least 3:12. Only the standing-seam panels work at 1-1/2:12.",
+  "r": "FBC 2023 Residential R905.10.2; R905.2.2; R905.4.2"
+ },
+ {
+  "id": "FPR09",
+  "t": 1,
+  "q": "A Florida roofer will use the second sealed-roof-deck method of the 2023 Florida Building Code, Residential: strips of self-adhering membrane or tape over the deck joints, then approved underlayment over the whole roof. What is the minimum width of those strips?",
+  "o": [
+   "3-3/4 in",
+   "2 in",
+   "6 in",
+   "12 in"
+  ],
+  "e": "FBC 2023 Residential R905.1.1.1 Method 2 calls for strips at least 3-3/4 in wide of ASTM D1970 membrane or AAMA 711 Level 3 tape over all sheathing joints. Approved underlayment is then installed over the entire roof.",
+  "r": "FBC 2023 Residential R905.1.1.1 (Method 2)"
+ },
+ {
+  "id": "FPR10",
+  "t": 1,
+  "q": "A Florida reroof uses two layers of ASTM D226 Type II felt as the underlayment (the third method in the 2023 Florida Building Code, Residential). At what spacing must the cap nails be placed?",
+  "o": [
+   "12 in o.c. in the field and 6 in o.c. at laps",
+   "6 in o.c. in the field and 12 in o.c. at laps",
+   "24 in o.c. in the field and 12 in o.c. at laps",
+   "18 in o.c. in the field and 9 in o.c. at laps"
+  ],
+  "e": "FBC 2023 Residential R905.1.1.1 Method 3 limits fastener spacing to 12 in on center in the field and 6 in on center at the laps. The fasteners are ring- or deformed-shank nails with caps at least 1 in in diameter, and metal caps are required where Vult is 170 mph or more.",
+  "r": "FBC 2023 Residential R905.1.1.1 (Method 3)"
+ },
+ {
+  "id": "FPR11",
+  "t": 1,
+  "q": "A one-story Florida home in a windborne debris region (Vult 150 mph, mean roof height 15 ft) will use the code exception for wood structural panel shutters over its glazed openings. Under the 2023 Florida Building Code, Residential, what is the minimum panel thickness?",
+  "o": [
+   "7/16 in",
+   "3/8 in",
+   "5/16 in",
+   "5/8 in"
+  ],
+  "e": "FBC 2023 Residential R301.2.1.2 allows wood structural panels in place of tested protection for buildings with a mean roof height of 33 ft or less where Vult is 180 mph or less. The panels must be at least 7/16 in thick with a span of no more than 44 in between fastener lines.",
+  "r": "FBC 2023 Residential R301.2.1.2 Exception"
+ },
+ {
+  "id": "FPX01",
+  "t": 1,
+  "q": "A crane-suspended personnel platform has a rated capacity of 1,200 lb. Before it is used to hoist workers, it must be proof tested under OSHA's crane standard. What test load and hold time are required?",
+  "o": [
+   "1,500 lb, held for 5 minutes",
+   "1,800 lb, held for 5 minutes",
+   "1,500 lb, held for 1 minute",
+   "6,000 lb, held for 10 minutes"
+  ],
+  "e": "OSHA requires the personnel platform to be proof tested at 125% of its rated capacity and held for 5 minutes. 1,200 lb × 1.25 = 1,500 lb. The 5-times figure (6,000 lb) is the platform's structural design requirement for its maximum intended load, not the proof test.",
+  "r": "29 CFR 1926.1431(j); 29 CFR 1926.1431(e)(4)"
+ },
+ {
+  "id": "FPX02",
+  "t": 1,
+  "q": "A post-tensioned floor slab section weighing 180,000 lb will be raised into place by the lift-slab method. Under OSHA's concrete and masonry rules, what minimum total load must the jacking equipment be able to support?",
+  "o": [
+   "450,000 lb",
+   "360,000 lb",
+   "900,000 lb",
+   "270,000 lb"
+  ],
+  "e": "In lift-slab work, OSHA requires jacking equipment able to support at least 2-1/2 times the load being lifted. 180,000 lb × 2.5 = 450,000 lb. The other answers use factors of 2, 5 and 1.5.",
+  "r": "29 CFR 1926.705(d)"
+ },
+ {
+  "id": "FPX03",
+  "t": 1,
+  "q": "A hydraulic truck crane is set up next to a building, and its rotating counterweight could strike or pin a worker against the wall. Under OSHA's crane standard, how must this swing-radius hazard area normally be controlled?",
+  "o": [
+   "Mark it off with warning lines, control lines or railings",
+   "Assign a signal person to stand inside the swing area during lifts",
+   "Keep the crane from rotating more than 90 degrees during the shift",
+   "Attach a tag line to the counterweight so a worker can guide it"
+  ],
+  "e": "OSHA requires employees to be trained about the swing-radius hazard and the area to be marked with control lines, warning lines, railings or similar barriers. Signs or markings may be used only where such barriers are not feasible. The operator also may not swing while someone is in the area until pre-arranged communication confirms the person is clear.",
+  "r": "29 CFR 1926.1424(a)(2)-(3)"
+ },
+ {
+  "id": "FPX04",
+  "t": 1,
+  "q": "In the High-Velocity Hurricane Zone, a straight 70-ft concrete masonry exterior wall runs between two corner tie columns. The wall has no openings and no free-standing ends. Under the 2023 Florida Building Code, Building, what is the minimum number of intermediate tie columns needed between the corners?",
+  "o": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "e": "FBC 2023 Building 2121.2.2 (HVHZ) requires concrete tie columns at corners and at no more than 16 ft on center. 70 ft ÷ 16 ft = 4.375, so 5 spaces are needed, which takes 4 intermediate columns (spacing 14 ft). Three intermediate columns would leave spaces of 17.5 ft, which is too far apart.",
+  "r": "FBC 2023 Building 2121.2.2.1"
+ },
+ {
+  "id": "FPX05",
+  "t": 1,
+  "q": "A crew is installing strip asphalt shingles on a Florida home, and the manufacturer's instructions do not call for more fasteners than the code minimum. Under the 2023 Florida Building Code, Residential, which nailing meets the minimum?",
+  "o": [
+   "4 nails per strip, 12-gage shank, 3/8-in head",
+   "3 nails per strip, 12-gage shank, 3/8-in head",
+   "4 nails per strip, 14-gage shank, 5/16-in head",
+   "2 nails per strip, 11-gage shank, 7/16-in head"
+  ],
+  "e": "R905.2.6 requires at least four fasteners per strip shingle (two per individual shingle), or more where the manufacturer requires. R905.2.5 requires corrosion-resistant nails with at least a 12-gage (0.105 in) shank and a 3/8-in head, penetrating at least 3/4 in into the sheathing or through it. A 14-gage shank is thinner than allowed.",
+  "r": "FBC 2023 Residential R905.2.5; R905.2.6"
+ },
+ {
+  "id": "FPX06",
+  "t": 1,
+  "q": "A concrete masonry foundation wall encloses a below-grade storage room in a home built under the 2023 Florida Building Code, Residential. Soil water conditions are normal, and the outside of the wall will get a bituminous dampproofing coat. What is the minimum thickness of portland cement parging required on the block before the coating?",
+  "o": [
+   "3/8 in",
+   "1/4 in",
+   "1/8 in",
+   "1/2 in"
+  ],
+  "e": "R406.1 requires below-grade foundation walls that enclose interior space to be dampproofed up to finished grade. On masonry walls, at least 3/8 in of portland cement parging is applied first, then a dampproofing material such as a bituminous coating. Where high groundwater or severe soil-water conditions exist, R406.2 requires waterproofing instead.",
+  "r": "FBC 2023 Residential R406.1"
+ },
+ {
+  "id": "FPX07",
+  "t": 1,
+  "q": "A Florida commercial reroof includes a lightweight insulating concrete roof deck. Under the 2023 Florida Building Code, Building, how much advance notice must the permit holder give the building official before the deck is poured?",
+  "o": [
+   "48 hours",
+   "24 hours",
+   "72 hours",
+   "7 days"
+  ],
+  "e": "FBC 2023 Building 1917.2 requires the permit holder to notify the building official 48 hours before pouring a lightweight insulating concrete roof deck. The same section requires product approval and an applicator approved by the deck manufacturer.",
+  "r": "FBC 2023 Building 1917.2.2"
+ },
+ {
+  "id": "FPX08",
+  "t": 1,
+  "q": "A wall section for a small commercial building shows untreated wood siding over untreated framing (not a naturally durable species). The bottom of the siding is 4 in above finished soil on one side and 3 in above a concrete patio on another. Under the 2023 Florida Building Code, Building, which is correct?",
+  "o": [
+   "Only the soil side fails; it needs at least 6 in",
+   "Both locations meet the minimum clearances",
+   "Only the patio side fails; it needs at least 4 in",
+   "Both locations fail; each needs at least 8 in"
+  ],
+  "e": "FBC 2023 Building 2304.12.1.5 requires wood siding to be at least 6 in above earth and at least 2 in above exposed concrete steps, porches and patios, unless naturally durable or preservative-treated wood is used. The 4-in soil clearance is too small, while 3 in above the patio is enough.",
+  "r": "FBC 2023 Building 2304.12.1.5"
+ },
+ {
+  "id": "FPS01",
+  "t": 2,
+  "q": "During a school renovation, a crew will remove asbestos-containing thermal insulation from heating pipes in the boiler room. Under OSHA's construction asbestos standard, how is this work classified?",
+  "o": [
+   "Class I asbestos work",
+   "Class II asbestos work",
+   "Class III asbestos work",
+   "Class IV asbestos work"
+  ],
+  "e": "29 CFR 1926.1101(b) puts the removal of thermal system insulation (TSI) and surfacing ACM in Class I. Class II is removal of other ACM such as floor tile or roofing, Class III is repair and maintenance that disturbs ACM, and Class IV is custodial contact without disturbance.",
+  "r": "29 CFR 1926.1101(b)"
+ },
+ {
+  "id": "FPS02",
+  "t": 2,
+  "q": "An abatement contractor reviews short-term air samples taken during asbestos work. Besides the 8-hour limit, OSHA sets an excursion limit. What is it?",
+  "o": [
+   "1.0 f/cc averaged over 30 minutes",
+   "0.1 f/cc averaged over 30 minutes",
+   "1.0 f/cc averaged over 15 minutes",
+   "0.5 f/cc averaged over 60 minutes"
+  ],
+  "e": "29 CFR 1926.1101(c)(2) limits short-term exposure to 1.0 fiber per cubic centimeter averaged over a 30-minute sampling period. The 0.1 f/cc figure is the separate 8-hour time-weighted average in (c)(1).",
+  "r": "29 CFR 1926.1101(c)(1)–(2)"
+ },
+ {
+  "id": "FPS03",
+  "t": 2,
+  "q": "Painters on a bridge repaint job are exposed to airborne lead at or above the action level. Under OSHA's construction lead standard, at what point must the employer put these workers in the full medical surveillance program?",
+  "o": [
+   "Exposure on more than 30 days in any 12 consecutive months",
+   "Exposure on more than 10 days in any 6 consecutive months",
+   "Only after a worker's blood lead level reaches 40 µg/dl",
+   "Only when exposure is above the PEL on 60 days in a year"
+  ],
+  "e": "29 CFR 1926.62(j)(1)(ii) requires a full medical surveillance program for workers exposed at or above the action level for more than 30 days in any consecutive 12 months. Workers exposed at or above the action level on any single day still get initial blood sampling under (j)(1)(i).",
+  "r": "29 CFR 1926.62(j)(1)(i)–(ii)"
+ },
+ {
+  "id": "FPS04",
+  "t": 2,
+  "q": "A worker on a lead abatement job has a periodic blood test and a follow-up test that both show 52 µg/dl of lead. What does OSHA's construction lead standard require?",
+  "o": [
+   "Remove from exposure until two tests in a row are below 40 µg/dl",
+   "Keep the worker on the job and retest the blood in six months",
+   "Remove the worker until a single test comes back below 50 µg/dl",
+   "Issue a respirator and keep the worker on the same lead task"
+  ],
+  "e": "Under 29 CFR 1926.62(k)(1)(i), a worker whose periodic and follow-up blood tests are at or above 50 µg/dl must be removed from exposure. Under (k)(1)(iii)(A)(1), the worker may return when two consecutive blood tests are below 40 µg/dl.",
+  "r": "29 CFR 1926.62(k)(1)(i), (k)(1)(iii)(A)(1)"
+ },
+ {
+  "id": "FPS05",
+  "t": 2,
+  "q": "Inside an enclosed parking garage, a mason cuts CMU with a handheld power saw that has a built-in water feed to the blade. The cutting takes about 3 hours of the shift. Following Table 1 of OSHA's construction silica standard, what respiratory protection is required?",
+  "o": [
+   "A respirator with an assigned protection factor of at least 10",
+   "No respirator, because the task is 4 hours or less per shift",
+   "A respirator with an assigned protection factor of at least 25",
+   "No respirator, because the saw uses water to control dust"
+  ],
+  "e": "Table 1 of 29 CFR 1926.1153 lets a wet handheld saw run outdoors for up to 4 hours a shift without a respirator. Indoors or in an enclosed area, the same task needs a respirator with APF 10 regardless of how long it lasts. A garage counts as enclosed, so APF 10 applies.",
+  "r": "29 CFR 1926.1153(c)(1), Table 1"
+ },
+ {
+  "id": "FPS06",
+  "t": 2,
+  "q": "A superintendent needs to know which gloves and respirator a new sealant requires. Under OSHA's Hazard Communication standard (which 29 CFR 1926.59 applies to construction), which section of the 16-section safety data sheet covers this?",
+  "o": [
+   "Section 8, Exposure controls/PPE",
+   "Section 7, Handling and storage",
+   "Section 2, Hazard(s) identification",
+   "Section 11, Toxicological information"
+  ],
+  "e": "29 CFR 1910.1200(g)(2) sets a fixed 16-section SDS order. Section 8 covers exposure controls and personal protection, which is where PPE such as gloves and respirators is listed. Section 7 covers handling and storage, and Section 2 identifies the hazards.",
+  "r": "29 CFR 1926.59; 29 CFR 1910.1200(g)(2)"
+ },
+ {
+  "id": "FPS07",
+  "t": 2,
+  "q": "A flooring crew uses about 12 gallons of flammable adhesive solvent in one area of a building under construction. Under OSHA, what extra fire extinguisher must be provided for this area?",
+  "o": [
+   "One rated at least 10B, within 50 feet",
+   "One rated at least 2A, within 100 feet",
+   "One rated at least 10B, within 100 feet",
+   "One rated at least 2A, within 25 feet"
+  ],
+  "e": "29 CFR 1926.150(c)(1)(vi) requires an extinguisher rated not less than 10B within 50 feet wherever more than 5 gallons of flammable or combustible liquids (or 5 pounds of flammable gas) are used. The 2A-per-3,000-square-foot and 100-foot travel rules are the general building requirement, not this one.",
+  "r": "29 CFR 1926.150(c)(1)(vi)"
+ },
+ {
+  "id": "FPS08",
+  "t": 2,
+  "q": "Instead of GFCIs, an electrical contractor uses an assured equipment grounding conductor program for its extension cords and tools. How often, at most, must cords that are exposed to damage be tested?",
+  "o": [
+   "At least every 3 months",
+   "At least every 6 months",
+   "At least every 12 months",
+   "Only before first use"
+  ],
+  "e": "Under 29 CFR 1926.404(b)(1)(iii)(E), the continuity and terminal tests are done before first use, after repairs, after an incident that may have caused damage, and at intervals not over 3 months. Only fixed cord sets and receptacles not exposed to damage may go 6 months.",
+  "r": "29 CFR 1926.404(b)(1)(iii)(D)–(E)"
+ },
+ {
+  "id": "FPS09",
+  "t": 2,
+  "q": "A welding contractor stores spare oxygen and acetylene cylinders in the same yard. If no fire barrier is built between them, how far apart must they be kept?",
+  "o": [
+   "At least 20 feet",
+   "At least 10 feet",
+   "At least 25 feet",
+   "At least 50 feet"
+  ],
+  "e": "29 CFR 1926.350(a)(10) requires stored oxygen cylinders to be at least 20 feet from fuel-gas cylinders such as acetylene. The alternative is a noncombustible barrier at least 5 feet high with a fire-resistance rating of at least one-half hour.",
+  "r": "29 CFR 1926.350(a)(10)"
+ },
+ {
+  "id": "FPS10",
+  "t": 2,
+  "q": "A temporary wood stairway is built to reach a mezzanine during construction. Under OSHA, at what size must the stairway have at least one handrail and a stair rail on each unprotected side?",
+  "o": [
+   "4 or more risers, or a rise over 30 inches, whichever is less",
+   "3 or more risers, or a rise over 24 inches, whichever is less",
+   "5 or more risers, or a rise over 36 inches, whichever is less",
+   "4 or more risers, or a rise over 48 inches, whichever is less"
+  ],
+  "e": "29 CFR 1926.1052(c)(1) requires at least one handrail and a stair rail along each unprotected side or edge when a stairway has four or more risers or rises more than 30 inches, whichever is less. For context, 1926.1051(a) requires a stairway or ladder wherever there is a break in elevation of 19 inches or more at a personnel access point.",
+  "r": "29 CFR 1926.1052(c)(1)"
+ },
+ {
+  "id": "FPS11",
+  "t": 2,
+  "q": "An electrician works from the basket of an articulating boom lift. Which practice is correct under OSHA's aerial lift rules?",
+  "o": [
+   "Wearing a lanyard attached to the boom or basket",
+   "Tying off to a nearby steel column for extra reach",
+   "Standing on the basket midrail to reach the ceiling",
+   "Having the truck moved while the boom is raised"
+  ],
+  "e": "29 CFR 1926.453(b)(2)(v) requires a lanyard attached to the boom or basket, and (b)(2)(iii) forbids belting off to an adjacent structure. Workers must stand on the basket floor, not the rails, under (b)(2)(iv), and (b)(2)(viii) bars moving the truck with the boom raised and workers in the basket unless the equipment is designed for it.",
+  "r": "29 CFR 1926.453(b)(2)(iii)–(v), (viii)"
+ },
+ {
+  "id": "FPS12",
+  "t": 2,
+  "q": "A contractor will demolish an old two-story commercial building. Under OSHA Subpart T, what must happen before employees start demolition work?",
+  "o": [
+   "A competent person surveys it for collapse risk, in writing",
+   "A registered engineer stamps a demolition plan and files it with OSHA",
+   "The building official inspects the structure and issues a demolition permit",
+   "The owner certifies that all hazardous materials have been removed"
+  ],
+  "e": "29 CFR 1926.850(a) requires an engineering survey by a competent person of the framing, floors and walls, and of adjacent structures, for the possibility of unplanned collapse before demolition begins. The employer must have written evidence that the survey was done. OSHA does not require an engineer's stamped plan or filing with OSHA for this step.",
+  "r": "29 CFR 1926.850(a)"
+ },
+ {
+  "id": "FPS13",
+  "t": 2,
+  "q": "During entry into a permit-required manhole on a construction site, an entrant collapses. The attendant is the only person outside and the program does not allow attendant entry. What should the attendant do?",
+  "o": [
+   "Stay outside, call rescue, and use non-entry rescue if planned",
+   "Enter the space at once and drag the entrant out to fresh air",
+   "Leave the opening and go find the entry supervisor in the site trailer",
+   "Lower a second worker into the space to help the entrant"
+  ],
+  "e": "29 CFR 1926.1209(d) keeps the attendant outside the space until relieved, and allows rescue entry only if the program permits it and the attendant is trained and equipped. Under (g) and (i), the attendant summons rescue services and performs non-entry rescue as the employer's procedure specifies.",
+  "r": "29 CFR 1926.1209(d), (g), (i)"
+ },
+ {
+  "id": "FPS14",
+  "t": 2,
+  "q": "A crane will lift trusses near an overhead transmission line that the utility confirms is energized at 138 kV. The employer uses the Table A clearance option. What minimum distance must the crane, load line and load keep from the line?",
+  "o": [
+   "15 feet",
+   "10 feet",
+   "20 feet",
+   "25 feet"
+  ],
+  "e": "Table A of 29 CFR 1926.1408 sets 15 feet for lines over 50 kV up to 200 kV, so a 138 kV line needs 15 feet. Up to 50 kV needs 10 feet, and over 200 to 350 kV needs 20 feet. The employer must also hold a planning meeting and set a warning line or barricade at that distance under (b).",
+  "r": "29 CFR 1926.1408(a)(2)(iii), (b), Table A"
+ },
+ {
+  "id": "FPB07",
+  "t": 3,
+  "q": "A site grading plan for a commercial building (no swales, drains or obstructions along that side, and the code's reduced-slope exception for climate or soil does not apply) shows finished ground at the foundation wall at elevation 101.00 ft and finished ground 10 ft out from the wall at 100.65 ft. Under the 2023 Florida Building Code, Building, what is the highest elevation allowed at the 10-ft point?",
+  "o": [
+   "100.50 ft",
+   "100.80 ft",
+   "100.90 ft",
+   "100.00 ft"
+  ],
+  "e": "FBC 2023 Building 1804.4 requires the ground next to the foundation to slope away at least 1 vertical in 20 horizontal (5%) for at least 10 ft. The required fall is 10 ft × 0.05 = 0.50 ft, so the ground at 10 ft must be at 101.00 − 0.50 = 100.50 ft or lower. The plan's 100.65 ft gives only 0.35 ft of fall. (The 100.80 ft figure would come from the 2% exception, which applies only where climate or soil conditions warrant.)",
+  "r": "FBC 2023 Building 1804.4"
+ },
+ {
+  "id": "FPB12",
+  "t": 3,
+  "q": "A wall section for a commercial building with a crawl space shows the bottoms of the wood floor joists 16 inches above exposed ground and the bottoms of the wood girders 14 inches above exposed ground. Under the 2023 Florida Building Code, Building, which members must be naturally durable or preservative-treated?",
+  "o": [
+   "The joists only",
+   "The girders only",
+   "Both the joists and the girders",
+   "Neither, since both clear 12 inches"
+  ],
+  "e": "FBC 2023 Building 2304.12.1.1 requires naturally durable or preservative-treated wood for joists closer than 18 in, and girders closer than 12 in, to exposed ground in a crawl space. The joists at 16 in are under 18 in, so they need it. The girders at 14 in are more than 12 in, so they do not.",
+  "r": "FBC 2023 Building 2304.12.1.1"
+ },
+ {
+  "id": "FPB15",
+  "t": 3,
+  "q": "A wall section for a stucco-clad commercial building shows the weep screed 3 inches above the finished soil on one side and 1-1/2 inches above a concrete patio on another side. Under the 2023 Florida Building Code, Building, what is the result?",
+  "o": [
+   "Both locations fail the minimum clearances",
+   "Only the soil side fails the minimum clearance",
+   "Only the patio side fails the minimum clearance",
+   "Both locations meet the minimum clearances"
+  ],
+  "e": "FBC 2023 Building 2512.1.2 requires the weep screed to be at least 4 in above earth and at least 2 in above paved areas. At 3 in over soil and 1-1/2 in over the patio, both locations are short and the screed must be raised or the grade lowered.",
+  "r": "FBC 2023 Building 2512.1.2"
+ },
+ {
+  "id": "FPG01",
+  "t": 3,
+  "q": "A site plan for a new Florida office building shows an exterior ramp with a total rise of 24 inches. Under the 2010 ADA Standards, what is the shortest horizontal run the ramp can have, not counting landings?",
+  "o": [
+   "24 ft",
+   "40 ft",
+   "16 ft",
+   "20 ft"
+  ],
+  "e": "Section 405.2 limits ramp running slope to 1:12, so each inch of rise needs at least 12 inches of run. 24 in × 12 = 288 in = 24 ft. The Florida Building Code, Accessibility (2023) is based on the 2010 ADA Standards, with Florida additions.",
+  "r": "2010 ADA Standards 405.2"
+ },
+ {
+  "id": "FPG02",
+  "t": 3,
+  "q": "An accessible entrance ramp on a commercial building must climb a total of 45 inches at a 1:12 slope. Under the 2010 ADA Standards, how should the ramp be laid out?",
+  "o": [
+   "Two runs, with an intermediate landing at least 60 in long",
+   "One continuous run with no intermediate landing",
+   "Two runs, with an intermediate landing at least 36 in long",
+   "Three runs, with landings at least 48 in long"
+  ],
+  "e": "Section 405.6 limits the rise of any single ramp run to 30 in, so 45 in needs at least 2 runs (45 ÷ 30 = 1.5, round up). Section 405.7.3 requires landings with a clear length of at least 60 in, and 405.8 requires handrails on runs rising more than 6 in. The Florida Building Code, Accessibility (2023) is based on the 2010 ADA Standards, with Florida additions.",
+  "r": "2010 ADA Standards 405.6, 405.7.3, 405.8"
+ },
+ {
+  "id": "FPG03",
+  "t": 3,
+  "q": "A new retail project's site plan shows a surface parking lot with 80 total spaces. Under the 2010 ADA Standards, what is the minimum number of accessible spaces, and how many of them must be van spaces?",
+  "o": [
+   "4 accessible spaces, at least 1 of them a van space",
+   "3 accessible spaces, at least 1 of them a van space",
+   "4 accessible spaces, at least 2 of them van spaces",
+   "2 accessible spaces, at least 1 of them a van space"
+  ],
+  "e": "Table 208.2 requires 4 accessible spaces for a lot of 76 to 100 total spaces. Section 208.2.4 requires one van space for every six (or fraction of six) accessible spaces, so 4 spaces need 1 van space. The Florida Building Code, Accessibility (2023) is based on the 2010 ADA Standards, with Florida additions.",
+  "r": "2010 ADA Standards Table 208.2, 208.2.4"
+ },
+ {
+  "id": "FPG04",
+  "t": 3,
+  "q": "A site plan for a new retail store in Florida shows the accessible parking spaces. Under Florida Statutes s. 553.5041, what is the minimum size of each accessible space and its access aisle?",
+  "o": [
+   "12 ft wide space with a 5 ft wide access aisle",
+   "8 ft wide space with a 5 ft wide access aisle",
+   "11 ft wide space with a 5 ft wide access aisle",
+   "8 ft wide space with an 8 ft wide access aisle"
+  ],
+  "e": "Florida Statutes s. 553.5041(5)(c)1 requires every accessible parking space to be at least 12 ft wide with an access aisle at least 5 ft wide. That is stricter than the 2010 ADA Standards (502.2), which allow an 8 ft car space with a 5 ft aisle, or a van space of 11 ft (or 8 ft with an 8 ft aisle). On Florida projects, use the Florida rule.",
+  "r": "Fla. Stat. 553.5041(5)(c)1; 2010 ADA Standards 502.2"
+ },
+ {
+  "id": "FPG05",
+  "t": 3,
+  "q": "A punch-list inspector checks a swinging door on an accessible route in a new commercial building. Under the 2010 ADA Standards, what minimum clear opening is required, and how is it measured?",
+  "o": [
+   "32 in, from the face of the door to the opposite stop with the door open 90 degrees",
+   "32 in, measured as the width of the door leaf itself",
+   "36 in, from the face of the door to the opposite stop with the door open 90 degrees",
+   "30 in, between the two jambs with the door removed"
+  ],
+  "e": "Section 404.2.3 requires a clear opening of at least 32 in. For a swinging door it is measured with the door open 90 degrees, from the face of the door to the stop on the other side, so a 32-in leaf is not enough. A 36-in clear width applies only to openings deeper than 24 in. The Florida Building Code, Accessibility (2023) is based on the 2010 ADA Standards, with Florida additions.",
+  "r": "2010 ADA Standards 404.2.3"
+ },
+ {
+  "id": "FPG06",
+  "t": 3,
+  "q": "A plumbing rough-in drawing for an accessible single-user toilet room places the water closet centerline 15 inches from the side wall. Under the 2010 ADA Standards (wheelchair-accessible, not ambulatory), what range is required?",
+  "o": [
+   "16 to 18 in from the side wall",
+   "17 to 19 in from the side wall",
+   "15 to 17 in from the side wall",
+   "18 to 20 in from the side wall"
+  ],
+  "e": "Section 604.2 places the water closet centerline 16 in minimum to 18 in maximum from the side wall or partition, so 15 in fails and the rough-in should be moved. The 17–19 in range applies only to ambulatory stalls (604.8.2). The Florida Building Code, Accessibility (2023) is based on the 2010 ADA Standards, with Florida additions.",
+  "r": "2010 ADA Standards 604.2"
+ },
+ {
+  "id": "FPG07",
+  "t": 3,
+  "q": "On a floor plan drawn at 1/4\" = 1'-0\", a wall that is not dimensioned measures 6-3/8 inches with an architect's scale. What is the wall's actual length?",
+  "o": [
+   "25'-6\"",
+   "51'-0\"",
+   "12'-9\"",
+   "25'-3\""
+  ],
+  "e": "At 1/4\" = 1'-0\", each inch on paper is 4 ft. 6.375 in × 4 = 25.5 ft = 25'-6\". 51'-0\" would be the 1/8\" scale answer and 12'-9\" the 1/2\" scale answer.",
+  "r": "Common practice (architectural scale conversion)"
+ },
+ {
+  "id": "FPG08",
+  "t": 3,
+  "q": "A dimension string on a foundation plan has an overall dimension of 48'-0\". The segments read 12'-6\", 15'-9\", one missing segment, and 8'-4\". What is the missing dimension?",
+  "o": [
+   "11'-5\"",
+   "11'-7\"",
+   "12'-5\"",
+   "10'-5\""
+  ],
+  "e": "Add the known segments: 12'-6\" + 15'-9\" + 8'-4\" = 36'-7\". Subtract from the overall: 48'-0\" − 36'-7\" = 11'-5\". Always check that segments add up to the overall before laying out.",
+  "r": "Common practice (reading dimension strings)"
+ },
+ {
+  "id": "FPG09",
+  "t": 3,
+  "q": "Roof framing plans call for a 6:12 pitch. What is the roof slope expressed as an angle from horizontal, to the nearest tenth of a degree?",
+  "o": [
+   "26.6°",
+   "30.0°",
+   "50.0°",
+   "63.4°"
+  ],
+  "e": "A 6:12 pitch rises 6 in per 12 in of run. The angle is arctan(6 ÷ 12) = arctan(0.5) = 26.6°. The slope is 50% as a percentage, which is not the same as 50 degrees; 63.4° is the angle measured from vertical.",
+  "r": "Common practice (roof pitch and trigonometry)"
+ },
+ {
+  "id": "FPG10",
+  "t": 3,
+  "q": "A grading plan shows a spot elevation of 102.50 ft at the building entrance and 98.75 ft at the curb, 75 ft away along a straight sidewalk. What is the average running slope of the sidewalk, as a percent grade?",
+  "o": [
+   "5.0%",
+   "3.75%",
+   "2.0%",
+   "20.0%"
+  ],
+  "e": "Elevation difference = 102.50 − 98.75 = 3.75 ft. Percent grade = 3.75 ÷ 75 × 100 = 5.0%, which is 1:20. For context, 2010 ADA Standards 403.3 treats a walking surface steeper than 1:20 as a ramp.",
+  "r": "Common practice (site grading math); 2010 ADA Standards 403.3"
+ },
+ {
+  "id": "FPG11",
+  "t": 3,
+  "q": "On architectural floor plan sheet A-201, a detail callout bubble shows \"5\" above the line and \"A-501\" below the line. What does it tell the reader?",
+  "o": [
+   "Detail 5 is drawn on sheet A-501",
+   "Sheet 5 of the A-501 series shows it",
+   "Detail 501 is drawn on sheet A-5",
+   "Detail 5 is drawn on this sheet, A-201"
+  ],
+  "e": "In a standard callout, the top number identifies the detail and the bottom identifies the sheet where it is drawn. So the reader turns to sheet A-501 and finds detail 5. The A prefix marks an architectural sheet (S structural, M mechanical, P plumbing, E electrical).",
+  "r": "Common practice (drawing callouts and sheet numbering)"
+ },
+ {
+  "id": "FPR12",
+  "t": 3,
+  "q": "A house plan under the 2023 Florida Building Code, Residential shows a straight stair with a total rise of 9 ft 4 in from finished floor to finished floor. All risers will be equal. What is the fewest number of risers that meets the code's maximum riser height?",
+  "o": [
+   "15",
+   "14",
+   "16",
+   "13"
+  ],
+  "e": "FBC 2023 Residential R311.7.5.1 limits risers to 7-3/4 in. Total rise = 112 in; 112 ÷ 7.75 = 14.45, so round up to 15 risers. Each riser is then 112 ÷ 15 ≈ 7.47 in, which is within the limit; 14 risers would be 8 in each.",
+  "r": "FBC 2023 Residential R311.7.5.1"
+ },
+ {
+  "id": "FPR13",
+  "t": 3,
+  "q": "During plan review of a Florida home designed to the 2023 Florida Building Code, Residential, a section shows a dropped beam over the stair with only 6 ft 6 in of clearance measured vertically from the sloped line of the tread nosings. By how much must that clearance be increased, at minimum, to comply?",
+  "o": [
+   "2 in",
+   "4 in",
+   "6 in",
+   "10 in"
+  ],
+  "e": "FBC 2023 Residential R311.7.2 requires stair headroom of at least 6 ft 8 in (80 in), measured vertically from the nosing line or landing surface. The plan shows 78 in, so it is 80 − 78 = 2 in short.",
+  "r": "FBC 2023 Residential R311.7.2"
+ },
+ {
+  "id": "FPR14",
+  "t": 3,
+  "q": "A second-floor bedroom in a Florida home has one casement window as its emergency escape and rescue opening. The window schedule shows a net clear opening 22 in wide by 36 in high, with the sill 42 in above the floor. Under the 2023 Florida Building Code, Residential, what is wrong with this window?",
+  "o": [
+   "Its net clear area is less than 5.7 sq ft",
+   "Its sill is too high above the floor",
+   "Its net clear width is below the minimum",
+   "Its net clear height is below the minimum"
+  ],
+  "e": "Net clear area = 22 × 36 ÷ 144 = 5.5 sq ft, below the 5.7 sq ft required for an opening not at grade (R310.2.1). The width (min 20 in) and height (min 24 in) meet R310.2.2, and the 42 in sill meets the 44 in maximum in R310.2.3.",
+  "r": "FBC 2023 Residential R310.2.1; R310.2.2; R310.2.3"
+ },
+ {
+  "id": "FPR15",
+  "t": 3,
+  "q": "A Florida house plan shows a bedroom built over the attached garage. Under the 2023 Florida Building Code, Residential, what minimum ceiling covering is required on the garage side under that habitable room?",
+  "o": [
+   "5/8 in Type X gypsum board",
+   "1/2 in regular gypsum board",
+   "1/2 in Type X gypsum board",
+   "3/8 in gypsum board, two layers"
+  ],
+  "e": "FBC 2023 Residential Table R302.6 requires at least 5/8 in Type X gypsum board where habitable rooms are above a garage. The 1/2 in board on the garage side applies to the ordinary separation from the house and attic, not to a ceiling under a living space.",
+  "r": "FBC 2023 Residential R302.6, Table R302.6"
+ }
+]
