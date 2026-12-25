@@ -466,6 +466,206 @@
     "$0"
    ],
    "e": "La G.S. 143-134.1(b1) limita la retención al 5% de cualquier pago periódico en proyectos públicos de $150,000 o más: $96,000 x 0.05 = $4,800. La reducción a cero retención adicional aplica solo al llegar al 50% de avance, con el consentimiento de la compañía de fianzas y un desempeño satisfactorio."
+  },
+  "NCX01": {
+   "q": "Un contratista general de Carolina del Norte saca permisos de construcción para seis casas unifamiliares nuevas en un condado. Según la G.S. 87-15.6, ¿cuánto de la cuota del Fondo de Recuperación para Dueños de Vivienda (Homeowners Recovery Fund) cobrada en estos permisos le envía el condado a la Junta de Licencias?",
+   "o": [
+    "$54",
+    "$60",
+    "$6",
+    "$50"
+   ],
+   "e": "La G.S. 87-15.6 dispone que la ciudad o el condado cobre al contratista general $10 por unidad de vivienda, se quede con $1 y envíe $9 a la Junta. 6 unidades × $9 = $54 enviados (el condado se queda con 6 × $1 = $6)."
+  },
+  "NCX02": {
+   "q": "El Fondo de Recuperación para Dueños de Vivienda (Homeowners Recovery Fund) tiene $2,400,000 cuando la Junta de Licencias de Carolina del Norte aprueba la solicitud de un dueño de vivienda que muestra una pérdida reembolsable de $300,000. Según las reglas de la Junta, ¿qué es lo máximo que se puede pagar por esa solicitud?",
+   "o": [
+    "$240,000",
+    "$300,000",
+    "$30,000",
+    "$120,000"
+   ],
+   "e": "La regla 21 NCAC 12A .0910(a) limita el pago de una solicitud aprobada al 10% del total que hay en el fondo cuando se aprueba. 10% × $2,400,000 = $240,000, que es menos que la pérdida de $300,000."
+  },
+  "NCX03": {
+   "q": "Un dueño en Carolina del Norte construye una casa de $400,000 en su propio terreno sin licencia de contratista general, usando la exención para el dueño que construye para sí mismo (owner-builder exemption), y luego se la renta a un inquilino 5 meses después de terminarla. ¿Qué presume la G.S. 87-1(b)(2)?",
+   "o": [
+    "Que no estaba destinada a que la ocupara el dueño",
+    "Que la exención para el dueño que construye sigue aplicando por completo a la casa",
+    "Que estaba destinada a que la ocupara el dueño",
+    "Que el dueño debió usar una parte calificadora con licencia desde el principio"
+   ],
+   "e": "La exención para el dueño que construye cubre un edificio destinado solo a que lo ocupe el dueño, su familia o su empresa. Si no se ocupa así por lo menos 12 meses después de terminarlo, la G.S. 87-1(b)(2) presume que no estaba destinado a ocupación propia. Rentarlo a los 5 meses activa esa presunción."
+  },
+  "NCX04": {
+   "q": "Una dueña de terreno en Carolina del Norte solicita un permiso para una casa de $350,000 para su propia familia bajo la exención para el dueño que construye para sí mismo (owner-builder exemption). Según la G.S. 87-14, ¿qué debe decir su declaración jurada (affidavit)?",
+   "o": [
+    "Que ella supervisará y dirigirá personalmente toda la construcción",
+    "Que contratará a un encargado sin licencia para supervisar el trabajo",
+    "Que ya aprobó el examen residencial de la Junta",
+    "Que no venderá ni rentará la casa por al menos seis meses"
+   ],
+   "e": "La G.S. 87-14(a)(1) exige que la declaración jurada verificada del dueño diga que el dueño supervisará y dirigirá personalmente toda la construcción y que no delegará esa tarea a una persona sin licencia. El dueño también debe estar presente en las inspecciones requeridas, a menos que los planos tengan el sello de un arquitecto de Carolina del Norte."
+  },
+  "NCX05": {
+   "q": "Un contratista eléctrico con licencia en Carolina del Norte presenta directamente al dueño una oferta de $800,000 para un proyecto de edificación según la G.S. 87-1.1, y usa a un contratista general con licencia para el trabajo de construcción general. Según la regla de la Junta, ¿cuál es el monto máximo que puede sumar el trabajo de contratación general?",
+   "o": [
+    "$200,000",
+    "$400,000",
+    "$120,000",
+    "$80,000"
+   ],
+   "e": "La regla 21 NCAC 12A .0210 limita el trabajo de todos los contratistas generales con licencia en un proyecto de edificación de la G.S. 87-1.1 al 25% del precio total de la oferta. 25% × $800,000 = $200,000."
+  },
+  "NCX06": {
+   "q": "¿Cómo está integrada la Junta de Licencias para Contratistas Generales de Carolina del Norte (North Carolina Licensing Board for General Contractors) según la G.S. 87-2?",
+   "o": [
+    "Nueve: cinco contratistas, un ingeniero estructural y tres del público",
+    "Siete: cinco contratistas generales y dos miembros del público",
+    "Nueve: seis contratistas generales, un arquitecto y dos miembros del público",
+    "Once: siete contratistas generales, dos ingenieros y dos miembros del público"
+   ],
+   "e": "La G.S. 87-2 establece una Junta de nueve miembros: cinco contratistas generales, un ingeniero estructural y tres miembros del público. Los miembros sirven periodos escalonados de cinco años y no pueden servir más de dos periodos completos consecutivos."
+  },
+  "NCX07": {
+   "q": "Un titular de licencia residencial de Carolina del Norte puso su licencia en estado inactivo y ahora, tres años después, quiere reactivarla. Según la G.S. 87-10.2(h), ¿cuántas horas de educación continua (continuing education) debe demostrar la parte calificadora (qualifier)?",
+   "o": [
+    "16 horas, incluido el curso obligatorio",
+    "8 horas, incluido el curso obligatorio",
+    "24 horas, todas de cursos electivos",
+    "Ninguna; solo se debe la cuota de renovación anual"
+   ],
+   "e": "La G.S. 87-10.2(h) exige 8 horas si la reactivación se pide dentro de los dos años después de que la licencia quedó inactiva, y 16 horas si han pasado más de dos años. En ambos casos se debe incluir el curso obligatorio del año de la reactivación. Tres años es más de dos, así que aplican 16 horas."
+  },
+  "NCX08": {
+   "q": "Un solicitante de Carolina del Norte quiere licencias en las clasificaciones de Edificación (Building) y Residencial (Residential). Según las reglas de examen de la Junta, ¿qué se requiere?",
+   "o": [
+    "Un examen separado para cada clasificación",
+    "Un solo examen que cubre ambas clasificaciones",
+    "Solo el examen de Edificación, porque incluye Residencial",
+    "Solo el examen de leyes y negocios para la segunda"
+   ],
+   "e": "La regla 21 NCAC 12A .0403 exige que el solicitante presente un examen separado para cada clasificación de contratación general que solicite. Así que el solicitante debe aprobar tanto el examen de Edificación como el de Residencial."
+  },
+  "NCX09": {
+   "q": "Un contratista de Carolina del Norte con licencia Limitada (Limited) quiere subir a la limitación Ilimitada (Unlimited) en la misma clasificación. Según la regla 21 NCAC 12A .0504, ¿qué debe hacer?",
+   "o": [
+    "Cumplir los estándares financieros de la Regla .0204; sin examen escrito",
+    "Aprobar otra vez el examen escrito de oficio para el nuevo límite",
+    "Esperar dos años y completar 16 horas de educación continua",
+    "Depositar una fianza de $500,000 y volver a presentar el examen de leyes y negocios"
+   ],
+   "e": "La regla 21 NCAC 12A .0504 permite que el titular de licencia solicite una limitación diferente presentando una solicitud con un estado financiero auditado y la cuota. Según la .0504(b), califica cumpliendo los estándares financieros de la Regla .0204 y no tiene que presentar un examen escrito."
+  },
+  "NCX10": {
+   "q": "Un contratista general de Carolina del Norte presenta una petición de quiebra (bankruptcy petition) el martes 3 de marzo de 2026. Según la regla de renovación de la Junta, ¿para cuándo debe enviarle a la Junta una copia de la petición?",
+   "o": [
+    "Dentro de 30 días de presentarla",
+    "Dentro de 10 días de presentarla",
+    "Dentro de 60 días de presentarla",
+    "Solo con su próxima renovación de enero"
+   ],
+   "e": "La regla 21 NCAC 12A .0503(c) exige que el titular de licencia le entregue a la Junta una copia de cualquier petición de quiebra dentro de 30 días de presentarla. Un titular de licencia en quiebra también debe presentar con su renovación un informe de procedimientos acordados (agreed-upon procedures report) o un estado auditado."
+  },
+  "NCX11": {
+   "q": "Dos empresas de Carolina del Norte forman una empresa conjunta (joint venture), que no es una LLC, para construir un edificio de oficinas de $3,000,000. Ambas tienen licencia en la clasificación de Edificación (Building); una es Ilimitada y la otra es Limitada. La empresa conjunta no tiene licencia propia. ¿Puede contratar el proyecto?",
+   "o": [
+    "Sí; cada una tiene la clasificación y una tiene la limitación",
+    "No; cada socio debe tener por sí mismo la limitación Ilimitada",
+    "No; una empresa conjunta siempre debe obtener su propia licencia aparte",
+    "Sí, pero solo si el valor del proyecto es menor de $1,500,000"
+   ],
+   "e": "La regla 21 NCAC 12A .0207 permite que una empresa conjunta contrate si cada socio tiene licencia de Carolina del Norte en la clasificación correcta y al menos uno tiene la limitación correcta; si no, la empresa conjunta debe obtener su propia licencia. Aquí ambas tienen licencia de Edificación y una es Ilimitada, así que puede seguir adelante."
+  },
+  "NCX12": {
+   "q": "Una empresa acuerda con un dueño de Carolina del Norte dirigir todo un proyecto de edificación de $2,000,000. Contratará directamente a los subcontratistas de los oficios y se le pagará una tarifa basada en el costo del proyecto. Según la regla de administración de construcción (construction management) de la Junta, ¿qué necesita la empresa?",
+   "o": [
+    "Una licencia de contratista general para la clasificación y el límite del proyecto",
+    "Ninguna licencia, porque no hace trabajo de construcción con su propio personal",
+    "Solo una licencia de ingeniero profesional de Carolina del Norte",
+    "Ninguna licencia, siempre que el dueño firme él mismo cada subcontrato"
+   ],
+   "e": "La regla 21 NCAC 12A .0208(a) considera que la parte responsable de todo el proyecto que contrata directamente a los subcontratistas, o a la que se le paga según el costo o el tiempo del proyecto, se encarga de supervisar o dirigir según la G.S. 87-1. Debe tener una licencia de contratista general para la clasificación y la limitación del proyecto."
+  },
+  "NCX13": {
+   "q": "Un contratista de Carolina del Norte aportó mano de obra por primera vez en una obra el 1 de junio de 2026, la aportó por última vez el 15 de septiembre de 2026 y presentó su reclamo de gravamen sobre bienes inmuebles (claim of lien on real property) el 20 de octubre de 2026. ¿A partir de qué fecha surte efecto el gravamen?",
+   "o": [
+    "El 1 de junio de 2026, el primer suministro",
+    "El 20 de octubre de 2026, la fecha de presentación",
+    "El 15 de septiembre de 2026, el último suministro",
+    "La fecha en que se dicta una sentencia que lo hace cumplir"
+   ],
+   "e": "Según la G.S. 44A-10, un gravamen sobre bienes inmuebles surte efecto a partir del primer suministro de mano de obra o materiales del reclamante en la obra. La presentación del 20 de octubre está dentro de los 120 días desde el último suministro, y el gravamen se retrotrae al 1 de junio de 2026."
+  },
+  "NCX14": {
+   "q": "Un dueño de Carolina del Norte quiere cancelar un reclamo de gravamen sobre bienes inmuebles (claim of lien on real property) de $64,000 depositando una fianza de una compañía afianzadora (corporate surety bond) según la G.S. 44A-16. ¿De qué monto debe ser la fianza?",
+   "o": [
+    "$80,000",
+    "$64,000",
+    "$96,000",
+    "$70,400"
+   ],
+   "e": "La G.S. 44A-16(a)(6) permite cancelarlo con una fianza de compañía afianzadora de 1.25 veces el monto reclamado; un depósito en efectivo según la (a)(5) requiere el 100%. 1.25 × $64,000 = $80,000."
+  },
+  "NCX15": {
+   "q": "En un proyecto de Carolina del Norte con agente de gravámenes (lien agent), un posible reclamante de gravamen le pide por escrito al dueño los datos de contacto del agente de gravámenes. Según la G.S. 44A-11.2(b), ¿en cuánto tiempo debe dárselos el dueño?",
+   "o": [
+    "Dentro de 7 días de la solicitud por escrito",
+    "Dentro de 3 días hábiles de la solicitud",
+    "Dentro de 15 días de la solicitud",
+    "Dentro de 30 días de la solicitud"
+   ],
+   "e": "La G.S. 44A-11.2(b) le da al dueño 7 días después de una solicitud por escrito para dar los datos del agente de gravámenes. El plazo de 3 días hábiles de la misma sección es la obligación del contratista de avisar a un subcontratista de nivel inferior que trabaja fuera de la obra, y 15 días es el plazo de aviso del reclamante."
+  },
+  "NCX16": {
+   "q": "En un proyecto privado de Carolina del Norte, un proveedor le vende materiales a un subcontratista de cuarto nivel (fourth-tier) y no le pagan. ¿Qué derechos de gravamen le da la G.S. 44A-18 a este proveedor?",
+   "o": [
+    "Un gravamen sobre los fondos que se le deben a la parte con la que trató, sin subrogación",
+    "Un reclamo de gravamen sobre los bienes inmuebles del dueño a su propio nombre",
+    "Un gravamen sobre los fondos que el dueño le debe al contratista general",
+    "Un gravamen sobre fondos más subrogación en todos los gravámenes de niveles superiores"
+   ],
+   "e": "La G.S. 44A-18(a)-(c) da a los subcontratistas de primer, segundo y tercer nivel gravámenes sobre fondos (liens on funds), y los de segundo y tercer nivel también quedan subrogados en los gravámenes de niveles superiores. Un reclamante más remoto, según la 44A-18(d), obtiene un gravamen solo sobre los fondos que se le deben a la persona con la que trató, sin subrogación."
+  },
+  "NCX17": {
+   "q": "Un contratista general de Carolina del Norte le debe $50,000 a su subcontratista de primer nivel. Recibe un aviso válido de reclamo de gravamen sobre fondos (notice of claim of lien upon funds) por $18,000 de un subcontratista de segundo nivel, y aun así le paga los $50,000 completos al de primer nivel. Según la G.S. 44A-20, ¿cuál es la responsabilidad del contratista general?",
+   "o": [
+    "Es personalmente responsable ante el reclamante hasta por $18,000",
+    "Ninguna, porque no tenía contrato con el subcontratista de segundo nivel",
+    "Es responsable ante el reclamante por los $50,000 completos que pagó",
+    "Es responsable solo si el dueño todavía no le había pagado por completo"
+   ],
+   "e": "Después de un aviso de gravamen sobre fondos, la G.S. 44A-20(a) exige que el obligado retenga fondos hasta el total de los avisos recibidos. Según la 44A-20(b), si paga de todos modos, el obligado queda personalmente responsable por el monto pagado indebidamente, aquí hasta los $18,000 reclamados."
+  },
+  "NCX18": {
+   "q": "Para que le paguen un desembolso (draw), un contratista de Carolina del Norte le entrega a sabiendas al prestamista una declaración escrita falsa de las sumas que debe por mano de obra y materiales, y recibe el pago. ¿Qué delito es esto según la G.S. 44A-24?",
+   "o": [
+    "Un delito menor de Clase 1",
+    "Un delito grave de Clase I",
+    "Un delito menor de Clase 3",
+    "Solo una infracción civil"
+   ],
+   "e": "La G.S. 44A-24 hace un delito menor de Clase 1 (Class 1 misdemeanor) entregar a sabiendas una declaración escrita falsa de las sumas debidas y recibir el pago; el Estado no tiene que probar que alguien confió en ella ni que hubo daño. El delito grave de Clase I (Class I felony) de la G.S. 44A-12.1 es por presentar a sabiendas un gravamen no autorizado o de hostigamiento."
+  },
+  "NCX19": {
+   "q": "Un excavador de Carolina del Norte dio un aviso de localización (locate notice) correcto para un trabajo de zanjas cuya fecha de inicio declarada es el lunes 2 de marzo de 2026. El trabajo se alarga. Según la G.S. 87-122(a), ¿cuándo vence el aviso, después de lo cual se necesita un aviso nuevo?",
+   "o": [
+    "El lunes 30 de marzo de 2026, 28 días calendario después de la fecha de inicio",
+    "El lunes 23 de marzo de 2026, 15 días hábiles después de la fecha de inicio",
+    "El jueves 2 de abril de 2026, un mes calendario después de la fecha de inicio",
+    "No vence mientras el trabajo siga sin interrupción"
+   ],
+   "e": "La G.S. 87-122(a) dice que un aviso de localización vence 28 días calendario después de la fecha de inicio del trabajo, y para seguir trabajando se necesita un aviso nuevo. 2 de marzo de 2026 + 28 días = lunes 30 de marzo de 2026."
+  },
+  "NCX20": {
+   "q": "Un contratista de servicios públicos de Carolina del Norte quiere que un solo aviso de localización (locate notice) cubra una ruta larga de tubería en una zona rural. Según la G.S. 87-122(b), ¿cuál es el área más grande que puede describir un solo aviso?",
+   "o": [
+    "Una parcela, o hasta cinco parcelas colindantes dentro de 1/4 de milla en total",
+    "Cualquier largo de ruta que la cuadrilla espere terminar dentro de 90 días",
+    "Hasta diez parcelas colindantes de cualquier largo a lo largo de la misma ruta",
+    "Una milla completa de ruta, sin importar cuántas parcelas cruce"
+   ],
+   "e": "La G.S. 87-122(b)(5) limita el área de localización a lo que el excavador razonablemente espera terminar dentro de 28 días calendario, y además a una parcela con una sola dirección (que puede medir más de 1/4 de milla) o a no más de cinco parcelas colindantes, o un área, de no más de 1/4 de milla de largo lineal. Una ruta larga que cruza muchas parcelas necesita varios avisos."
   }
  }
 }

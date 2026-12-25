@@ -55,6 +55,16 @@ T = {
 }
 
 
+
+def _fit_title(s, limit=70):
+    """Drop the brand suffix, then the exam name, when a topic title is wider than Google shows (CJK counts 2)."""
+    w = lambda x: sum(2 if ord(c) > 0x2E7F else 1 for c in x)
+    if w(s) > limit and ' | ' in s:
+        s = s.rsplit(' | ', 1)[0]
+    if w(s) > limit and ' · ' in s:
+        s = s.split(' · ', 1)[0]
+    return s
+
 def load_bank(root):
     js = ("global.window={};require('./content/questions.js');require('./content/questions.es.js');"
           "process.stdout.write(JSON.stringify({Q:window.QUESTIONS,ES:window.QUESTIONS_ES,"
@@ -122,7 +132,7 @@ def build_extra(b, shell, sitemap):
                     'educationalLevel': 'Professional license exam', 'inLanguage': b.HTML_LANG[lang], 'publisher': {'@id': b.ORG_ID},
                     'isPartOf': {'@id': home + 'questions.html#webpage'}}
             crumbs = [(b.NAV[lang]['index'], home), (t['hub'], home + 'questions.html'), (topic, url_)]
-            alts = page(lang, name, t['title'].format(topic=topic, exam=exam), t['desc'].format(topic=topic, exam=exam, n=len(qs)),
+            alts = page(lang, name, _fit_title(t['title'].format(topic=topic, exam=exam)), t['desc'].format(topic=topic, exam=exam, n=len(qs)),
                         body, crumbs, node)
             if lang == 'en':
                 sitemap.append((alts, day))

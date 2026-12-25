@@ -1259,5 +1259,200 @@
   ],
   "e": "A.R.S. 33-1008 prescribes four forms. The conditional waiver on progress payment becomes effective only when the check has been properly endorsed and paid by the bank on which it is drawn. An unconditional waiver is enforceable even if the claimant has not been paid, and a waiver not substantially in a statutory form is unenforceable.",
   "r": "A.R.S. 33-1008(A), (D)"
+ },
+ {
+  "id": "AZX01",
+  "t": 1,
+  "q": "An Arizona home-improvement store sells a homeowner a set of garage storage cabinets and offers to install them, for a total of $900 including labor and materials. The store has no contractor's license. Under A.R.S. 32-1121, what must the store tell the buyer?",
+  "o": [
+   "That a licensed contractor can install them, and the buyer may ask for that contractor's name",
+   "That the store is \"not a licensed contractor,\" printed in its advertising and on the receipt",
+   "That the buyer must sign a written contract stating the total price, including taxes",
+   "That the buyer has three business days after signing to cancel the installation agreement"
+  ],
+  "e": "A.R.S. 32-1121(A)(4) lets a material seller or retailer install finished products without a license when the total job, labor and materials, is $1,000 or less. The $900 job fits. The seller must tell the buyer that a licensed contractor can do the installation, and the buyer may ask for that contractor's name and address. The \"not a licensed contractor\" wording belongs to the casual-work exemption in 32-1121(A)(14).",
+  "r": "A.R.S. 32-1121(A)(4)"
+ },
+ {
+  "id": "AZX02",
+  "t": 1,
+  "q": "An Arizona company without a contractor's license owns land and plans to build 12 houses for sale. It wants to use the exemption for owners who build for sale or rent. What does A.R.S. 32-1121 require?",
+  "o": [
+   "It must use licensed contractors and list their names and license numbers in sales documents",
+   "It must hold each house for at least one year after completion before selling or renting it",
+   "It may do the work with its own employees if each job's total price stays under $1,000",
+   "It must post a $15,000 bond with the registrar and give every buyer a written recovery fund notice"
+  ],
+  "e": "A.R.S. 32-1121(A)(6) exempts an owner who builds or improves structures for sale or rent only if it contracts with a licensed general contractor, or licensed general and specialty contractors. All sales documents must show those contractors' names and license numbers. The one-year rule is the owner-builder test in 32-1121(A)(5), which covers building for the owner's own use.",
+  "r": "A.R.S. 32-1121(A)(6)"
+ },
+ {
+  "id": "AZX03",
+  "t": 1,
+  "q": "An Arizona licensed contractor moves its place of business to a new address on May 4, 2027. Under A.R.S. 32-1122, how long does it have to tell the Registrar of Contractors?",
+  "o": [
+   "Within 30 days after the change",
+   "Within 15 days after the change",
+   "Within 60 days after the change",
+   "At the next license renewal"
+  ],
+  "e": "A.R.S. 32-1122(B)(4) requires a licensee to notify the registrar of any change in the information required on the application within 30 days after the change. The place of business is part of that information under 32-1122(B)(1)(h). The 15-day and 60-day periods belong to the qualifying-party rule in 32-1154(A)(18).",
+  "r": "A.R.S. 32-1122(B)(1)(h), (B)(4)"
+ },
+ {
+  "id": "AZX04",
+  "t": 1,
+  "q": "A person was the qualifying party in the same classification for an Arizona licensee until four years ago and now wants to qualify a new company in that classification. Under A.R.S. 32-1122, what happens with the examination?",
+  "o": [
+   "It is waived, since the person qualified in that classification within the past five years",
+   "The exam must be retaken, because exam results are valid only for two years before an application",
+   "The exam is waived only if the person also documents four more years of recent trade experience",
+   "The exam must be retaken, because a waiver applies only to the same licensee's renewal"
+  ],
+  "e": "A.R.S. 32-1122(F) waives the exam when the registrar's records show the person is or was a qualifying party in the same classification for an Arizona licensee within the preceding five years. Four years ago is within that window. The two-year limit in 32-1122(E)(2) is for an exam a new candidate takes before applying.",
+  "r": "A.R.S. 32-1122(E)(2), (F)"
+ },
+ {
+  "id": "AZX05",
+  "t": 2,
+  "q": "An Arizona general contractor tells a drywall supplier it will lose all future orders if it serves a preliminary 20-day notice on the project. What is the effect under A.R.S. 32-1154?",
+  "o": [
+   "The threat is a ground for discipline of the contractor's license",
+   "The threat is allowed if the subcontract waives the supplier's lien rights",
+   "The threat is a matter for the courts only, not for the Registrar",
+   "The threat is allowed on residential projects for an owner-occupant"
+  ],
+  "e": "A.R.S. 32-1154(A)(23) makes it a ground for discipline to prohibit, threaten, retaliate against or intimidate a contractor or materialman for serving a preliminary notice under 33-992.01. The registrar may suspend or revoke a license for any act in subsection A under 32-1154(B)(3).",
+  "r": "A.R.S. 32-1154(A)(23), (B)(3)"
+ },
+ {
+  "id": "AZX06",
+  "t": 2,
+  "q": "On a new single-family home in Arizona, the builder learns that the required pretreatment for wood-destroying pests was never applied under the slab, but it keeps building anyway. Under A.R.S. 32-1154, what is this?",
+  "o": [
+   "A ground for discipline, since it kept building knowing the pretreatment was skipped",
+   "No violation, because pest pretreatment is the pest-control company's responsibility alone",
+   "No violation unless the buyer later finds termite damage within two years of occupancy",
+   "A ground for discipline only if the builder also failed to pay the pest-control company"
+  ],
+  "e": "A.R.S. 32-1154(A)(21) lists continuing a new single-family residential project while knowing that a required wood-destroying pest pretreatment was not performed at the required location, or was performed against label rules or law. Knowingly going on with the work is the violation; no damage has to occur first.",
+  "r": "A.R.S. 32-1154(A)(21)"
+ },
+ {
+  "id": "AZX07",
+  "t": 3,
+  "q": "The Arizona Department of Revenue notifies the Registrar that a licensed contractor's business has an unpaid final withholding-tax debt and the owner refuses to pay it. What must the Registrar do under A.R.S. 32-1154?",
+  "o": [
+   "Suspend the contractor's license",
+   "Issue a cease and desist order",
+   "Increase the contractor's license bond",
+   "Refer the debt to the recovery fund"
+  ],
+  "e": "A.R.S. 32-1154(C) says the registrar shall suspend a license when the Department of Revenue reports that a final tax debt of the licensed business, including withholding tax, is unpaid and the person refuses or neglects to pay. Cease and desist orders under 32-1166 are for unlicensed persons.",
+  "r": "A.R.S. 32-1154(C)"
+ },
+ {
+  "id": "AZX08",
+  "t": 3,
+  "q": "A homeowner files a complaint against an Arizona contractor, and the contractor then voluntarily surrenders its license, hoping to end the case. What is the effect under A.R.S. 32-1154?",
+  "o": [
+   "The Registrar may still investigate and discipline, even revoke",
+   "The case ends, because the Registrar has no power over a surrendered license",
+   "The case moves to the recovery fund, which now handles all complaints",
+   "The case is put on hold until the person applies for a new license"
+  ],
+  "e": "A.R.S. 32-1154(D) provides that expiration, cancellation, suspension, revocation or voluntary surrender of a license does not stop the registrar from investigating, pursuing discipline, or deciding to suspend or revoke the license or deny renewal.",
+  "r": "A.R.S. 32-1154(D)"
+ },
+ {
+  "id": "AZX09",
+  "t": 4,
+  "q": "A homeowner holds a valid final judgment against a residential contractor and now applies to the court for payment from the Residential Contractors' Recovery Fund. Under A.R.S. 32-1133, what notice must the homeowner give the Registrar?",
+  "o": [
+   "20 days' written notice of the application",
+   "30 days' written notice of the application",
+   "10 days' written notice of the application",
+   "No notice, because the judgment is final"
+  ],
+  "e": "A.R.S. 32-1133(C) lets a claimant with a valid judgment against a residential contractor ask the court for payment from the fund, after giving the registrar 20 days' written notice. The registrar may consent or object, and the court must let it present its objections before ordering payment. The 30-day notice in 32-1133(B) is a different step: written notice to the registrar within 30 days after the lawsuit is started.",
+  "r": "A.R.S. 32-1133(C)"
+ },
+ {
+  "id": "AZX10",
+  "t": 4,
+  "q": "A residential contractor in Arizona does a defective remodel on a home owned and lived in by the contractor's spouse. Can the spouse recover from the Residential Contractors' Recovery Fund?",
+  "o": [
+   "No, a contractor's spouse cannot be paid from the fund",
+   "Yes, if the spouse sues within two years and notifies the Registrar",
+   "Yes, but recovery is limited to half of the usual $30,000 cap",
+   "No, unless the spouse's name was not on the contractor's license"
+  ],
+  "e": "A.R.S. 32-1132.01(G) says the claimant may not be the residential contractor's spouse or the personal representative of that spouse. So the spouse cannot be paid from the fund, even with a timely suit and notice to the registrar.",
+  "r": "A.R.S. 32-1132.01(G)"
+ },
+ {
+  "id": "AZX11",
+  "t": 5,
+  "q": "An Arizona licensed subcontractor says a general contractor owes it $760 and files a prompt-payment complaint with the Registrar under A.R.S. 32-1183. What bond or cash deposit must it post?",
+  "o": [
+   "$380",
+   "$500",
+   "$760",
+   "$76"
+  ],
+  "e": "A.R.S. 32-1183(I) requires a licensed contractor, subcontractor or supplier filing a complaint to post a bond or cash deposit of $500 or half the amount due, whichever is less. Half of $760 is $380, which is less than $500, so $380 applies.",
+  "r": "A.R.S. 32-1183(I)"
+ },
+ {
+  "id": "AZX12",
+  "t": 5,
+  "q": "On an Arizona commercial project, a subcontractor sends the owner a written request to be told when progress payments are made. Under A.R.S. 32-1182, when must the owner notify the subcontractor after it issues a progress payment to the general contractor?",
+  "o": [
+   "Within 5 days after issuing the payment",
+   "Within 7 days after issuing the payment",
+   "Within 14 days after issuing the payment",
+   "Only after final completion of the project"
+  ],
+  "e": "A.R.S. 32-1182(R) requires the owner, on a subcontractor's written request, to notify the sub within 5 days after issuing a progress payment, and also within 5 days after releasing retention or making final payment. The request stays in effect for the sub's work on the project. The 7-day period is the payment deadline in 32-1182(A) and 32-1183(B).",
+  "r": "A.R.S. 32-1182(R)"
+ },
+ {
+  "id": "AZX13",
+  "t": 6,
+  "q": "An Arizona homebuilder hires a framing subcontractor, keeps control over how the framing is done, and framing is a routine part of the builder's business. A framer is injured, and the sub has no workers' compensation. Under A.R.S. 23-902, who is treated as the framer's employer?",
+  "o": [
+   "The homebuilder, since it kept control and framing is part of its business",
+   "Only the subcontractor, because the framer was on the sub's payroll",
+   "No one, because a subcontractor's worker is treated as an independent contractor",
+   "The property owner, because the work was done on its land"
+  ],
+  "e": "A.R.S. 23-902(B) applies when an employer gets work from a contractor, keeps supervision or control over it, and the work is a part or process of the employer's trade or business. Then the contractor, its subs and their workers are deemed employees of the original employer for workers' compensation. Both conditions are met here.",
+  "r": "A.R.S. 23-902(B)"
+ },
+ {
+  "id": "AZX14",
+  "t": 6,
+  "q": "An Arizona contractor and a sole-proprietor tile setter sign a dated written agreement meeting A.R.S. 23-902(D). It states the contractor cannot supervise or control the tile setter's work and discloses that the tile setter is not entitled to workers' compensation from the contractor. What is the effect?",
+  "o": [
+   "It creates a rebuttable presumption of independent-contractor status",
+   "It makes the tile setter an independent contractor conclusively, with no exceptions",
+   "It has no effect, because workers' compensation status cannot be set by contract",
+   "It makes the tile setter the contractor's statutory employee for premium purposes"
+  ],
+  "e": "A.R.S. 23-902(D) lets a business prove an independent-contractor relationship with a dated written agreement signed by both parties. With the required statements and the workers' compensation disclosure, the agreement creates a rebuttable presumption, not a conclusive one. Under 23-902(F) it is void if consent was obtained by fraud, coercion or similar means.",
+  "r": "A.R.S. 23-902(D), (F)"
+ },
+ {
+  "id": "AZX15",
+  "t": 7,
+  "q": "An Arizona owner requires its general contractor to furnish a payment bond from an authorized surety and records the bond with a copy of the contract in the county where the land lies. Under A.R.S. 33-1003, which lien claims against the land are still allowed?",
+  "o": [
+   "Only the claim of the party with a direct written contract with the owner",
+   "Claims of every subcontractor and supplier that served a preliminary 20-day notice",
+   "Claims of suppliers only, because a payment bond covers labor and not materials",
+   "None at all, not even the general contractor's own lien claim"
+  ],
+  "e": "Under A.R.S. 33-1003(A), once the owner requires a payment bond and records it with the contract, lien claims by others against the land are barred. The exception is the person who contracted directly and in writing with the owner. Under 33-1003(C) the bond must come from a surety company authorized in Arizona; individual sureties are not allowed.",
+  "r": "A.R.S. 33-1003(A), (C)"
  }
 ]

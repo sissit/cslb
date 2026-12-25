@@ -978,6 +978,156 @@
     "Cualquier liberación por escrito, porque Arizona no establece formularios de renuncia"
    ],
    "e": "La A.R.S. 33-1008 establece cuatro formularios. La renuncia condicional por pago parcial entra en vigor solo cuando el cheque se ha endosado correctamente y el banco contra el que se giró lo ha pagado. Una renuncia incondicional se puede hacer cumplir aunque al reclamante no le hayan pagado, y una renuncia que no siga en lo esencial un formulario de la ley no se puede hacer cumplir."
+  },
+  "AZX01": {
+   "q": "Una tienda de mejoras para el hogar en Arizona le vende a un dueño de vivienda un juego de gabinetes de almacenamiento para el garaje y le ofrece instalarlos, por un total de $900 con mano de obra y materiales. La tienda no tiene licencia de contratista. Según la A.R.S. 32-1121, ¿qué le debe decir la tienda al comprador?",
+   "o": [
+    "Que un contratista con licencia puede instalarlos, y que el comprador puede pedir el nombre de ese contratista",
+    "Que la tienda \"no es contratista con licencia\", impreso en su publicidad y en el recibo",
+    "Que el comprador debe firmar un contrato por escrito que indique el precio total, con impuestos",
+    "Que el comprador tiene tres días hábiles después de firmar para cancelar el acuerdo de instalación"
+   ],
+   "e": "La A.R.S. 32-1121(A)(4) permite que un vendedor de materiales o minorista instale productos terminados sin licencia cuando el trabajo total, con mano de obra y materiales, es de $1,000 o menos. El trabajo de $900 cumple con esto. El vendedor debe decirle al comprador que un contratista con licencia puede hacer la instalación, y el comprador puede pedir el nombre y la dirección de ese contratista. La frase \"no es contratista con licencia\" corresponde a la exención por trabajo ocasional de la 32-1121(A)(14)."
+  },
+  "AZX02": {
+   "q": "Una empresa de Arizona sin licencia de contratista es dueña de un terreno y planea construir 12 casas para vender. Quiere usar la exención para dueños que construyen para vender o rentar. ¿Qué exige la A.R.S. 32-1121?",
+   "o": [
+    "Debe usar contratistas con licencia y poner sus nombres y números de licencia en los documentos de venta",
+    "Debe conservar cada casa por lo menos un año después de terminarla antes de venderla o rentarla",
+    "Puede hacer el trabajo con sus propios empleados si el precio total de cada trabajo es menor de $1,000",
+    "Debe depositar una fianza de $15,000 ante el Registrador y darle a cada comprador un aviso escrito sobre el fondo de recuperación"
+   ],
+   "e": "La A.R.S. 32-1121(A)(6) exime a un dueño que construye o mejora estructuras para vender o rentar solo si contrata con un contratista general con licencia, o con contratistas generales y de especialidad con licencia. Todos los documentos de venta deben mostrar los nombres y números de licencia de esos contratistas. La regla de un año es la prueba del dueño-constructor (owner-builder) de la 32-1121(A)(5), que se aplica cuando el dueño construye para su propio uso."
+  },
+  "AZX03": {
+   "q": "Un contratista con licencia en Arizona cambia su lugar de negocios a una nueva dirección el 4 de mayo de 2027. Según la A.R.S. 32-1122, ¿cuánto tiempo tiene para avisarle al Registrador de Contratistas (Registrar of Contractors)?",
+   "o": [
+    "Dentro de 30 días después del cambio",
+    "Dentro de 15 días después del cambio",
+    "Dentro de 60 días después del cambio",
+    "En la próxima renovación de la licencia"
+   ],
+   "e": "La A.R.S. 32-1122(B)(4) exige que el titular de la licencia le avise al Registrador de cualquier cambio en la información requerida en la solicitud dentro de 30 días después del cambio. El lugar de negocios forma parte de esa información según la 32-1122(B)(1)(h). Los plazos de 15 y 60 días corresponden a la regla de la parte calificadora (qualifying party) de la 32-1154(A)(18)."
+  },
+  "AZX04": {
+   "q": "Una persona fue la parte calificadora (qualifying party) en la misma clasificación para un titular de licencia de Arizona hasta hace cuatro años, y ahora quiere calificar a una nueva empresa en esa clasificación. Según la A.R.S. 32-1122, ¿qué pasa con el examen?",
+   "o": [
+    "Se exime, porque la persona calificó en esa clasificación dentro de los últimos cinco años",
+    "Debe repetir el examen, porque los resultados valen solo por dos años antes de una solicitud",
+    "Se exime solo si la persona también comprueba cuatro años más de experiencia reciente en el oficio",
+    "Debe repetir el examen, porque la exención se aplica solo a la renovación del mismo titular"
+   ],
+   "e": "La A.R.S. 32-1122(F) exime del examen cuando los registros del Registrador muestran que la persona es o fue parte calificadora en la misma clasificación para un titular de licencia de Arizona dentro de los cinco años anteriores. Hace cuatro años está dentro de ese plazo. El límite de dos años de la 32-1122(E)(2) es para el examen que presenta un nuevo candidato antes de solicitar."
+  },
+  "AZX05": {
+   "q": "Un contratista general de Arizona le dice a un proveedor de drywall que perderá todos sus pedidos futuros si entrega un aviso preliminar de 20 días (preliminary 20-day notice) en el proyecto. ¿Qué efecto tiene esto según la A.R.S. 32-1154?",
+   "o": [
+    "La amenaza es causa de sanción contra la licencia del contratista",
+    "La amenaza está permitida si el subcontrato renuncia a los derechos de gravamen del proveedor",
+    "La amenaza es un asunto solo para los tribunales, no para el Registrador",
+    "La amenaza está permitida en proyectos residenciales para un dueño-ocupante"
+   ],
+   "e": "La A.R.S. 32-1154(A)(23) hace causa de sanción prohibir, amenazar, tomar represalias contra o intimidar a un contratista o proveedor de materiales por entregar un aviso preliminar según la 33-992.01. El Registrador puede suspender o revocar una licencia por cualquier acto del inciso A según la 32-1154(B)(3)."
+  },
+  "AZX06": {
+   "q": "En una casa unifamiliar nueva en Arizona, el constructor se entera de que nunca se aplicó bajo la losa el pretratamiento requerido contra plagas que destruyen la madera, pero sigue construyendo de todos modos. Según la A.R.S. 32-1154, ¿qué es esto?",
+   "o": [
+    "Una causa de sanción, porque siguió construyendo sabiendo que se omitió el pretratamiento",
+    "No es infracción, porque el pretratamiento contra plagas es responsabilidad solo de la empresa de control de plagas",
+    "No es infracción a menos que el comprador encuentre daño por termitas dentro de dos años de ocupación",
+    "Una causa de sanción solo si el constructor tampoco le pagó a la empresa de control de plagas"
+   ],
+   "e": "La A.R.S. 32-1154(A)(21) incluye continuar un proyecto residencial unifamiliar nuevo sabiendo que un pretratamiento requerido contra plagas que destruyen la madera no se hizo en el lugar requerido, o se hizo en contra de las instrucciones de la etiqueta o de la ley. Seguir con el trabajo a sabiendas es la infracción; no tiene que haber daño primero."
+  },
+  "AZX07": {
+   "q": "El Departamento de Ingresos de Arizona (Arizona Department of Revenue) le avisa al Registrador que el negocio de un contratista con licencia tiene una deuda final de impuestos retenidos sin pagar y que el dueño se niega a pagarla. ¿Qué debe hacer el Registrador según la A.R.S. 32-1154?",
+   "o": [
+    "Suspender la licencia del contratista",
+    "Emitir una orden de cese y desistimiento (cease and desist order)",
+    "Aumentar la fianza de licencia del contratista",
+    "Enviar la deuda al fondo de recuperación"
+   ],
+   "e": "La A.R.S. 32-1154(C) dice que el Registrador suspenderá una licencia cuando el Departamento de Ingresos informe que una deuda final de impuestos del negocio con licencia, incluido el impuesto retenido, no se ha pagado y la persona se niega o no se ocupa de pagarla. Las órdenes de cese y desistimiento de la 32-1166 son para personas sin licencia."
+  },
+  "AZX08": {
+   "q": "Un dueño de vivienda presenta una queja contra un contratista de Arizona, y luego el contratista entrega voluntariamente su licencia, con la esperanza de terminar el caso. ¿Qué efecto tiene esto según la A.R.S. 32-1154?",
+   "o": [
+    "El Registrador todavía puede investigar y sancionar, incluso revocar",
+    "El caso termina, porque el Registrador no tiene poder sobre una licencia entregada",
+    "El caso pasa al fondo de recuperación, que ahora maneja todas las quejas",
+    "El caso queda en pausa hasta que la persona solicite una nueva licencia"
+   ],
+   "e": "La A.R.S. 32-1154(D) dispone que el vencimiento, la cancelación, la suspensión, la revocación o la entrega voluntaria de una licencia no impide que el Registrador investigue, siga con la sanción o decida suspender o revocar la licencia o negar la renovación."
+  },
+  "AZX09": {
+   "q": "Un dueño de vivienda tiene una sentencia final válida contra un contratista residencial y ahora le pide al tribunal un pago del Fondo de Recuperación para Contratistas Residenciales (Residential Contractors' Recovery Fund). Según la A.R.S. 32-1133, ¿qué aviso le debe dar el dueño al Registrador?",
+   "o": [
+    "Aviso por escrito de la solicitud con 20 días de anticipación",
+    "Aviso por escrito de la solicitud con 30 días de anticipación",
+    "Aviso por escrito de la solicitud con 10 días de anticipación",
+    "Ningún aviso, porque la sentencia es final"
+   ],
+   "e": "La A.R.S. 32-1133(C) permite que un reclamante con una sentencia válida contra un contratista residencial le pida al tribunal un pago del fondo, después de darle al Registrador un aviso por escrito con 20 días de anticipación. El Registrador puede aceptar u oponerse, y el tribunal debe dejarlo presentar sus objeciones antes de ordenar el pago. El aviso de 30 días de la 32-1133(B) es un paso distinto: un aviso por escrito al Registrador dentro de 30 días después de iniciar la demanda."
+  },
+  "AZX10": {
+   "q": "Un contratista residencial de Arizona hace una remodelación defectuosa en una casa que es propiedad del cónyuge del contratista, quien vive en ella. ¿Puede el cónyuge recibir un pago del Fondo de Recuperación para Contratistas Residenciales (Residential Contractors' Recovery Fund)?",
+   "o": [
+    "No, al cónyuge de un contratista no se le puede pagar del fondo",
+    "Sí, si el cónyuge demanda dentro de dos años y le avisa al Registrador",
+    "Sí, pero el pago se limita a la mitad del tope usual de $30,000",
+    "No, a menos que el nombre del cónyuge no aparezca en la licencia del contratista"
+   ],
+   "e": "La A.R.S. 32-1132.01(G) dice que el reclamante no puede ser el cónyuge del contratista residencial ni el representante personal de ese cónyuge. Por eso, al cónyuge no se le puede pagar del fondo, aunque demande a tiempo y le avise al Registrador."
+  },
+  "AZX11": {
+   "q": "Un subcontratista con licencia en Arizona dice que un contratista general le debe $760 y presenta ante el Registrador una queja por pago puntual (prompt pay) según la A.R.S. 32-1183. ¿Qué fianza o depósito en efectivo debe entregar?",
+   "o": [
+    "$380",
+    "$500",
+    "$760",
+    "$76"
+   ],
+   "e": "La A.R.S. 32-1183(I) exige que el contratista, subcontratista o proveedor con licencia que presenta una queja entregue una fianza o depósito en efectivo de $500 o de la mitad del monto adeudado, lo que sea menor. La mitad de $760 es $380, que es menos de $500, así que se aplica $380."
+  },
+  "AZX12": {
+   "q": "En un proyecto comercial de Arizona, un subcontratista le envía al dueño una solicitud por escrito para que le avise cuando se hagan pagos parciales (progress payments). Según la A.R.S. 32-1182, ¿cuándo debe el dueño avisarle al subcontratista después de hacer un pago parcial al contratista general?",
+   "o": [
+    "Dentro de 5 días después de hacer el pago",
+    "Dentro de 7 días después de hacer el pago",
+    "Dentro de 14 días después de hacer el pago",
+    "Solo después de la terminación final del proyecto"
+   ],
+   "e": "La A.R.S. 32-1182(R) exige que el dueño, a solicitud por escrito de un subcontratista, le avise dentro de 5 días después de hacer un pago parcial, y también dentro de 5 días después de liberar la retención o hacer el pago final. La solicitud sigue vigente para el trabajo del subcontratista en el proyecto. El plazo de 7 días es la fecha límite de pago de la 32-1182(A) y la 32-1183(B)."
+  },
+  "AZX13": {
+   "q": "Un constructor de casas de Arizona contrata a un subcontratista de estructura de madera (framing), conserva el control sobre cómo se hace la estructura, y la estructura es parte habitual del negocio del constructor. Un carpintero de estructura se lesiona y el subcontratista no tiene seguro de compensación al trabajador (workers' compensation). Según la A.R.S. 23-902, ¿a quién se considera el empleador del carpintero?",
+   "o": [
+    "Al constructor de casas, porque conservó el control y la estructura es parte de su negocio",
+    "Solo al subcontratista, porque el carpintero estaba en la nómina del subcontratista",
+    "A nadie, porque al trabajador de un subcontratista se le trata como contratista independiente",
+    "Al dueño de la propiedad, porque el trabajo se hizo en su terreno"
+   ],
+   "e": "La A.R.S. 23-902(B) se aplica cuando un empleador obtiene trabajo de un contratista, conserva la supervisión o el control sobre ese trabajo, y el trabajo es parte o proceso del oficio o negocio del empleador. En ese caso, el contratista, sus subcontratistas y los trabajadores de estos se consideran empleados del empleador original para fines de compensación al trabajador. Aquí se cumplen ambas condiciones."
+  },
+  "AZX14": {
+   "q": "Un contratista de Arizona y un colocador de azulejo que trabaja como propietario único (sole proprietor) firman un acuerdo por escrito, con fecha, que cumple con la A.R.S. 23-902(D). El acuerdo dice que el contratista no puede supervisar ni controlar el trabajo del colocador e informa que el colocador no tiene derecho a compensación al trabajador (workers' compensation) por parte del contratista. ¿Qué efecto tiene?",
+   "o": [
+    "Crea una presunción refutable de que es contratista independiente",
+    "Hace que el colocador sea contratista independiente de forma definitiva, sin excepciones",
+    "No tiene efecto, porque la situación de compensación al trabajador no se puede fijar por contrato",
+    "Hace que el colocador sea empleado legal del contratista para fines de primas"
+   ],
+   "e": "La A.R.S. 23-902(D) permite que un negocio compruebe una relación de contratista independiente con un acuerdo por escrito, con fecha y firmado por ambas partes. Con las declaraciones requeridas y el aviso sobre compensación al trabajador, el acuerdo crea una presunción refutable, no definitiva. Según la 23-902(F), es nulo si el consentimiento se obtuvo por fraude, coacción o medios parecidos."
+  },
+  "AZX15": {
+   "q": "Un dueño en Arizona exige que su contratista general entregue una fianza de pago (payment bond) de una compañía fiadora autorizada, y registra la fianza con una copia del contrato en el condado donde está el terreno. Según la A.R.S. 33-1003, ¿qué reclamos de gravamen contra el terreno todavía se permiten?",
+   "o": [
+    "Solo el reclamo de la parte que tiene un contrato directo por escrito con el dueño",
+    "Los reclamos de todo subcontratista y proveedor que entregó un aviso preliminar de 20 días",
+    "Solo los reclamos de proveedores, porque una fianza de pago cubre mano de obra y no materiales",
+    "Ninguno, ni siquiera el reclamo de gravamen del propio contratista general"
+   ],
+   "e": "Según la A.R.S. 33-1003(A), una vez que el dueño exige una fianza de pago y la registra con el contrato, se prohíben los reclamos de gravamen de otros contra el terreno. La excepción es la persona que contrató directamente y por escrito con el dueño. Según la 33-1003(C), la fianza debe ser de una compañía fiadora autorizada en Arizona; no se permiten fiadores individuales."
   }
  }
 }

@@ -731,6 +731,206 @@
     "El período de cobertura del seguro de riesgo del constructor"
    ],
    "e": "En las condiciones generales tipo AIA de uso común, el período de corrección del contratista (que a menudo se llama la garantía de un año) generalmente dura un año desde la fecha de terminación sustancial, y el dueño puede empezar a ocupar la obra en ese momento. La terminación final viene cuando se completan los pendientes de la lista de pendientes (punch list) y se entregan los documentos de cierre."
+  },
+  "NVX01": {
+   "q": "El balance general de un contratista muestra efectivo de $90,000, cuentas por cobrar de contratos de $210,000, inventario de materiales de $60,000, seguro pagado por adelantado de $15,000 y pasivos corrientes de $250,000. ¿Cuál es su razón rápida o prueba ácida (quick ratio / acid-test ratio)?",
+   "o": [
+    "1.20",
+    "1.50",
+    "1.44",
+    "0.36"
+   ],
+   "e": "La razón rápida cuenta solo el efectivo y las cuentas por cobrar: ($90,000 + $210,000) ÷ $250,000 = 1.20. El inventario y los gastos pagados por adelantado se dejan fuera; si se incluyen, se obtiene la razón corriente de 1.50."
+  },
+  "NVX02": {
+   "q": "Un contratista tuvo ingresos de $7,300,000 en el año (365 días) y tiene $900,000 en cuentas por cobrar al cierre del año. ¿Aproximadamente cuántos días de ventas están detenidos en cuentas por cobrar?",
+   "o": [
+    "45 días",
+    "8.1 días",
+    "60 días",
+    "37 días"
+   ],
+   "e": "Ventas diarias promedio = $7,300,000 ÷ 365 = $20,000. Días en cuentas por cobrar = $900,000 ÷ $20,000 = 45 días. La cifra de 8.1 es la rotación de cuentas por cobrar (veces por año), no días."
+  },
+  "NVX03": {
+   "q": "En el año, un contratista tiene ingresos de $4,000,000, costos directos de obra de $3,400,000 y gastos generales de la empresa (overhead) de $400,000. ¿Cuál es su margen de ganancia neta antes de impuestos?",
+   "o": [
+    "5%",
+    "15%",
+    "10%",
+    "5.9%"
+   ],
+   "e": "Ganancia neta = $4,000,000 − $3,400,000 − $400,000 = $200,000. Margen = $200,000 ÷ $4,000,000 = 5%. La cifra de 15% es el margen de ganancia bruta, y 5.9% divide por error entre el costo en vez de entre los ingresos."
+  },
+  "NVX04": {
+   "q": "Un solicitante de licencia de contratista en Nevada pide un límite monetario (monetary limit) de $20,000. Según la NAC 624.593, ¿qué estado financiero puede presentar?",
+   "o": [
+    "Uno en el formulario de la Junta, respaldado por una declaración jurada",
+    "Solo uno auditado por un CPA dentro del último año",
+    "Solo uno revisado por un CPA dentro de 6 meses",
+    "Solo una compilación de un CPA con todas las divulgaciones"
+   ],
+   "e": "Para un límite solicitado de $25,000 o menos, la NAC 624.593 acepta un estado preparado por un CPA independiente, o uno en el formulario de la Junta o generado con software contable que siga los GAAP, con una declaración jurada (affidavit). Las revisiones, auditorías o compilaciones de un CPA se exigen solo para límites más altos."
+  },
+  "NVX05": {
+   "q": "Un titular de licencia de Nevada solicita subir su límite monetario (monetary limit) a $1,500,000. Según la NAC 624.593, ¿qué tipo de estado financiero debe respaldar la solicitud?",
+   "o": [
+    "Uno revisado o auditado por un CPA dentro del último año",
+    "Una compilación de un CPA preparada dentro de los últimos 6 meses",
+    "Una compilación con todas las divulgaciones dentro de 6 meses",
+    "Un estado en el formulario de la Junta con una declaración jurada"
+   ],
+   "e": "Para un límite monetario de $1,000,000 o más, la NAC 624.593 exige un estado revisado o auditado por un CPA dentro de 1 año. Las compilaciones se aceptan solo para límites menores de $1,000,000, y el formulario de la Junta con declaración jurada solo para $25,000 o menos."
+  },
+  "NVX06": {
+   "q": "Un contratista con licencia en Nevada que es una LLC reemplaza a uno de sus miembros administradores (managing members). Según los reglamentos de la Junta, ¿cuándo debe solicitar el cambio a la Junta?",
+   "o": [
+    "Antes del cambio o dentro de 30 días después",
+    "Dentro de 10 días después de hacer el cambio",
+    "Dentro de 60 días después de hacer el cambio",
+    "Solo en la próxima renovación de la licencia"
+   ],
+   "e": "La NAC 624.665 exige que el titular de la licencia solicite los cambios de funcionarios, directores, socios generales, gerentes o miembros administradores antes del cambio o dentro de 30 días después. La NAC 624.640(3) también fija 30 días para avisar por escrito los cambios de dirección y de personal."
+  },
+  "NVX07": {
+   "q": "Un solicitante de licencia de contratista en Nevada ya aprobó un examen de oficio acreditado por NASCLA (NASCLA-accredited). ¿Cómo afecta eso el requisito de examen de Nevada?",
+   "o": [
+    "Se dispensa si la Junta considera que el examen es sustancialmente equivalente",
+    "No tiene efecto; Nevada nunca acepta exámenes presentados en otro lugar",
+    "El solicitante igual presenta el examen de oficio, pero no el de leyes y negocios",
+    "La dispensa aplica solo a solicitantes que viven en Nevada"
+   ],
+   "e": "Según la NAC 624.600, el solicitante o el empleado calificado (qualified employee) normalmente aprueba un examen que aplica un servicio de exámenes independiente. El examen se dispensa por un examen acreditado por NASCLA que la Junta considere sustancialmente equivalente, o por un examen aprobado en un estado que respalda la licencia (endorsing state)."
+  },
+  "NVX08": {
+   "q": "Un organismo público de Nevada estima una obra pública en $3,000,000. La oferta más baja de un postor sin preferencia de licitación es de $2,000,000. Un postor calificado tiene un certificado de preferencia (preference certificate) válido y presenta la declaración jurada a tiempo. ¿Cuál es la oferta más alta que puede presentar y aun así considerarse la mejor oferta?",
+   "o": [
+    "$2,100,000",
+    "$2,050,000",
+    "$2,200,000",
+    "$2,060,000"
+   ],
+   "e": "La NRS 338.1389 aplica a obras públicas estimadas en más de $250,000. La oferta de un postor con preferencia se considera la mejor si no es más de 5% mayor que la oferta más baja sin preferencia: $2,000,000 × 1.05 = $2,100,000."
+  },
+  "NVX09": {
+   "q": "Un contratista principal ofrece $3,200,000 en una obra pública de Nevada. El organismo público no dio una lista de partes de la obra. A sus subcontratistas de primer nivel (first-tier) se les pagaría: eléctrico $410,000, pintura $150,000, techado $170,000. ¿Cuáles deben nombrarse en la oferta?",
+   "o": [
+    "Eléctrico y techado",
+    "Solo eléctrico",
+    "Los tres subcontratistas",
+    "Techado y pintura"
+   ],
+   "e": "Sin lista del organismo público, la NRS 338.141(1)(b) exige nombrar a cada subcontratista de primer nivel al que se le pagará más del 5% de la oferta total. 5% × $3,200,000 = $160,000, así que se nombran el eléctrico ($410,000) y el techado ($170,000); la pintura ($150,000) no."
+  },
+  "NVX10": {
+   "q": "Un subcontrato para un proyecto en Nevada dice que lo rige la ley de California y que todas las disputas deben ir a arbitraje en Los Ángeles. Según las leyes de gravámenes (lien statutes) de Nevada, ¿cómo se tratan estas cláusulas?",
+   "o": [
+    "Son nulas e inaplicables por ser contrarias al orden público",
+    "Son válidas si ambas partes firmaron el subcontrato",
+    "Son válidas solo si el subcontratista tiene licencia en California",
+    "Son nulas solo en proyectos residenciales"
+   ],
+   "e": "La NRS 108.2453(2) declara nula cualquier cláusula de un contrato de construcción en Nevada que someta el contrato a las leyes de otro estado o que exija un litigio o un arbitraje fuera de Nevada. El resto del contrato puede seguir vigente."
+  },
+  "NVX11": {
+   "q": "Un contrato principal en Nevada hace que el contratista renuncie a todo reclamo por daños por demora (delay damages) y a toda extensión de plazo, incluso por demoras que las partes no previeron y que el contratista no causó. ¿Cómo se trata esta cláusula según la ley de Nevada?",
+   "o": [
+    "Nula en cuanto a demoras imprevistas que el contratista no causó",
+    "Válida, porque el contratista la aceptó por escrito",
+    "Válida, a menos que el dueño sea un organismo público",
+    "Nula solo para demoras de más de 30 días"
+   ],
+   "e": "La NRS 108.2453(2)(e) anula cualquier cláusula que exija a un contratista principal o subcontratista renunciar a daños por demora, interrupción o impacto, o a extensiones de plazo, por hechos que eran irrazonables, que no se contemplaron al contratar o que no eran responsabilidad del contratista."
+  },
+  "NVX12": {
+   "q": "Un contratista que es propietario único (sole proprietor) presenta el Anexo SE (Schedule SE) federal. ¿Qué afirmación sobre el impuesto sobre el trabajo por cuenta propia (self-employment tax) es correcta?",
+   "o": [
+    "15.3% en total, se debe si las ganancias netas SE son de $400 o más",
+    "7.65% en total, se debe si las ganancias netas SE son de $400 o más",
+    "15.3% en total, se debe solo si las ganancias netas SE son de $600 o más",
+    "12.4% en total, se debe solo si las ganancias netas SE son de $1,000 o más"
+   ],
+   "e": "El Tema 554 del IRS (IRS Topic 554) fija el impuesto sobre el trabajo por cuenta propia en 12.4% para el Seguro Social más 2.9% para Medicare, 15.3% en total. Por lo general se debe cuando las ganancias netas del trabajo por cuenta propia son de $400 o más, y la mitad se puede deducir al calcular el ingreso bruto ajustado."
+  },
+  "NVX13": {
+   "q": "En 2026, un pequeño contratista de Nevada está sujeto a la ley de desempleo de Nevada, pero paga menos de $50,000 en salarios en un trimestre calendario, así que no debe Impuesto Modificado a los Negocios (Modified Business Tax, MBT). ¿Qué debe hacer en ese trimestre?",
+   "o": [
+    "Presentar de todos modos su declaración trimestral del MBT sin impuesto a pagar",
+    "No presentar la declaración, ya que no debe impuesto en el trimestre",
+    "Presentar una sola declaración anual del MBT al final del año",
+    "Pagar la tasa de 1.17% sobre todos sus salarios del trimestre"
+   ],
+   "e": "El Departamento de Impuestos de Nevada indica que todo empleador sujeto a la NRS 612 presenta declaraciones del MBT cada trimestre, y debe presentarlas aunque no deba impuesto. Según la NRS 363B.110, los primeros $50,000 de salarios trimestrales no pagan impuesto; la tasa general para negocios sobre el excedente es 1.17% desde el 1 de julio de 2023."
+  },
+  "NVX14": {
+   "q": "Un contratista de Nevada tiene varios trabajadores en una obra, ninguno con un contrato colectivo de trabajo (collective bargaining agreement). A un trabajador le programan 8 horas continuas. ¿Qué exige la NRS 608.019?",
+   "o": [
+    "Un periodo para comer de al menos 30 minutos",
+    "Un periodo para comer de al menos 15 minutos",
+    "Un periodo para comer solo si el turno pasa de 10 horas",
+    "Un periodo para comer solo si el trabajador lo pide"
+   ],
+   "e": "La NRS 608.019(1) prohíbe emplear a un trabajador por un periodo continuo de 8 horas sin un periodo para comer de al menos media hora. La regla no aplica cuando solo una persona trabaja en el lugar ni a empleados con un contrato colectivo de trabajo."
+  },
+  "NVX15": {
+   "q": "Un obrero de Nevada, sin contrato colectivo de trabajo y que no trabaja solo, trabaja una jornada de 7 horas. Según la NRS 608.019, ¿cuánto tiempo de descanso (rest period) debe autorizar el empleador y cómo se paga?",
+   "o": [
+    "20 minutos, contados como tiempo de trabajo pagado",
+    "10 minutos, contados como tiempo de trabajo pagado",
+    "20 minutos, que pueden no pagarse",
+    "30 minutos, contados como tiempo de trabajo pagado"
+   ],
+   "e": "El descanso es de 10 minutos por cada 4 horas trabajadas o fracción mayor de 4 horas. Una jornada de 7 horas es un periodo de 4 horas más 3 horas (una fracción mayor), así que 2 × 10 = 20 minutos. Los descansos cuentan como horas trabajadas y no se pueden descontar del salario."
+  },
+  "NVX16": {
+   "q": "Un contratista de Nevada contrata a un superintendente de obra que supervisará a trabajadores de construcción. El superintendente empieza el lunes 2 de marzo de 2026. Según la NRS 618.983, ¿qué tarjeta debe obtener el superintendente y para cuándo?",
+   "o": [
+    "Una tarjeta OSHA-30 a más tardar el 17 de marzo de 2026",
+    "Una tarjeta OSHA-10 a más tardar el 17 de marzo de 2026",
+    "Una tarjeta OSHA-30 a más tardar el 1 de abril de 2026",
+    "Una tarjeta OSHA-10 a más tardar el 9 de marzo de 2026"
+   ],
+   "e": "La NRS 618.983 exige que un empleado supervisor obtenga una tarjeta de terminación OSHA-30 (OSHA-30 completion card) dentro de 15 días después de su contratación (los demás trabajadores de construcción necesitan OSHA-10). 2 de marzo + 15 días = martes 17 de marzo de 2026."
+  },
+  "NVX17": {
+   "q": "Nevada OSHA encuentra, por segunda vez, que un contratista mantuvo en la obra a un trabajador de construcción sin la tarjeta de terminación OSHA-10 requerida. ¿Cuál es la multa administrativa máxima por esta segunda infracción?",
+   "o": [
+    "$1,000",
+    "$500",
+    "$5,000",
+    "$10,000"
+   ],
+   "e": "La NRS 618.990 fija una multa de hasta $500 por la primera infracción y de hasta $1,000 por la segunda. Una tercera infracción o posterior se castiga como infracción intencional (willful violation) según la NRS 618.635. Varias infracciones encontradas el mismo día cuentan como una sola."
+  },
+  "NVX18": {
+   "q": "La póliza de responsabilidad civil general comercial (commercial general liability) de un contratista tiene un límite de $1,000,000 por ocurrencia y un deducible de $25,000 por reclamo. Un reclamo cubierto por daños a la propiedad se resuelve por $140,000. ¿Cuánto paga la aseguradora?",
+   "o": [
+    "$115,000",
+    "$140,000",
+    "$165,000",
+    "$25,000"
+   ],
+   "e": "Con un deducible, el asegurado asume los primeros $25,000 de la pérdida cubierta. La aseguradora paga $140,000 − $25,000 = $115,000, muy por debajo del límite de $1,000,000."
+  },
+  "NVX19": {
+   "q": "Un subcontratista de Nevada ya recibió y depositó el pago final completo por su trabajo, y su cheque ya se cobró. Ahora el dueño le pide una renuncia de gravamen (lien waiver). Según la NRS 108.2457, ¿qué formulario corresponde?",
+   "o": [
+    "Renuncia y liberación incondicional por pago final",
+    "Renuncia y liberación condicional por pago final",
+    "Renuncia y liberación incondicional por pago parcial",
+    "Renuncia y liberación condicional por pago parcial"
+   ],
+   "e": "La NRS 108.2457(5) tiene cuatro formularios: condicional e incondicional, para pago parcial (progress payment) y para pago final. El formulario condicional es para cuando al reclamante todavía no le han pagado; una vez que la factura final ya se pagó de verdad, corresponde el formulario incondicional por pago final."
+  },
+  "NVX20": {
+   "q": "En una fecha de corte, un proyecto tiene un valor planificado (planned value) de $400,000, un valor ganado (earned value) de $450,000 y un costo real de $500,000. ¿Cuál es su índice de desempeño del costo (cost performance index, CPI) y qué indica?",
+   "o": [
+    "0.90, así que el trabajo está costando más de lo presupuestado",
+    "1.11, así que el trabajo está costando menos de lo presupuestado",
+    "1.125, así que el proyecto va adelantado en el cronograma",
+    "0.80, así que el trabajo está costando más de lo presupuestado"
+   ],
+   "e": "CPI = valor ganado ÷ costo real = $450,000 ÷ $500,000 = 0.90; menos de 1.0 significa que está por encima del presupuesto. La cifra de 1.125 es el índice de desempeño del cronograma (schedule performance index) (EV ÷ PV = $450,000 ÷ $400,000)."
   }
  }
 }

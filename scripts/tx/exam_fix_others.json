@@ -7,6 +7,13 @@
    "AZP10": {
     "q": "A contractor is building a new single-family home for an owner who will live in it as a primary residence (an owner-occupant). When does the owner's prompt payment duty in A.R.S. 32-1182 apply to this job?",
     "e": "Under A.R.S. 32-1188(A), section 32-1182 does not apply to a construction contract for the construction of a dwelling for an owner-occupant unless the contractor puts the statutory notice on the front page of each billing or estimate, telling the owner that payments are subject to the prompt pay act (14 days to object in writing, 7 days to pay). 'Dwelling' and 'owner-occupant' have the meanings in A.R.S. 33-1002 (32-1188(B))."
+   },
+   "AZB12": {
+    "r": "A.R.S. 32-1132.01(D), (F); 32-1133(E)"
+   },
+   "AZB13": {
+    "r": "A.R.S. 32-1133(A), (B)",
+    "e": "The action must be started within two years after the contractor's act that caused the injury or the date of occupancy. The claimant must also notify the registrar in writing within 30 calendar days after starting the action."
    }
   },
   "zh": {
@@ -16,6 +23,9 @@
    "AZP10": {
     "q": "某承包商为一位将作为主要住所自住的业主（自住业主，owner-occupant）新建一栋独户住宅。A.R.S. 32-1182 规定的业主及时付款义务在什么情况下适用于这项工程？",
     "e": "按 A.R.S. 32-1188(A)，第 32-1182 条不适用于为自住业主建造住宅（dwelling）的施工合同，除非承包商在每份账单或估价单的首页印上法定告知，告诉业主这些付款受及时付款法（prompt pay act）约束（14 天内书面提出异议，7 天内付款）。“住宅”和“自住业主”的含义按 A.R.S. 33-1002（32-1188(B)）。"
+   },
+   "AZB13": {
+    "e": "诉讼必须在造成损害的承包商行为发生后或入住之日起两年内提起。提起诉讼后 30 个日历日内，索赔人还必须书面通知执照局（registrar）。"
    }
   },
   "es": {
@@ -25,6 +35,9 @@
    "AZP10": {
     "q": "Un contratista está construyendo una casa unifamiliar nueva para un dueño que vivirá en ella como su residencia principal (dueño-ocupante, owner-occupant). ¿Cuándo aplica a este trabajo la obligación de pago oportuno del dueño de la A.R.S. 32-1182?",
     "e": "Según la A.R.S. 32-1188(A), la sección 32-1182 no aplica a un contrato de construcción de una vivienda para un dueño-ocupante, a menos que el contratista incluya el aviso que exige la ley en la primera página de cada factura o estimado, informando al dueño que los pagos están sujetos a la ley de pago oportuno (14 días para objetar por escrito, 7 días para pagar). \"Vivienda\" (dwelling) y \"dueño-ocupante\" (owner-occupant) tienen el significado que les da la A.R.S. 33-1002 (32-1188(B))."
+   },
+   "AZB13": {
+    "e": "La acción debe iniciarse a más tardar dos años después del acto del contratista que causó el daño o de la fecha de ocupación. Además, el reclamante debe avisar por escrito al registrador dentro de los 30 días calendario siguientes a la presentación de la demanda."
    }
   }
  },

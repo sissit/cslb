@@ -590,6 +590,206 @@
     "Cada subcontratista que mueve o nivela tierra en el sitio"
    ],
    "e": "La EPA define como operador a la parte que tiene el control operativo sobre los planos y especificaciones de construcción, o el control operativo diario de las actividades necesarias para cumplir con el permiso. Cuando un proyecto tiene varios operadores, todos deben obtener cobertura; por lo general, los subcontratistas no son operadores."
+  },
+  "GAX01": {
+   "q": "Una empresa de Georgia sin licencia de contratista residencial ni general firma un contrato con un dueño para construir un edificio de oficinas nuevo, un trabajo que necesita licencia y que no tiene ninguna exención. El dueño se niega a pagar la factura final. ¿Cuál es la situación legal de la empresa según la ley de Georgia?",
+   "o": [
+    "No puede hacer valer el contrato ni reclamar derechos de gravamen o de fianza",
+    "Puede demandar por el precio del contrato, pero no puede presentar un gravamen",
+    "Puede presentar un gravamen, pero no puede demandar por el precio del contrato",
+    "Puede hacer valer el contrato una vez que obtenga una licencia más adelante"
+   ],
+   "e": "La O.C.G.A. 43-41-17(b) hace que el contratista sin licencia no pueda hacer valer un contrato, ni en derecho ni en equidad, cuando el trabajo necesita licencia y no se aplica ninguna exención. El contratista sin licencia también pierde los derechos de gravamen y de fianza bajo ese contrato. La situación de la licencia se juzga a la fecha del contrato (o al primer día de trabajo si no se indica una fecha), así que una licencia obtenida después no lo corrige."
+  },
+  "GAX02": {
+   "q": "Un contratista eléctrico con licencia en Georgia (con licencia según el Capítulo 14) firma un contrato de $48,000 para recablear un local comercial. El trabajo también necesita algunos parches de drywall y pintura relacionados. Sin licencia de contratista residencial ni general, ¿cuál es el máximo de trabajo relacionado incidental que puede incluir?",
+   "o": [
+    "$12,000",
+    "$10,000",
+    "$4,800",
+    "$2,500"
+   ],
+   "e": "La O.C.G.A. 43-41-17 permite que un titular de licencia de oficio del Capítulo 14 haga trabajo relacionado incidental sin licencia general si no pasa del mayor entre $10,000 o el 25% del valor total del contrato al firmarlo. 25% x $48,000 = $12,000, que es mayor que $10,000, así que el límite es $12,000."
+  },
+  "GAX03": {
+   "q": "Un condado de Georgia anuncia un contrato de construcción de obra pública con un costo estimado de $850,000. ¿Qué garantía de oferta exige la ley de Georgia a cada licitante?",
+   "o": [
+    "Una fianza de oferta (bid bond) de por lo menos el 5% del monto de la oferta",
+    "Una fianza de oferta (bid bond) de por lo menos el 10% del monto de la oferta",
+    "Una fianza de oferta (bid bond) de por lo menos el 20% del monto de la oferta",
+    "Ninguna fianza de oferta, porque solo las agencias estatales las exigen"
+   ],
+   "e": "La O.C.G.A. 36-91-50 exige fianzas de oferta en los contratos de obra pública de gobiernos locales cuando la oferta estimada pasa de $100,000. La fianza debe ser de por lo menos el 5% del monto total, de una compañía fiadora aprobada por la autoridad de gobierno. Una oferta sin la garantía adecuada no se toma en cuenta."
+  },
+  "GAX04": {
+   "q": "Un dueño recibe ofertas con una oferta base y una alternativa adicional (add alternate), y el contrato se otorga al total más bajo para el alcance que el dueño acepte. Licitante A: base $1,240,000, Alternativa 1 suma $38,000. Licitante B: base $1,215,000, Alternativa 1 suma $72,000. El dueño acepta la Alternativa 1. ¿Quién tiene la oferta más baja y por cuánto?",
+   "o": [
+    "El Licitante A, por $9,000",
+    "El Licitante B, por $25,000",
+    "El Licitante B, por $9,000",
+    "El Licitante A, por $34,000"
+   ],
+   "e": "Sume cada alternativa aceptada a la oferta base. A: $1,240,000 + $38,000 = $1,278,000. B: $1,215,000 + $72,000 = $1,287,000. A es más baja por $1,287,000 - $1,278,000 = $9,000."
+  },
+  "GAX05": {
+   "q": "Un muro de bloque de concreto (CMU) mide 80 pies de largo y 8 pies de alto. Si usa bloques estándar de 8 x 16 in. (nominales) a 1.125 bloques por pie cuadrado y agrega 5% por desperdicio, ¿cuántos bloques se deben pedir?",
+   "o": [
+    "756",
+    "720",
+    "672",
+    "810"
+   ],
+   "e": "Área del muro = 80 x 8 = 640 pies cuadrados. Bloques = 640 x 1.125 = 720. Con 5% de desperdicio: 720 x 1.05 = 756 bloques."
+  },
+  "GAX06": {
+   "q": "Un contratista forma una compañía de responsabilidad limitada (LLC) en Georgia en agosto de 2025. Según la ley de Georgia, ¿cuándo vence el primer registro anual de la LLC ante el Secretario de Estado (Secretary of State)?",
+   "o": [
+    "Entre el 1 de enero y el 1 de abril de 2026",
+    "Dentro de 90 días después de su formación",
+    "Para el aniversario de formación en agosto de 2026",
+    "Entre el 1 de enero y el 15 de abril de 2027"
+   ],
+   "e": "La O.C.G.A. 14-11-1103 fija el periodo de registro anual del 1 de enero al 1 de abril de cada año (a menos que el Secretario de Estado fije otra fecha por reglamento). El primer registro vence en ese periodo del año calendario siguiente a la formación de la LLC, así que una LLC de 2025 lo presenta entre el 1 de enero y el 1 de abril de 2026."
+  },
+  "GAX07": {
+   "q": "Una LLC de Georgia presenta su registro anual a tiempo, pero el Secretario de Estado se lo devuelve por escrito porque falta información requerida. ¿Qué debe hacer la LLC para que la presentación cuente como hecha a tiempo?",
+   "o": [
+    "Corregirlo y volver a presentarlo dentro de 30 días después del aviso",
+    "Corregirlo y volver a presentarlo en cualquier momento antes del siguiente 1 de abril",
+    "Pagar el cargo por atraso y volver a presentarlo dentro de 10 días del aviso",
+    "Formar una nueva LLC, porque el registro anterior ya venció"
+   ],
+   "e": "Según la O.C.G.A. 14-11-1103, cuando a un registro le falta información requerida, el Secretario de Estado le avisa a la LLC por escrito y se lo devuelve. Si la LLC lo corrige y lo vuelve a presentar dentro de 30 días de ese aviso, el registro se considera presentado a tiempo."
+  },
+  "GAX08": {
+   "q": "El estado de resultados de un contratista muestra una utilidad neta de $240,000, un gasto por impuesto sobre la renta de $120,000 y un gasto por intereses de $90,000. ¿Cuál es su razón de cobertura de intereses (times-interest-earned ratio)?",
+   "o": [
+    "5.0",
+    "2.7",
+    "4.0",
+    "6.0"
+   ],
+   "e": "Cobertura de intereses = utilidades antes de intereses e impuestos / gasto por intereses. EBIT = $240,000 + $120,000 + $90,000 = $450,000. $450,000 / $90,000 = 5.0."
+  },
+  "GAX09": {
+   "q": "En 2026, un contratista de Georgia les paga a tres empleados $30,000, $8,000 y $12,000. Su tasa asignada de impuesto de desempleo de Georgia es 2.7%. Usando la base salarial gravable de Georgia, ¿cuánto impuesto estatal de desempleo debe pagar por el año?",
+   "o": [
+    "$729",
+    "$1,350",
+    "$567",
+    "$675"
+   ],
+   "e": "La O.C.G.A. 34-8-49 fija la base salarial gravable de Georgia en $9,500 por empleado por año (desde 2013). Salarios gravables = $9,500 + $8,000 + $9,500 = $27,000. Impuesto = $27,000 x 2.7% = $729."
+  },
+  "GAX10": {
+   "q": "Un contratista que trabaja como propietario único (sole proprietor) tiene $60,000 de ingresos netos de trabajo por cuenta propia en 2026, muy por debajo de la base salarial del Seguro Social. Según las reglas del IRS sobre el impuesto de trabajo por cuenta propia (self-employment tax), ¿aproximadamente cuánto impuesto debe?",
+   "o": [
+    "$8,477.73",
+    "$9,180.00",
+    "$4,590.00",
+    "$4,238.87"
+   ],
+   "e": "Tema 554 del IRS (IRS Topic 554): el impuesto de trabajo por cuenta propia es 15.3% (12.4% del Seguro Social + 2.9% de Medicare) sobre el 92.35% de los ingresos netos de trabajo por cuenta propia. $60,000 x 0.9235 = $55,410; x 0.153 = $8,477.73. La mitad de esto es deducible al calcular el ingreso bruto ajustado."
+  },
+  "GAX11": {
+   "q": "Un carpintero de estructura en Georgia se lesiona en el trabajo y no puede trabajar exactamente por 15 días, y luego vuelve a sus tareas completas. ¿Cómo se aplican las reglas del periodo de espera de compensación al trabajador (workers' compensation) de Georgia a los beneficios semanales de ingreso?",
+   "o": [
+    "Se pagan beneficios por 8 días; los primeros 7 días quedan sin pagar",
+    "Se pagan beneficios por los 15 días",
+    "Se pagan beneficios por 12 días; los primeros 3 días quedan sin pagar",
+    "No se pagan beneficios de ingreso, porque la ausencia fue de menos de 21 días"
+   ],
+   "e": "La O.C.G.A. 34-9-220 no paga beneficios de ingreso por los primeros 7 días de incapacidad, aunque la atención médica sí se cubre. Los primeros 7 días se pagan solo si la incapacidad dura 21 días consecutivos. Aquí se pagan 15 - 7 = 8 días."
+  },
+  "GAX12": {
+   "q": "Un contratista general de Georgia contrata a un pequeño subcontratista de pintura que tiene solo 2 empleados regulares y no tiene seguro de compensación al trabajador (workers' compensation). Uno de los pintores se lesiona en la obra del contratista general. ¿Contra quién puede presentar el pintor el reclamo de compensación al trabajador?",
+   "o": [
+    "Directamente contra el contratista general como empleador legal (statutory employer)",
+    "Solo contra el subcontratista de pintura",
+    "Solo contra el dueño de la propiedad que contrató al contratista general",
+    "Contra nadie, porque el subcontratista está exento"
+   ],
+   "e": "Según la O.C.G.A. 34-9-8, un contratista principal es responsable de la compensación al empleado lesionado de un subcontratista en el lugar donde asumió el trabajo. Normalmente el empleado reclama primero contra su empleador inmediato, pero si ese empleador está exento por tener muy pocos empleados (menos de 3 según la 34-9-2), el reclamo puede ir directamente al contratista."
+  },
+  "GAX13": {
+   "q": "Un subcontratista presenta un reclamo de gravamen (claim of lien) de $46,500 contra una bodega privada en Georgia. El contratista general quiere liberar la propiedad del gravamen entregando una fianza. ¿Qué monto de fianza exige generalmente la ley de Georgia?",
+   "o": [
+    "$93,000",
+    "$46,500",
+    "$51,150",
+    "$69,750"
+   ],
+   "e": "La O.C.G.A. 44-14-364(a) permite que el dueño o el contratista liberen un gravamen con una fianza aprobada por el secretario del tribunal superior (superior court clerk). La fianza es generalmente el doble del monto reclamado (es igual al reclamo solo cuando el gravamen es sobre la vivienda propia del dueño). $46,500 x 2 = $93,000."
+  },
+  "GAX14": {
+   "q": "En un proyecto de obra pública de un condado de Georgia, el contratista principal nunca presentó un Aviso de Inicio de Obra (Notice of Commencement). Un proveedor de un subcontratista entregó materiales por última vez el 6 de mayo de 2026 y no le han pagado. ¿Para qué fecha debe darle al contratista principal un aviso por escrito de su reclamo contra la fianza de pago (payment bond)?",
+   "o": [
+    "4 de agosto de 2026",
+    "5 de junio de 2026",
+    "3 de septiembre de 2026",
+    "3 de octubre de 2026"
+   ],
+   "e": "O.C.G.A. 36-91-93(a): cuando el contratista no cumplió con la regla del Aviso de Inicio de Obra, un reclamante sin contrato directo con el contratista da aviso por escrito dentro de 90 días después de su última mano de obra o material. 6 de mayo de 2026 + 90 días = 4 de agosto de 2026 (un martes). El aviso indica el monto reclamado y la parte a la que le suministró."
+  },
+  "GAX15": {
+   "q": "En una revisión mensual, un proyecto muestra un valor planeado de $320,000, un valor ganado de $280,000 y un costo real de $300,000. ¿Qué afirmación sobre el desempeño del programa es correcta?",
+   "o": [
+    "El SPI es 0.875, así que la obra va atrasada",
+    "El SPI es 1.14, así que la obra va adelantada",
+    "El SPI es 0.93, así que la obra va atrasada",
+    "El SPI es 1.07, así que la obra va adelantada"
+   ],
+   "e": "Índice de desempeño del programa (SPI) = valor ganado / valor planeado = $280,000 / $320,000 = 0.875. Un valor menor de 1.0 significa que se hizo menos trabajo del planeado, así que la obra va atrasada. (El índice de desempeño de costos = EV / AC = 0.93, que es otra medida.)"
+  },
+  "GAX16": {
+   "q": "Un edificio de oficinas en Georgia llegó a la terminación sustancial (substantial completion) el 1 de junio de 2019. El 10 de marzo de 2026, un visitante se lesiona cuando falla un barandal de balcón construido por el contratista. Según la ley de prescripción absoluta (statute of repose) de Georgia, ¿cuál es el último día en que el visitante puede presentar una demanda por lesiones personales contra el contratista?",
+   "o": [
+    "10 de marzo de 2028",
+    "1 de junio de 2027",
+    "1 de junio de 2029",
+    "10 de marzo de 2027"
+   ],
+   "e": "La O.C.G.A. 9-3-51 prohíbe estas acciones más de 8 años después de la terminación sustancial, pero por una lesión en el 7.º u 8.º año se puede demandar dentro de 2 años de la lesión, nunca más de 10 años después de la terminación. La lesión ocurrió en el 7.º año (del 1 de junio de 2025 al 1 de junio de 2026), así que la fecha límite es el 10 de marzo de 2028, antes del tope de 10 años del 1 de junio de 2029."
+  },
+  "GAX17": {
+   "q": "Un contratista general de Georgia redacta su formulario de subcontrato. Según la ley antiindemnización (anti-indemnity statute) de Georgia para contratos de construcción, ¿cuál de estas cláusulas sigue siendo exigible?",
+   "o": [
+    "Un requisito de que el subcontratista se inscriba en un programa de seguro controlado por el dueño",
+    "La obligación de indemnizar al contratista general por lesiones causadas solo por la negligencia del contratista general",
+    "La obligación de defender al contratista general contra reclamos que surgen solo de la negligencia del contratista general",
+    "La obligación de asegurar al contratista general por daños a la propiedad causados solo por la negligencia del contratista general"
+   ],
+   "e": "La O.C.G.A. 13-8-2(b) anula las promesas en contratos de construcción de indemnizar, mantener libre de daño, asegurar o defender a otra parte contra lesiones o daños causados solo por la negligencia de esa parte. La ley no alcanza los requisitos de comprar seguros específicos del proyecto, como el seguro de riesgo del constructor (builder's risk), la cobertura de protección del dueño o del contratista, o un programa de seguro controlado por el dueño o por el contratista."
+  },
+  "GAX18": {
+   "q": "Una ciudad de Georgia otorga un contrato de construcción de obra pública de $350,000. ¿Qué fianzas exige la ley de Georgia que el contratista entregue antes de empezar el trabajo?",
+   "o": [
+    "Una fianza de cumplimiento y una fianza de pago, cada una de por lo menos $350,000",
+    "Solo una fianza de cumplimiento, de por lo menos $350,000",
+    "Una fianza de cumplimiento y una fianza de pago, cada una de por lo menos $175,000",
+    "Solo una fianza de pago, de por lo menos el 110% del precio total del contrato"
+   ],
+   "e": "Para los contratos de obra pública de gobiernos locales de más de $100,000, la O.C.G.A. 36-91-70 exige una fianza de cumplimiento (performance bond) y la 36-91-90 exige una fianza de pago (payment bond). Cada una debe ser de por lo menos el monto total a pagar según el contrato (100%), aquí $350,000. La fianza de pago protege a los subcontratistas y a los proveedores de mano de obra, materiales y equipo."
+  },
+  "GAX19": {
+   "q": "Un contratista de nivelación de terrenos en Georgia está limpiando un lote junto a un arroyo de agua templada que no es un arroyo de truchas, y no se aplica ninguna variación ni excepción. Según la Ley de Erosión y Sedimentación de Georgia (Georgia Erosion and Sedimentation Act), ¿qué franja de protección (buffer) se debe dejar sin alterar a lo largo del arroyo?",
+   "o": [
+    "25 pies, medidos desde donde el flujo normal del arroyo arranca la vegetación",
+    "50 pies, medidos horizontalmente desde la línea central del arroyo",
+    "25 pies, medidos horizontalmente desde la parte superior de la orilla alta",
+    "100 pies, medidos horizontalmente desde el borde de la llanura de inundación de 100 años"
+   ],
+   "e": "La O.C.G.A. 12-7-6(b)(15) exige una franja de protección de 25 pies a lo largo de las orillas de todas las aguas estatales, medida horizontalmente desde el punto donde la vegetación ha sido arrancada por el flujo normal del arroyo o la acción de las olas. La franja queda sin alterar hasta que termine todo el trabajo de alteración del terreno en el sitio. Los arroyos de truchas tienen una franja de 50 pies según (b)(16)."
+  },
+  "GAX20": {
+   "q": "Un contratista de Georgia está nivelando un sitio comercial de 4 acres con un permiso de erosión y sedimentación. Según la Ley de Erosión y Sedimentación de Georgia (Georgia Erosion and Sedimentation Act), ¿quién debe estar en el sitio mientras se hace el trabajo de alteración del terreno?",
+   "o": [
+    "Una persona certificada a cargo del control de erosión",
+    "Un ingeniero profesional registrado en Georgia en todo momento",
+    "Un inspector de la EPD de Georgia por lo menos una vez cada día de trabajo en el sitio",
+    "El dueño o el representante del sitio que el dueño designe"
+   ],
+   "e": "La O.C.G.A. 12-7-19 exige que todo sitio con actividad de alteración del terreno tenga por lo menos una persona certificada a cargo del control de erosión y sedimentos en el sitio siempre que se esté haciendo el trabajo. La certificación dura no más de 3 años, y las personas certificadas necesitan 4 horas de educación continua aprobada cada 3 años."
   }
  }
 }

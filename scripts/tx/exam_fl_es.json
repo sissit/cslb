@@ -1357,6 +1357,256 @@
     "Reportarlo por teléfono dentro de 10 días"
    ],
    "e": "Según la s. 455.227(1)(t), no reportar por escrito a la junta dentro de 30 días una condena, una determinación de culpabilidad (finding of guilt) o una declaración de culpable o de nolo contendere por cualquier delito en cualquier jurisdicción, haya o no adjudicación (adjudication), es causa de sanción disciplinaria. Esta obligación no se limita a los delitos relacionados con la práctica."
+  },
+  "FLX01": {
+   "q": "El estado de resultados de un contratista muestra ingresos por contratos de $2,400,000 y un costo de construcción de $1,968,000. ¿Cuál es el porcentaje de ganancia bruta (gross profit)?",
+   "o": [
+    "18%",
+    "22%",
+    "82%",
+    "15%"
+   ],
+   "e": "Ganancia bruta = $2,400,000 − $1,968,000 = $432,000. % de ganancia bruta = $432,000 ÷ $2,400,000 = 18%. Si se usa el costo como base, da aproximadamente 22%, que es el sobreprecio (markup), no el margen."
+  },
+  "FLX02": {
+   "q": "Un contratista reporta ganancias antes de intereses e impuestos (EBIT) de $270,000 en el año y pagó $45,000 de intereses por sus préstamos de equipo. ¿Cuál es su razón de cobertura de intereses (times-interest-earned ratio)?",
+   "o": [
+    "6.0",
+    "5.0",
+    "0.17",
+    "7.0"
+   ],
+   "e": "Cobertura de intereses = EBIT ÷ gasto de intereses = $270,000 ÷ $45,000 = 6.0. Muestra cuántas veces las ganancias de operación cubren los intereses."
+  },
+  "FLX03": {
+   "q": "Los ingresos anuales de un contratista son de $3,000,000 y su saldo promedio de cuentas por cobrar es de $250,000. ¿Cuál es su rotación de cuentas por cobrar (accounts receivable turnover)?",
+   "o": [
+    "12.0 veces",
+    "8.3 veces",
+    "30.4 veces",
+    "0.08 veces"
+   ],
+   "e": "Rotación de cuentas por cobrar = ingresos ÷ cuentas por cobrar promedio = $3,000,000 ÷ $250,000 = 12.0 veces al año. Si se invierte la razón da 0.08, y 365 ÷ 12 ≈ 30.4 es el período de cobro en días, no la rotación."
+  },
+  "FLX04": {
+   "q": "Un contratista compra un camión por $66,000, con un valor de rescate (salvage value) esperado de $6,000 y una vida útil de 5 años. Con el método de suma de los dígitos de los años (sum-of-the-years'-digits), ¿cuál es la depreciación del primer año?",
+   "o": [
+    "$20,000",
+    "$12,000",
+    "$22,000",
+    "$26,400"
+   ],
+   "e": "Monto depreciable = $66,000 − $6,000 = $60,000. Suma de los años = 1+2+3+4+5 = 15. Año 1 = $60,000 × 5/15 = $20,000."
+  },
+  "FLX05": {
+   "q": "Un contratista firma un pagaré a 90 días por $90,000 con un interés simple anual de 8%. Con un año de 360 días, ¿cuánto interés se debe al vencimiento?",
+   "o": [
+    "$1,800",
+    "$7,200",
+    "$1,775",
+    "$2,400"
+   ],
+   "e": "Interés = principal × tasa × tiempo = $90,000 × 0.08 × 90/360 = $1,800. El interés de un año completo sería $7,200."
+  },
+  "FLX06": {
+   "q": "Un dueño le paga a un contratista $25,000 de una factura que ya se había registrado como ingreso. ¿Qué asiento contable (journal entry) registra el pago?",
+   "o": [
+    "Débito a Efectivo; crédito a Cuentas por Cobrar",
+    "Débito a Cuentas por Cobrar; crédito a Efectivo",
+    "Débito a Efectivo; crédito a Ingresos por Contratos",
+    "Débito a Ingresos; crédito a Cuentas por Cobrar"
+   ],
+   "e": "La factura ya registró el ingreso y una cuenta por cobrar. Al cobrarla, el efectivo aumenta (débito) y la cuenta por cobrar disminuye (crédito); el ingreso no se registra dos veces."
+  },
+  "FLX07": {
+   "q": "En 2026, un contratista nuevo de Florida todavía tiene la tasa inicial del impuesto de reempleo (reemployment tax) de 2.7% y califica para el crédito completo contra el FUTA. Un empleado nuevo gana $6,000 en su primer trimestre. ¿Cuál es el costo total del empleador por Seguro Social, Medicare, FUTA e impuesto de reempleo de Florida sobre estos salarios?",
+   "o": [
+    "$657",
+    "$495",
+    "$621",
+    "$819"
+   ],
+   "e": "Seguro Social del empleador 6.2% más Medicare 1.45% = 7.65% × $6,000 = $459; FUTA neto 0.6% × $6,000 = $36; impuesto de reempleo de Florida a la tasa inicial de 2.7% (empleadores con menos de 8 trimestres imputables) × $6,000 = $162. Total = $657. Los $6,000 completos están por debajo de las bases salariales gravables de $7,000 del FUTA y de Florida."
+  },
+  "FLX08": {
+   "q": "Una empresa contratista tuvo una utilidad neta (net income) de $96,000 este año. El capital de los dueños (owners' equity) es de $640,000. ¿Cuál es su rendimiento sobre el capital (return on equity)?",
+   "o": [
+    "15%",
+    "6.7%",
+    "12%",
+    "18%"
+   ],
+   "e": "Rendimiento sobre el capital = utilidad neta ÷ capital de los dueños = $96,000 ÷ $640,000 = 15%."
+  },
+  "FLX09": {
+   "q": "El lunes 1 de marzo de 2027, un dueño de vivienda de Florida le paga a un contratista un depósito de $8,000 por un contrato de remodelación residencial de $50,000. No hay causa justificada de demora ni un acuerdo por escrito que permita más tiempo. ¿A más tardar cuándo debe el contratista solicitar el permiso de construcción?",
+   "o": [
+    "Miércoles 31 de marzo de 2027",
+    "Lunes 15 de marzo de 2027",
+    "Lunes 31 de mayo de 2027",
+    "Jueves 1 de abril de 2027"
+   ],
+   "e": "El depósito es el 16% del precio, más del 10% que activa la regla de la s. 489.126(2). El contratista debe solicitar los permisos dentro de los 30 días después del pago: 1 de marzo + 30 días = miércoles 31 de marzo de 2027. Después, el trabajo debe empezar dentro de los 90 días después de que se emita el permiso."
+  },
+  "FLX10": {
+   "q": "Un contratista de Florida firma un contrato de $18,000 para remodelar la cocina de un dueño de vivienda, pero omite el aviso por escrito obligatorio sobre el Fondo de Recuperación para la Construcción de los Dueños de Vivienda (Homeowners' Construction Recovery Fund). Es la primera infracción de este tipo del contratista. ¿Cuál es la multa máxima que puede imponer la junta?",
+   "o": [
+    "$500",
+    "$1,000",
+    "$2,500",
+    "$10,000"
+   ],
+   "e": "La sección 489.1425 exige el aviso del fondo de recuperación en los contratos residenciales de más de $2,500. Por una primera infracción, la junta puede imponer una multa de hasta $500; las infracciones posteriores tienen una multa de $1,000 cada una, que se paga al fondo."
+  },
+  "FLX11": {
+   "q": "Un subcontratista de Florida trabaja en un proyecto protegido por la fianza de pago (payment bond) del contratista según la s. 713.23. Su último suministro de mano de obra y materiales es el miércoles 15 de septiembre de 2027, y no le han pagado. ¿A más tardar cuándo debe entregar su aviso de falta de pago (notice of nonpayment)?",
+   "o": [
+    "Martes 14 de diciembre de 2027",
+    "Viernes 15 de octubre de 2027",
+    "Viernes 29 de octubre de 2027",
+    "Jueves 15 de septiembre de 2028"
+   ],
+   "e": "El aviso de falta de pago se entrega al contratista, con copia a la compañía de fianzas (surety), a más tardar 90 días después del último suministro. 15 de septiembre + 90 días = martes 14 de diciembre de 2027, que es día hábil, así que no se necesita extensión."
+  },
+  "FLX12": {
+   "q": "Un proveedor al que no le han pagado entregó a tiempo un aviso de falta de pago (notice of nonpayment) bajo la fianza de pago de un contratista de Florida (s. 713.23). ¿Dentro de qué plazo debe demandar al contratista o a la compañía de fianzas?",
+   "o": [
+    "1 año después de su último suministro",
+    "90 días después de su último suministro",
+    "2 años después de la terminación final",
+    "5 años después de la fecha del contrato"
+   ],
+   "e": "La sección 713.23(1)(e) exige presentar la demanda sobre la fianza dentro de 1 año después de la última ejecución de mano de obra o entrega de materiales del titular de gravamen (lienor). El plazo de 90 días es para el aviso de falta de pago, no para la demanda."
+  },
+  "FLX13": {
+   "q": "Un dueño en Florida le entrega a un titular de gravamen (lienor) una petición por escrito para que le dé una declaración jurada de su cuenta (sworn statement of account). ¿Qué pasa si el titular de gravamen no la entrega dentro de 30 días?",
+   "o": [
+    "El titular de gravamen pierde su gravamen",
+    "El dueño puede retener el 10% de los pagos",
+    "El titular de gravamen paga una multa de $500",
+    "El plazo del gravamen se extiende 30 días"
+   ],
+   "e": "Según la s. 713.16(2), si el titular de gravamen no entrega o se niega a entregar la declaración jurada dentro de los 30 días después de la petición, o si entrega una falsa, pierde su gravamen."
+  },
+  "FLX14": {
+   "q": "Un subcontratista de Florida demanda para ejecutar (foreclose) su gravamen de construcción y el dueño gana el caso. Según la ley de gravámenes, ¿quién puede recuperar honorarios de abogado razonables?",
+   "o": [
+    "El dueño, como parte ganadora",
+    "El subcontratista, como titular de gravamen",
+    "Nadie; cada parte paga los suyos",
+    "Solo la compañía de fianzas, si hay una fianza"
+   ],
+   "e": "La sección 713.29 otorga honorarios de abogado razonables a la parte ganadora (prevailing party) en una acción para hacer cumplir un gravamen o un reclamo sobre una fianza según la Parte I. Los honorarios aplican en ambos sentidos, así que un dueño que gana puede recuperarlos."
+  },
+  "FLX15": {
+   "q": "Un contratista certificado (certified contractor) de Florida publica un anuncio en el periódico y envía ofertas por escrito a sus clientes. Según el capítulo 489, ¿qué debe aparecer en el anuncio y en las ofertas?",
+   "o": [
+    "El número de certificación o registro del contratista",
+    "El monto de su seguro de responsabilidad civil",
+    "El nombre de su funcionario financieramente responsable",
+    "La fecha de vencimiento de su póliza de compensación al trabajador"
+   ],
+   "e": "La sección 489.119(5)(b) exige el número de certificación o registro del contratista en cada ofrecimiento de servicios, propuesta de negocio, oferta, contrato o anuncio, según los define la regla de la junta."
+  },
+  "FLX16": {
+   "q": "Un carpintero de estructuras (framer) de Florida se lastima la espalda en el trabajo, pero no le avisa a su empleador. Según la ley de compensación al trabajador (workers' compensation), ¿dentro de qué plazo debe informarle al empleador sobre la lesión?",
+   "o": [
+    "30 días después de la lesión o de los primeros síntomas",
+    "7 días después de la fecha de la lesión",
+    "14 días después de la primera visita médica",
+    "90 días después de la fecha de la lesión"
+   ],
+   "e": "La sección 440.185(1) exige que el empleado le informe al empleador dentro de los 30 días después de la lesión o de su manifestación inicial. Si no lo hace, no puede presentar una petición, a menos que aplique una excepción, como que el empleador ya tuviera conocimiento real de la lesión."
+  },
+  "FLX17": {
+   "q": "Un contratista de Florida se entera de que un empleado se lesionó en el trabajo. ¿Dentro de cuántos días debe el contratista reportar la lesión a su aseguradora de compensación al trabajador (workers' compensation carrier)?",
+   "o": [
+    "7 días",
+    "3 días",
+    "10 días",
+    "30 días"
+   ],
+   "e": "La sección 440.185(2) exige que el empleador reporte la lesión a la aseguradora dentro de los 7 días después de enterarse y que le dé una copia al empleado. Un reporte tardío puede traer una multa de hasta $500, que paga el empleador."
+  },
+  "FLX18": {
+   "q": "Un trabajador de la construcción lesionado en Florida no puede trabajar durante 15 días y después regresa a sus labores completas. ¿Por qué días de incapacidad se pagan beneficios de indemnización (por pérdida de salario)?",
+   "o": [
+    "Del día 8 al día 15",
+    "Los 15 días completos",
+    "Del día 4 al día 15",
+    "Ninguno de los días"
+   ],
+   "e": "La sección 440.12(1) no permite compensación por los primeros 7 días de incapacidad. Los beneficios se pagan desde el día 1 solo si la incapacidad dura más de 21 días. Con 15 días, se pagan los días 8 a 15; la atención médica no está sujeta al período de espera."
+  },
+  "FLX19": {
+   "q": "Según el texto de la s. 440.15(2)(a) de los Estatutos de Florida, ¿a qué tasa y por cuánto tiempo se pagan generalmente los beneficios por incapacidad total temporal (temporary total disability)?",
+   "o": [
+    "66 2/3% del salario semanal promedio, hasta 104 semanas",
+    "80% del salario semanal promedio, hasta 104 semanas",
+    "66 2/3% del salario semanal promedio, hasta 260 semanas",
+    "50% del salario semanal promedio, hasta 52 semanas"
+   ],
+   "e": "La sección 440.15(2)(a) paga la incapacidad total temporal al 66 2/3% del salario semanal promedio, por un máximo de 104 semanas. Los beneficios terminan antes si el trabajador alcanza la máxima mejoría médica (maximum medical improvement). (En Westphal v. City of St. Petersburg, 2016, la Corte Suprema de Florida declaró inconstitucional el límite de 104 semanas para un trabajador que sigue totalmente incapacitado cuando se agota; el texto del estatuto no se ha cambiado.)"
+  },
+  "FLX20": {
+   "q": "Un solicitante sin créditos universitarios quiere calificar por experiencia para una licencia de contratista certificado (certified contractor) en Florida. Según la s. 489.111, ¿qué experiencia cumple el requisito?",
+   "o": [
+    "4 años como trabajador calificado o capataz, por lo menos 1 como capataz",
+    "2 años como trabajador calificado, sin requisito de capataz",
+    "4 años como trabajador calificado, sin requisito de capataz",
+    "3 años como capataz bajo un contratista con licencia"
+   ],
+   "e": "La sección 489.111(2)(c) acepta un total de por lo menos 4 años de experiencia activa como trabajador calificado (skilled worker) o capataz (foreman), con por lo menos 1 de esos años como capataz. Las opciones de experiencia más cortas requieren créditos universitarios o un título."
+  },
+  "FLX21": {
+   "q": "Un contratista general certificado (certified general contractor) de Florida se prepara para renovar. Según la s. 489.115, ¿cuánta educación continua (continuing education) se requiere en cada ciclo de renovación?",
+   "o": [
+    "14 horas cada 2 años, incl. 1 hora de leyes y reglas",
+    "14 horas cada año, incl. 2 horas de leyes y reglas",
+    "8 horas cada 2 años, incl. 1 hora de leyes y reglas",
+    "20 horas cada 2 años, incl. 4 horas de código de construcción"
+   ],
+   "e": "Los certificados se renuevan cada 2 años. La sección 489.115(4)(b) exige por lo menos 14 horas de educación continua en aula cada bienio, de las cuales 1 hora debe cubrir leyes y reglas; la regla de la junta fija partes sobre compensación al trabajador, prácticas de negocio, seguridad en el lugar de trabajo y mitigación de viento."
+  },
+  "FLX22": {
+   "q": "Una cuadrilla debe subir de una losa a un andén de carga (loading dock) que está 24 pulgadas más alto. No hay rampa, pasarela ni montacargas para personal. Según las reglas de construcción de OSHA, ¿qué se requiere en este punto de acceso?",
+   "o": [
+    "Una escalera fija o una escalera de mano",
+    "Nada; mide menos de 30 pulgadas",
+    "Solo una baranda en el borde del andén",
+    "Una escalera de mano solo si pasa de 48 pulgadas"
+   ],
+   "e": "La 29 CFR 1926.1051(a) exige una escalera fija (stairway) o una escalera de mano (ladder) en los puntos de acceso de personal con un cambio de nivel de 19 pulgadas o más, a menos que haya una rampa, pasarela, terraplén inclinado o montacargas para personal. 24 pulgadas es más de 19 pulgadas."
+  },
+  "FLX23": {
+   "q": "Un electricista no alcanza bien una caja de empalmes desde el penúltimo escalón de una escalera de tijera (stepladder) de 6 pies. ¿Qué dice la regla de escaleras de construcción de OSHA sobre pararse en el escalón superior?",
+   "o": [
+    "La parte superior o el escalón superior no se pueden usar como escalón",
+    "Se permite si un ayudante sostiene la escalera",
+    "Se permite para tareas de menos de 15 minutos",
+    "Se permite si el trabajador usa un arnés"
+   ],
+   "e": "La 29 CFR 1926.1053(b)(13) prohíbe usar la parte superior o el escalón superior de una escalera de tijera como escalón. La solución es una escalera más alta u otro medio de acceso."
+  },
+  "FLX24": {
+   "q": "El gerente de oficina de un contratista quiere contratar a un joven de 15 años para que ayude a cargar materiales en una obra residencial durante el verano. Según las reglas federales de trabajo infantil (child labor), ¿esto se permite?",
+   "o": [
+    "No; los jóvenes de 14 y 15 años no pueden trabajar en construcción",
+    "Sí, si uno de los padres firma un formulario de consentimiento por escrito",
+    "Sí, si el menor trabaja menos de 18 horas a la semana",
+    "Sí, si el trabajo se limita a horas del día"
+   ],
+   "e": "La 29 CFR 570.33(n)(4) prohíbe que los jóvenes de 14 y 15 años trabajen en construcción, incluidas la demolición y la reparación. La única excepción es el trabajo de oficina o de ventas que no se hace en el sitio mismo de la construcción."
+  },
+  "FLX25": {
+   "q": "Según los reglamentos federales de trabajo infantil (child labor), ¿cuál es la edad mínima para trabajar en una ocupación que el Secretario del Trabajo ha declarado particularmente peligrosa?",
+   "o": [
+    "18",
+    "16",
+    "17",
+    "21"
+   ],
+   "e": "La 29 CFR 570.2(a) fija 16 años como la edad mínima general para trabajos no agrícolas y 18 años para las ocupaciones declaradas particularmente peligrosas."
   }
  }
 }

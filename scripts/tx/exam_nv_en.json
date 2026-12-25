@@ -934,5 +934,265 @@
   ],
   "e": "In commonly used AIA-style general conditions, the contractor's correction period (often called the one-year warranty) generally runs one year from the date of substantial completion, and the owner may begin occupancy then. Final completion follows once punch list items are done and closeout documents are delivered.",
   "r": "Common practice (AIA-style closeout)"
+ },
+ {
+  "id": "NVX01",
+  "t": 1,
+  "q": "A contractor's balance sheet shows cash of $90,000, contract receivables of $210,000, materials inventory of $60,000, prepaid insurance of $15,000 and current liabilities of $250,000. What is its quick (acid-test) ratio?",
+  "o": [
+   "1.20",
+   "1.50",
+   "1.44",
+   "0.36"
+  ],
+  "e": "The quick ratio counts only cash and receivables: ($90,000 + $210,000) / $250,000 = 1.20. Inventory and prepaid items are left out; including them gives the current ratio of 1.50.",
+  "r": "Common practice (financial ratios)"
+ },
+ {
+  "id": "NVX02",
+  "t": 1,
+  "q": "A contractor had $7,300,000 of revenue for the year (365 days) and has $900,000 in accounts receivable at year end. About how many days of sales are tied up in receivables?",
+  "o": [
+   "45 days",
+   "8.1 days",
+   "60 days",
+   "37 days"
+  ],
+  "e": "Average daily sales = $7,300,000 / 365 = $20,000. Days in receivables = $900,000 / $20,000 = 45 days. The 8.1 figure is the receivables turnover (times per year), not days.",
+  "r": "Common practice (days sales outstanding)"
+ },
+ {
+  "id": "NVX03",
+  "t": 1,
+  "q": "For the year, a contractor has revenue of $4,000,000, direct job costs of $3,400,000 and company overhead of $400,000. What is its net profit margin before taxes?",
+  "o": [
+   "5%",
+   "15%",
+   "10%",
+   "5.9%"
+  ],
+  "e": "Net profit = $4,000,000 − $3,400,000 − $400,000 = $200,000. Margin = $200,000 / $4,000,000 = 5%. The 15% figure is the gross profit margin, and 5.9% wrongly divides by cost instead of revenue.",
+  "r": "Common practice (income statement analysis)"
+ },
+ {
+  "id": "NVX04",
+  "t": 2,
+  "q": "An applicant for a Nevada contractor's license asks for a monetary limit of $20,000. Under NAC 624.593, which financial statement may it submit?",
+  "o": [
+   "One on the Board's form, supported by an affidavit",
+   "Only one audited by a CPA within the last year",
+   "Only one reviewed by a CPA within 6 months",
+   "Only a CPA compilation with full disclosures"
+  ],
+  "e": "For a requested limit of $25,000 or less, NAC 624.593 accepts a statement prepared by an independent CPA, or one on the Board's form or from GAAP accounting software with an affidavit. CPA reviews, audits or compilations are required only at higher limits.",
+  "r": "NAC 624.593"
+ },
+ {
+  "id": "NVX05",
+  "t": 2,
+  "q": "A Nevada licensee applies to raise its monetary limit to $1,500,000. Under NAC 624.593, what kind of financial statement must support the request?",
+  "o": [
+   "One reviewed or audited by a CPA within the past year",
+   "A CPA compilation prepared within the past 6 months",
+   "A compilation with full disclosures within 6 months",
+   "A statement on the Board's form with an affidavit"
+  ],
+  "e": "For a monetary limit of $1,000,000 or more, NAC 624.593 requires a statement reviewed or audited by a CPA within 1 year. Compilations are accepted only for limits under $1,000,000, and the Board form with affidavit only for $25,000 or less.",
+  "r": "NAC 624.593"
+ },
+ {
+  "id": "NVX06",
+  "t": 2,
+  "q": "A Nevada licensed contractor that is an LLC replaces one of its managing members. Under the Board's regulations, when must it apply to the Board for the change?",
+  "o": [
+   "Before the change or within 30 days after it",
+   "Within 10 days after the change is made",
+   "Within 60 days after the change is made",
+   "Only at the next license renewal"
+  ],
+  "e": "NAC 624.665 requires a licensee to apply for changes in officers, directors, general partners, managers or managing members before or within 30 days after the change. NAC 624.640(3) also sets 30 days for reporting address and personnel changes in writing.",
+  "r": "NAC 624.665; NAC 624.640(3)"
+ },
+ {
+  "id": "NVX07",
+  "t": 2,
+  "q": "An applicant for a Nevada contractor's license already passed a NASCLA-accredited trade examination. How does that affect the Nevada exam requirement?",
+  "o": [
+   "It is waived if the Board finds the exam substantially equivalent",
+   "It has no effect; Nevada never accepts exams taken elsewhere",
+   "The applicant still takes the trade exam but skips business law",
+   "The waiver applies only to applicants who live in Nevada"
+  ],
+  "e": "Under NAC 624.600, an applicant or qualified employee normally passes an exam given by an independent testing service. The exam is waived for a NASCLA-accredited exam that the Board finds substantially equivalent, or for an approved exam passed in an endorsing state.",
+  "r": "NAC 624.600(1), (2)"
+ },
+ {
+  "id": "NVX08",
+  "t": 3,
+  "q": "A Nevada public body estimates a public work at $3,000,000. The lowest bid from a bidder without a bidding preference is $2,000,000. A qualified bidder holds a valid preference certificate and files the affidavit on time. What is the highest bid it can submit and still be deemed the best bid?",
+  "o": [
+   "$2,100,000",
+   "$2,050,000",
+   "$2,200,000",
+   "$2,060,000"
+  ],
+  "e": "NRS 338.1389 applies to public works estimated over $250,000. A preference bidder's bid is deemed best if it is not more than 5% higher than the lowest non-preference bid: $2,000,000 × 1.05 = $2,100,000.",
+  "r": "NRS 338.1389(1), (2)"
+ },
+ {
+  "id": "NVX09",
+  "t": 3,
+  "q": "A prime contractor bids $3,200,000 on a Nevada public work. The public body did not provide a list of work portions. Its first-tier subcontractors would be paid: electrical $410,000, painting $150,000, roofing $170,000. Which must be named in the bid?",
+  "o": [
+   "Electrical and roofing",
+   "Electrical only",
+   "All three subcontractors",
+   "Roofing and painting"
+  ],
+  "e": "With no public-body list, NRS 338.141(1)(b) requires naming each first-tier subcontractor to be paid more than 5% of the total bid. 5% × $3,200,000 = $160,000, so electrical ($410,000) and roofing ($170,000) are named; painting ($150,000) is not.",
+  "r": "NRS 338.141(1)(b)"
+ },
+ {
+  "id": "NVX10",
+  "t": 4,
+  "q": "A subcontract for a Nevada project says that California law governs and that all disputes must be arbitrated in Los Angeles. Under Nevada's lien statutes, how are these terms treated?",
+  "o": [
+   "They are void and unenforceable as against public policy",
+   "They are valid if both parties signed the subcontract",
+   "They are valid only if the sub is licensed in California",
+   "They are void only on residential projects"
+  ],
+  "e": "NRS 108.2453(2) makes void any term in a Nevada construction agreement that makes the contract subject to another state's laws or requires litigation or arbitration outside Nevada. The rest of the contract can still stand.",
+  "r": "NRS 108.2453(2)(c), (d)"
+ },
+ {
+  "id": "NVX11",
+  "t": 4,
+  "q": "A Nevada prime contract makes the contractor waive all claims for delay damages and time extensions, even for delays the parties did not foresee and the contractor did not cause. How is this term treated under Nevada law?",
+  "o": [
+   "Void as to unforeseen delays the contractor did not cause",
+   "Enforceable, since the contractor agreed to it in writing",
+   "Enforceable unless the owner is a public body",
+   "Void only for delays lasting more than 30 days"
+  ],
+  "e": "NRS 108.2453(2)(e) voids any contract term requiring a prime contractor or subcontractor to waive delay, disruption or impact damages, or time extensions, for events that were unreasonable, not contemplated when contracting, or not the contractor's responsibility.",
+  "r": "NRS 108.2453(2)(e)"
+ },
+ {
+  "id": "NVX12",
+  "t": 5,
+  "q": "A sole proprietor contractor files a federal Schedule SE. Which statement about self-employment tax is correct?",
+  "o": [
+   "15.3% in all, owed if net SE earnings are $400 or more",
+   "7.65% in all, owed if net SE earnings are $400 or more",
+   "15.3% in all, owed only if net SE earnings are $600 or more",
+   "12.4% in all, owed only if net SE earnings are $1,000 or more"
+  ],
+  "e": "IRS Topic 554 sets self-employment tax at 12.4% for Social Security plus 2.9% for Medicare, 15.3% in all. It is generally owed when net self-employment earnings are $400 or more, and half of it is deductible in figuring adjusted gross income.",
+  "r": "IRS Tax Topic 554"
+ },
+ {
+  "id": "NVX13",
+  "t": 5,
+  "q": "In 2026, a small Nevada contractor is subject to Nevada unemployment law but pays less than $50,000 in wages in a calendar quarter, so it owes no Modified Business Tax. What must it do for that quarter?",
+  "o": [
+   "Still file its quarterly MBT return showing no tax due",
+   "Skip the return, since no tax is owed for the quarter",
+   "File one annual MBT return at the end of the year",
+   "Pay the 1.17% rate on all of its wages for the quarter"
+  ],
+  "e": "The Nevada Department of Taxation says every employer subject to NRS 612 files MBT returns quarterly, and must file even if no tax is due. Under NRS 363B.110 the first $50,000 of quarterly wages is not taxed; the general business rate on the excess has been 1.17% since July 1, 2023.",
+  "r": "NRS 363B.110; NV Dept. of Taxation MBT page"
+ },
+ {
+  "id": "NVX14",
+  "t": 6,
+  "q": "A Nevada contractor has several workers at a site, none under a collective bargaining agreement. One worker is scheduled for 8 continuous hours. What does NRS 608.019 require?",
+  "o": [
+   "A meal period of at least 30 minutes",
+   "A meal period of at least 15 minutes",
+   "A meal period only if the shift exceeds 10 hours",
+   "A meal period only if the worker asks for one"
+  ],
+  "e": "NRS 608.019(1) bars employing a worker for a continuous 8-hour period without a meal period of at least one-half hour. The rule does not apply where only one person works at the location or to employees under a collective bargaining agreement.",
+  "r": "NRS 608.019(1), (3)"
+ },
+ {
+  "id": "NVX15",
+  "t": 6,
+  "q": "A Nevada laborer, not under a collective bargaining agreement and not working alone, works a 7-hour day. Under NRS 608.019, how much rest-period time must the employer authorize, and how is it paid?",
+  "o": [
+   "20 minutes, counted as paid work time",
+   "10 minutes, counted as paid work time",
+   "20 minutes, which may be unpaid",
+   "30 minutes, counted as paid work time"
+  ],
+  "e": "Rest is 10 minutes for each 4 hours worked or major fraction of 4 hours. A 7-hour day is one 4-hour period plus 3 hours (a major fraction), so 2 × 10 = 20 minutes. Rest periods count as hours worked and cannot be deducted from wages.",
+  "r": "NRS 608.019(2)"
+ },
+ {
+  "id": "NVX16",
+  "t": 7,
+  "q": "A Nevada contractor hires a site superintendent who will supervise construction workers. The superintendent starts on Monday, March 2, 2026. Under NRS 618.983, which card must the superintendent obtain, and by when?",
+  "o": [
+   "An OSHA-30 card by March 17, 2026",
+   "An OSHA-10 card by March 17, 2026",
+   "An OSHA-30 card by April 1, 2026",
+   "An OSHA-10 card by March 9, 2026"
+  ],
+  "e": "NRS 618.983 requires a supervisory employee to obtain an OSHA-30 completion card within 15 days after hire (other construction workers need OSHA-10). March 2 + 15 days = Tuesday, March 17, 2026.",
+  "r": "NRS 618.983"
+ },
+ {
+  "id": "NVX17",
+  "t": 7,
+  "q": "Nevada OSHA finds, for the second time, that a contractor kept a construction worker on the job without the required OSHA-10 completion card. What is the maximum administrative fine for this second violation?",
+  "o": [
+   "$1,000",
+   "$500",
+   "$5,000",
+   "$10,000"
+  ],
+  "e": "NRS 618.990 sets a fine of up to $500 for a first violation and up to $1,000 for a second. A third or later violation is penalized as a willful violation under NRS 618.635. Several violations found on one day count as one.",
+  "r": "NRS 618.990; NRS 618.987"
+ },
+ {
+  "id": "NVX18",
+  "t": 8,
+  "q": "A contractor's commercial general liability policy has a $1,000,000 per-occurrence limit and a $25,000 deductible per claim. A covered property-damage claim is settled for $140,000. How much does the insurer pay?",
+  "o": [
+   "$115,000",
+   "$140,000",
+   "$165,000",
+   "$25,000"
+  ],
+  "e": "With a deductible, the insured bears the first $25,000 of the covered loss. The insurer pays $140,000 − $25,000 = $115,000, well within the $1,000,000 limit.",
+  "r": "Common practice (insurance deductibles)"
+ },
+ {
+  "id": "NVX19",
+  "t": 9,
+  "q": "A Nevada subcontractor has received and deposited the full final payment for its work, and its check has cleared. The owner now asks for a lien waiver. Under NRS 108.2457, which form fits?",
+  "o": [
+   "Unconditional waiver and release upon final payment",
+   "Conditional waiver and release upon final payment",
+   "Unconditional waiver and release upon progress payment",
+   "Conditional waiver and release upon progress payment"
+  ],
+  "e": "NRS 108.2457(5) has four forms: conditional and unconditional, for progress and for final payment. A conditional form is for when the claimant has not yet been paid; once the final billing has actually been paid, the unconditional final-payment form applies.",
+  "r": "NRS 108.2457(5)"
+ },
+ {
+  "id": "NVX20",
+  "t": 10,
+  "q": "At a status date, a project has a planned value of $400,000, an earned value of $450,000 and actual cost of $500,000. What is its cost performance index (CPI), and what does it show?",
+  "o": [
+   "0.90, so the work is costing more than budgeted",
+   "1.11, so the work is costing less than budgeted",
+   "1.125, so the project is ahead of schedule",
+   "0.80, so the work is costing more than budgeted"
+  ],
+  "e": "CPI = earned value / actual cost = $450,000 / $500,000 = 0.90; below 1.0 means over budget. The 1.125 figure is the schedule performance index (EV / PV = $450,000 / $400,000).",
+  "r": "Common practice (earned value management)"
  }
 ]

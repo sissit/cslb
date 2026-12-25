@@ -596,5 +596,265 @@
   ],
   "e": "G.S. 143-134.1(b1) limits retainage to 5% of any periodic payment on public projects of $150,000 or more: $96,000 x 0.05 = $4,800. Reduction to no further retainage applies only at 50% completion with surety consent and satisfactory performance.",
   "r": "N.C.G.S. 143-134.1(b1)"
+ },
+ {
+  "id": "NCX01",
+  "t": 1,
+  "q": "A North Carolina general contractor pulls building permits for six new single-family homes in one county. Under G.S. 87-15.6, how much of the Homeowners Recovery Fund fee collected on these permits does the county forward to the Licensing Board?",
+  "o": [
+   "$54",
+   "$60",
+   "$6",
+   "$50"
+  ],
+  "e": "G.S. 87-15.6 has the city or county collect $10 per dwelling unit from the general contractor, keep $1 and forward $9 to the Board. 6 units × $9 = $54 forwarded (the county keeps 6 × $1 = $6).",
+  "r": "G.S. 87-15.6"
+ },
+ {
+  "id": "NCX02",
+  "t": 1,
+  "q": "The Homeowners Recovery Fund holds $2,400,000 when the North Carolina Licensing Board approves a homeowner's application showing a $300,000 reimbursable loss. Under the Board's rules, what is the most that can be paid on that application?",
+  "o": [
+   "$240,000",
+   "$300,000",
+   "$30,000",
+   "$120,000"
+  ],
+  "e": "21 NCAC 12A .0910(a) limits payment on an approved application to 10% of the total amount in the fund when it is approved. 10% × $2,400,000 = $240,000, which is less than the $300,000 loss.",
+  "r": "21 NCAC 12A .0910(a)"
+ },
+ {
+  "id": "NCX03",
+  "t": 1,
+  "q": "A North Carolina owner builds a $400,000 house on his own land without a general contractor license, claiming the owner-builder exemption, and then rents it to a tenant 5 months after completion. What does G.S. 87-1(b)(2) presume?",
+  "o": [
+   "It was not intended for the owner's own occupancy",
+   "The owner-builder exemption still applies in full to the house",
+   "It was intended for the owner's own occupancy",
+   "The owner should have used a licensed qualifier from the start"
+  ],
+  "e": "The owner-builder exemption covers a building intended solely for the owner's, family's or firm's occupancy. If it is not occupied that way for at least 12 months after completion, G.S. 87-1(b)(2) presumes it was not intended for own occupancy. Renting it out after 5 months triggers that presumption.",
+  "r": "G.S. 87-1(b)(2)"
+ },
+ {
+  "id": "NCX04",
+  "t": 1,
+  "q": "A North Carolina landowner applies for a permit for a $350,000 home for her own family under the owner-builder exemption. Under G.S. 87-14, which statement must her affidavit include?",
+  "o": [
+   "She will personally superintend and manage all construction",
+   "She will hire an unlicensed manager to supervise the work",
+   "She has already passed the Board's residential examination",
+   "She will not sell or lease the home for at least six months"
+  ],
+  "e": "G.S. 87-14(a)(1) requires the owner's verified affidavit to say the owner will personally superintend and manage all construction and will not delegate that to an unlicensed person. The owner must also be present for required inspections unless the plans were sealed by a North Carolina architect.",
+  "r": "G.S. 87-14(a)(1); G.S. 87-1(b)(2)"
+ },
+ {
+  "id": "NCX05",
+  "t": 1,
+  "q": "A licensed North Carolina electrical contractor bids an $800,000 building project directly to the owner under G.S. 87-1.1, using a licensed general contractor for the general construction work. Under the Board's rule, what is the most the general contracting work may total?",
+  "o": [
+   "$200,000",
+   "$400,000",
+   "$120,000",
+   "$80,000"
+  ],
+  "e": "21 NCAC 12A .0210 limits the work of all licensed general contractors on a G.S. 87-1.1 building project to 25% of the total bid price. 25% × $800,000 = $200,000.",
+  "r": "G.S. 87-1.1; 21 NCAC 12A .0210"
+ },
+ {
+  "id": "NCX06",
+  "t": 1,
+  "q": "How is the North Carolina Licensing Board for General Contractors made up under G.S. 87-2?",
+  "o": [
+   "Nine: five contractors, one structural engineer, three public",
+   "Seven: five general contractors and two public members",
+   "Nine: six general contractors, one architect and two public members",
+   "Eleven: seven general contractors, two engineers and two public members"
+  ],
+  "e": "G.S. 87-2 sets a nine-member Board: five general contractors, one structural engineer and three public members. Members serve staggered five-year terms and may serve no more than two complete consecutive terms.",
+  "r": "G.S. 87-2"
+ },
+ {
+  "id": "NCX07",
+  "t": 1,
+  "q": "A North Carolina residential licensee put its license on inactive status and now, three years later, wants it reinstated. Under G.S. 87-10.2(h), how many hours of continuing education must the qualifier show?",
+  "o": [
+   "16 hours, including the mandatory course",
+   "8 hours, including the mandatory course",
+   "24 hours, all of them elective courses",
+   "None; only the annual renewal fee is due"
+  ],
+  "e": "G.S. 87-10.2(h) requires 8 hours if reinstatement is sought within two years after the license became inactive and 16 hours if more than two years have passed. Both counts must include the mandatory course for the reinstatement year. Three years is more than two, so 16 hours apply.",
+  "r": "G.S. 87-10.2(h)"
+ },
+ {
+  "id": "NCX08",
+  "t": 1,
+  "q": "A North Carolina applicant wants licenses in both the Building and the Residential classifications. Under the Board's examination rules, what is required?",
+  "o": [
+   "A separate examination for each classification",
+   "One examination covering both classifications",
+   "Only the Building exam, since it includes Residential",
+   "Only the business and law exam for the second one"
+  ],
+  "e": "21 NCAC 12A .0403 requires an applicant to take a separate examination for each general contracting classification sought. So the applicant must pass both the Building and the Residential exams.",
+  "r": "21 NCAC 12A .0403"
+ },
+ {
+  "id": "NCX09",
+  "t": 1,
+  "q": "A North Carolina contractor holding a Limited license wants to move up to an Unlimited limitation in the same classification. Under 21 NCAC 12A .0504, what must it do?",
+  "o": [
+   "Meet the Rule .0204 financial standards; no written exam",
+   "Pass the written trade examination again for the new limit",
+   "Wait two years and complete 16 hours of continuing education",
+   "Post a $500,000 bond and retake the business and law exam"
+  ],
+  "e": "21 NCAC 12A .0504 lets a licensee apply for a different limitation by filing an application with an audited financial statement and fee. Under .0504(b) it qualifies by meeting the Rule .0204 financial standards and does not have to take a written exam.",
+  "r": "21 NCAC 12A .0504; 21 NCAC 12A .0204"
+ },
+ {
+  "id": "NCX10",
+  "t": 1,
+  "q": "A North Carolina general contractor files a bankruptcy petition on Tuesday, March 3, 2026. Under the Board's renewal rule, by when must it send the Board a copy of the petition?",
+  "o": [
+   "Within 30 days of filing",
+   "Within 10 days of filing",
+   "Within 60 days of filing",
+   "With its next January renewal only"
+  ],
+  "e": "21 NCAC 12A .0503(c) requires a licensee to give the Board a copy of any bankruptcy petition within 30 days of filing. A licensee in bankruptcy also must file an agreed-upon procedures report or audited statement with its renewal.",
+  "r": "21 NCAC 12A .0503(c)"
+ },
+ {
+  "id": "NCX11",
+  "t": 1,
+  "q": "Two North Carolina companies form a joint venture (not an LLC) to build a $3,000,000 office building. Both hold Building classification licenses; one is Unlimited and the other is Limited. The joint venture has no license of its own. May it contract for the project?",
+  "o": [
+   "Yes; each has the classification and one has the limitation",
+   "No; every venturer must itself hold an Unlimited limitation",
+   "No; a joint venture must always obtain its own separate license",
+   "Yes, but only if the project value is under $1,500,000"
+  ],
+  "e": "21 NCAC 12A .0207 lets a joint venture contract if every venturer holds a North Carolina license in the proper classification and at least one holds the proper limitation; otherwise the joint venture must get its own license. Here both have Building licenses and one is Unlimited, so it may proceed.",
+  "r": "21 NCAC 12A .0207"
+ },
+ {
+  "id": "NCX12",
+  "t": 1,
+  "q": "A firm agrees with a North Carolina owner to run an entire $2,000,000 building project. It will hire the trade subcontractors directly and be paid a fee based on project cost. Under the Board's construction management rule, what does the firm need?",
+  "o": [
+   "A general contractor license for the project's classification and limit",
+   "No license, because it performs no construction work with its own forces",
+   "Only a North Carolina professional engineering license",
+   "No license, as long as the owner signs every subcontract itself"
+  ],
+  "e": "21 NCAC 12A .0208(a) treats a party responsible for the whole project that directly hires the subcontractors, or is paid on project cost or time, as undertaking to superintend or manage under G.S. 87-1. It must hold a general contractor license for the project's classification and limitation.",
+  "r": "21 NCAC 12A .0208(a); G.S. 87-1"
+ },
+ {
+  "id": "NCX13",
+  "t": 2,
+  "q": "A North Carolina contractor first furnished labor at a site on June 1, 2026, last furnished on September 15, 2026, and filed its claim of lien on real property on October 20, 2026. As of what date does the lien take effect?",
+  "o": [
+   "June 1, 2026, the first furnishing",
+   "October 20, 2026, the filing date",
+   "September 15, 2026, the last furnishing",
+   "The date a judgment enforcing it is entered"
+  ],
+  "e": "Under G.S. 44A-10, a lien on real property takes effect as of the claimant's first furnishing of labor or materials at the site. The filing on October 20 is within 120 days of last furnishing, and the lien relates back to June 1, 2026.",
+  "r": "G.S. 44A-10; G.S. 44A-12(b)"
+ },
+ {
+  "id": "NCX14",
+  "t": 2,
+  "q": "A North Carolina owner wants to discharge a $64,000 claim of lien on real property by posting a corporate surety bond under G.S. 44A-16. What bond amount is required?",
+  "o": [
+   "$80,000",
+   "$64,000",
+   "$96,000",
+   "$70,400"
+  ],
+  "e": "G.S. 44A-16(a)(6) allows discharge by a corporate surety bond of 1.25 times the amount claimed; a cash deposit under (a)(5) needs 100%. 1.25 × $64,000 = $80,000.",
+  "r": "G.S. 44A-16(a)(5)-(6)"
+ },
+ {
+  "id": "NCX15",
+  "t": 2,
+  "q": "On a North Carolina project with a lien agent, a potential lien claimant asks the owner in writing for the lien agent's contact information. Under G.S. 44A-11.2(b), how soon must the owner provide it?",
+  "o": [
+   "Within 7 days of the written request",
+   "Within 3 business days of the request",
+   "Within 15 days of the request",
+   "Within 30 days of the request"
+  ],
+  "e": "G.S. 44A-11.2(b) gives the owner 7 days after a written request to furnish the lien agent's information. The 3-business-day period in the same section is the contractor's duty to tell an off-site lower-tier sub, and 15 days is the claimant's notice deadline.",
+  "r": "G.S. 44A-11.2(b)"
+ },
+ {
+  "id": "NCX16",
+  "t": 2,
+  "q": "On a North Carolina private project, a supplier sells materials to a fourth-tier subcontractor and is not paid. What lien rights does G.S. 44A-18 give this supplier?",
+  "o": [
+   "A lien on funds owed to the party it dealt with, no subrogation",
+   "A claim of lien on the owner's real property in its own name",
+   "A lien on funds owed to the general contractor by the owner",
+   "A lien on funds plus subrogation to every upper-tier lien"
+  ],
+  "e": "G.S. 44A-18(a)-(c) give first-, second- and third-tier subcontractors liens on funds, with second and third tiers also subrogated to upper-tier liens. A more remote claimant under 44A-18(d) gets a lien only on funds owed to the person it dealt with, with no subrogation.",
+  "r": "G.S. 44A-18(d)"
+ },
+ {
+  "id": "NCX17",
+  "t": 2,
+  "q": "A North Carolina general contractor owes its first-tier subcontractor $50,000. It receives a valid notice of claim of lien on funds for $18,000 from a second-tier sub, then pays the first-tier sub the full $50,000 anyway. Under G.S. 44A-20, what is the general contractor's exposure?",
+  "o": [
+   "It is personally liable to the claimant up to $18,000",
+   "None, because it had no contract with the second-tier sub",
+   "It is liable to the claimant for the full $50,000 it paid",
+   "It is liable only if the owner had not yet paid it in full"
+  ],
+  "e": "After a notice of lien on funds, G.S. 44A-20(a) requires the obligor to hold funds up to the total of notices received. Under 44A-20(b), paying anyway makes the obligor personally liable for the amount wrongly paid, here up to the $18,000 claimed.",
+  "r": "G.S. 44A-20(a)-(b)"
+ },
+ {
+  "id": "NCX18",
+  "t": 2,
+  "q": "To get a draw paid, a North Carolina contractor knowingly gives the lender a false written statement of the sums it owes for labor and materials and receives payment. What offense is this under G.S. 44A-24?",
+  "o": [
+   "A Class 1 misdemeanor",
+   "A Class I felony",
+   "A Class 3 misdemeanor",
+   "A civil infraction only"
+  ],
+  "e": "G.S. 44A-24 makes it a Class 1 misdemeanor to knowingly furnish a false written statement of sums due and receive payment; the State need not prove reliance or injury. The Class I felony in G.S. 44A-12.1 is for knowingly filing an unauthorized or harassing lien.",
+  "r": "G.S. 44A-24; G.S. 44A-12.1"
+ },
+ {
+  "id": "NCX19",
+  "t": 3,
+  "q": "A North Carolina excavator gave a proper locate notice for a trenching job whose stated work start date is Monday, March 2, 2026. The work runs long. Under G.S. 87-122(a), when does the notice expire, after which a new notice is needed?",
+  "o": [
+   "Monday, March 30, 2026, 28 calendar days after the start date",
+   "Monday, March 23, 2026, 15 working days after the start date",
+   "Thursday, April 2, 2026, one calendar month after the start date",
+   "It does not expire as long as the work continues without a break"
+  ],
+  "e": "G.S. 87-122(a) says a locate notice expires 28 calendar days after the work start date, and continuing work needs a new notice. March 2, 2026 + 28 days = Monday, March 30, 2026.",
+  "r": "G.S. 87-122(a)"
+ },
+ {
+  "id": "NCX20",
+  "t": 3,
+  "q": "A North Carolina utility contractor wants one locate notice to cover a long rural pipeline route. Under G.S. 87-122(b), what is the largest area a single notice may describe?",
+  "o": [
+   "One parcel, or up to five adjoining parcels within 1/4 mile total",
+   "Any length of route the crew expects to finish within 90 days",
+   "Up to ten adjoining parcels of any length along the same route",
+   "One full mile of route, regardless of how many parcels it crosses"
+  ],
+  "e": "G.S. 87-122(b)(5) limits a locate area to what the excavator reasonably expects to finish within 28 calendar days, and also to either one parcel with a single address (which may be longer than 1/4 mile) or no more than five adjoining parcels, or an area, not over 1/4 mile in linear length. A long route crossing many parcels needs several notices.",
+  "r": "G.S. 87-122(b)"
  }
 ]

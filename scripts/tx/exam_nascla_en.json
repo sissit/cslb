@@ -1701,5 +1701,330 @@
   ],
   "e": "Overhead rate = $240,000 ÷ $1,600,000 = 15% of direct labor. Job 12: $200,000 × 0.15 = $30,000. Allocating overhead to jobs is part of job costing, so each job's true cost and profit can be measured.",
   "r": "Common practice (job costing and overhead allocation)"
+ },
+ {
+  "id": "NX01",
+  "t": 1,
+  "q": "A carpenter builds a wood guardrail along an open floor edge. Under OSHA construction rules, what force must the top rail withstand without failure?",
+  "o": [
+   "200 lb applied within 2 in of the top edge, outward or downward",
+   "150 lb applied at any point along the rail, in any direction",
+   "300 lb applied at the midpoint between two adjacent posts",
+   "5,000 lb for each employee who may lean against the rail"
+  ],
+  "e": "29 CFR 1926.502(b)(3) requires the top rail to take at least 200 pounds applied within 2 inches of its top edge in any outward or downward direction. The 150-pound figure is for midrails and screens under (b)(5); 5,000 pounds is the fall-arrest anchorage rule.",
+  "r": "29 CFR 1926.502(b)(3), (b)(5)"
+ },
+ {
+  "id": "NX02",
+  "t": 1,
+  "q": "Toeboards are installed along an overhead work platform to keep tools from falling on workers below. What is the minimum toeboard height under OSHA's construction fall protection criteria?",
+  "o": [
+   "3 1/2 inches",
+   "2 inches",
+   "6 inches",
+   "42 inches"
+  ],
+  "e": "29 CFR 1926.502(j)(3) sets a minimum vertical height of 3 1/2 inches for toeboards, with no more than a 1/4-inch gap above the walking surface. 42 inches is the nominal guardrail top-rail height, not a toeboard height.",
+  "r": "29 CFR 1926.502(j)(3)"
+ },
+ {
+  "id": "NX03",
+  "t": 1,
+  "q": "Workers must step from a slab up onto a loading dock at a personnel access point. There is no ramp, runway, sloped embankment or personnel hoist. At what break in elevation must a stairway or ladder be provided?",
+  "o": [
+   "19 inches or more",
+   "12 inches or more",
+   "24 inches or more",
+   "36 inches or more"
+  ],
+  "e": "29 CFR 1926.1051(a) requires a stairway or ladder at personnel points of access where the break in elevation is 19 inches or more and no ramp, runway, sloped embankment or personnel hoist is provided.",
+  "r": "29 CFR 1926.1051(a)"
+ },
+ {
+  "id": "NX04",
+  "t": 1,
+  "q": "A contractor builds a job-made wooden ladder (not a step stool) for a jobsite. Under OSHA, how far apart must its cleats be spaced, measured between center lines?",
+  "o": [
+   "Not less than 10 inches and not more than 14 inches",
+   "Not less than 8 inches and not more than 12 inches",
+   "Not less than 12 inches and not more than 16 inches",
+   "Exactly 12 inches, with no tolerance allowed"
+  ],
+  "e": "29 CFR 1926.1053(a)(3)(i) requires rungs, cleats and steps of portable and fixed ladders to be 10 to 14 inches apart, center line to center line. The 8-to-12-inch range in (a)(3)(ii) applies only to step stools.",
+  "r": "29 CFR 1926.1053(a)(3)(i)-(ii)"
+ },
+ {
+  "id": "NX05",
+  "t": 1,
+  "q": "A frame scaffold's first working platform is 30 inches above the floor where workers get on. Under OSHA's scaffold rules, what is required?",
+  "o": [
+   "A ladder, stair tower, ramp or similar access, since it is over 2 ft up",
+   "Nothing extra; access rules start only at platforms over 10 feet high",
+   "Only a personal fall arrest system for each worker climbing onto it",
+   "Workers may climb the cross braces, since it is under 4 feet high"
+  ],
+  "e": "29 CFR 1926.451(e)(1) requires proper access, such as portable ladders, stair towers or ramps, when a scaffold platform is more than 2 feet above or below the point of access. 30 inches is 2.5 feet, so access is required. The 10-foot figure is the scaffold fall protection trigger, a different rule.",
+  "r": "29 CFR 1926.451(e)(1)"
+ },
+ {
+  "id": "NX06",
+  "t": 1,
+  "q": "A crew sets up a supported frame scaffold (not a ladder jack, roof bracket, top plate bracket or pump jack scaffold) along a building wall with ample space. What minimum width must each platform and walkway have?",
+  "o": [
+   "18 inches",
+   "12 inches",
+   "24 inches",
+   "14 inches"
+  ],
+  "e": "29 CFR 1926.451(b)(2) requires scaffold platforms and walkways to be at least 18 inches wide. Only ladder jack, top plate bracket, roof bracket and pump jack scaffolds may use 12-inch platforms, and narrow areas are handled separately.",
+  "r": "29 CFR 1926.451(b)(2)"
+ },
+ {
+  "id": "NX07",
+  "t": 1,
+  "q": "A general contractor signs a prime contract for a building and subcontracts all the steel erection. A steel sub's crew is exposed to a fall hazard. How does 29 CFR 1926.16 treat responsibility for safety on the subcontracted work?",
+  "o": [
+   "Both share joint responsibility, and both are subject to enforcement",
+   "Only the sub is responsible, because it agreed to perform that part",
+   "Only the prime is responsible, because it holds the owner contract",
+   "The owner becomes responsible once it approves the sub in writing"
+  ],
+  "e": "Under 29 CFR 1926.16(b)-(d), a prime contractor that takes on the whole contract keeps all employer obligations even when it subcontracts. For subcontracted work the prime and the subcontractor have joint responsibility, and both can be cited.",
+  "r": "29 CFR 1926.16(a)-(d)"
+ },
+ {
+  "id": "NX08",
+  "t": 1,
+  "q": "A crew removes lead-based paint from steel and works 10-hour shifts. Under OSHA's construction lead standard, what is the maximum allowed average airborne lead exposure for that 10-hour day?",
+  "o": [
+   "40 µg/m³",
+   "50 µg/m³",
+   "30 µg/m³",
+   "62.5 µg/m³"
+  ],
+  "e": "29 CFR 1926.62(c)(1) sets the PEL at 50 µg/m³ averaged over 8 hours. For longer shifts, (c)(2) reduces it to 400 divided by the hours worked: 400 ÷ 10 = 40 µg/m³. 30 µg/m³ is the action level, not the limit.",
+  "r": "29 CFR 1926.62(b), (c)(1)-(2)"
+ },
+ {
+  "id": "NX09",
+  "t": 1,
+  "q": "At a monthly review, a project's budgeted cost of work performed (earned value) is $420,000, its actual cost of work performed is $480,000, and its planned value is $450,000. What is the cost performance index (CPI), and what does it show?",
+  "o": [
+   "0.875; the work done so far cost more than budgeted",
+   "0.933; the project is behind schedule but on budget",
+   "1.143; the project is running under its budget",
+   "0.938; the project is running ahead of schedule"
+  ],
+  "e": "CPI = earned value ÷ actual cost = 420,000 ÷ 480,000 = 0.875. A CPI below 1.0 means each dollar spent earned only about 87.5 cents of budgeted work, so the job is over budget. 0.933 is the schedule performance index (420,000 ÷ 450,000).",
+  "r": "Common practice (earned value management)"
+ },
+ {
+  "id": "NX10",
+  "t": 2,
+  "q": "A trench is protected by a trench box. Under OSHA's excavation rules, when must a competent person inspect the excavation, the adjacent areas and the protective system?",
+  "o": [
+   "Daily before work and as needed, and after every rainstorm",
+   "Once a week, and again after any rainfall of 1/2 inch or more",
+   "Only when the trench is first opened and each time the box moves",
+   "Daily, but only when the trench is more than 20 feet deep"
+  ],
+  "e": "29 CFR 1926.651(k)(1) requires daily competent-person inspections of the excavation, adjacent areas and protective systems, before work and as needed during the shift, plus after every rainstorm or other hazard-increasing occurrence. If signs of a possible cave-in appear, (k)(2) requires removing exposed workers.",
+  "r": "29 CFR 1926.651(k)(1)-(2)"
+ },
+ {
+  "id": "NX11",
+  "t": 2,
+  "q": "Workers must cross over an open excavation. The walkway will be 7 feet above the bottom of the excavation. What does OSHA require?",
+  "o": [
+   "A walkway with guardrails that meet 29 CFR 1926.502(b)",
+   "A walkway with toeboards only, since guardrails start at 10 feet",
+   "No walkway, if workers wear hard hats and cross quickly",
+   "A walkway with guardrails only if the excavation is in Type C soil"
+  ],
+  "e": "29 CFR 1926.651(l) requires walkways where employees or equipment cross excavations, and guardrails meeting 1926.502(b) where the walkway is 6 feet or more above the lower level. At 7 feet, guardrails are required.",
+  "r": "29 CFR 1926.651(l)"
+ },
+ {
+  "id": "NX12",
+  "t": 2,
+  "q": "A trench shield is designed to resist the soil forces for the full depth of the trench. How far below the bottom of the shield may the trench be excavated?",
+  "o": [
+   "Up to 2 feet, if there is no sign of soil loss behind or below it",
+   "Up to 4 feet, if a competent person stays at the trench the whole time",
+   "Up to 5 feet, because that is the depth at which protection starts",
+   "Not at all; the shield must always rest on the trench bottom"
+  ],
+  "e": "29 CFR 1926.652(g)(2) allows digging up to 2 feet below the bottom of a shield only when the shield is designed for the full trench depth and there is no sign of soil loss from behind or below it while the trench is open. Workers also may not be in the shield while it is installed, removed or moved vertically.",
+  "r": "29 CFR 1926.652(g)(1)(iv), (g)(2)"
+ },
+ {
+  "id": "NX13",
+  "t": 3,
+  "q": "A worker needs to clear hardened concrete from inside a mixer drum, where an accidental start could cause injury. Under OSHA's concrete construction rules, what must happen first?",
+  "o": [
+   "All potentially hazardous energy sources must be locked out and tagged",
+   "A spotter must stand at the mixer controls during the work",
+   "The drum must be rotated slowly while the worker uses a long-handled tool",
+   "The mixer's engine must be shut off with the key left in the ignition"
+  ],
+  "e": "29 CFR 1926.702(j)(1) bars maintenance or repair on concrete and masonry equipment such as mixers, compressors, screens or pumps, where inadvertent operation could cause injury, unless all potentially hazardous energy sources are locked out and tagged.",
+  "r": "29 CFR 1926.702(j)(1)"
+ },
+ {
+  "id": "NX14",
+  "t": 4,
+  "q": "A mason is laying up a freestanding CMU wall that will be 10 feet high. It is not yet tied into the structure. What does OSHA require?",
+  "o": [
+   "The wall must be adequately braced, since it is over 8 feet high",
+   "Bracing is needed only once the wall passes 12 feet in height",
+   "Bracing is optional if the mortar has cured for 24 hours",
+   "Only a limited access zone is required; bracing is not addressed"
+  ],
+  "e": "29 CFR 1926.706(b) requires masonry walls over 8 feet high to be adequately braced against overturning and collapse unless they are otherwise adequately supported. A limited access zone under 1926.706(a) is a separate requirement, not a substitute.",
+  "r": "29 CFR 1926.706(b)"
+ },
+ {
+  "id": "NX15",
+  "t": 12,
+  "q": "A construction company (NAICS 23) had one establishment with 60 employees during 2026 and keeps OSHA injury records. Under 29 CFR 1904.41, what must it submit to OSHA electronically, and by when?",
+  "o": [
+   "Its 2026 Form 300A data, by March 2, 2027",
+   "Its 2026 Forms 300, 300A and 301, by March 2, 2027",
+   "Its 2026 Form 300A data, by April 30, 2027",
+   "Nothing; electronic submission applies only at 250 or more employees"
+  ],
+  "e": "Construction (NAICS 23) is listed in Appendix A, so an establishment with 20 to 249 employees must electronically submit Form 300A data each year under 1904.41(a)(1)(i). Forms 300 and 301 are added only at 100 or more employees in Appendix B industries. Submissions are due March 2 of the year after the covered year.",
+  "r": "29 CFR 1904.41(a)(1)-(2), (c); Subpart E App. A"
+ },
+ {
+  "id": "NX16",
+  "t": 12,
+  "q": "A contractor's neighbor asks whether their 15-year-old can work summers as a laborer on the contractor's building sites. Under the federal child labor rules for nonagricultural work, what is the answer?",
+  "o": [
+   "Generally no; 14- and 15-year-olds may not do most construction work",
+   "Yes, if the teen works no more than 40 hours a week during summer",
+   "Yes, as long as the teen does not operate any power-driven tools",
+   "Yes, if a parent signs written consent and the job pays minimum wage"
+  ],
+  "e": "DOL Fact Sheet #43 says 14- and 15-year-olds may not work in most occupations involving construction, and may not work from ladders or scaffolds or in any hazardous occupation. The basic minimum age for nonagricultural work is 16.",
+  "r": "DOL WHD Fact Sheet #43 (29 CFR part 570)"
+ },
+ {
+  "id": "NX17",
+  "t": 12,
+  "q": "A roofing contractor wants to hire a 17-year-old to help install shingles on roofs. Under the federal child labor rules, what applies?",
+  "o": [
+   "Roofing is a hazardous occupation (HO 16), so the minimum age is 18",
+   "A 17-year-old may do roofing work while supervised by a journeyman",
+   "The minimum age is 16, so a 17-year-old may do any roofing task",
+   "Roofing is barred only for workers under 16, under HO 5 rules"
+  ],
+  "e": "DOL Fact Sheet #43 lists roofing operations as Hazardous Occupations Order 16, and the minimum age for any occupation declared hazardous is 18. HO 5 covers power-driven woodworking machines, not roofing.",
+  "r": "DOL WHD Fact Sheet #43 (HO 16)"
+ },
+ {
+  "id": "NX18",
+  "t": 12,
+  "q": "A subcontractor works on a federally funded building covered by the Davis-Bacon Act. How often must certified payrolls be submitted?",
+  "o": [
+   "Weekly, for each week in which covered work is performed",
+   "Monthly, with each pay application",
+   "Every two weeks, matching the pay period",
+   "Once, at the end of the job with the final payment request"
+  ],
+  "e": "29 CFR 5.5(a)(3)(ii)(A) requires certified payrolls to be submitted weekly for each week in which Davis-Bacon-covered work is done, to the contracting agency (or to the owner or other entity that keeps the records if the agency is not a party). The prime contractor is responsible for its subcontractors' submissions.",
+  "r": "29 CFR 5.5(a)(3)(ii)(A)"
+ },
+ {
+  "id": "NX19",
+  "t": 12,
+  "q": "On a Davis-Bacon covered federal job, how long must the contractor keep payroll records and certified payrolls?",
+  "o": [
+   "At least 3 years after all work on the prime contract is done",
+   "At least 2 years after the last payroll period worked on the job",
+   "At least 5 years after the date the prime contract was signed",
+   "Only until the contractor receives final payment on the contract"
+  ],
+  "e": "29 CFR 5.5(a)(3)(i), (ii)(G) and (iii) require payroll and basic records, certified payrolls, and contracts to be kept for at least 3 years after all the work on the prime contract is completed.",
+  "r": "29 CFR 5.5(a)(3)(i), (a)(3)(ii)(G), (a)(3)(iii)"
+ },
+ {
+  "id": "NX20",
+  "t": 12,
+  "q": "On a federal construction contract covered by the Contract Work Hours and Safety Standards Act, a contractor failed to pay overtime to 4 laborers, each of whom worked over 40 hours in a workweek on 3 calendar days. What liquidated damages does the clause in 29 CFR 5.5(b) set, besides the unpaid wages?",
+  "o": [
+   "$396",
+   "$132",
+   "$99",
+   "$1,188"
+  ],
+  "e": "Under 29 CFR 5.5(b)(2), liquidated damages are $33 for each individual laborer or mechanic for each calendar day on which the person worked over 40 hours in the workweek without the required overtime. 4 workers × 3 days × $33 = $396.",
+  "r": "29 CFR 5.5(b)(1)-(2)"
+ },
+ {
+  "id": "NX21",
+  "t": 12,
+  "q": "A city builds a road with a federal grant, so the job is subject to Davis-Bacon and Related Acts labor standards, but the federal government is not a party to the contract. Above what contract amount does the Contract Work Hours and Safety Standards Act overtime rule also apply?",
+  "o": [
+   "$100,000",
+   "$2,000",
+   "$150,000",
+   "$35,000"
+  ],
+  "e": "DOL says CWHSSA covers federally assisted construction contracts over $100,000 that are subject to Davis-Bacon labor standards, even when the federal government is not a direct party. $2,000 is the Davis-Bacon threshold, and $150,000 is the threshold for FAR-covered federal contracts.",
+  "r": "DOL elaws – CWHSSA; 29 CFR 5.5(b)"
+ },
+ {
+  "id": "NX22",
+  "t": 12,
+  "q": "In 2026, a contractor pays its new project coordinator a fixed salary of $650 per week and treats the job as an exempt administrative position. Under the FLSA salary level DOL applies in 2026, what is the result?",
+  "o": [
+   "Not exempt, since $650 is below $684 a week; overtime is owed",
+   "Exempt, because any fixed weekly salary meets the salary basis test",
+   "Exempt, because the minimum salary level is $455 per week",
+   "Exempt only if the coordinator's yearly pay is over $107,432"
+  ],
+  "e": "DOL's May 14, 2026 release says most exempt executive, administrative and professional employees must be paid at least $684 per week. At $650 per week, the employee fails the salary level test and must be paid overtime for hours over 40. $107,432 is the highly compensated employee level, a separate test.",
+  "r": "DOL WHD news release 2026-05-14 (29 CFR part 541)"
+ },
+ {
+  "id": "NX23",
+  "t": 12,
+  "q": "A contractor without an applicable financial statement elects the IRS de minimis safe harbor and buys a laser level for $2,100 on a single invoice. How may the purchase be treated?",
+  "o": [
+   "Deductible, since it is under the $2,500 per-invoice or per-item limit",
+   "Must be capitalized, since the limit without an AFS is only $500",
+   "Must be capitalized, since the safe harbor covers supplies under $200",
+   "Deductible only if the contractor also files Form 3115 that year"
+  ],
+  "e": "IRS guidance on the tangible property regulations sets the de minimis safe harbor at $2,500 per invoice or item for taxpayers without an applicable financial statement ($5,000 with one), for tax years beginning in 2016 or later. The election is made each year with a statement on the timely filed return; no Form 3115 is filed.",
+  "r": "IRS – Tangible Property Final Regulations (Treas. Reg. 1.263(a)-1(f))"
+ },
+ {
+  "id": "NX24",
+  "t": 12,
+  "q": "For its 2025 tax year, a contractor's project manager takes a client to lunch to discuss a bid ($240, not lavish) and on another day gives the client $600 of tickets to a ball game. Under IRC 274 as explained in IRS Publication 463 (2025), how much of these costs can the contractor deduct?",
+  "o": [
+   "$120",
+   "$420",
+   "$840",
+   "$0"
+  ],
+  "e": "IRS Publication 463 (2025) says entertainment events, such as tickets to a ball game, are generally not deductible. A business meal with a client, with the taxpayer or an employee present and not lavish, is generally 50% deductible: 50% × $240 = $120. These rules came from the 2017 TCJA changes (IRS IR-2018-195).",
+  "r": "IRS Publication 463 (2025), IRC 274; IRS IR-2018-195"
+ },
+ {
+  "id": "NX25",
+  "t": 12,
+  "q": "A contractor draws $250,000 on its bank line of credit to cover payroll and repays it 90 days later. The line charges 9% simple annual interest on a 365-day year. About how much interest does it pay?",
+  "o": [
+   "$5,548",
+   "$22,500",
+   "$5,625",
+   "$1,875"
+  ],
+  "e": "Simple interest = principal × rate × time = $250,000 × 0.09 × 90/365 = about $5,548. $22,500 is a full year of interest, and $5,625 uses a 360-day year.",
+  "r": "Common practice (simple interest)"
  }
 ]

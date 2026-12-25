@@ -1753,5 +1753,330 @@
   ],
   "e": "Under s. 455.227(1)(t), failing to report in writing to the board within 30 days a conviction, finding of guilt, or plea of guilty or nolo contendere to any crime in any jurisdiction, regardless of adjudication, is a ground for discipline. This duty is not limited to practice-related crimes.",
   "r": "Fla. Stat. 455.227(1)(t)"
+ },
+ {
+  "id": "FLX01",
+  "t": 4,
+  "q": "A contractor's income statement shows contract revenue of $2,400,000 and cost of construction of $1,968,000. What is the gross profit percentage?",
+  "o": [
+   "18%",
+   "22%",
+   "82%",
+   "15%"
+  ],
+  "e": "Gross profit = $2,400,000 − $1,968,000 = $432,000. Gross profit % = $432,000 ÷ $2,400,000 = 18%. Using cost as the base gives about 22%, which is markup, not margin.",
+  "r": "Common practice (income statement analysis)"
+ },
+ {
+  "id": "FLX02",
+  "t": 4,
+  "q": "A contractor reports earnings before interest and taxes of $270,000 for the year and paid $45,000 of interest on its equipment loans. What is its times-interest-earned ratio?",
+  "o": [
+   "6.0",
+   "5.0",
+   "0.17",
+   "7.0"
+  ],
+  "e": "Times interest earned = EBIT ÷ interest expense = $270,000 ÷ $45,000 = 6.0. It shows how many times operating earnings cover interest.",
+  "r": "Common practice (financial ratios)"
+ },
+ {
+  "id": "FLX03",
+  "t": 4,
+  "q": "A contractor's annual revenue is $3,000,000 and its average accounts receivable balance is $250,000. What is its accounts receivable turnover?",
+  "o": [
+   "12.0 times",
+   "8.3 times",
+   "30.4 times",
+   "0.08 times"
+  ],
+  "e": "Receivables turnover = revenue ÷ average accounts receivable = $3,000,000 ÷ $250,000 = 12.0 times a year. Inverting the ratio gives 0.08, and 365 ÷ 12 ≈ 30.4 is the collection period in days, not the turnover.",
+  "r": "Common practice (financial ratios — receivables turnover)"
+ },
+ {
+  "id": "FLX04",
+  "t": 4,
+  "q": "A contractor buys a truck for $66,000 with an expected salvage value of $6,000 and a 5-year life. Using the sum-of-the-years'-digits method, what is the first-year depreciation?",
+  "o": [
+   "$20,000",
+   "$12,000",
+   "$22,000",
+   "$26,400"
+  ],
+  "e": "Depreciable base = $66,000 − $6,000 = $60,000. Sum of years = 1+2+3+4+5 = 15. Year 1 = $60,000 × 5/15 = $20,000.",
+  "r": "Common practice (depreciation methods)"
+ },
+ {
+  "id": "FLX05",
+  "t": 4,
+  "q": "A contractor signs a 90-day note for $90,000 at 8% simple annual interest. Using a 360-day year, how much interest is due at maturity?",
+  "o": [
+   "$1,800",
+   "$7,200",
+   "$1,775",
+   "$2,400"
+  ],
+  "e": "Interest = principal × rate × time = $90,000 × 0.08 × 90/360 = $1,800. A full year's interest would be $7,200.",
+  "r": "Common practice (simple interest)"
+ },
+ {
+  "id": "FLX06",
+  "t": 4,
+  "q": "An owner pays a contractor $25,000 on an invoice that was already recorded as revenue. Which journal entry records the payment?",
+  "o": [
+   "Debit Cash; credit Accounts Receivable",
+   "Debit Accounts Receivable; credit Cash",
+   "Debit Cash; credit Contract Revenue",
+   "Debit Revenue; credit Accounts Receivable"
+  ],
+  "e": "The invoice already booked the revenue and a receivable. Collecting it raises cash (debit) and lowers the receivable (credit); revenue is not recorded twice.",
+  "r": "Common practice (double-entry bookkeeping)"
+ },
+ {
+  "id": "FLX07",
+  "t": 4,
+  "q": "In 2026, a new Florida contractor is still at the initial 2.7% reemployment tax rate and qualifies for the full FUTA credit. A new employee earns $6,000 in the employee's first quarter. What is the employer's total cost for Social Security, Medicare, FUTA and Florida reemployment tax on these wages?",
+  "o": [
+   "$657",
+   "$495",
+   "$621",
+   "$819"
+  ],
+  "e": "Employer Social Security 6.2% plus Medicare 1.45% = 7.65% × $6,000 = $459; net FUTA 0.6% × $6,000 = $36; Florida reemployment tax at the 2.7% initial rate (employers with fewer than 8 chargeable quarters) × $6,000 = $162. Total = $657. All $6,000 is under the $7,000 FUTA and Florida taxable wage bases.",
+  "r": "IRS Pub. 15; IRS Topic 759; Fla. Stat. 443.131(2)(a); Florida DOR reemployment tax"
+ },
+ {
+  "id": "FLX08",
+  "t": 4,
+  "q": "A contracting company earned net income of $96,000 this year. Owners' equity is $640,000. What is its return on equity?",
+  "o": [
+   "15%",
+   "6.7%",
+   "12%",
+   "18%"
+  ],
+  "e": "Return on equity = net income ÷ owners' equity = $96,000 ÷ $640,000 = 15%.",
+  "r": "Common practice (financial ratios)"
+ },
+ {
+  "id": "FLX09",
+  "t": 2,
+  "q": "On Monday, March 1, 2027, a Florida homeowner pays a contractor an $8,000 deposit on a $50,000 residential remodeling contract. There is no just cause for delay and no written agreement allowing more time. By when must the contractor apply for the building permit?",
+  "o": [
+   "Wednesday, March 31, 2027",
+   "Monday, March 15, 2027",
+   "Monday, May 31, 2027",
+   "Thursday, April 1, 2027"
+  ],
+  "e": "The deposit is 16% of the price, over the 10% trigger in s. 489.126(2). The contractor must apply for permits within 30 days after the payment: March 1 + 30 days = Wednesday, March 31, 2027. Work must then start within 90 days after the permit issues.",
+  "r": "Fla. Stat. 489.126(2)"
+ },
+ {
+  "id": "FLX10",
+  "t": 2,
+  "q": "A Florida contractor signs an $18,000 contract to remodel a homeowner's kitchen but leaves out the required written notice about the Homeowners' Construction Recovery Fund. It is the contractor's first such violation. What is the most the board may fine?",
+  "o": [
+   "$500",
+   "$1,000",
+   "$2,500",
+   "$10,000"
+  ],
+  "e": "Section 489.1425 requires the recovery fund notice in residential contracts over $2,500. For a first violation the board may fine up to $500; later violations carry a $1,000 fine each, paid into the fund.",
+  "r": "Fla. Stat. 489.1425(1)-(2)"
+ },
+ {
+  "id": "FLX11",
+  "t": 2,
+  "q": "A Florida subcontractor works on a project protected by the contractor's payment bond under s. 713.23. Its final furnishing of labor and materials is on Wednesday, September 15, 2027, and it has not been paid. By when must it serve its notice of nonpayment?",
+  "o": [
+   "Tuesday, December 14, 2027",
+   "Friday, October 15, 2027",
+   "Friday, October 29, 2027",
+   "Thursday, September 15, 2028"
+  ],
+  "e": "The notice of nonpayment goes to the contractor, with a copy to the surety, no later than 90 days after final furnishing. September 15 + 90 days = Tuesday, December 14, 2027, a business day, so no extension is needed.",
+  "r": "Fla. Stat. 713.23(1)(d); 713.011"
+ },
+ {
+  "id": "FLX12",
+  "t": 2,
+  "q": "An unpaid supplier has served a timely notice of nonpayment under a Florida contractor's payment bond (s. 713.23). Within what time must it sue the contractor or surety?",
+  "o": [
+   "1 year after its last furnishing",
+   "90 days after its last furnishing",
+   "2 years after final completion",
+   "5 years after the contract date"
+  ],
+  "e": "Section 713.23(1)(e) requires an action on the bond within 1 year after the lienor's last performance of labor or delivery of materials. The 90-day period is the deadline for the notice of nonpayment, not for suit.",
+  "r": "Fla. Stat. 713.23(1)(e)"
+ },
+ {
+  "id": "FLX13",
+  "t": 2,
+  "q": "A Florida owner serves a written demand on a lienor for a sworn statement of its account. What happens if the lienor fails to furnish it within 30 days?",
+  "o": [
+   "The lienor loses its lien",
+   "The owner may withhold 10% of payments",
+   "The lienor pays a $500 fine",
+   "The lien deadline extends 30 days"
+  ],
+  "e": "Under s. 713.16(2), failing or refusing to furnish the sworn statement within 30 days after the demand, or furnishing a false one, deprives the lienor of its lien.",
+  "r": "Fla. Stat. 713.16(2)"
+ },
+ {
+  "id": "FLX14",
+  "t": 2,
+  "q": "A Florida subcontractor sues to foreclose its construction lien and the owner wins the case. Under the lien law, who may recover a reasonable attorney fee?",
+  "o": [
+   "The owner, as the prevailing party",
+   "The subcontractor, as the lienor",
+   "No one; each side pays its own",
+   "Only the surety, if a bond exists"
+  ],
+  "e": "Section 713.29 awards a reasonable attorney fee to the prevailing party in an action to enforce a lien or a bond claim under Part I. The fee works both ways, so a winning owner can recover it.",
+  "r": "Fla. Stat. 713.29"
+ },
+ {
+  "id": "FLX15",
+  "t": 6,
+  "q": "A Florida certified contractor runs a newspaper ad and sends written bids to customers. Under chapter 489, what must appear on the ad and the bids?",
+  "o": [
+   "The contractor's certification or registration number",
+   "The amount of its liability insurance",
+   "The name of its financially responsible officer",
+   "The expiration date of its workers' comp policy"
+  ],
+  "e": "Section 489.119(5)(b) requires the contractor's certification or registration number in each offer of services, business proposal, bid, contract or advertisement, as defined by board rule.",
+  "r": "Fla. Stat. 489.119(5)(b)"
+ },
+ {
+  "id": "FLX16",
+  "t": 6,
+  "q": "A Florida framer strains his back at work but does not tell his employer. Under the workers' compensation law, within what time must he advise the employer of the injury?",
+  "o": [
+   "30 days after the injury or first symptoms",
+   "7 days after the date of the injury",
+   "14 days after the first medical visit",
+   "90 days after the date of the injury"
+  ],
+  "e": "Section 440.185(1) requires the employee to advise the employer within 30 days after the injury or its initial manifestation. Missing it bars a petition unless an exception applies, such as the employer's actual knowledge.",
+  "r": "Fla. Stat. 440.185(1)"
+ },
+ {
+  "id": "FLX17",
+  "t": 6,
+  "q": "A Florida contractor learns that an employee was hurt on the job. Within how many days must the contractor report the injury to its workers' compensation carrier?",
+  "o": [
+   "7 days",
+   "3 days",
+   "10 days",
+   "30 days"
+  ],
+  "e": "Section 440.185(2) requires the employer to report the injury to the carrier within 7 days after learning of it and give the employee a copy. A late report can bring a fine of up to $500, paid by the employer.",
+  "r": "Fla. Stat. 440.185(2), (8)"
+ },
+ {
+  "id": "FLX18",
+  "t": 6,
+  "q": "An injured Florida construction worker is unable to work for 15 days, then returns to full duty. For which days of disability are indemnity (wage-loss) benefits payable?",
+  "o": [
+   "Days 8 through 15",
+   "All 15 days",
+   "Days 4 through 15",
+   "None of the days"
+  ],
+  "e": "Section 440.12(1) allows no compensation for the first 7 days of disability. Benefits are paid back to day 1 only if disability lasts more than 21 days. With 15 days, days 8–15 are payable; medical care is not subject to the waiting period.",
+  "r": "Fla. Stat. 440.12(1)"
+ },
+ {
+  "id": "FLX19",
+  "t": 6,
+  "q": "Under the text of Florida Statutes s. 440.15(2)(a), at what rate and for how long are temporary total disability benefits generally paid?",
+  "o": [
+   "66 2/3% of average weekly wage, up to 104 weeks",
+   "80% of average weekly wage, up to 104 weeks",
+   "66 2/3% of average weekly wage, up to 260 weeks",
+   "50% of average weekly wage, up to 52 weeks"
+  ],
+  "e": "Section 440.15(2)(a) pays temporary total disability at 66 2/3% of the average weekly wage, for up to 104 weeks. Benefits stop earlier if the worker reaches maximum medical improvement. (In Westphal v. City of St. Petersburg, 2016, the Florida Supreme Court held the 104-week cap unconstitutional for a worker still totally disabled when it runs out; the statute text has not been changed.)",
+  "r": "Fla. Stat. 440.15(2)(a)"
+ },
+ {
+  "id": "FLX20",
+  "t": 1,
+  "q": "An applicant with no college credits wants to qualify by experience for a Florida certified contractor license. Under s. 489.111, what experience meets the requirement?",
+  "o": [
+   "4 years as a skilled worker or foreman, at least 1 as foreman",
+   "2 years as a skilled worker, none as foreman required",
+   "4 years as a skilled worker, none as foreman required",
+   "3 years as a foreman under a licensed contractor"
+  ],
+  "e": "Section 489.111(2)(c) accepts a total of at least 4 years of active experience as a skilled worker or foreman, with at least 1 of those years as a foreman. Shorter experience paths require college credits or a degree.",
+  "r": "Fla. Stat. 489.111(2)(c)"
+ },
+ {
+  "id": "FLX21",
+  "t": 1,
+  "q": "A Florida certified general contractor is preparing to renew. Under s. 489.115, how much continuing education is required each renewal cycle?",
+  "o": [
+   "14 hours every 2 years, incl. 1 hour of laws and rules",
+   "14 hours every year, incl. 2 hours of laws and rules",
+   "8 hours every 2 years, incl. 1 hour of laws and rules",
+   "20 hours every 2 years, incl. 4 hours of building code"
+  ],
+  "e": "Certificates are renewed every 2 years. Section 489.115(4)(b) requires at least 14 classroom hours of CE each biennium, 1 hour of which must cover laws and rules; board rule sets portions on workers' comp, business practices, workplace safety and wind mitigation.",
+  "r": "Fla. Stat. 489.115(4)(b)"
+ },
+ {
+  "id": "FLX22",
+  "t": 3,
+  "q": "A crew must step up from a slab onto a loading dock that is 24 inches higher. No ramp, runway or personnel hoist is provided. Under OSHA construction rules, what is required at this access point?",
+  "o": [
+   "A stairway or ladder",
+   "Nothing; it is under 30 inches",
+   "A guardrail on the dock edge only",
+   "A ladder only if over 48 inches"
+  ],
+  "e": "29 CFR 1926.1051(a) requires a stairway or ladder at personnel access points with a break in elevation of 19 inches or more, unless a ramp, runway, sloped embankment or personnel hoist is provided. 24 inches exceeds 19 inches.",
+  "r": "29 CFR 1926.1051(a)"
+ },
+ {
+  "id": "FLX23",
+  "t": 3,
+  "q": "An electrician cannot quite reach a junction box from the second-highest step of a 6-foot stepladder. What does OSHA's construction ladder rule say about standing on the top step?",
+  "o": [
+   "The top or top step may not be used as a step",
+   "It is allowed if a helper holds the ladder",
+   "It is allowed for tasks under 15 minutes",
+   "It is allowed if the worker wears a harness"
+  ],
+  "e": "29 CFR 1926.1053(b)(13) prohibits using the top or top step of a stepladder as a step. The fix is a taller ladder or another means of access.",
+  "r": "29 CFR 1926.1053(b)(13)"
+ },
+ {
+  "id": "FLX24",
+  "t": 5,
+  "q": "A contractor's office manager wants to hire a 15-year-old to help carry materials at a residential jobsite during the summer. Under the federal child labor rules, is this allowed?",
+  "o": [
+   "No; 14- and 15-year-olds may not work in construction",
+   "Yes, if a parent signs a written consent form",
+   "Yes, if the minor works under 18 hours a week",
+   "Yes, if the work is limited to daytime hours"
+  ],
+  "e": "29 CFR 570.33(n)(4) bars 14- and 15-year-olds from construction, including demolition and repair. The only exception is office or sales work that is not at the actual construction site.",
+  "r": "29 CFR 570.33(n)(4)"
+ },
+ {
+  "id": "FLX25",
+  "t": 5,
+  "q": "Under the federal child labor regulations, what is the minimum age for employment in an occupation the Secretary of Labor has declared particularly hazardous?",
+  "o": [
+   "18",
+   "16",
+   "17",
+   "21"
+  ],
+  "e": "29 CFR 570.2(a) sets 16 as the general minimum age for nonagricultural work and 18 for occupations declared particularly hazardous.",
+  "r": "29 CFR 570.2(a)"
  }
 ]

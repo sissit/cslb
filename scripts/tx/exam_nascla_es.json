@@ -1323,6 +1323,256 @@
     "$37,500"
    ],
    "e": "Tasa de gastos generales = $240,000 ÷ $1,600,000 = 15% de la mano de obra directa. Trabajo 12: $200,000 × 0.15 = $30,000. Asignar gastos generales a los trabajos es parte del costeo por trabajo (job costing), para poder medir el costo y la ganancia reales de cada trabajo."
+  },
+  "NX01": {
+   "q": "Un carpintero construye una baranda de madera a lo largo de un borde de piso abierto. Según las reglas de construcción de OSHA, ¿qué fuerza debe resistir el pasamanos superior (top rail) sin fallar?",
+   "o": [
+    "200 lb aplicadas a no más de 2 pulg. del borde superior, hacia afuera o hacia abajo",
+    "150 lb aplicadas en cualquier punto del pasamanos, en cualquier dirección",
+    "300 lb aplicadas en el punto medio entre dos postes contiguos",
+    "5,000 lb por cada empleado que pueda recargarse en la baranda"
+   ],
+   "e": "La 29 CFR 1926.502(b)(3) exige que el pasamanos superior resista por lo menos 200 libras aplicadas a no más de 2 pulgadas de su borde superior, en cualquier dirección hacia afuera o hacia abajo. La cifra de 150 libras es para los pasamanos intermedios (midrails) y las mallas según (b)(5); 5,000 libras es la regla de anclaje para detención de caídas."
+  },
+  "NX02": {
+   "q": "Se instalan rodapiés (toeboards) a lo largo de una plataforma de trabajo elevada para evitar que las herramientas caigan sobre los trabajadores que están abajo. ¿Cuál es la altura mínima del rodapié según los criterios de protección contra caídas en construcción de OSHA?",
+   "o": [
+    "3 1/2 pulgadas",
+    "2 pulgadas",
+    "6 pulgadas",
+    "42 pulgadas"
+   ],
+   "e": "La 29 CFR 1926.502(j)(3) fija una altura vertical mínima de 3 1/2 pulgadas para los rodapiés, con un espacio de no más de 1/4 de pulgada sobre la superficie para caminar. 42 pulgadas es la altura nominal del pasamanos superior de la baranda, no la altura de un rodapié."
+  },
+  "NX03": {
+   "q": "Los trabajadores deben subir desde una losa a un muelle de carga en un punto de acceso del personal. No hay rampa, pasarela, talud inclinado ni elevador de personal. ¿A partir de qué desnivel se debe proporcionar una escalera fija o una escalera de mano?",
+   "o": [
+    "19 pulgadas o más",
+    "12 pulgadas o más",
+    "24 pulgadas o más",
+    "36 pulgadas o más"
+   ],
+   "e": "La 29 CFR 1926.1051(a) exige una escalera fija o de mano en los puntos de acceso del personal donde el desnivel es de 19 pulgadas o más y no hay rampa, pasarela, talud inclinado ni elevador de personal."
+  },
+  "NX04": {
+   "q": "Un contratista fabrica en la obra una escalera de mano de madera (no un banquito escalón) para usarla en el sitio. Según OSHA, ¿a qué distancia deben estar sus travesaños (cleats), medida entre líneas centrales?",
+   "o": [
+    "No menos de 10 pulgadas ni más de 14 pulgadas",
+    "No menos de 8 pulgadas ni más de 12 pulgadas",
+    "No menos de 12 pulgadas ni más de 16 pulgadas",
+    "Exactamente 12 pulgadas, sin ninguna tolerancia"
+   ],
+   "e": "La 29 CFR 1926.1053(a)(3)(i) exige que los peldaños, travesaños y escalones de las escaleras portátiles y fijas estén a una distancia de 10 a 14 pulgadas, de línea central a línea central. El rango de 8 a 12 pulgadas de (a)(3)(ii) se aplica solo a los banquitos escalón (step stools)."
+  },
+  "NX05": {
+   "q": "La primera plataforma de trabajo de un andamio de marcos está a 30 pulgadas sobre el piso donde los trabajadores se suben. Según las reglas de andamios de OSHA, ¿qué se requiere?",
+   "o": [
+    "Una escalera de mano, torre de escaleras, rampa o acceso similar, porque está a más de 2 pies de altura",
+    "Nada adicional; las reglas de acceso empiezan solo en plataformas de más de 10 pies de altura",
+    "Solo un sistema personal de detención de caídas para cada trabajador que se suba",
+    "Los trabajadores pueden subir por las crucetas, porque está a menos de 4 pies de altura"
+   ],
+   "e": "La 29 CFR 1926.451(e)(1) exige un acceso adecuado, como escaleras portátiles, torres de escaleras o rampas, cuando la plataforma del andamio está a más de 2 pies por encima o por debajo del punto de acceso. 30 pulgadas son 2.5 pies, así que se requiere acceso. La cifra de 10 pies es el umbral de protección contra caídas en andamios, que es otra regla."
+  },
+  "NX06": {
+   "q": "Una cuadrilla arma un andamio de marcos apoyado (no un andamio de gatos para escalera, de ménsulas para techo, de ménsulas para solera superior ni de gato de bomba) a lo largo de un muro con espacio suficiente. ¿Qué ancho mínimo debe tener cada plataforma y pasillo?",
+   "o": [
+    "18 pulgadas",
+    "12 pulgadas",
+    "24 pulgadas",
+    "14 pulgadas"
+   ],
+   "e": "La 29 CFR 1926.451(b)(2) exige que las plataformas y pasillos de andamios tengan por lo menos 18 pulgadas de ancho. Solo los andamios de gatos para escalera (ladder jack), de ménsulas para solera superior (top plate bracket), de ménsulas para techo (roof bracket) y de gato de bomba (pump jack) pueden usar plataformas de 12 pulgadas, y las áreas angostas se tratan por separado."
+  },
+  "NX07": {
+   "q": "Un contratista general firma un contrato principal (prime contract) para un edificio y subcontrata todo el montaje de acero. La cuadrilla de un subcontratista de acero está expuesta a un peligro de caída. ¿Cómo trata la 29 CFR 1926.16 la responsabilidad por la seguridad en el trabajo subcontratado?",
+   "o": [
+    "Ambos comparten la responsabilidad en forma conjunta, y a ambos se les puede aplicar la ley",
+    "Solo el subcontratista es responsable, porque aceptó hacer esa parte",
+    "Solo el contratista principal es responsable, porque tiene el contrato con el dueño",
+    "El dueño se vuelve responsable una vez que aprueba al subcontratista por escrito"
+   ],
+   "e": "Según la 29 CFR 1926.16(b)-(d), un contratista principal que asume todo el contrato conserva todas las obligaciones del empleador aunque subcontrate. En el trabajo subcontratado, el contratista principal y el subcontratista tienen responsabilidad conjunta, y a ambos se les puede citar."
+  },
+  "NX08": {
+   "q": "Una cuadrilla quita pintura con plomo del acero y trabaja turnos de 10 horas. Según la norma de plomo para construcción de OSHA, ¿cuál es la exposición promedio máxima permitida al plomo en el aire para ese día de 10 horas?",
+   "o": [
+    "40 µg/m³",
+    "50 µg/m³",
+    "30 µg/m³",
+    "62.5 µg/m³"
+   ],
+   "e": "La 29 CFR 1926.62(c)(1) fija el límite de exposición permisible (PEL) en 50 µg/m³ como promedio de 8 horas. Para turnos más largos, (c)(2) lo reduce a 400 dividido entre las horas trabajadas: 400 ÷ 10 = 40 µg/m³. 30 µg/m³ es el nivel de acción, no el límite."
+  },
+  "NX09": {
+   "q": "En una revisión mensual, el costo presupuestado del trabajo realizado (valor ganado, earned value) de un proyecto es $420,000, su costo real del trabajo realizado es $480,000 y su valor planeado es $450,000. ¿Cuál es el índice de desempeño de costos (CPI) y qué muestra?",
+   "o": [
+    "0.875; el trabajo hecho hasta ahora costó más de lo presupuestado",
+    "0.933; el proyecto va atrasado pero dentro del presupuesto",
+    "1.143; el proyecto va por debajo de su presupuesto",
+    "0.938; el proyecto va adelantado en el programa"
+   ],
+   "e": "CPI = valor ganado ÷ costo real = 420,000 ÷ 480,000 = 0.875. Un CPI menor de 1.0 significa que cada dólar gastado produjo solo unos 87.5 centavos de trabajo presupuestado, así que la obra va por encima del presupuesto. 0.933 es el índice de desempeño del programa (SPI) (420,000 ÷ 450,000)."
+  },
+  "NX10": {
+   "q": "Una zanja está protegida con una caja de zanja (trench box). Según las reglas de excavación de OSHA, ¿cuándo debe una persona competente (competent person) inspeccionar la excavación, las áreas contiguas y el sistema de protección?",
+   "o": [
+    "Todos los días antes del trabajo y según se necesite, y después de cada tormenta de lluvia",
+    "Una vez por semana, y otra vez después de cualquier lluvia de 1/2 pulgada o más",
+    "Solo cuando se abre la zanja y cada vez que se mueve la caja",
+    "Todos los días, pero solo cuando la zanja tiene más de 20 pies de profundidad"
+   ],
+   "e": "La 29 CFR 1926.651(k)(1) exige inspecciones diarias por una persona competente de la excavación, las áreas contiguas y los sistemas de protección, antes del trabajo y según se necesite durante el turno, además de después de cada tormenta de lluvia u otro suceso que aumente el peligro. Si aparecen señales de un posible derrumbe, (k)(2) exige retirar a los trabajadores expuestos."
+  },
+  "NX11": {
+   "q": "Los trabajadores deben cruzar sobre una excavación abierta. La pasarela estará a 7 pies sobre el fondo de la excavación. ¿Qué exige OSHA?",
+   "o": [
+    "Una pasarela con barandas que cumplan con la 29 CFR 1926.502(b)",
+    "Una pasarela solo con rodapiés, porque las barandas empiezan a los 10 pies",
+    "Ninguna pasarela, si los trabajadores usan casco y cruzan rápido",
+    "Una pasarela con barandas solo si la excavación está en suelo Tipo C"
+   ],
+   "e": "La 29 CFR 1926.651(l) exige pasarelas donde los empleados o el equipo cruzan excavaciones, y barandas que cumplan con la 1926.502(b) donde la pasarela está a 6 pies o más sobre el nivel inferior. A 7 pies, se requieren barandas."
+  },
+  "NX12": {
+   "q": "Un escudo de zanja (trench shield) está diseñado para resistir las fuerzas del suelo en toda la profundidad de la zanja. ¿Cuánto se puede excavar la zanja por debajo del fondo del escudo?",
+   "o": [
+    "Hasta 2 pies, si no hay señales de pérdida de suelo detrás o debajo del escudo",
+    "Hasta 4 pies, si una persona competente se queda en la zanja todo el tiempo",
+    "Hasta 5 pies, porque esa es la profundidad a la que empieza la protección",
+    "Nada; el escudo siempre debe apoyarse en el fondo de la zanja"
+   ],
+   "e": "La 29 CFR 1926.652(g)(2) permite excavar hasta 2 pies por debajo del fondo de un escudo solo cuando el escudo está diseñado para toda la profundidad de la zanja y no hay señales de pérdida de suelo detrás o debajo de él mientras la zanja está abierta. Además, los trabajadores no pueden estar dentro del escudo mientras se instala, se retira o se mueve verticalmente."
+  },
+  "NX13": {
+   "q": "Un trabajador necesita quitar concreto endurecido del interior del tambor de una mezcladora, donde un arranque accidental podría causar lesiones. Según las reglas de construcción con concreto de OSHA, ¿qué debe hacerse primero?",
+   "o": [
+    "Todas las fuentes de energía potencialmente peligrosas deben bloquearse y etiquetarse",
+    "Un ayudante debe quedarse en los controles de la mezcladora durante el trabajo",
+    "El tambor debe girar lentamente mientras el trabajador usa una herramienta de mango largo",
+    "El motor de la mezcladora debe apagarse dejando la llave en el encendido"
+   ],
+   "e": "La 29 CFR 1926.702(j)(1) prohíbe el mantenimiento o la reparación de equipo de concreto y mampostería, como mezcladoras, compresores, cribas o bombas, donde una operación accidental podría causar lesiones, a menos que todas las fuentes de energía potencialmente peligrosas estén bloqueadas y etiquetadas (lockout/tagout)."
+  },
+  "NX14": {
+   "q": "Un albañil levanta un muro independiente de bloque de concreto (CMU) que tendrá 10 pies de altura. Todavía no está amarrado a la estructura. ¿Qué exige OSHA?",
+   "o": [
+    "El muro debe estar bien apuntalado, porque mide más de 8 pies de altura",
+    "El apuntalamiento se necesita solo cuando el muro pasa de 12 pies de altura",
+    "El apuntalamiento es opcional si el mortero ha curado por 24 horas",
+    "Solo se requiere una zona de acceso limitado; el apuntalamiento no se menciona"
+   ],
+   "e": "La 29 CFR 1926.706(b) exige que los muros de mampostería de más de 8 pies de altura estén bien apuntalados contra volcamiento y colapso, a menos que tengan otro soporte adecuado. La zona de acceso limitado (limited access zone) de la 1926.706(a) es un requisito aparte, no un sustituto."
+  },
+  "NX15": {
+   "q": "Una empresa de construcción (NAICS 23) tuvo un establecimiento con 60 empleados durante 2026 y lleva registros de lesiones de OSHA. Según la 29 CFR 1904.41, ¿qué debe enviar a OSHA de forma electrónica y para cuándo?",
+   "o": [
+    "Los datos de su Formulario 300A de 2026, a más tardar el 2 de marzo de 2027",
+    "Sus Formularios 300, 300A y 301 de 2026, a más tardar el 2 de marzo de 2027",
+    "Los datos de su Formulario 300A de 2026, a más tardar el 30 de abril de 2027",
+    "Nada; el envío electrónico se aplica solo a partir de 250 empleados"
+   ],
+   "e": "La construcción (NAICS 23) aparece en el Apéndice A, así que un establecimiento con 20 a 249 empleados debe enviar cada año de forma electrónica los datos del Formulario 300A según la 1904.41(a)(1)(i). Los Formularios 300 y 301 se agregan solo a partir de 100 empleados en las industrias del Apéndice B. Los envíos vencen el 2 de marzo del año siguiente al año cubierto."
+  },
+  "NX16": {
+   "q": "El vecino de un contratista pregunta si su hijo de 15 años puede trabajar en el verano como peón en las obras del contratista. Según las reglas federales de trabajo infantil para trabajo no agrícola, ¿cuál es la respuesta?",
+   "o": [
+    "Por lo general no; los jóvenes de 14 y 15 años no pueden hacer la mayoría de los trabajos de construcción",
+    "Sí, si el joven trabaja no más de 40 horas por semana durante el verano",
+    "Sí, siempre que el joven no opere ninguna herramienta eléctrica",
+    "Sí, si uno de los padres firma un consentimiento por escrito y el trabajo paga el salario mínimo"
+   ],
+   "e": "La Hoja de Datos #43 (Fact Sheet #43) del DOL dice que los jóvenes de 14 y 15 años no pueden trabajar en la mayoría de las ocupaciones relacionadas con la construcción, ni trabajar sobre escaleras o andamios, ni en ninguna ocupación peligrosa. La edad mínima básica para el trabajo no agrícola es 16 años."
+  },
+  "NX17": {
+   "q": "Un contratista de techos quiere contratar a un joven de 17 años para ayudar a instalar tejas asfálticas en techos. Según las reglas federales de trabajo infantil, ¿qué se aplica?",
+   "o": [
+    "El trabajo en techos es una ocupación peligrosa (HO 16), así que la edad mínima es 18 años",
+    "Un joven de 17 años puede trabajar en techos si lo supervisa un oficial (journeyman)",
+    "La edad mínima es 16 años, así que un joven de 17 años puede hacer cualquier tarea de techos",
+    "El trabajo en techos está prohibido solo para menores de 16 años, según las reglas de HO 5"
+   ],
+   "e": "La Hoja de Datos #43 (Fact Sheet #43) del DOL incluye las operaciones de techado como la Orden de Ocupación Peligrosa 16 (Hazardous Occupations Order 16), y la edad mínima para cualquier ocupación declarada peligrosa es 18 años. La HO 5 cubre las máquinas eléctricas para trabajar madera, no el trabajo en techos."
+  },
+  "NX18": {
+   "q": "Un subcontratista trabaja en un edificio con fondos federales cubierto por la Ley Davis-Bacon (Davis-Bacon Act). ¿Con qué frecuencia se deben entregar las nóminas certificadas (certified payrolls)?",
+   "o": [
+    "Cada semana, por cada semana en que se haga trabajo cubierto",
+    "Cada mes, con cada solicitud de pago",
+    "Cada dos semanas, según el periodo de pago",
+    "Una sola vez, al final de la obra con la solicitud de pago final"
+   ],
+   "e": "La 29 CFR 5.5(a)(3)(ii)(A) exige entregar las nóminas certificadas cada semana, por cada semana en que se haga trabajo cubierto por Davis-Bacon, a la agencia contratante (o al dueño u otra entidad que guarde los registros si la agencia no es parte). El contratista principal es responsable de las entregas de sus subcontratistas."
+  },
+  "NX19": {
+   "q": "En una obra federal cubierta por Davis-Bacon, ¿cuánto tiempo debe el contratista guardar los registros de nómina y las nóminas certificadas?",
+   "o": [
+    "Por lo menos 3 años después de terminar todo el trabajo del contrato principal",
+    "Por lo menos 2 años después del último periodo de nómina trabajado en la obra",
+    "Por lo menos 5 años después de la fecha en que se firmó el contrato principal",
+    "Solo hasta que el contratista reciba el pago final del contrato"
+   ],
+   "e": "La 29 CFR 5.5(a)(3)(i), (ii)(G) y (iii) exige guardar los registros de nómina y los registros básicos, las nóminas certificadas y los contratos por lo menos 3 años después de terminar todo el trabajo del contrato principal."
+  },
+  "NX20": {
+   "q": "En un contrato federal de construcción cubierto por la Ley de Normas de Horas de Trabajo y Seguridad en Contratos (Contract Work Hours and Safety Standards Act), un contratista no les pagó horas extra a 4 peones, y cada uno trabajó más de 40 horas en una semana laboral durante 3 días calendario. ¿Qué daños liquidados (liquidated damages) fija la cláusula de la 29 CFR 5.5(b), además de los salarios no pagados?",
+   "o": [
+    "$396",
+    "$132",
+    "$99",
+    "$1,188"
+   ],
+   "e": "Según la 29 CFR 5.5(b)(2), los daños liquidados son $33 por cada peón o mecánico por cada día calendario en que la persona trabajó más de 40 horas en la semana laboral sin recibir las horas extra requeridas. 4 trabajadores × 3 días × $33 = $396."
+  },
+  "NX21": {
+   "q": "Una ciudad construye un camino con una subvención federal, así que la obra está sujeta a las normas laborales de la Ley Davis-Bacon y leyes relacionadas (Davis-Bacon and Related Acts), pero el gobierno federal no es parte del contrato. ¿A partir de qué monto de contrato se aplica también la regla de horas extra de la Ley de Normas de Horas de Trabajo y Seguridad en Contratos (CWHSSA)?",
+   "o": [
+    "$100,000",
+    "$2,000",
+    "$150,000",
+    "$35,000"
+   ],
+   "e": "El DOL dice que la CWHSSA cubre los contratos de construcción con asistencia federal de más de $100,000 que están sujetos a las normas laborales de Davis-Bacon, aunque el gobierno federal no sea parte directa. $2,000 es el umbral de Davis-Bacon, y $150,000 es el umbral para los contratos federales cubiertos por el FAR."
+  },
+  "NX22": {
+   "q": "En 2026, un contratista le paga a su nuevo coordinador de proyectos un salario fijo de $650 por semana y trata el puesto como administrativo exento. Según el nivel salarial de la FLSA que aplica el DOL en 2026, ¿cuál es el resultado?",
+   "o": [
+    "No está exento, porque $650 es menos de $684 por semana; se deben horas extra",
+    "Está exento, porque cualquier salario semanal fijo cumple con la prueba de base salarial",
+    "Está exento, porque el nivel salarial mínimo es $455 por semana",
+    "Está exento solo si el pago anual del coordinador es mayor de $107,432"
+   ],
+   "e": "El comunicado del DOL del 14 de mayo de 2026 dice que a la mayoría de los empleados ejecutivos, administrativos y profesionales exentos se les debe pagar por lo menos $684 por semana. Con $650 por semana, el empleado no cumple con la prueba del nivel salarial y se le deben pagar horas extra por las horas de más de 40. $107,432 es el nivel para empleados altamente remunerados, que es otra prueba."
+  },
+  "NX23": {
+   "q": "Un contratista sin estado financiero aplicable (AFS) elige la regla de protección de minimis (de minimis safe harbor) del IRS y compra un nivel láser por $2,100 en una sola factura. ¿Cómo se puede tratar la compra?",
+   "o": [
+    "Deducible, porque es menor que el límite de $2,500 por factura o por artículo",
+    "Se debe capitalizar, porque el límite sin AFS es de solo $500",
+    "Se debe capitalizar, porque la regla de protección cubre suministros de menos de $200",
+    "Deducible solo si el contratista también presenta el Formulario 3115 ese año"
+   ],
+   "e": "La guía del IRS sobre los reglamentos de bienes tangibles fija la regla de protección de minimis en $2,500 por factura o artículo para contribuyentes sin estado financiero aplicable ($5,000 si lo tienen), para los años fiscales que empiezan en 2016 o después. La elección se hace cada año con una declaración anexa a la declaración de impuestos presentada a tiempo; no se presenta el Formulario 3115."
+  },
+  "NX24": {
+   "q": "Para su año fiscal 2025, el gerente de proyectos de un contratista lleva a un cliente a almorzar para hablar de una oferta ($240, no lujoso) y otro día le regala al cliente $600 en boletos para un partido de béisbol. Según el IRC 274, como lo explica la Publicación 463 del IRS (2025), ¿cuánto de estos gastos puede deducir el contratista?",
+   "o": [
+    "$120",
+    "$420",
+    "$840",
+    "$0"
+   ],
+   "e": "La Publicación 463 del IRS (2025) dice que los eventos de entretenimiento, como boletos para un partido de béisbol, por lo general no son deducibles. Una comida de negocios con un cliente, con el contribuyente o un empleado presente y que no sea lujosa, por lo general es deducible en un 50%: 50% × $240 = $120. Estas reglas vienen de los cambios de la TCJA de 2017 (IRS IR-2018-195)."
+  },
+  "NX25": {
+   "q": "Un contratista retira $250,000 de su línea de crédito bancaria para cubrir la nómina y lo paga 90 días después. La línea cobra 9% de interés simple anual sobre un año de 365 días. ¿Aproximadamente cuánto interés paga?",
+   "o": [
+    "$5,548",
+    "$22,500",
+    "$5,625",
+    "$1,875"
+   ],
+   "e": "Interés simple = capital × tasa × tiempo = $250,000 × 0.09 × 90/365 = aproximadamente $5,548. $22,500 es el interés de un año completo, y $5,625 usa un año de 360 días."
   }
  }
 }
