@@ -856,5 +856,135 @@
   ],
   "e": "G.S. 87-122(b)(5) limits a locate area to what the excavator reasonably expects to finish within 28 calendar days, and also to either one parcel with a single address (which may be longer than 1/4 mile) or no more than five adjoining parcels, or an area, not over 1/4 mile in linear length. A long route crossing many parcels needs several notices.",
   "r": "G.S. 87-122(b)"
+ },
+ {
+  "id": "NCX21",
+  "t": 4,
+  "q": "A North Carolina site is not in a high quality water zone or any other watershed with special design rules. Under the state erosion and sediment control rules, what storm must the site's control measures and devices be designed to handle?",
+  "o": [
+   "The 10-year storm that produces the maximum peak rate of runoff",
+   "The 25-year storm that produces the maximum peak rate of runoff",
+   "The 2-year, 24-hour storm that produces the largest runoff volume",
+   "The 100-year storm that produces the maximum peak flood stage"
+  ],
+  "e": "15A NCAC 04B .0108 sets the general design standard: measures must protect against runoff from the 10-year storm at its maximum peak rate, figured by the NRCS Handbook 630 method or an equivalent one. The 25-year storm applies only in high quality water zones under 04B .0124.",
+  "r": "15A NCAC 04B .0108"
+ },
+ {
+  "id": "NCX22",
+  "t": 4,
+  "q": "A contractor is grading a large tract in North Carolina that lies in a high quality water (HQW) zone. Without written approval from the Director, what is the largest area that may be left uncovered at one time within the tract?",
+  "o": [
+   "20 acres",
+   "10 acres",
+   "25 acres",
+   "50 acres"
+  ],
+  "e": "In HQW zones, 15A NCAC 04B .0124(a) limits uncovered area to 20 acres at any one time within a tract; a larger area needs the Director's written approval based on engineering justification. The same rule raises the design storm to the 25-year event.",
+  "r": "15A NCAC 04B .0124(a),(b)"
+ },
+ {
+  "id": "NCX23",
+  "t": 4,
+  "q": "On a North Carolina commercial site with an approved erosion control plan, construction is completed on Wednesday, March 17, 2027. No other rule or permit term sets a different deadline. Under the state's mandatory standards, by what date must permanent ground cover sufficient to restrain erosion be provided?",
+  "o": [
+   "Tuesday, June 15, 2027",
+   "Sunday, May 16, 2027",
+   "Wednesday, April 7, 2027",
+   "Friday, September 17, 2027"
+  ],
+  "e": "15A NCAC 04B .0107(b) requires permanent ground cover within 90 calendar days after construction or development is completed. March 17, 2027 + 90 days = June 15, 2027, a Tuesday. The 21-day rule in G.S. 113A-57(2) is for exposed slopes after a grading phase, not permanent cover.",
+  "r": "15A NCAC 04B .0107(b)"
+ },
+ {
+  "id": "NCX24",
+  "t": 4,
+  "q": "A North Carolina tract has 1,500 linear feet of buffer zone along designated trout waters. The contractor needs to make temporary, minimal disturbances in that buffer. Under the state buffer rules, and without extra approval from the Director, what is the most buffer length that may be disturbed?",
+  "o": [
+   "150 feet, with no more than 100 feet in any 1,000 feet",
+   "375 feet, as long as 75% of the buffer stays intact",
+   "150 feet, in one continuous strip of the contractor's choice",
+   "25 feet, because the trout buffer must be 25 feet wide"
+  ],
+  "e": "15A NCAC 04B .0125(c) limits temporary disturbance of a trout buffer to 10% of its total length within the tract, spread so there is no more than 100 linear feet of disturbance in each 1,000 feet. 10% of 1,500 ft = 150 ft. The 25-foot figure in .0125(b) is the minimum undisturbed width, not a length limit.",
+  "r": "15A NCAC 04B .0125(b),(c)"
+ },
+ {
+  "id": "NCX25",
+  "t": 4,
+  "q": "In 2027, a developer files an erosion and sedimentation control plan with the North Carolina Sedimentation Control Commission (not a local program) for a project that will disturb 7 acres. Using the statutory plan application and compliance fee, what fee is due?",
+  "o": [
+   "$833.00",
+   "$700.00",
+   "$952.00",
+   "$1,190.00"
+  ],
+  "e": "G.S. 113A-54.2(a) sets the Commission's application and compliance fee at $119 per acre of disturbed land: 7 acres x $119 = $833. The fee is based on the disturbed acres shown on the plan (or actually disturbed), not the whole tract. Local programs set their own fees under G.S. 113A-60.",
+  "r": "N.C.G.S. 113A-54.2(a),(d)"
+ },
+ {
+  "id": "NCX26",
+  "t": 5,
+  "q": "Which North Carolina project is NOT covered by the prompt-payment rules of Chapter 22C (General Statutes) between a contractor and its subcontractors?",
+  "o": [
+   "A private 10-unit townhouse development",
+   "A private 40-unit apartment building",
+   "A private three-story office building",
+   "A private warehouse with a small office"
+  ],
+  "e": "G.S. 22C-6 says the chapter does not apply to residential improvements of 12 or fewer residential units (or to residential contractors under G.S. 87-10(1a)). A 10-unit townhouse job falls in that exclusion; the 40-unit apartment and the commercial buildings are covered.",
+  "r": "N.C.G.S. 22C-6"
+ },
+ {
+  "id": "NCX27",
+  "t": 5,
+  "q": "On a private North Carolina commercial job, the owner retains 5% of each progress payment to the general contractor. The GC's subcontract says the GC will hold 10% retainage. This month the subcontractor's share of the owner's payment is $60,000. Under Chapter 22C, what is the most retainage the GC may hold from that $60,000?",
+  "o": [
+   "$3,000",
+   "$6,000",
+   "$4,500",
+   "$0"
+  ],
+  "e": "G.S. 22C-4 lets the contractor withhold reasonable retainage, but not more than the owner's initial retainage percentage. The cap is 5%, so 5% x $60,000 = $3,000, even though the subcontract says 10%.",
+  "r": "N.C.G.S. 22C-4"
+ },
+ {
+  "id": "NCX28",
+  "t": 5,
+  "q": "On a private North Carolina commercial project, a first-tier electrical subcontractor receives a progress payment from the general contractor on Thursday, February 11, 2027. Part of it is for work done by its own sub-subcontractor. Under Chapter 22C, by what date must the electrical sub pay that sub-subcontractor its share?",
+  "o": [
+   "Thursday, February 18, 2027",
+   "Monday, February 22, 2027",
+   "Thursday, February 25, 2027",
+   "Saturday, March 13, 2027"
+  ],
+  "e": "G.S. 22C-3 applies at each tier: each subcontractor must pay its own subcontractor within 7 days after receiving a periodic or final payment. February 11, 2027 + 7 days = February 18, 2027, a Thursday. Under G.S. 22C-5, interest at 1% per month starts on the 8th day if payment is late.",
+  "r": "N.C.G.S. 22C-3; 22C-5"
+ },
+ {
+  "id": "NCX29",
+  "t": 5,
+  "q": "A North Carolina county building project is finished. The county begins occupying and using it on Monday, April 5, 2027; the architect certifies completion on April 19, 2027; and the county formally accepts it on April 26, 2027. Under G.S. 143-134.1, by what date must the county pay the prime contractor's final balance to avoid interest?",
+  "o": [
+   "Thursday, May 20, 2027",
+   "Thursday, June 3, 2027",
+   "Thursday, June 10, 2027",
+   "Wednesday, May 5, 2027"
+  ],
+  "e": "G.S. 143-134.1(a) requires final payment within 45 days after the earliest of owner acceptance, designer certification, or occupancy and use. The earliest event is April 5, 2027; + 45 days = May 20, 2027, a Thursday. Interest at 1% per month runs from day 46 unless the delay was the contractor's fault.",
+  "r": "N.C.G.S. 143-134.1(a)"
+ },
+ {
+  "id": "NCX30",
+  "t": 5,
+  "q": "A North Carolina public project receives a certificate of substantial completion, and the prime contractor submits a pay request for its retainage. The surety consents. The architect estimates the remaining punch-list work at $8,000. Under G.S. 143-134.1, what is the most the owner may keep from the retainage to secure that work?",
+  "o": [
+   "$20,000",
+   "$8,000",
+   "$16,000",
+   "$24,000"
+  ],
+  "e": "G.S. 143-134.1(b1)(4) requires the owner to release retainage within 60 days after the pay request once substantial completion or beneficial occupancy is certified, with surety consent. The owner may keep enough to secure completion, but no more than 2.5 times the estimated value of the remaining work: 2.5 x $8,000 = $20,000.",
+  "r": "N.C.G.S. 143-134.1(b1)(4)"
  }
 ]

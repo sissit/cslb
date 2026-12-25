@@ -666,6 +666,106 @@
     "Una milla completa de ruta, sin importar cuántas parcelas cruce"
    ],
    "e": "La G.S. 87-122(b)(5) limita el área de localización a lo que el excavador razonablemente espera terminar dentro de 28 días calendario, y además a una parcela con una sola dirección (que puede medir más de 1/4 de milla) o a no más de cinco parcelas colindantes, o un área, de no más de 1/4 de milla de largo lineal. Una ruta larga que cruza muchas parcelas necesita varios avisos."
+  },
+  "NCX21": {
+   "q": "Un sitio de Carolina del Norte no está en una zona de aguas de alta calidad (high quality water zone) ni en ninguna otra cuenca con reglas especiales de diseño. Según las reglas estatales de control de erosión y sedimentación, ¿para qué tormenta deben diseñarse las medidas y dispositivos de control del sitio?",
+   "o": [
+    "La tormenta de 10 años que produce la tasa pico máxima de escorrentía",
+    "La tormenta de 25 años que produce la tasa pico máxima de escorrentía",
+    "La tormenta de 2 años y 24 horas que produce el mayor volumen de escorrentía",
+    "La tormenta de 100 años que produce el nivel pico máximo de inundación"
+   ],
+   "e": "La 15A NCAC 04B .0108 fija la norma general de diseño: las medidas deben proteger contra la escorrentía de la tormenta de 10 años en su tasa pico máxima, calculada con el método del Manual 630 del NRCS (NRCS Handbook 630) o uno equivalente. La tormenta de 25 años aplica solo en zonas de aguas de alta calidad según la 04B .0124."
+  },
+  "NCX22": {
+   "q": "Un contratista está nivelando un terreno grande en Carolina del Norte que está en una zona de aguas de alta calidad (high quality water, HQW). Sin la aprobación por escrito del Director, ¿cuál es el área más grande que puede quedar descubierta a la vez dentro del terreno?",
+   "o": [
+    "20 acres",
+    "10 acres",
+    "25 acres",
+    "50 acres"
+   ],
+   "e": "En las zonas HQW, la 15A NCAC 04B .0124(a) limita el área descubierta a 20 acres a la vez dentro de un terreno; un área mayor necesita la aprobación por escrito del Director, basada en una justificación de ingeniería. La misma regla sube la tormenta de diseño a la de 25 años."
+  },
+  "NCX23": {
+   "q": "En un sitio comercial de Carolina del Norte con un plan de control de erosión aprobado, la construcción se termina el miércoles 17 de marzo de 2027. Ninguna otra regla ni condición del permiso fija un plazo distinto. Según las normas obligatorias del estado, ¿para qué fecha debe haber una cubierta permanente del suelo (permanent ground cover) suficiente para contener la erosión?",
+   "o": [
+    "Martes 15 de junio de 2027",
+    "Domingo 16 de mayo de 2027",
+    "Miércoles 7 de abril de 2027",
+    "Viernes 17 de septiembre de 2027"
+   ],
+   "e": "La 15A NCAC 04B .0107(b) exige una cubierta permanente del suelo dentro de 90 días calendario después de terminar la construcción o el desarrollo. 17 de marzo de 2027 + 90 días = 15 de junio de 2027, un martes. La regla de 21 días de la G.S. 113A-57(2) es para taludes expuestos después de una fase de nivelación, no para la cubierta permanente."
+  },
+  "NCX24": {
+   "q": "Un terreno de Carolina del Norte tiene 1,500 pies lineales de franja de protección (buffer zone) a lo largo de aguas designadas para truchas (trout waters). El contratista necesita hacer alteraciones temporales y mínimas en esa franja. Según las reglas estatales sobre franjas de protección, y sin aprobación adicional del Director, ¿cuál es la mayor longitud de franja que se puede alterar?",
+   "o": [
+    "150 pies, con no más de 100 pies en cada 1,000 pies",
+    "375 pies, siempre que el 75% de la franja quede intacta",
+    "150 pies, en un solo tramo continuo que escoja el contratista",
+    "25 pies, porque la franja para truchas debe tener 25 pies de ancho"
+   ],
+   "e": "La 15A NCAC 04B .0125(c) limita la alteración temporal de una franja para truchas al 10% de su longitud total dentro del terreno, repartida de modo que no haya más de 100 pies lineales de alteración en cada 1,000 pies. 10% de 1,500 pies = 150 pies. La cifra de 25 pies de la .0125(b) es el ancho mínimo sin alterar, no un límite de longitud."
+  },
+  "NCX25": {
+   "q": "En 2027, un desarrollador presenta un plan de control de erosión y sedimentación ante la Comisión de Control de Sedimentación de Carolina del Norte (Sedimentation Control Commission), no ante un programa local, para un proyecto que alterará 7 acres. Con la tarifa de solicitud y cumplimiento del plan que fija la ley, ¿qué tarifa se debe pagar?",
+   "o": [
+    "$833.00",
+    "$700.00",
+    "$952.00",
+    "$1,190.00"
+   ],
+   "e": "La G.S. 113A-54.2(a) fija la tarifa de solicitud y cumplimiento de la Comisión en $119 por acre de terreno alterado: 7 acres x $119 = $833. La tarifa se basa en los acres alterados que muestra el plan (o que realmente se alteran), no en todo el terreno. Los programas locales fijan sus propias tarifas según la G.S. 113A-60."
+  },
+  "NCX26": {
+   "q": "¿Qué proyecto de Carolina del Norte NO está cubierto por las reglas de pago puntual (prompt payment) del Capítulo 22C de los G.S. (General Statutes) entre un contratista y sus subcontratistas?",
+   "o": [
+    "Un desarrollo privado de casas adosadas (townhouses) de 10 unidades",
+    "Un edificio privado de apartamentos de 40 unidades",
+    "Un edificio privado de oficinas de tres pisos",
+    "Un almacén privado con una oficina pequeña"
+   ],
+   "e": "La G.S. 22C-6 dice que el capítulo no aplica a mejoras residenciales de 12 unidades residenciales o menos (ni a contratistas residenciales según la G.S. 87-10(1a)). Una obra de casas adosadas de 10 unidades cae en esa exclusión; el edificio de apartamentos de 40 unidades y los edificios comerciales sí están cubiertos."
+  },
+  "NCX27": {
+   "q": "En una obra comercial privada de Carolina del Norte, el dueño retiene el 5% de cada pago parcial al contratista general. El subcontrato del contratista general dice que este retendrá un 10% de retención (retainage). Este mes, la parte del subcontratista en el pago del dueño es de $60,000. Según el Capítulo 22C, ¿cuál es la retención máxima que el contratista general puede retener de esos $60,000?",
+   "o": [
+    "$3,000",
+    "$6,000",
+    "$4,500",
+    "$0"
+   ],
+   "e": "La G.S. 22C-4 permite que el contratista retenga una retención razonable, pero no más que el porcentaje de retención inicial del dueño. El tope es 5%, así que 5% x $60,000 = $3,000, aunque el subcontrato diga 10%."
+  },
+  "NCX28": {
+   "q": "En un proyecto comercial privado de Carolina del Norte, un subcontratista eléctrico de primer nivel recibe un pago parcial del contratista general el jueves 11 de febrero de 2027. Una parte es por trabajo que hizo su propio subcontratista. Según el Capítulo 22C, ¿para qué fecha debe el subcontratista eléctrico pagarle a ese subcontratista su parte?",
+   "o": [
+    "Jueves 18 de febrero de 2027",
+    "Lunes 22 de febrero de 2027",
+    "Jueves 25 de febrero de 2027",
+    "Sábado 13 de marzo de 2027"
+   ],
+   "e": "La G.S. 22C-3 aplica en cada nivel: cada subcontratista debe pagarle a su propio subcontratista dentro de 7 días después de recibir un pago periódico o final. 11 de febrero de 2027 + 7 días = 18 de febrero de 2027, un jueves. Según la G.S. 22C-5, si el pago se atrasa, el interés de 1% por mes empieza a correr el 8.º día."
+  },
+  "NCX29": {
+   "q": "Un proyecto de edificación de un condado de Carolina del Norte está terminado. El condado empieza a ocuparlo y usarlo el lunes 5 de abril de 2027; el arquitecto certifica la terminación el 19 de abril de 2027; y el condado lo acepta formalmente el 26 de abril de 2027. Según la G.S. 143-134.1, ¿para qué fecha debe el condado pagar el saldo final del contratista principal para evitar intereses?",
+   "o": [
+    "Jueves 20 de mayo de 2027",
+    "Jueves 3 de junio de 2027",
+    "Jueves 10 de junio de 2027",
+    "Miércoles 5 de mayo de 2027"
+   ],
+   "e": "La G.S. 143-134.1(a) exige el pago final dentro de 45 días después del primero de estos hechos: la aceptación del dueño, la certificación del diseñador, o la ocupación y uso. El primer hecho es el 5 de abril de 2027; + 45 días = 20 de mayo de 2027, un jueves. El interés de 1% por mes corre desde el día 46, a menos que el atraso haya sido culpa del contratista."
+  },
+  "NCX30": {
+   "q": "Un proyecto público de Carolina del Norte recibe un certificado de terminación sustancial (substantial completion), y el contratista principal presenta una solicitud de pago por su retención (retainage). La compañía de fianzas (surety) da su consentimiento. El arquitecto estima el trabajo pendiente de la lista de detalles por terminar (punch list) en $8,000. Según la G.S. 143-134.1, ¿cuál es el monto máximo que el dueño puede quedarse de la retención para garantizar ese trabajo?",
+   "o": [
+    "$20,000",
+    "$8,000",
+    "$16,000",
+    "$24,000"
+   ],
+   "e": "La G.S. 143-134.1(b1)(4) exige que el dueño libere la retención dentro de 60 días después de la solicitud de pago, una vez que se certifica la terminación sustancial o la ocupación beneficiosa (beneficial occupancy), con el consentimiento de la compañía de fianzas. El dueño puede quedarse con lo suficiente para garantizar la terminación, pero no más de 2.5 veces el valor estimado del trabajo pendiente: 2.5 x $8,000 = $20,000."
   }
  }
 }
