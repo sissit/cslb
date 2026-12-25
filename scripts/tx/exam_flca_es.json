@@ -1,0 +1,700 @@
+{
+ "areas": {
+  "1": "Preconstrucción",
+  "2": "Contratos de obra",
+  "3": "Licencias, permisos y aprobaciones",
+  "4": "Procedimientos de construcción"
+ },
+ "q": {
+  "FCA01": {
+   "q": "Un contratista de Florida prepara un estimado conceptual por pie cuadrado (square-foot estimate) para un edificio de oficinas de un piso de 12,000 sq ft. Los datos de costos para este tipo de edificio muestran $185 por sq ft como promedio nacional, y el factor de ubicación (location factor) de la ciudad del proyecto es 0.92. ¿Cuál es el costo estimado de construcción?",
+   "o": [
+    "$2,042,400",
+    "$2,220,000",
+    "$2,397,600",
+    "$1,887,600"
+   ],
+   "e": "Estimado por pie cuadrado = área × costo unitario × factor de ubicación. 12,000 × $185 = $2,220,000; × 0.92 = $2,042,400. Un factor menor que 1.00 baja el promedio nacional, así que $2,397,600 (×1.08) va en la dirección equivocada."
+  },
+  "FCA02": {
+   "q": "Un dueño en Florida construyó un almacén similar por $1,600,000 cuando el índice de costos de construcción (construction cost index) estaba en 180. Ahora el índice está en 216. Usando la proporción entre los índices, ¿cuál es el costo estimado para construir el mismo almacén hoy?",
+   "o": [
+    "$1,920,000",
+    "$1,333,333",
+    "$1,866,667",
+    "$1,636,000"
+   ],
+   "e": "Ajuste el costo histórico por la proporción entre el índice actual y el índice anterior: $1,600,000 × (216 ÷ 180) = $1,600,000 × 1.20 = $1,920,000. Dividir al revés ($1,333,333) bajaría el costo por error."
+  },
+  "FCA03": {
+   "q": "Un contratista residencial de Florida va a instalar baldosa de cerámica en un área de 1,250 sq ft. El estimador agrega 10% por cortes y desperdicio (waste), y la baldosa viene en cajas que cubren 15 sq ft cada una. ¿Cuántas cajas completas se deben pedir?",
+   "o": [
+    "92 cajas",
+    "84 cajas",
+    "91 cajas",
+    "100 cajas"
+   ],
+   "e": "Cantidad a pedir = 1,250 × 1.10 = 1,375 sq ft. 1,375 ÷ 15 = 91.67, así que se redondea hacia arriba a 92 cajas, porque no se pueden comprar cajas parciales. 84 cajas no toma en cuenta el desperdicio; 91 redondea hacia abajo y deja un faltante."
+  },
+  "FCA04": {
+   "q": "Un contratista de Florida le paga a un carpintero un salario base de $30.00 por hora. Los impuestos sobre la nómina agregan 10% del salario, el seguro de compensación al trabajador (workers' compensation insurance) agrega 12% del salario, y los beneficios de salud y otros cuestan $4.50 por hora. ¿Qué tarifa de mano de obra por hora con cargas (burdened hourly labor rate) debe usar el estimador?",
+   "o": [
+    "$41.10",
+    "$36.60",
+    "$42.09",
+    "$34.50"
+   ],
+   "e": "Las cargas en porcentaje se aplican al salario: $30.00 × (1 + 0.10 + 0.12) = $36.60. Sume el costo fijo de los beneficios: $36.60 + $4.50 = $41.10. $42.09 aplica por error el 22% también a los beneficios."
+  },
+  "FCA05": {
+   "q": "Un condado de Florida recibe ofertas selladas (sealed bids) con una oferta base (base bid) y la Alternativa Deductiva 1 (Deduct Alternate 1), y decide aceptar la alternativa. Licitante A: base $1,180,000, alternativa −$25,000, pero no presentó la garantía de oferta (bid security) que exigían los documentos de licitación. Licitante B: base $1,205,000, alternativa −$40,000. Licitante C: base $1,190,000, alternativa −$18,000. La adjudicación se hace por precio. ¿A qué licitante se le debe adjudicar el contrato y por qué monto?",
+   "o": [
+    "Al licitante B, por $1,165,000",
+    "Al licitante A, por $1,155,000",
+    "Al licitante C, por $1,172,000",
+    "Al licitante C, por $1,190,000"
+   ],
+   "e": "Según la s. 255.20(1)(d)1, una adjudicación por precio se hace al licitante calificado y responsivo (qualified and responsive bidder) más bajo, y una oferta baja que no es responsiva puede rechazarse. El licitante A no incluyó la garantía de oferta exigida, así que no es responsivo. Con la deducción: B = $1,205,000 − $40,000 = $1,165,000; C = $1,190,000 − $18,000 = $1,172,000. B es el más bajo."
+  },
+  "FCA06": {
+   "q": "Una junta escolar (school board) de Florida usa los procedimientos del capítulo 120 (chapter 120) para las protestas de licitación (bid protests) en un proyecto de construcción escolar y exige una fianza de protesta (protest bond) según la s. 255.0516. El proyecto pasa de $500,000, y la oferta aceptada más baja es de $900,000. ¿Qué monto de fianza puede exigirle la junta a un licitante que protesta?",
+   "o": [
+    "$25,000",
+    "$18,000",
+    "$45,000",
+    "$43,000"
+   ],
+   "e": "Para proyectos de más de $500,000, la fianza es la cantidad mayor entre $25,000 y el 2% de la oferta aceptada más baja. 2% × $900,000 = $18,000, que es menos de $25,000, así que la fianza es de $25,000. La tasa del 5% ($45,000) aplica solo a proyectos más pequeños."
+  },
+  "FCA07": {
+   "q": "Un contrato comercial de Florida exige la terminación sustancial (substantial completion) a más tardar el viernes 15 de octubre de 2027 y fija daños liquidados (liquidated damages) de $1,250 por día calendario. El arquitecto certifica la terminación sustancial el viernes 12 de noviembre de 2027. No se concedió ninguna extensión de plazo. ¿Cuánto puede cobrar el dueño en daños liquidados?",
+   "o": [
+    "$35,000",
+    "$25,000",
+    "$36,250",
+    "$33,750"
+   ],
+   "e": "Cuente los días calendario después de la fecha exigida: del 16 al 31 de octubre son 16 días y del 1 al 12 de noviembre son 12 días, en total 28 días. 28 × $1,250 = $35,000. Contar solo días hábiles (20) da $25,000, y contar la fecha límite del 15 de octubre como día de retraso da $36,250."
+  },
+  "FCA08": {
+   "q": "Una ciudad de Florida abre ofertas a precios unitarios (unit-price bids) con cantidades estimadas de 10,000 cy de excavación común y 500 cy de excavación en roca. El licitante Y ofrece $4.50/cy y $150/cy; el licitante X ofrece $7.50/cy y $100/cy. La ciudad adjudica al total más bajo, pero las cantidades medidas resultan ser 10,000 cy de excavación común y 1,400 cy de roca. ¿Cuánto más le paga la ciudad al ganador de lo que le habría pagado al otro licitante por el mismo trabajo?",
+   "o": [
+    "$40,000",
+    "$5,000",
+    "$45,000",
+    "$35,000"
+   ],
+   "e": "Con las cantidades de la licitación, Y = $45,000 + $75,000 = $120,000 y X = $75,000 + $50,000 = $125,000, así que gana Y. Con las cantidades reales, Y = $45,000 + $210,000 = $255,000 y X = $75,000 + $140,000 = $215,000. La ciudad paga $40,000 más, lo que muestra el riesgo de una oferta desbalanceada (unbalanced bid) con un precio alto en una partida cuya cantidad aumenta."
+  },
+  "FCA09": {
+   "q": "Un contratista general de Florida estima las condiciones generales (general conditions) que dependen del tiempo para un proyecto de 14 meses: superintendente $11,000 al mes, tráiler de oficina de obra $650 al mes y servicios públicos temporales $400 al mes. También incluye un costo único de movilización (mobilization) de $8,500. ¿Cuál es el estimado total de las condiciones generales?",
+   "o": [
+    "$177,200",
+    "$168,700",
+    "$171,600",
+    "$189,250"
+   ],
+   "e": "Costos mensuales = $11,000 + $650 + $400 = $12,050. × 14 meses = $168,700. Sume la movilización única: $168,700 + $8,500 = $177,200. $189,250 usa 15 meses."
+  },
+  "FCA10": {
+   "q": "Un constructor de Florida calcula el precio de una casa nueva con el método por pie cuadrado (square-foot method): 2,400 sq ft de área habitable a $165 por sq ft, un garaje adjunto de 480 sq ft al 50% de la tarifa del área habitable y un porche techado de 200 sq ft al 30% de la tarifa del área habitable. ¿Cuál es el estimado?",
+   "o": [
+    "$445,500",
+    "$435,600",
+    "$508,200",
+    "$452,100"
+   ],
+   "e": "Área habitable: 2,400 × $165 = $396,000. Garaje: 480 × $82.50 = $39,600. Porche: 200 × $49.50 = $9,900. Total = $445,500. Calcular todas las áreas a la tarifa completa da $508,200."
+  },
+  "FCA11": {
+   "q": "Un estimado de pintura en Florida cubre 3,600 sq ft de área bruta de paredes, con 400 sq ft de aberturas de puertas y ventanas. Se especifican dos manos, y la pintura cubre 350 sq ft por galón por mano. ¿Cuántos galones completos se deben comprar?",
+   "o": [
+    "19 galones",
+    "21 galones",
+    "10 galones",
+    "18 galones"
+   ],
+   "e": "Área neta = 3,600 − 400 = 3,200 sq ft. Dos manos = 6,400 sq ft. 6,400 ÷ 350 = 18.3, así que compre 19 galones. Si no se restan las aberturas, da 21; una sola mano da 10; redondear hacia abajo a 18 deja un faltante."
+  },
+  "FCA12": {
+   "q": "Un contratista de Florida presenta una oferta para un proyecto de 18 meses que empieza justo después de la adjudicación. Los materiales a precios de hoy suman $1,400,000 y se comprarán de manera uniforme durante la obra. Se espera que los precios suban 0.5% por mes (simple, no compuesto), y el estimador escala los materiales hasta el punto medio de la construcción. ¿Cuánto se debe agregar por escalamiento de precios (escalation)?",
+   "o": [
+    "$63,000",
+    "$126,000",
+    "$84,000",
+    "$7,000"
+   ],
+   "e": "El punto medio de una obra de 18 meses es el mes 9. 9 × 0.5% = 4.5%. 4.5% × $1,400,000 = $63,000. Escalar hasta el final de la obra (9%) daría $126,000 y sobrestimaría el costo de materiales que se compran de manera uniforme."
+  },
+  "FCA13": {
+   "q": "Un condado de Florida anuncia un proyecto de edificación estimado en $750,000. La apertura de ofertas es el jueves 17 de junio de 2027, y hay una conferencia previa a la licitación (prebid conference) programada para el martes 1 de junio de 2027. Según la s. 255.0525, ¿cuál es la fecha más tardía en que el aviso puede publicarse en un periódico de circulación general (newspaper of general circulation) en el condado?",
+   "o": [
+    "Martes 18 de mayo de 2027",
+    "Jueves 27 de mayo de 2027",
+    "Jueves 6 de mayo de 2027",
+    "Miércoles 19 de mayo de 2027"
+   ],
+   "e": "Para un proyecto local de más de $500,000, el aviso debe publicarse por lo menos 30 días antes de la apertura de ofertas y por lo menos 5 días antes de cualquier conferencia previa a la licitación. El 17 de junio menos 30 días calendario es el martes 18 de mayo; el límite de 5 días antes de la conferencia (27 de mayo) es posterior, así que manda el 18 de mayo. El 27 de mayo solo cumpliría la regla de 21 días para proyectos de más de $200,000."
+  },
+  "FCA14": {
+   "q": "Una ciudad de Florida recibe ofertas selladas (sealed bids) para la renovación de un edificio público. Según la s. 255.0518, ¿cómo deben manejarse las ofertas en la apertura?",
+   "o": [
+    "Abrirlas en una reunión pública y anunciar el nombre y el precio de cada licitante",
+    "Abrirlas en privado y publicar solo la oferta más baja dentro de 10 días",
+    "Abrirlas en una reunión pública, pero mantener los precios confidenciales hasta la adjudicación",
+    "Dejar que el personal las abra y dar a conocer los precios solo después de firmar el contrato"
+   ],
+   "e": "La sección 255.0518 exige que las ofertas selladas para construcción o reparación pública se abran en una reunión pública que cumpla con la s. 286.011. Allí se anuncia el nombre y el precio de cada licitante, y esa información debe darse a quien la pida."
+  },
+  "FCA15": {
+   "q": "Un contratista general es el licitante más bajo en un proyecto de edificación del estado de Florida licitado según el capítulo 255 (chapter 255), y su oferta incluía en la lista a su subcontratista eléctrico. Después de que las listas se hicieron públicas en la apertura de ofertas, el contratista encuentra un electricista más barato. ¿Cuándo puede reemplazar al subcontratista que incluyó en la lista?",
+   "o": [
+    "Solo si demuestra una causa justificada (good cause)",
+    "En cualquier momento antes de firmar el contrato",
+    "En cualquier momento, si el reemplazo tiene una licencia válida",
+    "Solo dentro de 10 días después de la apertura de ofertas"
+   ],
+   "e": "La sección 255.0515 prohíbe que el contratista de un contrato del estado licitado según el capítulo 255 o 1013 quite o reemplace a un subcontratista de la lista después de que las listas se hacen públicas en la apertura de ofertas, a menos que demuestre una causa justificada. Un precio más bajo por sí solo no aparece como razón; esto protege a los licitantes contra el bid shopping (buscar precios más bajos después de la licitación)."
+  },
+  "FCA16": {
+   "q": "Un condado de Florida selecciona a un arquitecto según la Ley de Negociación Competitiva de Consultores (Consultants' Competitive Negotiation Act) para un edificio cuyo costo básico de construcción se estima en $4,000,000. Después de clasificar a las firmas, ¿con quién debe negociar primero los honorarios el condado?",
+   "o": [
+    "Con la firma clasificada como la más calificada",
+    "Con la firma que ofrece los honorarios más bajos",
+    "Con todas las firmas clasificadas al mismo tiempo",
+    "Con la firma que más trabajos anteriores ha hecho para el condado"
+   ],
+   "e": "Según la s. 287.055(4), la agencia clasifica por lo menos tres firmas en orden de preferencia. Según la s. 287.055(5), negocia primero con la firma más calificada; si no se llega a un precio justo, termina formalmente esas negociaciones y pasa a la segunda firma y luego a la tercera."
+  },
+  "FCA17": {
+   "q": "Dos corporaciones contratistas de Florida, cada una debidamente calificada por un contratista general certificado (certified general contractor), forman una empresa conjunta (joint venture) para presentar una oferta en un proyecto comercial grande a nombre de la empresa conjunta. ¿Qué exige el capítulo 489 (chapter 489) antes de que la empresa conjunta contrate?",
+   "o": [
+    "Debe calificarse como una organización comercial separada",
+    "Nada más, porque cada miembro ya está calificado",
+    "Solo registrar un nombre ficticio (fictitious name) para la empresa conjunta",
+    "Solo un acuerdo por escrito que nombre a un miembro como líder"
+   ],
+   "e": "La sección 489.119(2)(e) trata a una empresa conjunta, aunque esté formada por organizaciones comerciales calificadas, como una organización comercial (business organization) separada. Debe calificarse por sí misma según las reglas de la junta antes de contratar a su propio nombre."
+  },
+  "FCA18": {
+   "q": "Un condado de Florida está decidiendo si construir un proyecto de obras públicas con sus propios empleados. Su estimado directo es de $180,000 en sueldos y beneficios de los empleados, $60,000 en equipo, $140,000 en materiales y $10,000 en seguros. Según la s. 255.20, ¿qué costo total estimado debe usar el condado?",
+   "o": [
+    "$468,000",
+    "$390,000",
+    "$429,000",
+    "$426,000"
+   ],
+   "e": "La sección 255.20(1) define el costo de modo que incluya la compensación y los beneficios de los empleados, el equipo, los seguros, los materiales directos y otros costos directos, más un factor del 20% por administración, gastos generales (overhead) y otros costos indirectos. $390,000 × 1.20 = $468,000. Aplicar el 20% solo a la mano de obra da $426,000."
+  },
+  "FCB01": {
+   "q": "Un contratista de Florida recibe un pago parcial de $250,000 del dueño de un proyecto comercial. A sabiendas y de manera intencional, usa el dinero en otra obra y deja sin pagar $45,000 que ya les debía a sus subcontratistas, sin que haya disputa sobre los montos. Según la ley de Florida sobre el uso indebido de fondos de construcción (misapplication of construction funds), ¿qué grado de delito es este?",
+   "o": [
+    "Un delito grave de segundo grado",
+    "Un delito grave de primer grado",
+    "Un delito grave de tercer grado",
+    "Un delito menor de primer grado"
+   ],
+   "e": "Fla. Stat. 713.345(1)(b) clasifica el uso indebido según el monto total desviado. $45,000 está en el rango de $1,000 a menos de $100,000, que es un delito grave (felony) de segundo grado. $100,000 o más sería de primer grado; menos de $1,000 sería de tercer grado."
+  },
+  "FCB02": {
+   "q": "En un proceso penal en Florida por uso indebido de fondos de construcción (misapplication of construction funds), se registró un gravamen (lien) válido y el contratista que ordenó el trabajo recibió suficiente dinero para pagarle al titular del gravamen. ¿Después de cuántos días sin pagar se puede inferir la intención de defraudar?",
+   "o": [
+    "45 días o más",
+    "30 días o más",
+    "60 días o más",
+    "90 días o más"
+   ],
+   "e": "Fla. Stat. 713.345(1)(c) permite inferir la intención (permissive inference) cuando se registró un gravamen válido, la persona que ordenó el trabajo recibió suficiente dinero y pasan 45 días o más sin pago. El dinero retenido debidamente según (1)(a) no cuenta."
+  },
+  "FCB03": {
+   "q": "Un subcontratista de Florida registra un reclamo de gravamen (claim of lien) por $60,000 contra un edificio de oficinas privado. El tribunal determina que el subcontratista exageró el reclamo a propósito y que en realidad se le debían $35,000, y el dueño gana el caso. ¿Cuánto es lo máximo que el dueño puede cobrarle al subcontratista como daños punitivos (punitive damages) según la ley de gravámenes?",
+   "o": [
+    "$25,000",
+    "$35,000",
+    "$60,000",
+    "$12,500"
+   ],
+   "e": "Según Fla. Stat. 713.31(2), un gravamen exagerado a propósito es fraudulento (fraudulent lien) y no se puede ejecutar. El titular del gravamen que pierde debe pagar daños punitivos de hasta la diferencia entre el monto reclamado y el monto que realmente se debía: $60,000 − $35,000 = $25,000. También se pueden cobrar los costos, los honorarios de abogado, la prima de la fianza y los intereses."
+  },
+  "FCB04": {
+   "q": "Un dueño en Florida presenta una demanda contra un titular de gravamen, y el secretario del tribunal (clerk) emite una citación según la ley de cancelación de gravámenes que le ordena al titular del gravamen explicar por qué (show cause) no se debe cancelar su reclamo de gravamen. ¿Dentro de cuántos días después de la entrega debe el titular del gravamen dar esa explicación (o presentar su demanda de ejecución)?",
+   "o": [
+    "20 días",
+    "10 días",
+    "30 días",
+    "60 días"
+   ],
+   "e": "Fla. Stat. 713.21(4) permite que cualquier parte interesada obligue al titular del gravamen a actuar: la citación le ordena explicar sus razones dentro de 20 días después de la entrega. Si para la fecha de respuesta no da esa explicación ni demanda para ejecutar el gravamen, el tribunal ordena cancelarlo. No lo confunda con el aviso de impugnación (notice of contest) de 60 días de la s. 713.22(2)."
+  },
+  "FCB05": {
+   "q": "Un dueño en Florida quiere transferir un reclamo de gravamen (claim of lien) de $40,000 de la propiedad a un depósito en efectivo con el secretario del tribunal. Suponga que la tasa de interés legal es de 9% al año, con interés simple. Según la ley de transferencia de gravámenes (lien transfer), ¿cuál es el depósito mínimo?",
+   "o": [
+    "$60,800",
+    "$55,800",
+    "$50,800",
+    "$63,500"
+   ],
+   "e": "Fla. Stat. 713.24(1) exige el monto del gravamen, más 3 años de interés a la tasa legal, más la cantidad mayor entre $5,000 o el 25% del monto reclamado. Interés = $40,000 × 9% × 3 = $10,800; el 25% de $40,000 = $10,000, que es más que $5,000. Total = $40,000 + $10,800 + $10,000 = $60,800."
+  },
+  "FCB06": {
+   "q": "Un prestamista de construcción (construction lender) de Florida decide, antes de desembolsar todos los fondos disponibles del préstamo, que no hará más desembolsos para un proyecto. ¿Dentro de qué plazo debe entregarle al contratista un aviso por escrito de esa decisión?",
+   "o": [
+    "Dentro de 5 días hábiles después de la decisión",
+    "Dentro de 5 días calendario después de la decisión",
+    "Dentro de 10 días hábiles después de la decisión",
+    "Dentro de 30 días calendario después de la decisión"
+   ],
+   "e": "Fla. Stat. 713.3471(2)(a) exige que el prestamista entregue un aviso por escrito al contratista, y a cualquier titular de gravamen que le haya dado aviso al prestamista, dentro de 5 días hábiles después de decidir suspender los desembolsos. Si los documentos del préstamo lo permiten, el aviso a tiempo protege al prestamista de responder ante el contratista por esa decisión."
+  },
+  "FCB07": {
+   "q": "Un prestamista de construcción (construction lender) de Florida deja de financiar un préstamo, pero nunca le entrega al contratista el aviso requerido. Durante el período antes de que por fin se entregue el aviso, el contratista instala materiales y mano de obra directa con un valor real de $80,000. Las partes no firmaron ningún otro acuerdo de valoración por escrito. ¿Cuánto le debe el prestamista al contratista por ese período?",
+   "o": [
+    "$92,000",
+    "$80,000",
+    "$88,000",
+    "$100,000"
+   ],
+   "e": "Según Fla. Stat. 713.3471(2)(b), el prestamista que no da el aviso debe el valor real de los materiales y la mano de obra directa más un 15% por gastos generales, ganancia y otros costos. $80,000 × 1.15 = $92,000. La responsabilidad tiene como límite los fondos que aún no se habían desembolsado cuando se debía dar el aviso (s. 713.3471(2)(c))."
+  },
+  "FCB08": {
+   "q": "En un préstamo de construcción de $4,500,000 en Florida para un edificio comercial de oficinas, $3,000,000 de los fondos del préstamo están designados para costos de construcción. El dueño quiere usar parte de esos fondos designados para otros fines. ¿Por encima de qué monto total de esos desembolsos debe el dueño entregar primero un aviso por escrito al contratista y a los titulares de gravamen (lienors) que dieron aviso?",
+   "o": [
+    "$100,000",
+    "$150,000",
+    "$50,000",
+    "$225,000"
+   ],
+   "e": "Fla. Stat. 713.3471(3)(e) exige el aviso solo cuando los desembolsos desviados pasan de la cantidad menor entre el 5% de los fondos designados o $100,000. 5% × $3,000,000 = $150,000, así que la cantidad menor es $100,000. La regla aplica aquí porque el préstamo es de más de $1 million y el proyecto no es una obra residencial de 4 unidades o menos (s. 713.3471(3)(c)-(d))."
+  },
+  "FCB09": {
+   "q": "Un prestamista de Florida está por pagar fondos de un préstamo de construcción residencial directamente al dueño de la vivienda, que es una persona natural y no es contratista con licencia. Según la ley de responsabilidad del prestamista (lender responsibility), ¿qué debe darle primero el prestamista al prestatario?",
+   "o": [
+    "Una advertencia en negrita de obtener liberaciones de gravamen cada vez que se le pague al contratista",
+    "Una copia del aviso de inicio de obra registrado y del permiso de construcción emitido",
+    "Una lista jurada de todos los subcontratistas y proveedores de la obra",
+    "Una declaración por escrito de que el préstamo está cubierto por una fianza de pago"
+   ],
+   "e": "Fla. Stat. 713.3471(1) exige una advertencia por escrito, en negrita y con letra más grande que cualquier otra de la página, antes de ese desembolso. Le indica al prestatario que obtenga liberaciones de gravamen (lien releases) de cada titular de gravamen que haya entregado un aviso al dueño (notice to owner) cada vez que se le pague al contratista. La regla no aplica si el dueño tiene licencia según el Capítulo 489 o es un desarrollador que vende parcelas."
+  },
+  "FCB10": {
+   "q": "Después de pagarles todo a los titulares de gravamen, un dueño en Florida registra un aviso de terminación (notice of termination) de su aviso de inicio de obra (notice of commencement) el martes 4 de mayo de 2027, después de entregárselo primero a cada titular de gravamen con derecho a recibir una copia. ¿Cuál es la fecha de terminación más temprana que puede indicar el aviso?",
+   "o": [
+    "Jueves 3 de junio de 2027",
+    "Martes 18 de mayo de 2027",
+    "Viernes 18 de junio de 2027",
+    "Lunes 2 de agosto de 2027"
+   ],
+   "e": "Fla. Stat. 713.132(1)(c) exige una fecha de terminación de por lo menos 30 días después de que se registra el aviso de terminación. 4 de mayo de 2027 + 30 días = jueves 3 de junio de 2027. El aviso también debe ir acompañado de la declaración jurada de pago final (final payment affidavit) del contratista (s. 713.132(2))."
+  },
+  "FCB11": {
+   "q": "El formulario de subcontrato de un contratista general de Florida dice que el subcontratista renuncia a todos sus derechos de gravamen en el proyecto al firmar el subcontrato, antes de hacer cualquier trabajo. ¿Cómo trata la ley de gravámenes de Florida esta cláusula (advance waiver)?",
+   "o": [
+    "No se puede ejecutar porque no se puede renunciar por adelantado a los derechos de gravamen",
+    "Es válida si el subcontrato se firma antes de un aviso al dueño",
+    "Es válida si el subcontrato se firma antes de que se entregue cualquier aviso al dueño",
+    "Es válida si la renuncia sigue el formulario de renuncia de la ley"
+   ],
+   "e": "Fla. Stat. 713.20(2) dice que no se puede renunciar por adelantado a un derecho de gravamen, y una renuncia anticipada no se puede ejecutar. El titular del gravamen solo puede renunciar por la mano de obra, los servicios o los materiales ya suministrados, por ejemplo con una renuncia por pago parcial (progress-payment waiver)."
+  },
+  "FCB12": {
+   "q": "Un subcontratista de losetas en Florida termina el trabajo de su contrato en una casa privada el lunes 1 de marzo de 2027. Luego el dueño obtiene un certificado de ocupación (certificate of occupancy). El lunes 12 de abril de 2027, el subcontratista regresa solo para reparar losetas agrietadas que él mismo había instalado. Según la ley de gravámenes, ¿cuál fecha es su último suministro (final furnishing)?",
+   "o": [
+    "Lunes 1 de marzo de 2027",
+    "Lunes 12 de abril de 2027",
+    "La fecha en que se emitió el certificado de ocupación",
+    "La fecha en que el dueño hace el pago final"
+   ],
+   "e": "Fla. Stat. 713.01(12) define el último suministro como la última fecha en que el titular del gravamen suministra mano de obra, servicios o materiales. No se mide por el certificado de ocupación, y no incluye corregir defectos en el trabajo anterior del propio titular del gravamen. Por eso, la visita de abril no extiende los plazos del gravamen; manda el 1 de marzo de 2027."
+  },
+  "FCB13": {
+   "q": "Un dueño de vivienda en Florida gana una sentencia civil definitiva (final judgment) contra un contratista residencial con licencia por una infracción cubierta por el Fondo de Recuperación para la Construcción de los Dueños de Vivienda (Homeowners' Construction Recovery Fund), y el caso concluye. ¿Dentro de qué plazo debe el dueño presentar el reclamo ante el fondo?",
+   "o": [
+    "Dentro de 1 año después de que concluye la acción",
+    "Dentro de 2 años después de que concluye la acción",
+    "Dentro de 90 días después de que concluye la acción",
+    "Dentro de 4 años después de firmar el contrato"
+   ],
+   "e": "Fla. Stat. 489.141(1)(f) exige presentar el reclamo ante el fondo dentro de 1 año después de que termine la acción civil, penal o administrativa o el laudo de arbitraje. El reclamante también debe agotar primero cualquier fianza o seguro y demostrar que intentó cobrar con diligencia sin lograrlo."
+  },
+  "FCB14": {
+   "q": "¿Cuál de estos reclamantes en Florida no puede cobrar del Fondo de Recuperación para la Construcción de los Dueños de Vivienda (Homeowners' Construction Recovery Fund), aunque tenga una sentencia definitiva que califica contra un contratista con licencia?",
+   "o": [
+    "Un dueño de vivienda con un negocio aparte con el titular de la licencia",
+    "Un dueño de vivienda cuyo contrato se firmó en marzo de 2025",
+    "Un dueño de vivienda cuya sentencia se basó en una infracción de la s. 713.35",
+    "Un dueño de vivienda que primero agotó la fianza del contratista"
+   ],
+   "e": "Fla. Stat. 489.141(2) enumera a quienes no pueden cobrar, entre ellos el reclamante que tiene una relación de negocios (business relationship) con el titular de la licencia aparte del contrato en cuestión, el cónyuge del titular de la licencia y cualquier persona cuyo contratista no tenía licencia cuando se firmó el contrato. Una infracción de la ley de gravámenes según la s. 713.35 es una de las bases que cubre el fondo, y agotar primero las fianzas es un requisito, no una causa de descalificación."
+  },
+  "FCC01": {
+   "q": "Un propietario de vivienda en Florida (no una asociación) encuentra un defecto de construcción en una casa unifamiliar nueva construida bajo contrato. El lunes 1 de marzo de 2027, el propietario le entrega al contratista un aviso de reclamo (notice of claim) según el Capítulo 558 (Chapter 558). Tomando en cuenta solo el plazo mínimo de aviso previo a la demanda de la s. 558.004(1)(a) y contando días calendario, ¿cuál es la primera fecha en que el propietario puede presentar una demanda por el defecto?",
+   "o": [
+    "Viernes 30 de abril de 2027",
+    "Miércoles 31 de marzo de 2027",
+    "Jueves 15 de abril de 2027",
+    "Martes 29 de junio de 2027"
+   ],
+   "e": "Según Fla. Stat. 558.004(1)(a), el aviso debe entregarse por lo menos 60 días antes de presentar la demanda. 1 de marzo de 2027 + 60 días = viernes 30 de abril de 2027. El plazo de 120 días aplica solo a una asociación que representa más de 20 parcelas."
+  },
+  "FCC02": {
+   "q": "El dueño de una casa unifamiliar le entrega a un contratista de Florida un aviso de reclamo por defectos de construcción según el Capítulo 558 (Chapter 558). ¿Dentro de cuántos días después de la entrega debe el contratista entregar su respuesta por escrito (por ejemplo, una oferta de reparar, una oferta de dinero o una declaración en la que disputa el reclamo)?",
+   "o": [
+    "45 días",
+    "30 días",
+    "15 días",
+    "75 días"
+   ],
+   "e": "Fla. Stat. 558.004(5) le da a la parte que recibió el aviso 45 días para entregar una respuesta por escrito (75 días si se trata de una asociación de más de 20 parcelas). El plazo de 30 días es para la inspección según 558.004(2), y 15 días es el plazo de respuesta de un subcontratista que recibió una copia."
+  },
+  "FCC03": {
+   "q": "Un contratista de Florida está redactando un contrato por escrito con el dueño de una propiedad para un edificio comercial nuevo en 2027. Según el Capítulo 558 (Chapter 558), ¿qué declaración debe incluir el contrato?",
+   "o": [
+    "Un aviso de que los reclamos por defectos están sujetos al aviso y la corrección del Capítulo 558",
+    "Un aviso de los derechos del dueño bajo el Fondo de Recuperación de Construcción para Propietarios de Vivienda de Florida (Florida Homeowners' Construction Recovery Fund)",
+    "Una declaración de que todos los reclamos por defectos de construcción deben ir a arbitraje obligatorio",
+    "Un aviso de que el dueño debe demandar dentro de 4 años después del certificado de ocupación"
+   ],
+   "e": "Fla. Stat. 558.005(6) exige que los contratos de mejoras entre dueño y contratista celebrados después del 1 de octubre de 2009 incluyan una declaración en mayúsculas, sustancialmente similar a la redacción de la ley, de que los reclamos por defectos están sujetos a las disposiciones de aviso y corrección (notice and cure) del Capítulo 558. Las otras opciones no las exige el Capítulo 558."
+  },
+  "FCC04": {
+   "q": "En Florida, el departamento de construcción emitió un certificado de ocupación temporal (temporary certificate of occupancy) para un edificio de oficinas nuevo el 12 de agosto de 2027, y el certificado de ocupación (certificate of occupancy) final el 15 de noviembre de 2027. Más tarde, el dueño demanda al contratista por un defecto de construcción que era evidente (no oculto). Según el plazo de prescripción (statute of limitations) para reclamos de construcción, ¿cómo se mide la fecha límite para demandar?",
+   "o": [
+    "4 años a partir del 12 de agosto de 2027",
+    "4 años a partir del 15 de noviembre de 2027",
+    "7 años a partir del 12 de agosto de 2027",
+    "5 años a partir del 15 de noviembre de 2027"
+   ],
+   "e": "Fla. Stat. 95.11(3)(b) da 4 años, contados desde la fecha más temprana entre el certificado de ocupación temporal, el certificado de ocupación, el certificado de terminación (certificate of completion) o el abandono. El certificado temporal (12 de agosto de 2027) fue el primero. Siete años es el límite máximo de caducidad (repose), y 5 años es el plazo general para contratos escritos de 95.11(2)(b)."
+  },
+  "FCC05": {
+   "q": "En Florida, un defecto oculto (latent defect) en la estructura de un edificio se descubre por primera vez 8 años después de que el departamento de construcción emitió el certificado de ocupación, que fue el primer certificado emitido. ¿Puede el dueño todavía demandar al contratista por el defecto según el plazo de prescripción para construcción?",
+   "o": [
+    "No; la demanda debe iniciarse dentro de 7 años del certificado",
+    "Sí; para defectos ocultos los 4 años corren desde el descubrimiento, sin límite máximo",
+    "Sí; el dueño tiene 10 años desde el certificado para defectos ocultos",
+    "Sí; el dueño tiene 5 años desde el descubrimiento porque el contrato era escrito"
+   ],
+   "e": "Según Fla. Stat. 95.11(3)(b), un reclamo por defecto oculto corre desde el descubrimiento, pero toda acción de este tipo debe iniciarse dentro de 7 años de la fecha más temprana entre el certificado temporal, el certificado de ocupación, el certificado de terminación o el abandono. Un defecto descubierto después de 8 años ya pasó este plazo de caducidad (repose period)."
+  },
+  "FCC06": {
+   "q": "En 2027, un condado de Florida adjudica un contrato de $175,000 para renovar un edificio de oficinas del condado. Según la ley de fianzas de obras públicas (public-works bond law), s. 255.05, ¿qué afirmación es correcta?",
+   "o": [
+    "El condado puede, a su discreción, dispensar la fianza para este contrato",
+    "El contrato debe tener fianza porque solo los contratos estatales de $100,000 o menos están exentos",
+    "No se permite fianza porque los contratos públicos de menos de $250,000 siempre están exentos",
+    "Solo se necesita fianza si el contratista pide pagos de avance"
+   ],
+   "e": "Fla. Stat. 255.05(1) exige una fianza de pago y de cumplimiento (payment and performance bond) registrada en las obras públicas. Según 255.05(1)(d), un condado, una ciudad u otra subdivisión política puede, a su discreción, eximir los contratos de $200,000 o menos. La cifra de $100,000 es la exención automática para contratos estatales."
+  },
+  "FCC07": {
+   "q": "Un proveedor de Florida tiene contrato solo con un subcontratista en un edificio público del condado; la fianza de pago (payment bond) del contratista se registró antes de empezar la obra. El proveedor entrega materiales por primera vez el martes 6 de abril de 2027. Según la s. 255.05 y contando días calendario, ¿cuál es el último día en que puede entregarle su aviso al contratista para proteger sus derechos sobre la fianza?",
+   "o": [
+    "Viernes 21 de mayo de 2027",
+    "Jueves 6 de mayo de 2027",
+    "Sábado 5 de junio de 2027",
+    "Lunes 5 de julio de 2027"
+   ],
+   "e": "Fla. Stat. 255.05(2)(a)2. exige que un reclamante sin relación contractual directa (privity) con el contratista entregue el aviso antes de empezar a suministrar, o a más tardar 45 días después de empezar. 6 de abril de 2027 + 45 días = viernes 21 de mayo de 2027. El plazo de 90 días aplica al aviso de falta de pago (notice of nonpayment) posterior, contado desde el último suministro."
+  },
+  "FCC08": {
+   "q": "Un proyecto de construcción de una ciudad de Florida llega a la terminación sustancial (substantial completion), y se prepara la lista de pendientes (punch list). El saldo no pagado del contrato, incluida toda la retención, es de $300,000. El costo estimado para terminar los pendientes de la lista es de $12,000. Según la Ley de Pago Oportuno del Gobierno Local (Local Government Prompt Payment Act), ¿cuánto debe pagar la ciudad dentro de 20 días hábiles después de que se prepara la lista de pendientes?",
+   "o": [
+    "$282,000",
+    "$288,000",
+    "$270,000",
+    "$300,000"
+   ],
+   "e": "Fla. Stat. 218.735(7)(e) exige pagar el saldo restante, incluida la retención, menos el 150% del costo estimado para terminar la lista de pendientes. 150% × $12,000 = $18,000, y $300,000 − $18,000 = $282,000. El resto se paga cuando se terminen los pendientes."
+  },
+  "FCC09": {
+   "q": "Un contratista de Florida en un proyecto de construcción del condado recibe un pago de avance del condado. Según la Ley de Pago Oportuno del Gobierno Local (Local Government Prompt Payment Act), ¿dentro de qué plazo debe el contratista pagarles a sus subcontratistas y proveedores la parte que se ganaron?",
+   "o": [
+    "Dentro de 10 días después de recibir el pago",
+    "Dentro de 7 días después de recibir el pago",
+    "Dentro de 20 días hábiles después de recibir el pago",
+    "Dentro de 30 días después de recibir el pago"
+   ],
+   "e": "Fla. Stat. 218.735(6) exige que el contratista les pague a sus subcontratistas y proveedores dentro de 10 días después de recibir el pago. Luego, cada subcontratista tiene 7 días para pagarles a sus propios subcontratistas y proveedores. Los 20 días hábiles son un plazo de pago del gobierno local, no del contratista."
+  },
+  "FCC10": {
+   "q": "En un proyecto comercial privado en Florida, el contrato permite que el dueño retenga la retención (retainage) hasta la terminación sustancial. El arquitecto certifica que el proyecto está sustancialmente terminado y se emite una lista de pendientes (punch list) por escrito. Según la Ley de Pago Oportuno de Contratos de Construcción (Construction Contract Prompt Payment Act), ¿dentro de cuántos días después de esa certificación debe el dueño pagarle al contratista el saldo del contrato?",
+   "o": [
+    "14 días",
+    "10 días",
+    "30 días",
+    "45 días"
+   ],
+   "e": "Fla. Stat. 715.12(7)(a) exige que el dueño pague el saldo del contrato dentro de 14 días después de que el arquitecto o ingeniero certifique la terminación sustancial, se emita un certificado de ocupación, o el dueño o inquilino tome posesión, sujeto a una lista de pendientes por escrito. Si el contrato no fija un plazo para la lista de pendientes, el plazo predeterminado es de 15 días."
+  },
+  "FCC11": {
+   "q": "El contrato de construcción de un dueño privado en Florida exige que el contratista general indemnice (indemnify) al dueño, incluso por reclamos causados en parte por la negligencia del propio dueño. Según la s. 725.06, suponiendo que las partes no acordaron otro monto, ¿qué debe contener la cláusula de indemnización para que se pueda hacer cumplir?",
+   "o": [
+    "Un límite monetario de por lo menos $1 million por incidente, en los documentos de licitación",
+    "Una promesa de cubrir la negligencia grave y la conducta dolosa del propio dueño, sin límite en dólares",
+    "Un límite igual al 10% del monto del contrato, escrito en las órdenes de cambio",
+    "Un tope igual al deducible del seguro de responsabilidad general del contratista"
+   ],
+   "e": "Fla. Stat. 725.06(1) declara nula una cláusula de indemnización de construcción a menos que tenga un límite monetario con una relación comercial razonable con el contrato y forme parte de las especificaciones o de los documentos de licitación. Para la indemnización que le debe al dueño una parte con relación contractual directa (privity), el límite es de por lo menos $1 million por incidente, salvo que se acuerde otra cosa. La indemnización no puede cubrir la negligencia grave ni la conducta dolosa del propio dueño."
+  },
+  "FCC12": {
+   "q": "Durante la construcción de un edificio de oficinas en Florida, el dueño emite una directiva de cambio de construcción (construction change directive) para trabajo adicional de drenaje, porque el dueño y el contratista todavía no se han puesto de acuerdo sobre el precio ni el ajuste de plazo. ¿Qué debe hacer normalmente el contratista mientras realiza ese trabajo?",
+   "o": [
+    "Llevar registros diarios detallados de los costos de mano de obra, materiales y equipo",
+    "Detener el trabajo modificado hasta que llegue una orden de cambio firmada",
+    "Cobrarle al dueño su precio propuesto completo en la siguiente solicitud de pago",
+    "Absorber el costo, ya que no se acordó un precio antes de empezar el trabajo"
+   ],
+   "e": "Una directiva de cambio de construcción le ordena al contratista proceder ahora, y el precio y el plazo se arreglan después. El contratista sigue trabajando y lleva el control de los costos reales de mano de obra, materiales y equipo del trabajo modificado, porque esos registros respaldan el ajuste posterior. Una vez acordado, el ajuste se registra en una orden de cambio (change order); el contratista no debe detener el trabajo ni cobrar un precio no aprobado."
+  },
+  "FCC13": {
+   "q": "Un contratista de Florida trabaja con un contrato de costo más honorario fijo (cost-plus-fixed-fee) con un precio máximo garantizado (guaranteed maximum price, GMP) de $5,000,000, que incluye el honorario. El honorario fijo es de $250,000. Los ahorros por debajo del GMP se reparten 75% para el dueño y 25% para el contratista. El costo reembolsable final es de $4,500,000. ¿Cuál es el pago total del dueño al contratista?",
+   "o": [
+    "$4,812,500",
+    "$4,750,000",
+    "$5,000,000",
+    "$4,937,500"
+   ],
+   "e": "Costo más honorario = $4,500,000 + $250,000 = $4,750,000, así que los ahorros son $5,000,000 − $4,750,000 = $250,000. La parte del 25% del contratista es $62,500. Total pagado = $4,750,000 + $62,500 = $4,812,500."
+  },
+  "FCC14": {
+   "q": "Un contratista de Florida terminó todos los pendientes de la lista de pendientes (punch list) en un edificio comercial y está preparando su solicitud de pago final. ¿Qué grupo de documentos de cierre (closeout) suele exigir el dueño antes de liberar el pago final?",
+   "o": [
+    "Liberaciones finales de gravamen, garantías, manuales de O&M, planos as-built",
+    "La fianza de licitación, los addenda previos a la licitación y las instrucciones a los licitantes",
+    "El aviso de inicio, la solicitud de permiso y el informe de suelos",
+    "El desglose de valores, la primera solicitud de pago y la factura de movilización"
+   ],
+   "e": "El pago final normalmente se hace después de la terminación final y la entrega de los documentos de cierre. Estos suelen incluir liberaciones finales de gravamen (lien releases) o declaraciones juradas, garantías, manuales de operación y mantenimiento (O&M) y planos de registro (as-built). Los documentos de licitación y los de inicio de obra pertenecen a fases anteriores."
+  },
+  "FCD01": {
+   "q": "Un desarrollador de Florida planea cuatro edificios privados. Según la definición de los Estatutos de Florida (Florida Statutes), ¿cuál de ellos es un edificio umbral (threshold building)?",
+   "o": [
+    "Un edificio de oficinas de 4 pisos y 46 pies de altura",
+    "Un edificio de apartamentos de 3 pisos y 48 pies de altura",
+    "Un salón de reuniones de 4,800 sq ft con una capacidad de ocupantes de 600",
+    "Un salón de reuniones de 6,000 sq ft con una capacidad de ocupantes de 450"
+   ],
+   "e": "Según Fla. Stat. 553.71(12), un edificio es edificio umbral si tiene más de 3 pisos o más de 50 pies de altura. Un uso de reunión (assembly occupancy) también puede calificar, pero solo si tiene más de 5,000 sq ft y una capacidad de ocupantes (occupant content) de más de 500. El edificio de oficinas de 4 pisos cumple la prueba de pisos aunque mide menos de 50 pies."
+  },
+  "FCD02": {
+   "q": "El dueño del inmueble (fee owner) en Florida está construyendo un condominio de 7 pisos, que es un edificio umbral (threshold building). Según la ley de Florida, ¿quién selecciona y le paga al inspector especial (special inspector), y ante quién responde el inspector?",
+   "o": [
+    "El dueño del inmueble selecciona y paga; el inspector responde ante la agencia de cumplimiento",
+    "El contratista general selecciona y paga; el inspector responde ante el dueño",
+    "La agencia de cumplimiento selecciona y el dueño paga; el inspector responde ante el arquitecto",
+    "El ingeniero responsable (engineer of record) selecciona y paga; el inspector responde ante el contratista"
+   ],
+   "e": "Fla. Stat. 553.79(5)(b) exige que el dueño del inmueble seleccione al inspector especial y pague todos los costos de contratarlo. Aun así, el inspector especial es responsable ante la agencia de cumplimiento (enforcement agency), no ante el dueño ni ante el contratista."
+  },
+  "FCD03": {
+   "q": "Un dueño en Florida quiere construir un hotel de 6 pisos (un edificio umbral o threshold building). ¿A quién puede emitirle el permiso de construcción la agencia local de cumplimiento?",
+   "o": [
+    "A un contratista general o contratista de edificios con licencia, dentro de su alcance",
+    "A cualquier contratista residencial, de edificios o general con licencia",
+    "Al dueño como dueño-constructor (owner-builder), si contrata a un inspector especial",
+    "Al ingeniero responsable, que luego contrata a todos los contratistas de oficios"
+   ],
+   "e": "Fla. Stat. 553.79(10) permite emitir el permiso de un edificio umbral solo a un contratista general o contratista de edificios con licencia según la s. 489.105(3)(a) o (b), dentro del alcance de su licencia. El contratista nombrado es responsable de supervisar, dirigir, administrar y controlar la construcción."
+  },
+  "FCD04": {
+   "q": "En un edificio umbral (threshold building) en Florida, el contratista le pide al departamento de construcción que haga por video en vivo la inspección estructural de una losa postensada, para ahorrar un día. Según la ley de Florida, ¿cuál es la respuesta correcta?",
+   "o": [
+    "No se permite; ahí las inspecciones estructurales deben hacerse en persona",
+    "Se permite si el inspector especial también ve el video",
+    "Se permite si el dueño y el contratista lo acuerdan por escrito",
+    "Se permite para losas, pero no para columnas ni muros de cortante"
+   ],
+   "e": "Fla. Stat. 553.79(6) prohíbe que las agencias de cumplimiento hagan inspecciones virtuales (virtual inspections) para las inspecciones estructurales de un edificio umbral. La inspección estructural debe hacerse en persona."
+  },
+  "FCD05": {
+   "q": "Un edificio de oficinas de 5 pisos en Florida (un edificio umbral) ha aprobado todas las inspecciones. Según la ley de Florida, ¿qué debe hacer el inspector especial antes de que se emita el certificado de ocupación (certificate of occupancy)?",
+   "o": [
+    "Presentar una declaración firmada y sellada ante la agencia de cumplimiento",
+    "Entregar los informes finales de inspección al prestamista del dueño",
+    "Registrar un aviso de terminación en los registros del condado",
+    "Devolverle el plan de inspección estructural al ingeniero responsable"
+   ],
+   "e": "Fla. Stat. 553.79(9)(a) exige que el inspector especial presente una declaración firmada y sellada (signed and sealed) ante la agencia de cumplimiento antes de que se emita el certificado de ocupación de un edificio umbral."
+  },
+  "FCD06": {
+   "q": "El dueño del inmueble (fee owner) en Florida usa un proveedor privado (private provider) que es ingeniero con licencia. La declaración jurada de cumplimiento de los planos (plans compliance affidavit), sellada por el ingeniero, y la solicitud de permiso le llegan al funcionario de construcción (building official) el lunes 1 de marzo de 2027. No hay días festivos en el período. ¿Para qué fecha debe el funcionario emitir el permiso o dar aviso por escrito de las deficiencias específicas, para evitar que la solicitud se considere aprobada (deemed approval)?",
+   "o": [
+    "Lunes 15 de marzo de 2027",
+    "Jueves 11 de marzo de 2027",
+    "Viernes 12 de marzo de 2027",
+    "Miércoles 31 de marzo de 2027"
+   ],
+   "e": "Fla. Stat. 553.791(12) le da al funcionario de construcción 10 días hábiles después de recibirla. Contando días hábiles desde el martes 2 de marzo, el 10.º es el lunes 15 de marzo de 2027. Si no se envía aviso para entonces, la solicitud se considera aprobada y el permiso debe emitirse el siguiente día hábil."
+  },
+  "FCD07": {
+   "q": "Un contratista de Florida, con la autorización por escrito del dueño del inmueble, va a usar un proveedor privado (private provider) para las inspecciones. El aviso no se presentó con la solicitud de permiso. La primera inspección de la agencia local está programada para el jueves 15 de abril de 2027, y no hay días festivos esa semana. ¿Cuál es el plazo máximo para darle el aviso por escrito al funcionario de construcción?",
+   "o": [
+    "2 p.m. hora local del martes 13 de abril de 2027",
+    "2 p.m. hora local del miércoles 14 de abril de 2027",
+    "5 p.m. hora local del lunes 12 de abril de 2027",
+    "2 p.m. hora local del jueves 8 de abril de 2027"
+   ],
+   "e": "Fla. Stat. 553.791(5) exige presentar el aviso con la solicitud de permiso o, a más tardar, a las 2 p.m. hora local 2 días hábiles antes de la primera inspección programada. Dos días hábiles antes del jueves 15 de abril es el martes 13 de abril de 2027. Un contratista puede usar un proveedor privado solo con la autorización por escrito del dueño del inmueble, según 553.791(2)(a)."
+  },
+  "FCD08": {
+   "q": "Un proveedor privado (private provider) en Florida hará la revisión de planos y las inspecciones de un edificio comercial cuya solicitud de permiso indica un costo total de construcción de $3,800,000. ¿Qué seguro mínimo de responsabilidad profesional (professional liability insurance) debe tener el proveedor?",
+   "o": [
+    "$1 million por suceso y $2 million en total",
+    "$2 million por suceso y $4 million en total",
+    "$500,000 por suceso y $1 million en total",
+    "$1 million por suceso y $1 million en total"
+   ],
+   "e": "Fla. Stat. 553.791(20) fija mínimos de $1 million por suceso (per occurrence) y $2 million en total (aggregate) para proyectos con un costo de construcción de $5 million o menos. Los proyectos de más de $5 million necesitan $2 million y $4 million. $3,800,000 está por debajo del límite de $5 million."
+  },
+  "FCD09": {
+   "q": "El dueño de una casa unifamiliar en Florida le pide al departamento local de construcción la exención de permiso para obras menores (minor-work permit exemption) de la ley de 2026. La casa está fuera de cualquier zona de peligro de inundación (flood hazard area). ¿Qué trabajo califica?",
+   "o": [
+    "$5,500 para reemplazar puertas interiores y molduras",
+    "$6,000 para reemplazar un calentador de agua",
+    "$8,200 para reemplazar todos los pisos",
+    "$4,000 para agregar un muro de carga interior nuevo"
+   ],
+   "e": "Fla. Stat. 553.79(1)(g) exime el trabajo en la propiedad del dueño de una vivienda unifamiliar con un valor menor de $7,500. No cubre trabajos en una zona de peligro de inundación ni trabajos eléctricos, de plomería, estructurales, mecánicos o de gas. El calentador de agua es plomería, el muro de carga es estructural y el trabajo de pisos pasa de $7,500."
+  },
+  "FCD10": {
+   "q": "Un departamento de construcción de Florida cobró $120 por la inspección inicial del armazón y $90 por la primera reinspección. La misma infracción señalada sigue sin corregirse y se necesita una tercera visita (la segunda reinspección). Según la ley de Florida, ¿cuánto se cobra por esa reinspección?",
+   "o": [
+    "$480",
+    "$360",
+    "$120",
+    "$840"
+   ],
+   "e": "Fla. Stat. 553.80(2)(c) dice que, después de la inspección inicial y una reinspección por la misma infracción, cada reinspección adicional se cobra a 4 veces la mayor de estas dos tarifas: la de la inspección inicial o la de la primera reinspección. La tarifa mayor es $120, y 4 × $120 = $480."
+  },
+  "FCD11": {
+   "q": "A un contratista de edificios certificado (certified building contractor) de Florida, que no es contratista general, le ofrecen cuatro trabajos comerciales. ¿Cuál está dentro del alcance de su licencia?",
+   "o": [
+    "Una remodelación interior no estructural de 2 pisos en una torre de 12 pisos",
+    "Un edificio de oficinas nuevo de 4 pisos con un estacionamiento a nivel de calle",
+    "Un hotel nuevo de 5 pisos construido sobre una losa de podio de concreto",
+    "Agregar vigas de transferencia de acero nuevas en un edificio de oficinas de 6 pisos"
+   ],
+   "e": "Fla. Stat. 489.105(3)(b) limita al contratista de edificios a edificios comerciales o residenciales nuevos de no más de 3 pisos. Puede remodelar, reparar o mejorar un edificio de cualquier tamaño solo si el trabajo no afecta los elementos estructurales. La remodelación de la torre no es estructural, así que está permitida."
+  },
+  "FCD12": {
+   "q": "Un contratista general certificado (certified general contractor) de Florida está construyendo un edificio comercial nuevo de un piso y no tiene ninguna otra licencia de oficio. ¿Qué trabajo pueden hacer sus propias cuadrillas sin subcontratarlo a un contratista de oficio con licencia?",
+   "o": [
+    "Instalar el techo de tejas asfálticas del edificio nuevo",
+    "Instalar las unidades de aire acondicionado del techo y los ductos",
+    "Hacer la instalación preliminar (rough-in) de la plomería de los baños",
+    "Tender los circuitos derivados de toda la iluminación"
+   ],
+   "e": "Fla. Stat. 489.113(3) exige subcontratar los trabajos eléctricos, mecánicos, de plomería, de techado, de lámina metálica, de piscinas y de aire acondicionado, a menos que el contratista tenga el certificado de ese oficio. La sección 489.113(3)(b) permite que los contratistas generales, de edificios y residenciales instalen techos de tejas (shingle roofing) en edificios nuevos que ellos mismos construyen, sin subcontratar."
+  },
+  "FCD13": {
+   "q": "Un dueño en Florida obtiene un permiso de dueño-constructor (owner-builder permit) y construye un dúplex, diciendo que su familia vivirá ahí. Siete meses después de terminarlo, el dueño lo vende. ¿Qué presume la ley de Florida?",
+   "o": [
+    "Que se construyó para la venta, lo cual puede anular la exención",
+    "Nada, porque la exención solo exige que el dueño supervise",
+    "Que el comprador debe obtener un permiso nuevo y una inspección final",
+    "Que la venta está permitida porque un dúplex es una vivienda para 2 familias"
+   ],
+   "e": "Fla. Stat. 489.103(7)(a)1. limita la exención de dueño-constructor a trabajos para uso propio del dueño, no para venta ni arrendamiento. Una venta o arrendamiento dentro de 1 año después de terminar la obra crea la presunción de que el edificio se construyó para la venta o el arrendamiento. Siete meses está dentro de 1 año."
+  },
+  "FCD14": {
+   "q": "Un contrato en Florida para la ampliación de una casa no indica fecha de entrada en vigor. El propietario firma al último el 1 de junio de 2027, y esa fecha está escrita en el contrato. La certificación del constructor se emite el 10 de junio y la obra empieza el 14 de junio. Después, el propietario se niega a hacer el pago final. ¿Puede el constructor exigir el cumplimiento del contrato?",
+   "o": [
+    "No; la licencia se evalúa al 1 de junio, la fecha en que firmó la última parte",
+    "Sí; la licencia se evalúa al 14 de junio, cuando empezó la obra",
+    "Sí; el constructor tenía licencia antes de aportar cualquier mano de obra o material",
+    "No; el constructor solo puede presentar un gravamen por su mano de obra no pagada"
+   ],
+   "e": "Fla. Stat. 489.128(1)(c) evalúa la licencia en la fecha de entrada en vigor que indique el contrato; si no la indica, en la fecha en que firmó la última parte, si está escrita. El constructor no tenía licencia el 1 de junio, así que según 489.128(1) el constructor no puede exigir el cumplimiento del contrato. Según 489.128(2), tampoco tiene derechos de gravamen (lien) ni de fianza (bond)."
+  },
+  "FCE01": {
+   "q": "Actividades y duraciones (días hábiles): A 3 (inicia el proyecto); B 5 y C 4 (cada una sigue a A); D 6 (sigue a B); E 2 y F 4 (cada una sigue a C); G 3 (sigue a D y a E); H 5 (sigue a F); I 2 (sigue a G y a H; termina el proyecto). Con un cálculo hacia adelante y hacia atrás, y el proyecto empezando en el día 0, ¿cuál es el inicio tardío (late start) de la actividad H?",
+   "o": [
+    "Día 12",
+    "Día 11",
+    "Día 14",
+    "Día 13"
+   ],
+   "e": "Cálculo hacia adelante: F termina en 3 + 4 + 4 = 11, así que el inicio temprano de H es 11; el proyecto termina en el día 19 por A-B-D-G-I. Cálculo hacia atrás: el inicio tardío de I es 19 − 2 = 17, así que la terminación tardía de H es 17 y su inicio tardío es 17 − 5 = 12. H tiene 1 día de holgura total (total float)."
+  },
+  "FCE02": {
+   "q": "Actividades y duraciones (días hábiles): A 3 (inicia el proyecto); B 5 y C 4 (cada una sigue a A); D 6 (sigue a B); E 2 y F 4 (cada una sigue a C); G 3 (sigue a D y a E); H 5 (sigue a F); I 2 (sigue a G y a H; termina el proyecto). ¿Qué secuencia es la ruta crítica (critical path)?",
+   "o": [
+    "A-B-D-G-I",
+    "A-C-F-H-I",
+    "A-C-E-G-I",
+    "A-B-D-G-I y A-C-F-H-I juntas"
+   ],
+   "e": "Duración de cada ruta: A-B-D-G-I = 3 + 5 + 6 + 3 + 2 = 19 días; A-C-F-H-I = 3 + 4 + 4 + 5 + 2 = 18 días; A-C-E-G-I = 3 + 4 + 2 + 3 + 2 = 14 días. La ruta más larga, con cero holgura total, es A-B-D-G-I."
+  },
+  "FCE03": {
+   "q": "Actividades y duraciones (días hábiles): A 3 (inicia el proyecto); B 5 y C 4 (cada una sigue a A); D 6 (sigue a B); E 2 y F 4 (cada una sigue a C); G 3 (sigue a D y a E); H 5 (sigue a F); I 2 (sigue a G y a H; termina el proyecto). La actividad E (holgura total de 5 días, total float) se retrasa 7 días. Todas las demás actividades avanzan según lo planeado. ¿Cuál es la nueva duración del proyecto?",
+   "o": [
+    "21 días",
+    "19 días",
+    "26 días",
+    "24 días"
+   ],
+   "e": "La duración original es de 19 días (A-B-D-G-I). E tiene 5 días de holgura total, así que un retraso de 7 días consume la holgura y atrasa la terminación 2 días: 19 + 2 = 21 días. Comprobación: la ruta A-C-E-G-I pasa a 3 + 4 + 9 + 3 + 2 = 21 días."
+  },
+  "FCE04": {
+   "q": "En un proyecto comercial en Florida, el superintendente publica cada semana un programa que muestra, día por día, el trabajo, las cuadrillas, las entregas y las inspecciones planeadas para las próximas 3 semanas, tomado del programa CPM maestro. ¿Qué es este documento?",
+   "o": [
+    "Un programa de corto plazo (look-ahead schedule)",
+    "Un programa de línea base (baseline schedule)",
+    "Una tabla de valores (schedule of values)",
+    "Un programa de recuperación (recovery schedule)"
+   ],
+   "e": "Un programa de corto plazo (de intervalo corto) divide la parte cercana del programa maestro en tareas diarias detalladas, por lo general de 2 a 4 semanas hacia adelante, y se actualiza cada semana. La línea base es el plan original aprobado, la tabla de valores divide el monto del contrato para la facturación, y un programa de recuperación es un plan revisado para recuperar el tiempo perdido."
+  },
+  "FCE05": {
+   "q": "En un proyecto comercial en Florida, el contratista ha enviado 40 solicitudes de información (RFI) al arquitecto. ¿Qué documento es el mejor para llevar el control de la fecha de envío, la fecha límite de respuesta, la respuesta y cualquier impacto en costo o plazo de cada RFI?",
+   "o": [
+    "Un registro de RFI (RFI log)",
+    "La bitácora diaria (daily log)",
+    "El registro de entregas (submittal register)",
+    "La tabla de valores (schedule of values)"
+   ],
+   "e": "La práctica común es llevar un registro de RFI que anote cada RFI con su número, fecha de envío, fecha límite de respuesta, fecha de respuesta y cualquier efecto en costo o plazo. Muestra qué preguntas siguen abiertas y respalda futuras órdenes de cambio o reclamos por retraso. El registro de entregas controla los planos de taller (shop drawings) y los datos de productos, y la tabla de valores divide el monto del contrato para la facturación."
+  },
+  "FCE06": {
+   "q": "Un contratista de Florida necesita el tablero de distribución eléctrica (switchgear) en la obra a más tardar el lunes 2 de agosto de 2027. La revisión de la entrega por el ingeniero toma 14 días calendario, y la fabricación más el envío toman 10 semanas después de la aprobación. Suponiendo aprobación en la primera entrega y sin holgura (float), ¿cuál es la última fecha para entregar los planos de taller (shop drawings)?",
+   "o": [
+    "Lunes 10 de mayo de 2027",
+    "Lunes 24 de mayo de 2027",
+    "Lunes 17 de mayo de 2027",
+    "Lunes 26 de abril de 2027"
+   ],
+   "e": "Se calcula hacia atrás desde la fecha en que se necesita: 10 semanas = 70 días más 14 días de revisión = 84 días calendario. El 2 de agosto de 2027 menos 84 días es el lunes 10 de mayo de 2027. Un registro de entregas (submittal log) controla estas fechas para que los artículos de entrega larga (long-lead) se entreguen a tiempo."
+  },
+  "FCE07": {
+   "q": "Un superintendente de Florida descubre que la anotación del martes pasado en la bitácora diaria (daily log) muestra un número equivocado de trabajadores del subcontratista de drywall. ¿Cuál es la mejor práctica para la bitácora?",
+   "o": [
+    "Agregar una anotación de corrección con fecha y dejar legible la anotación original",
+    "Reescribir la página del martes pasado para que la bitácora se vea limpia y completa",
+    "Borrar la anotación para que no quede ningún número equivocado en el registro",
+    "Dejarla como está, porque las bitácoras diarias nunca se pueden corregir después"
+   ],
+   "e": "La práctica común es mantener las bitácoras diarias como registros hechos en el momento. Un error se corrige con una anotación nueva, con fecha e iniciales, que señale el error, mientras la original sigue legible. Reescribir o borrar anotaciones hace que toda la bitácora parezca poco confiable si después se usa como prueba en una disputa por retraso o por pago."
+  },
+  "FCE08": {
+   "q": "Un contratista de Florida hace cada lunes una charla de seguridad (toolbox talk) de 10 minutos sobre los peligros del trabajo de la semana. ¿Qué regla de OSHA para la construcción ayudan a cumplir estas reuniones?",
+   "o": [
+    "Capacitar a cada trabajador para reconocer y evitar condiciones inseguras",
+    "Publicar el resumen OSHA 300A del 1 de febrero al 30 de abril",
+    "Tener en la obra un programa escrito de comunicación de peligros",
+    "Hacer que una persona competente inspeccione las excavaciones cada día"
+   ],
+   "e": "29 CFR 1926.21(b)(2) exige que el empleador instruya a cada empleado para reconocer y evitar condiciones inseguras y sobre las reglas que aplican a su ambiente de trabajo. Las charlas de seguridad (toolbox talks) regulares son una forma común de dar esa capacitación y dejar constancia de ella."
+  },
+  "FCE09": {
+   "q": "Un contratista de Florida va a colar una losa de 80 ft de largo, 50 ft de ancho y 5 in de espesor, y agrega 5% por desperdicio. Cada camión de concreto premezclado lleva 10 yardas cúbicas. ¿Cuántas cargas de camión hay que programar?",
+   "o": [
+    "7",
+    "6",
+    "8",
+    "5"
+   ],
+   "e": "Volumen = 80 × 50 × (5 ÷ 12) = 1,666.7 cu ft ÷ 27 = 61.7 cu yd. Con 5% de desperdicio: 61.7 × 1.05 = 64.8 cu yd. 64.8 ÷ 10 = 6.48, así que se necesitan 7 cargas de camión."
+  }
+ }
+}

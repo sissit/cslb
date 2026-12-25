@@ -1,0 +1,899 @@
+[
+ {
+  "id": "FCA01",
+  "t": 1,
+  "q": "A Florida contractor prepares a conceptual square-foot estimate for a 12,000 sq ft one-story office building. Cost data for this building type show $185 per sq ft at the national average, and the location factor for the project's city is 0.92. What is the estimated construction cost?",
+  "o": [
+   "$2,042,400",
+   "$2,220,000",
+   "$2,397,600",
+   "$1,887,600"
+  ],
+  "e": "Square-foot estimate = area × unit cost × location factor. 12,000 × $185 = $2,220,000; × 0.92 = $2,042,400. A factor below 1.00 lowers the national average, so $2,397,600 (×1.08) goes the wrong way.",
+  "r": "Common practice (square-foot estimating)"
+ },
+ {
+  "id": "FCA02",
+  "t": 1,
+  "q": "A Florida owner built a similar warehouse for $1,600,000 when the construction cost index stood at 180. The index is now 216. Using the index ratio, what is the estimated cost to build the same warehouse today?",
+  "o": [
+   "$1,920,000",
+   "$1,333,333",
+   "$1,866,667",
+   "$1,636,000"
+  ],
+  "e": "Adjust historical cost by the ratio of current index to past index: $1,600,000 × (216 ÷ 180) = $1,600,000 × 1.20 = $1,920,000. Dividing the other way ($1,333,333) would wrongly lower the cost.",
+  "r": "Common practice (cost index adjustment)"
+ },
+ {
+  "id": "FCA03",
+  "t": 1,
+  "q": "A Florida residential contractor will install ceramic floor tile in a 1,250 sq ft area. The estimator adds 10% for cutting and waste, and the tile comes in boxes that cover 15 sq ft each. How many full boxes should be ordered?",
+  "o": [
+   "92 boxes",
+   "84 boxes",
+   "91 boxes",
+   "100 boxes"
+  ],
+  "e": "Order quantity = 1,250 × 1.10 = 1,375 sq ft. 1,375 ÷ 15 = 91.67, so round up to 92 boxes, because partial boxes cannot be bought. 84 boxes ignores waste; 91 rounds down and leaves a shortage.",
+  "r": "Common practice (quantity takeoff with waste)"
+ },
+ {
+  "id": "FCA04",
+  "t": 1,
+  "q": "A Florida contractor pays a carpenter a base wage of $30.00 per hour. Payroll taxes add 10% of wages, workers' compensation insurance adds 12% of wages, and health and other benefits cost $4.50 per hour. What burdened hourly labor rate should the estimator use?",
+  "o": [
+   "$41.10",
+   "$36.60",
+   "$42.09",
+   "$34.50"
+  ],
+  "e": "Percentage burdens apply to wages: $30.00 × (1 + 0.10 + 0.12) = $36.60. Add the flat benefit cost: $36.60 + $4.50 = $41.10. $42.09 wrongly applies the 22% to the benefits as well.",
+  "r": "Common practice (labor burden)"
+ },
+ {
+  "id": "FCA05",
+  "t": 1,
+  "q": "A Florida county takes sealed bids with a base bid and Deduct Alternate 1, and it decides to accept the alternate. Bidder A: base $1,180,000, alternate −$25,000, but no bid security was submitted as the bid documents required. Bidder B: base $1,205,000, alternate −$40,000. Bidder C: base $1,190,000, alternate −$18,000. Award is on price. Which bidder should get the award, and at what contract amount?",
+  "o": [
+   "Bidder B, at $1,165,000",
+   "Bidder A, at $1,155,000",
+   "Bidder C, at $1,172,000",
+   "Bidder C, at $1,190,000"
+  ],
+  "e": "Under s. 255.20(1)(d)1, a price-based award goes to the lowest qualified and responsive bidder, and a nonresponsive low bid may be rejected. Bidder A left out required bid security, so it is nonresponsive. With the deduct taken: B = $1,205,000 − $40,000 = $1,165,000; C = $1,190,000 − $18,000 = $1,172,000. B is lowest.",
+  "r": "Fla. Stat. 255.20(1)(d)1; Common practice (bid evaluation with alternates)"
+ },
+ {
+  "id": "FCA06",
+  "t": 1,
+  "q": "A Florida school board uses chapter 120 procedures for bid protests on a school construction project and requires a protest bond under s. 255.0516. The project exceeds $500,000, and the lowest accepted bid is $900,000. What bond amount may the board require from a protesting bidder?",
+  "o": [
+   "$25,000",
+   "$18,000",
+   "$45,000",
+   "$43,000"
+  ],
+  "e": "For projects over $500,000 the bond is the greater of $25,000 or 2% of the lowest accepted bid. 2% × $900,000 = $18,000, which is less than $25,000, so the bond is $25,000. The 5% rate ($45,000) applies only to smaller projects.",
+  "r": "Fla. Stat. 255.0516"
+ },
+ {
+  "id": "FCA07",
+  "t": 1,
+  "q": "A Florida commercial contract requires substantial completion by Friday, October 15, 2027, and sets liquidated damages of $1,250 per calendar day. The architect certifies substantial completion on Friday, November 12, 2027. No time extensions were granted. How much may the owner assess in liquidated damages?",
+  "o": [
+   "$35,000",
+   "$25,000",
+   "$36,250",
+   "$33,750"
+  ],
+  "e": "Count calendar days after the required date: October 16–31 is 16 days and November 1–12 is 12 days, for 28 days. 28 × $1,250 = $35,000. Counting only business days (20) gives $25,000, and counting the October 15 due date as a late day gives $36,250.",
+  "r": "Common practice (liquidated damages)"
+ },
+ {
+  "id": "FCA08",
+  "t": 1,
+  "q": "A Florida city opens unit-price bids with estimated quantities of 10,000 cy of common excavation and 500 cy of rock excavation. Bidder Y bids $4.50/cy and $150/cy; Bidder X bids $7.50/cy and $100/cy. The city awards to the low total, but the measured quantities turn out to be 10,000 cy of common and 1,400 cy of rock. How much more does the city pay the winner than it would have paid the other bidder for the same work?",
+  "o": [
+   "$40,000",
+   "$5,000",
+   "$45,000",
+   "$35,000"
+  ],
+  "e": "On bid quantities Y = $45,000 + $75,000 = $120,000 and X = $75,000 + $50,000 = $125,000, so Y wins. On actual quantities Y = $45,000 + $210,000 = $255,000 and X = $75,000 + $140,000 = $215,000. The city pays $40,000 more, showing the risk of an unbalanced bid with a high price on an item whose quantity grows.",
+  "r": "Common practice (unbalanced unit-price bids)"
+ },
+ {
+  "id": "FCA09",
+  "t": 1,
+  "q": "A Florida general contractor estimates time-related general conditions for a 14-month project: superintendent $11,000 per month, field office trailer $650 per month, and temporary utilities $400 per month. It also carries a one-time mobilization cost of $8,500. What is the total general conditions estimate?",
+  "o": [
+   "$177,200",
+   "$168,700",
+   "$171,600",
+   "$189,250"
+  ],
+  "e": "Monthly costs = $11,000 + $650 + $400 = $12,050. × 14 months = $168,700. Add the one-time mobilization: $168,700 + $8,500 = $177,200. $189,250 uses 15 months.",
+  "r": "Common practice (general conditions estimating)"
+ },
+ {
+  "id": "FCA10",
+  "t": 1,
+  "q": "A Florida builder prices a new house with a square-foot method: 2,400 sq ft of living area at $165 per sq ft, a 480 sq ft attached garage at 50% of the living-area rate, and a 200 sq ft covered porch at 30% of the living-area rate. What is the estimate?",
+  "o": [
+   "$445,500",
+   "$435,600",
+   "$508,200",
+   "$452,100"
+  ],
+  "e": "Living area: 2,400 × $165 = $396,000. Garage: 480 × $82.50 = $39,600. Porch: 200 × $49.50 = $9,900. Total = $445,500. Pricing every area at the full rate gives $508,200.",
+  "r": "Common practice (residential square-foot estimating)"
+ },
+ {
+  "id": "FCA11",
+  "t": 1,
+  "q": "A Florida painting estimate covers 3,600 sq ft of gross wall area with 400 sq ft of door and window openings. Two coats are specified, and the paint covers 350 sq ft per gallon per coat. How many whole gallons should be bought?",
+  "o": [
+   "19 gallons",
+   "21 gallons",
+   "10 gallons",
+   "18 gallons"
+  ],
+  "e": "Net area = 3,600 − 400 = 3,200 sq ft. Two coats = 6,400 sq ft. 6,400 ÷ 350 = 18.3, so buy 19 gallons. Skipping the opening deduction gives 21; one coat gives 10; rounding down to 18 leaves a shortage.",
+  "r": "Common practice (quantity takeoff)"
+ },
+ {
+  "id": "FCA12",
+  "t": 1,
+  "q": "A Florida contractor bids an 18-month project that starts right after award. Materials priced today total $1,400,000 and will be bought evenly over the job. Prices are expected to rise 0.5% per month (simple, not compounded), and the estimator escalates materials to the midpoint of construction. How much escalation should be added?",
+  "o": [
+   "$63,000",
+   "$126,000",
+   "$84,000",
+   "$7,000"
+  ],
+  "e": "The midpoint of an 18-month job is month 9. 9 × 0.5% = 4.5%. 4.5% × $1,400,000 = $63,000. Escalating to the end of the job (9%) would give $126,000 and overstate the cost for evenly bought materials.",
+  "r": "Common practice (cost escalation in bids)"
+ },
+ {
+  "id": "FCA13",
+  "t": 1,
+  "q": "A Florida county advertises a building project estimated at $750,000. Bid opening is Thursday, June 17, 2027, and a prebid conference is set for Tuesday, June 1, 2027. Under s. 255.0525, what is the latest date the notice may appear in a newspaper of general circulation in the county?",
+  "o": [
+   "Tuesday, May 18, 2027",
+   "Thursday, May 27, 2027",
+   "Thursday, May 6, 2027",
+   "Wednesday, May 19, 2027"
+  ],
+  "e": "For a local project over $500,000 the notice must run at least 30 days before bid opening and at least 5 days before any prebid conference. June 17 minus 30 calendar days is Tuesday, May 18; the 5-day prebid limit (May 27) is later, so May 18 controls. May 27 would meet only the 21-day rule for projects over $200,000.",
+  "r": "Fla. Stat. 255.0525(2)"
+ },
+ {
+  "id": "FCA14",
+  "t": 1,
+  "q": "A Florida city receives sealed bids for a public building renovation. Under s. 255.0518, how must the bids be handled at opening?",
+  "o": [
+   "Open them at a public meeting and announce each bidder's name and price",
+   "Open them privately and post only the low bid within 10 days",
+   "Open them at a public meeting but keep prices confidential until award",
+   "Let staff open them and release prices only after the contract is signed"
+  ],
+  "e": "Section 255.0518 requires sealed bids for public construction or repair to be opened at a public meeting that complies with s. 286.011. Each bidder's name and price is announced there and must be made available on request.",
+  "r": "Fla. Stat. 255.0518(1)-(3)"
+ },
+ {
+  "id": "FCA15",
+  "t": 1,
+  "q": "A general contractor is low bidder on a Florida state building project bid under chapter 255, and its bid listed its electrical subcontractor. After the lists were made public at bid opening, the contractor finds a cheaper electrician. When may it replace the listed subcontractor?",
+  "o": [
+   "Only for good cause shown",
+   "Any time before the contract is signed",
+   "Any time, if the replacement holds a valid license",
+   "Only within 10 days after bid opening"
+  ],
+  "e": "Section 255.0515 bars a contractor on a state contract bid under chapter 255 or 1013 from removing or replacing a listed subcontractor after the lists are public at bid opening, unless good cause is shown. A lower price alone is not listed as a reason; this protects bidders from bid shopping.",
+  "r": "Fla. Stat. 255.0515"
+ },
+ {
+  "id": "FCA16",
+  "t": 1,
+  "q": "A Florida county selects an architect under the Consultants' Competitive Negotiation Act for a building whose basic construction cost is estimated at $4,000,000. After ranking the firms, with whom must the county negotiate the fee first?",
+  "o": [
+   "The firm ranked most qualified",
+   "The firm offering the lowest fee",
+   "All ranked firms at the same time",
+   "The firm with the most prior county work"
+  ],
+  "e": "Under s. 287.055(4), the agency ranks at least three firms in order of preference. Under s. 287.055(5), it negotiates first with the most qualified firm; if no fair price is agreed, it formally ends those talks and moves to the second, then the third firm.",
+  "r": "Fla. Stat. 287.055(4)(b), (5)(a)-(c)"
+ },
+ {
+  "id": "FCA17",
+  "t": 1,
+  "q": "Two Florida contracting corporations, each properly qualified by a certified general contractor, form a joint venture to bid a large commercial project in the joint venture's name. What does chapter 489 require before the joint venture contracts?",
+  "o": [
+   "It must qualify as a separate business organization",
+   "Nothing more, because each member is already qualified",
+   "Only a fictitious-name filing for the joint venture",
+   "Only a written agreement naming one member as the lead"
+  ],
+  "e": "Section 489.119(2)(e) treats a joint venture, even one made up of qualified business organizations, as a separate business organization. It must itself be qualified under board rules before it contracts in its own name.",
+  "r": "Fla. Stat. 489.119(2)(e)"
+ },
+ {
+  "id": "FCA18",
+  "t": 1,
+  "q": "A Florida county is deciding whether to build a public works project with its own employees. Its direct estimate is $180,000 for employee pay and benefits, $60,000 for equipment, $140,000 for materials and $10,000 for insurance. Under s. 255.20, what total estimated cost must the county use?",
+  "o": [
+   "$468,000",
+   "$390,000",
+   "$429,000",
+   "$426,000"
+  ],
+  "e": "Section 255.20(1) defines cost to include employee compensation and benefits, equipment, insurance, direct materials and other direct costs, plus a 20% factor for management, overhead and other indirect costs. $390,000 × 1.20 = $468,000. Applying 20% only to labor gives $426,000.",
+  "r": "Fla. Stat. 255.20(1)"
+ },
+ {
+  "id": "FCB01",
+  "t": 2,
+  "q": "A Florida contractor receives a $250,000 progress payment from the owner of a commercial project. It knowingly and intentionally uses the money on another job and leaves $45,000 then due to its subcontractors unpaid, with no dispute over the amounts. Under Florida's misapplication-of-construction-funds statute, what grade of crime is this?",
+  "o": [
+   "A second-degree felony",
+   "A first-degree felony",
+   "A third-degree felony",
+   "A first-degree misdemeanor"
+  ],
+  "e": "Fla. Stat. 713.345(1)(b) grades misapplication by the total amount misapplied. $45,000 is in the band of $1,000 up to under $100,000, which is a second-degree felony. $100,000 or more would be first degree; under $1,000 would be third degree.",
+  "r": "Fla. Stat. 713.345(1)(a)-(b)"
+ },
+ {
+  "id": "FCB02",
+  "t": 2,
+  "q": "In a Florida prosecution for misapplication of construction funds, a valid lien has been recorded and the contractor that ordered the work received enough money to pay the lienor. After how many days without paying may intent to defraud be inferred?",
+  "o": [
+   "45 days or more",
+   "30 days or more",
+   "60 days or more",
+   "90 days or more"
+  ],
+  "e": "Fla. Stat. 713.345(1)(c) allows a permissive inference of intent when a valid lien is recorded, the person who ordered the work was paid enough, and 45 days or more pass without payment. Money properly withheld under (1)(a) does not count.",
+  "r": "Fla. Stat. 713.345(1)(c)"
+ },
+ {
+  "id": "FCB03",
+  "t": 2,
+  "q": "A Florida subcontractor records a claim of lien for $60,000 against a private office building. The court finds the subcontractor willfully exaggerated the claim and was actually owed $35,000, and the owner wins the case. What is the most the owner may recover from the subcontractor as punitive damages under the lien law?",
+  "o": [
+   "$25,000",
+   "$35,000",
+   "$60,000",
+   "$12,500"
+  ],
+  "e": "Under Fla. Stat. 713.31(2), a willfully exaggerated lien is fraudulent and unenforceable. A lienor who loses is liable for punitive damages up to the difference between the amount claimed and the amount actually due: $60,000 − $35,000 = $25,000. Costs, attorney fees, bond premium and interest are also recoverable.",
+  "r": "Fla. Stat. 713.31(2)(a), (2)(c)"
+ },
+ {
+  "id": "FCB04",
+  "t": 2,
+  "q": "A Florida owner files a complaint against a lienor, and the clerk issues a summons under the lien-law discharge statute ordering the lienor to show cause why its claim of lien should not be cancelled. Within how many days after service must the lienor show cause (or start its enforcement suit)?",
+  "o": [
+   "20 days",
+   "10 days",
+   "30 days",
+   "60 days"
+  ],
+  "e": "Fla. Stat. 713.21(4) lets any interested party force the issue: the summons orders the lienor to show cause within 20 days after service. If the lienor neither shows cause nor sues to enforce by the return date, the court orders the lien cancelled. Do not confuse this with the 60-day notice of contest in s. 713.22(2).",
+  "r": "Fla. Stat. 713.21(4)"
+ },
+ {
+  "id": "FCB05",
+  "t": 2,
+  "q": "A Florida owner wants to transfer a $40,000 claim of lien from the property to a cash deposit with the clerk. Assume the legal interest rate is 9% per year, simple interest. Under the lien-transfer statute, what is the minimum deposit?",
+  "o": [
+   "$60,800",
+   "$55,800",
+   "$50,800",
+   "$63,500"
+  ],
+  "e": "Fla. Stat. 713.24(1) requires the lien amount, plus 3 years' interest at the legal rate, plus the greater of $5,000 or 25% of the amount claimed. Interest = $40,000 × 9% × 3 = $10,800; 25% of $40,000 = $10,000, which is more than $5,000. Total = $40,000 + $10,800 + $10,000 = $60,800.",
+  "r": "Fla. Stat. 713.24(1)"
+ },
+ {
+  "id": "FCB06",
+  "t": 2,
+  "q": "A Florida construction lender decides, before it has disbursed all available loan funds, that it will make no further advances on a project. Within what time must it serve written notice of that decision on the contractor?",
+  "o": [
+   "Within 5 business days after the decision",
+   "Within 5 calendar days after the decision",
+   "Within 10 business days after the decision",
+   "Within 30 calendar days after the decision"
+  ],
+  "e": "Fla. Stat. 713.3471(2)(a) requires the lender to serve written notice on the contractor, and on any lienor that gave the lender notice, within 5 business days after deciding to stop advances. Timely notice protects the lender from liability to the contractor for that decision when the loan documents allow it.",
+  "r": "Fla. Stat. 713.3471(2)(a)"
+ },
+ {
+  "id": "FCB07",
+  "t": 2,
+  "q": "A Florida construction lender stops funding a loan but never serves the required notice on the contractor. During the period before notice is finally served, the contractor installs materials and direct labor with an actual value of $80,000. The parties made no other written valuation agreement. How much is the lender liable to the contractor for that period?",
+  "o": [
+   "$92,000",
+   "$80,000",
+   "$88,000",
+   "$100,000"
+  ],
+  "e": "Under Fla. Stat. 713.3471(2)(b), a lender that fails to give notice owes the actual value of materials and direct labor plus 15% for overhead, profit and other costs. $80,000 × 1.15 = $92,000. Liability is capped at the funds still undisbursed when notice was due (s. 713.3471(2)(c)).",
+  "r": "Fla. Stat. 713.3471(2)(b)-(c)"
+ },
+ {
+  "id": "FCB08",
+  "t": 2,
+  "q": "A $4,500,000 Florida construction loan for a commercial office building has $3,000,000 of loan proceeds designated for construction costs. The owner wants to use some of those designated funds for other purposes. Above what total amount of such disbursements must the owner first serve written notice on the contractor and noticed lienors?",
+  "o": [
+   "$100,000",
+   "$150,000",
+   "$50,000",
+   "$225,000"
+  ],
+  "e": "Fla. Stat. 713.3471(3)(e) requires the notice only when the diverted disbursements exceed the lesser of 5% of the designated proceeds or $100,000. 5% × $3,000,000 = $150,000, so the lesser figure is $100,000. The rule applies here because the loan is over $1 million and the project is not a residential job of 4 units or less (s. 713.3471(3)(c)-(d)).",
+  "r": "Fla. Stat. 713.3471(3)(c)-(e)"
+ },
+ {
+  "id": "FCB09",
+  "t": 2,
+  "q": "A Florida lender is about to pay residential construction loan money directly to the homeowner, a natural person who is not a licensed contractor. Under the lender-responsibility statute, what must the lender first give the borrower?",
+  "o": [
+   "A bold-type warning to get lien releases each time the contractor is paid",
+   "A copy of the recorded notice of commencement and the issued building permit",
+   "A sworn list of every subcontractor and supplier on the job",
+   "A written statement that the loan is covered by a payment bond"
+  ],
+  "e": "Fla. Stat. 713.3471(1) requires a written warning, in bold type larger than any other on the page, before such a disbursement. It tells the borrower to obtain lien releases from every lienor that served a notice to owner each time the contractor is paid. The rule does not apply if the owner is a Chapter 489 licensee or a developer selling parcels.",
+  "r": "Fla. Stat. 713.3471(1)"
+ },
+ {
+  "id": "FCB10",
+  "t": 2,
+  "q": "After paying all lienors in full, a Florida owner records a notice of termination of its notice of commencement on Tuesday, May 4, 2027, having first served every lienor entitled to a copy. What is the earliest termination date the notice may state?",
+  "o": [
+   "Thursday, June 3, 2027",
+   "Tuesday, May 18, 2027",
+   "Friday, June 18, 2027",
+   "Monday, August 2, 2027"
+  ],
+  "e": "Fla. Stat. 713.132(1)(c) requires a termination date at least 30 days after the notice of termination is recorded. May 4, 2027 + 30 days = Thursday, June 3, 2027. The notice must also be accompanied by the contractor's final payment affidavit (s. 713.132(2)).",
+  "r": "Fla. Stat. 713.132(1)(c), (2), (5)"
+ },
+ {
+  "id": "FCB11",
+  "t": 2,
+  "q": "A Florida general contractor's subcontract form says the subcontractor waives all lien rights on the project when it signs the subcontract, before any work is done. How does the Florida lien law treat this clause?",
+  "o": [
+   "It is unenforceable because lien rights cannot be waived in advance",
+   "It is valid if the subcontract is signed before a notice to owner",
+   "It is valid if the subcontract is signed before any notice to owner is served",
+   "It is valid if the waiver follows the statutory waiver form"
+  ],
+  "e": "Fla. Stat. 713.20(2) says a lien right may not be waived in advance, and an advance waiver is unenforceable. A lienor may waive only for labor, services or materials already furnished, for example with a progress-payment waiver.",
+  "r": "Fla. Stat. 713.20(2)"
+ },
+ {
+  "id": "FCB12",
+  "t": 2,
+  "q": "A Florida tile subcontractor finishes its contract work on a private home on Monday, March 1, 2027. The owner then gets a certificate of occupancy. On Monday, April 12, 2027, the subcontractor returns only to fix cracked tiles it had installed. Under the lien law, which date is its final furnishing?",
+  "o": [
+   "Monday, March 1, 2027",
+   "Monday, April 12, 2027",
+   "The date the certificate of occupancy was issued",
+   "The date the owner makes final payment"
+  ],
+  "e": "Fla. Stat. 713.01(12) defines final furnishing as the last date the lienor furnishes labor, services or materials. It is not measured by a certificate of occupancy, and it excludes correcting defects in the lienor's own earlier work. So the April return trip does not extend lien deadlines; March 1, 2027 controls.",
+  "r": "Fla. Stat. 713.01(12)"
+ },
+ {
+  "id": "FCB13",
+  "t": 2,
+  "q": "A Florida homeowner wins a final civil judgment against a licensed residential contractor for a violation covered by the Homeowners' Construction Recovery Fund, and the case concludes. Within what time must the homeowner file the claim with the fund?",
+  "o": [
+   "Within 1 year after the action concludes",
+   "Within 2 years after the action concludes",
+   "Within 90 days after the action concludes",
+   "Within 4 years after the contract was signed"
+  ],
+  "e": "Fla. Stat. 489.141(1)(f) requires the fund claim to be filed within 1 year after the civil, criminal or administrative action or arbitration award ends. The claimant must also first exhaust any bond or insurance and show a diligent but failed attempt to collect.",
+  "r": "Fla. Stat. 489.141(1)(e)-(f)"
+ },
+ {
+  "id": "FCB14",
+  "t": 2,
+  "q": "Which of these Florida claimants is barred from recovering from the Homeowners' Construction Recovery Fund, even with a qualifying final judgment against a licensed contractor?",
+  "o": [
+   "A homeowner with a separate business deal with the licensee",
+   "A homeowner whose contract was signed in March 2025",
+   "A homeowner whose judgment was based on a s. 713.35 violation",
+   "A homeowner who first exhausted the contractor's bond"
+  ],
+  "e": "Fla. Stat. 489.141(2) lists people who cannot recover, including a claimant with a business relationship with the licensee apart from the contract at issue, the licensee's spouse, and anyone whose contractor was unlicensed when the contract was signed. A s. 713.35 lien-law violation is one of the bases the fund covers, and exhausting bonds first is required, not disqualifying.",
+  "r": "Fla. Stat. 489.141(1)-(2)"
+ },
+ {
+  "id": "FCC01",
+  "t": 2,
+  "q": "A Florida homeowner (not an association) finds a construction defect in a new single-family home built under a contract. On Monday, March 1, 2027, the homeowner serves a Chapter 558 notice of claim on the contractor. Considering only the minimum pre-suit notice period in s. 558.004(1)(a) and counting calendar days, what is the earliest date the homeowner may file a lawsuit over the defect?",
+  "o": [
+   "Friday, April 30, 2027",
+   "Wednesday, March 31, 2027",
+   "Thursday, April 15, 2027",
+   "Tuesday, June 29, 2027"
+  ],
+  "e": "Under Fla. Stat. 558.004(1)(a), the notice must be served at least 60 days before suit is filed. March 1, 2027 + 60 days = Friday, April 30, 2027. The 120-day period applies only to an association representing more than 20 parcels.",
+  "r": "Fla. Stat. 558.004(1)(a)"
+ },
+ {
+  "id": "FCC02",
+  "t": 2,
+  "q": "A Florida contractor is served with a Chapter 558 notice of construction-defect claim by the owner of a single-family home. Within how many days after service must the contractor serve its written response (for example, an offer to repair, an offer of money, or a statement disputing the claim)?",
+  "o": [
+   "45 days",
+   "30 days",
+   "15 days",
+   "75 days"
+  ],
+  "e": "Fla. Stat. 558.004(5) gives the party served 45 days to serve a written response (75 days for an association of more than 20 parcels). The 30-day period is for inspection under 558.004(2), and 15 days is the response time for a subcontractor who was served a copy.",
+  "r": "Fla. Stat. 558.004(5); 558.004(2); 558.004(4)"
+ },
+ {
+  "id": "FCC03",
+  "t": 2,
+  "q": "A Florida contractor is drafting a written contract with a property owner for a new commercial building in 2027. Under Chapter 558, what statement must the contract contain?",
+  "o": [
+   "A notice that defect claims are subject to Chapter 558 notice and cure",
+   "A notice of the owner's rights under the Florida Homeowners' Construction Recovery Fund",
+   "A statement that all construction-defect claims must go to binding arbitration",
+   "A notice that the owner must sue within 4 years after the certificate of occupancy"
+  ],
+  "e": "Fla. Stat. 558.005(6) requires owner–contractor improvement contracts made after October 1, 2009 to include a capitalized statement, substantially similar to the statutory wording, that defect claims are subject to the notice and cure provisions of Chapter 558. The other options are not required by Chapter 558.",
+  "r": "Fla. Stat. 558.005(6)"
+ },
+ {
+  "id": "FCC04",
+  "t": 2,
+  "q": "In Florida, the building department issued a temporary certificate of occupancy for a new office building on August 12, 2027, and the final certificate of occupancy on November 15, 2027. The owner later sues the contractor over a construction defect that was obvious (not latent). Under the statute of limitations for construction claims, how is the filing deadline measured?",
+  "o": [
+   "4 years from August 12, 2027",
+   "4 years from November 15, 2027",
+   "7 years from August 12, 2027",
+   "5 years from November 15, 2027"
+  ],
+  "e": "Fla. Stat. 95.11(3)(b) gives 4 years, running from the earliest of the temporary CO, CO, certificate of completion or abandonment. The temporary CO (August 12, 2027) came first. Seven years is the outer repose limit, and 5 years is the general written-contract period in 95.11(2)(b).",
+  "r": "Fla. Stat. 95.11(3)(b); 95.11(2)(b)"
+ },
+ {
+  "id": "FCC05",
+  "t": 2,
+  "q": "In Florida, a hidden (latent) defect in a building's structure is first discovered 8 years after the building department issued the certificate of occupancy, which was the earliest certificate issued. Can the owner still sue the contractor for the defect under the construction statute of limitations?",
+  "o": [
+   "No; it must be started within 7 years of the certificate",
+   "Yes; for latent defects the 4 years run from discovery with no outer limit",
+   "Yes; the owner has 10 years from the certificate for latent defects",
+   "Yes; the owner has 5 years from discovery because the contract was written"
+  ],
+  "e": "Under Fla. Stat. 95.11(3)(b), a latent-defect claim runs from discovery, but every such action must be commenced within 7 years of the earliest of the TCO, CO, certificate of completion or abandonment. A defect found after 8 years is past this repose period.",
+  "r": "Fla. Stat. 95.11(3)(b)"
+ },
+ {
+  "id": "FCC06",
+  "t": 2,
+  "q": "In 2027, a Florida county awards a $175,000 contract to renovate a county office building. Under the public-works bond law, s. 255.05, which statement is correct?",
+  "o": [
+   "The county may, at its discretion, waive the bond for this contract",
+   "The contract must have a bond because only state contracts of $100,000 or less are exempt",
+   "No bond is allowed because public contracts under $250,000 are always exempt",
+   "A bond is needed only if the contractor asks for progress payments"
+  ],
+  "e": "Fla. Stat. 255.05(1) requires a recorded payment and performance bond on public work. Under 255.05(1)(d), a county, city or other political subdivision may, in its discretion, exempt contracts of $200,000 or less. The $100,000 figure is the automatic exemption for state contracts.",
+  "r": "Fla. Stat. 255.05(1), (1)(d)"
+ },
+ {
+  "id": "FCC07",
+  "t": 2,
+  "q": "A Florida supplier has a contract only with a subcontractor on a county public building; the contractor's payment bond was recorded before work began. The supplier first delivers materials on Tuesday, April 6, 2027. Under s. 255.05, counting calendar days, what is the last day it may serve its notice to the contractor to protect its bond rights?",
+  "o": [
+   "Friday, May 21, 2027",
+   "Thursday, May 6, 2027",
+   "Saturday, June 5, 2027",
+   "Monday, July 5, 2027"
+  ],
+  "e": "Fla. Stat. 255.05(2)(a)2. requires a claimant not in privity with the contractor to serve notice before beginning, or no later than 45 days after beginning, to furnish. April 6, 2027 + 45 days = Friday, May 21, 2027. The 90-day period applies to the later notice of nonpayment, counted from final furnishing.",
+  "r": "Fla. Stat. 255.05(2)(a)2."
+ },
+ {
+  "id": "FCC08",
+  "t": 2,
+  "q": "A Florida city construction project reaches substantial completion, and the punch list is created. The unpaid contract balance, including all retainage, is $300,000. The estimated cost to complete the punch-list items is $12,000. Under the Local Government Prompt Payment Act, how much must the city pay within 20 business days after the punch list is created?",
+  "o": [
+   "$282,000",
+   "$288,000",
+   "$270,000",
+   "$300,000"
+  ],
+  "e": "Fla. Stat. 218.735(7)(e) requires payment of the remaining balance, including retainage, less 150% of the estimated cost to complete the punch list. 150% × $12,000 = $18,000, and $300,000 − $18,000 = $282,000. The rest is paid when the items are done.",
+  "r": "Fla. Stat. 218.735(7)(e)"
+ },
+ {
+  "id": "FCC09",
+  "t": 2,
+  "q": "A Florida contractor on a county construction project receives a progress payment from the county. Under the Local Government Prompt Payment Act, within what time must the contractor pay its subcontractors and suppliers their earned share?",
+  "o": [
+   "Within 10 days after receiving payment",
+   "Within 7 days after receiving payment",
+   "Within 20 business days after receiving payment",
+   "Within 30 days after receiving payment"
+  ],
+  "e": "Fla. Stat. 218.735(6) requires the contractor to pay its subcontractors and suppliers within 10 days after it receives payment. Each subcontractor then has 7 days to pay its own subs and suppliers. Twenty business days is a local-government payment period, not the contractor's.",
+  "r": "Fla. Stat. 218.735(6)"
+ },
+ {
+  "id": "FCC10",
+  "t": 2,
+  "q": "On a private Florida commercial project, the contract allows the owner to hold retainage until substantial completion. The architect certifies that the project is substantially complete and a written punch list is issued. Under the Construction Contract Prompt Payment Act, within how many days after that certification must the owner pay the contractor the contract balance?",
+  "o": [
+   "14 days",
+   "10 days",
+   "30 days",
+   "45 days"
+  ],
+  "e": "Fla. Stat. 715.12(7)(a) requires the owner to pay the contract balance within 14 days after the architect or engineer certifies substantial completion, a certificate of occupancy issues, or the owner or tenant takes possession, subject to a written punch list. If the contract sets no punch-list period, the default is 15 days.",
+  "r": "Fla. Stat. 715.12(7)(a)"
+ },
+ {
+  "id": "FCC11",
+  "t": 2,
+  "q": "A private Florida owner's construction contract requires the general contractor to indemnify the owner, including for claims caused in part by the owner's own negligence. Under s. 725.06, what must the indemnity clause contain to be enforceable, assuming the parties have not agreed to a different amount?",
+  "o": [
+   "A monetary limit of at least $1 million per occurrence, in the bid documents",
+   "A promise to cover the owner's own gross negligence and willful misconduct with no dollar limit",
+   "A limit equal to 10% of the contract sum, written into the change orders",
+   "A cap equal to the contractor's general liability insurance deductible"
+  ],
+  "e": "Fla. Stat. 725.06(1) makes a construction indemnity clause void unless it has a monetary limit with a reasonable commercial relationship to the contract and is part of the specifications or bid documents. For indemnity owed to the owner by a party in privity, the limit is at least $1 million per occurrence unless otherwise agreed. Indemnity cannot reach the owner's own gross negligence or willful misconduct.",
+  "r": "Fla. Stat. 725.06(1)"
+ },
+ {
+  "id": "FCC12",
+  "t": 2,
+  "q": "During construction of a Florida office building, the owner issues a construction change directive for extra drainage work because the owner and contractor have not yet agreed on the price or the time adjustment. What should the contractor normally do while performing that work?",
+  "o": [
+   "Keep detailed daily records of labor, material and equipment costs",
+   "Stop the changed work until a signed change order arrives",
+   "Bill the owner its full proposed price on the next pay application",
+   "Absorb the cost, since no price was agreed before work began"
+  ],
+  "e": "A construction change directive orders the contractor to proceed now, with price and time settled later. The contractor keeps working and tracks the actual labor, material and equipment costs of the changed work, because those records support the later adjustment. Once agreed, the adjustment is recorded in a change order; the contractor should not stop work or bill an unapproved price.",
+  "r": "Common practice (contract administration)"
+ },
+ {
+  "id": "FCC13",
+  "t": 2,
+  "q": "A Florida contractor works under a cost-plus-fixed-fee contract with a guaranteed maximum price (GMP) of $5,000,000, which includes the fee. The fixed fee is $250,000. Savings below the GMP are split 75% to the owner and 25% to the contractor. Final reimbursable cost is $4,500,000. What is the owner's total payment to the contractor?",
+  "o": [
+   "$4,812,500",
+   "$4,750,000",
+   "$5,000,000",
+   "$4,937,500"
+  ],
+  "e": "Cost plus fee = $4,500,000 + $250,000 = $4,750,000, so savings are $5,000,000 − $4,750,000 = $250,000. The contractor's 25% share is $62,500. Total paid = $4,750,000 + $62,500 = $4,812,500.",
+  "r": "Common practice (contract administration)"
+ },
+ {
+  "id": "FCC14",
+  "t": 2,
+  "q": "A Florida contractor has finished all punch-list items on a commercial building and is preparing its final payment application. Which group of closeout items does the owner typically require before releasing final payment?",
+  "o": [
+   "Final lien releases, warranties, O&M manuals, as-builts",
+   "The bid bond, pre-bid addenda and the instructions to bidders",
+   "The notice of commencement, permit application and soil report",
+   "The schedule of values, first pay application and mobilization invoice"
+  ],
+  "e": "Final payment normally follows final completion and the delivery of closeout documents. These usually include final lien releases or affidavits, warranties, operation and maintenance manuals, and record (as-built) drawings. Bid documents and start-up paperwork belong to earlier phases.",
+  "r": "Common practice (contract administration)"
+ },
+ {
+  "id": "FCD01",
+  "t": 3,
+  "q": "A Florida developer is planning four private buildings. Under the Florida Statutes definition, which one is a threshold building?",
+  "o": [
+   "A 4-story office building that is 46 feet tall",
+   "A 3-story apartment building that is 48 feet tall",
+   "A 4,800 sq ft assembly hall with an occupant content of 600",
+   "A 6,000 sq ft assembly hall with an occupant content of 450"
+  ],
+  "e": "Fla. Stat. 553.71(12) makes a building a threshold building if it is over 3 stories or over 50 feet tall. An assembly occupancy also qualifies, but only if it is over 5,000 sq ft and has an occupant content over 500. The 4-story office meets the story test even though it is under 50 feet.",
+  "r": "Fla. Stat. 553.71(12)"
+ },
+ {
+  "id": "FCD02",
+  "t": 3,
+  "q": "A Florida fee owner is building a 7-story condominium, which is a threshold building. Under Florida law, who selects and pays the special inspector, and to whom does the inspector answer?",
+  "o": [
+   "The fee owner selects and pays; the inspector answers to the enforcing agency",
+   "The general contractor selects and pays; the inspector answers to the owner",
+   "The enforcing agency selects; the owner pays; the inspector answers to the architect",
+   "The engineer of record selects and pays; the inspector answers to the contractor"
+  ],
+  "e": "Fla. Stat. 553.79(5)(b) requires the fee owner to select the special inspector and pay all costs of employing one. Even so, the special inspector is responsible to the enforcement agency, not to the owner or the contractor.",
+  "r": "Fla. Stat. 553.79(5)(b)"
+ },
+ {
+  "id": "FCD03",
+  "t": 3,
+  "q": "A Florida owner wants to build a 6-story hotel (a threshold building). Which party may the local enforcing agency issue the building permit to?",
+  "o": [
+   "A licensed general or building contractor, within its scope",
+   "Any licensed residential, building, or general contractor",
+   "The owner as an owner-builder, if it hires a special inspector",
+   "The engineer of record, who then hires all the trade contractors"
+  ],
+  "e": "Fla. Stat. 553.79(10) allows a threshold building permit to be issued only to a licensed general contractor or building contractor under s. 489.105(3)(a) or (b), within the scope of its license. The named contractor is responsible for supervising, directing, managing and controlling the construction.",
+  "r": "Fla. Stat. 553.79(10)"
+ },
+ {
+  "id": "FCD04",
+  "t": 3,
+  "q": "On a Florida threshold building, the contractor asks the building department to perform the structural inspection of a post-tensioned slab by live video to save a day. Under Florida law, what is the correct response?",
+  "o": [
+   "It is not allowed; structural inspections there must be in person",
+   "It is allowed if the special inspector also watches the video",
+   "It is allowed if the owner and contractor agree in writing",
+   "It is allowed for slabs but not for columns or shear walls"
+  ],
+  "e": "Fla. Stat. 553.79(6) bars enforcing agencies from performing virtual inspections for structural inspections on a threshold building. The structural inspection must be done in person.",
+  "r": "Fla. Stat. 553.79(6)"
+ },
+ {
+  "id": "FCD05",
+  "t": 3,
+  "q": "A Florida 5-story office building (a threshold building) has passed all inspections. Under Florida law, what must the special inspector do before the certificate of occupancy is issued?",
+  "o": [
+   "File a signed and sealed statement with the enforcing agency",
+   "Deliver the final inspection reports to the owner's lender",
+   "Record a notice of completion in the county records",
+   "Send the structural inspection plan back to the engineer of record"
+  ],
+  "e": "Fla. Stat. 553.79(9)(a) requires the special inspector to file a signed and sealed statement with the enforcing agency before a certificate of occupancy is issued for a threshold building.",
+  "r": "Fla. Stat. 553.79(9)(a)"
+ },
+ {
+  "id": "FCD06",
+  "t": 3,
+  "q": "A Florida fee owner uses a private provider who is a licensed engineer. The engineer-sealed plans compliance affidavit and the permit application reach the building official on Monday, March 1, 2027. No holidays fall in the period. By what date must the official issue the permit or give written notice of specific deficiencies, to avoid a deemed approval?",
+  "o": [
+   "Monday, March 15, 2027",
+   "Thursday, March 11, 2027",
+   "Friday, March 12, 2027",
+   "Wednesday, March 31, 2027"
+  ],
+  "e": "Fla. Stat. 553.791(12) gives the building official 10 business days after receipt. Counting business days from Tuesday, March 2, the 10th is Monday, March 15, 2027. If no notice is sent by then, the application is deemed approved and the permit must be issued the next business day.",
+  "r": "Fla. Stat. 553.791(12)"
+ },
+ {
+  "id": "FCD07",
+  "t": 3,
+  "q": "A Florida contractor, with the fee owner's written authorization, will use a private provider for inspections. The notice was not filed with the permit application. The first inspection by the local agency is scheduled for Thursday, April 15, 2027, and no holidays fall in that week. What is the latest time to give the building official the written notice?",
+  "o": [
+   "2 p.m. local time on Tuesday, April 13, 2027",
+   "2 p.m. local time on Wednesday, April 14, 2027",
+   "5 p.m. local time on Monday, April 12, 2027",
+   "2 p.m. local time on Thursday, April 8, 2027"
+  ],
+  "e": "Fla. Stat. 553.791(5) requires the notice either with the permit application or by 2 p.m. local time 2 business days before the first scheduled inspection. Two business days before Thursday, April 15 is Tuesday, April 13, 2027. A contractor may use a private provider only with the fee owner's written authorization under 553.791(2)(a).",
+  "r": "Fla. Stat. 553.791(5), (2)(a)"
+ },
+ {
+  "id": "FCD08",
+  "t": 3,
+  "q": "A Florida private provider will do plan review and inspections on a commercial building whose permit application lists a total building construction cost of $3,800,000. What minimum professional liability insurance must the provider carry?",
+  "o": [
+   "$1 million per occurrence and $2 million aggregate",
+   "$2 million per occurrence and $4 million aggregate",
+   "$500,000 per occurrence and $1 million aggregate",
+   "$1 million per occurrence and $1 million aggregate"
+  ],
+  "e": "Fla. Stat. 553.791(20) sets minimums of $1 million per occurrence and $2 million aggregate for projects with a construction cost of $5 million or less. Projects over $5 million need $2 million and $4 million. $3,800,000 is under the $5 million line.",
+  "r": "Fla. Stat. 553.791(20)"
+ },
+ {
+  "id": "FCD09",
+  "t": 3,
+  "q": "A Florida owner of a single-family home asks the local building department for the minor-work permit exemption under the 2026 statute. The home is outside any flood hazard area. Which job qualifies?",
+  "o": [
+   "$5,500 to replace interior doors and trim",
+   "$6,000 to replace a water heater",
+   "$8,200 to replace all floor coverings",
+   "$4,000 to add a new interior bearing wall"
+  ],
+  "e": "Fla. Stat. 553.79(1)(g) exempts work on a single-family owner's property valued under $7,500. It does not cover work in a flood hazard area or electrical, plumbing, structural, mechanical or gas work. The water heater is plumbing, the bearing wall is structural, and the flooring job is over $7,500.",
+  "r": "Fla. Stat. 553.79(1)(g)"
+ },
+ {
+  "id": "FCD10",
+  "t": 3,
+  "q": "A Florida building department charged $120 for an initial framing inspection and $90 for the first reinspection. The same noted violation is still not corrected and a third trip (the second reinspection) is needed. Under Florida law, what fee is charged for that reinspection?",
+  "o": [
+   "$480",
+   "$360",
+   "$120",
+   "$840"
+  ],
+  "e": "Fla. Stat. 553.80(2)(c) says that after the initial inspection and one reinspection for the same violation, each further reinspection is charged 4 times the greater of the initial inspection fee or the first reinspection fee. The greater fee is $120, and 4 × $120 = $480.",
+  "r": "Fla. Stat. 553.80(2)(c)"
+ },
+ {
+  "id": "FCD11",
+  "t": 3,
+  "q": "A Florida certified building contractor (not a general contractor) is offered four commercial jobs. Which one is within the scope of its license?",
+  "o": [
+   "A nonstructural interior remodel of 2 floors in a 12-story tower",
+   "A new 4-story office building with a ground-level parking deck",
+   "A new 5-story hotel built on a concrete podium slab",
+   "Adding new steel transfer beams in a 6-story office building"
+  ],
+  "e": "Fla. Stat. 489.105(3)(b) limits a building contractor to new commercial or residential buildings of not more than 3 stories. It may remodel, repair or improve a building of any size only if the work does not affect structural members. The tower remodel is nonstructural, so it is allowed.",
+  "r": "Fla. Stat. 489.105(3)(b)"
+ },
+ {
+  "id": "FCD12",
+  "t": 3,
+  "q": "A Florida certified general contractor is building a new one-story retail building and holds no other trade license. Which work may its own crews perform without subcontracting to a licensed trade contractor?",
+  "o": [
+   "Installing the asphalt shingle roof on the new building",
+   "Installing the rooftop air-conditioning units and ducts",
+   "Roughing in the restroom plumbing",
+   "Pulling the branch circuits for all of the lighting"
+  ],
+  "e": "Fla. Stat. 489.113(3) requires electrical, mechanical, plumbing, roofing, sheet metal, pool and air-conditioning work to be subcontracted unless the contractor holds that trade certificate. Section 489.113(3)(b) lets general, building and residential contractors install shingle roofing on new buildings of their own construction without subcontracting.",
+  "r": "Fla. Stat. 489.113(3), (3)(b)"
+ },
+ {
+  "id": "FCD13",
+  "t": 3,
+  "q": "A Florida owner obtains an owner-builder permit and builds a duplex, saying the family will live in it. Seven months after completion, the owner sells it. What does Florida law presume?",
+  "o": [
+   "That it was built for sale, which can defeat the exemption",
+   "Nothing, since the exemption only requires owner supervision",
+   "That the buyer must obtain a new permit and final inspection",
+   "That the sale is allowed because a duplex is a 2-family home"
+  ],
+  "e": "Fla. Stat. 489.103(7)(a)1. limits the owner-builder exemption to work for the owner's own use, not for sale or lease. A sale or lease within 1 year after completion creates a presumption that the building was built for sale or lease. Seven months is within 1 year.",
+  "r": "Fla. Stat. 489.103(7)(a)1."
+ },
+ {
+  "id": "FCD14",
+  "t": 3,
+  "q": "A Florida contract for a home addition states no effective date. The homeowner signs last on June 1, 2027, and that date is written on the contract. The builder's certification is issued June 10, and work starts June 14. The owner later refuses the final payment. Can the builder enforce the contract?",
+  "o": [
+   "No; licensure is tested on June 1, the date the last party signed",
+   "Yes; licensure is tested on June 14, when work first began",
+   "Yes; the builder was licensed before any labor or materials were furnished",
+   "No; the builder may only file a lien for its unpaid labor"
+  ],
+  "e": "Fla. Stat. 489.128(1)(c) tests licensure on the contract's stated effective date; if none, on the date the last party signed, if stated. The builder was unlicensed on June 1, so the contract is unenforceable by the builder under 489.128(1). Under 489.128(2) it also has no lien or bond rights.",
+  "r": "Fla. Stat. 489.128(1), (1)(c), (2)"
+ },
+ {
+  "id": "FCE01",
+  "t": 4,
+  "q": "Activities and durations (working days): A 3 (starts the job); B 5 and C 4 (each follow A); D 6 (follows B); E 2 and F 4 (each follow C); G 3 (follows D and E); H 5 (follows F); I 2 (follows G and H; ends the job). Using a forward and backward pass with the project starting at day 0, what is the late start of activity H?",
+  "o": [
+   "Day 12",
+   "Day 11",
+   "Day 14",
+   "Day 13"
+  ],
+  "e": "Forward pass: F finishes at 3 + 4 + 4 = 11, so H's early start is 11; the job ends at 19 through A-B-D-G-I. Backward pass: I's late start is 19 − 2 = 17, so H's late finish is 17 and its late start is 17 − 5 = 12. H has 1 day of total float.",
+  "r": "Common practice (CPM scheduling)"
+ },
+ {
+  "id": "FCE02",
+  "t": 4,
+  "q": "Activities and durations (working days): A 3 (starts the job); B 5 and C 4 (each follow A); D 6 (follows B); E 2 and F 4 (each follow C); G 3 (follows D and E); H 5 (follows F); I 2 (follows G and H; ends the job). Which sequence is the critical path?",
+  "o": [
+   "A-B-D-G-I",
+   "A-C-F-H-I",
+   "A-C-E-G-I",
+   "A-B-D-G-I and A-C-F-H-I together"
+  ],
+  "e": "Path lengths: A-B-D-G-I = 3 + 5 + 6 + 3 + 2 = 19 days; A-C-F-H-I = 3 + 4 + 4 + 5 + 2 = 18 days; A-C-E-G-I = 3 + 4 + 2 + 3 + 2 = 14 days. The longest path, with zero total float, is A-B-D-G-I.",
+  "r": "Common practice (CPM critical path)"
+ },
+ {
+  "id": "FCE03",
+  "t": 4,
+  "q": "Activities and durations (working days): A 3 (starts the job); B 5 and C 4 (each follow A); D 6 (follows B); E 2 and F 4 (each follow C); G 3 (follows D and E); H 5 (follows F); I 2 (follows G and H; ends the job). Activity E (total float 5 days) is delayed by 7 days. All other activities run as planned. What is the new project duration?",
+  "o": [
+   "21 days",
+   "19 days",
+   "26 days",
+   "24 days"
+  ],
+  "e": "The original duration is 19 days (A-B-D-G-I). E has 5 days of total float, so a 7-day delay uses the float and pushes the finish 2 days later: 19 + 2 = 21 days. Check: path A-C-E-G-I becomes 3 + 4 + 9 + 3 + 2 = 21 days.",
+  "r": "Common practice (CPM total float)"
+ },
+ {
+  "id": "FCE04",
+  "t": 4,
+  "q": "On a Florida commercial project, the superintendent issues a schedule each week that shows, day by day, the work, crews, deliveries and inspections planned for the next 3 weeks, drawn from the master CPM schedule. What is this document?",
+  "o": [
+   "A look-ahead schedule",
+   "A baseline schedule",
+   "A schedule of values",
+   "A recovery schedule"
+  ],
+  "e": "A look-ahead (short-interval) schedule breaks the near-term part of the master schedule into detailed daily tasks, usually 2 to 4 weeks ahead, and is updated weekly. A baseline is the original approved plan, a schedule of values divides the contract sum for billing, and a recovery schedule is a revised plan to make up lost time.",
+  "r": "Common practice (construction scheduling)"
+ },
+ {
+  "id": "FCE05",
+  "t": 4,
+  "q": "On a Florida commercial project, the contractor has sent 40 requests for information (RFIs) to the architect. Which document best tracks each RFI's date sent, response due date, answer, and any cost or time impact?",
+  "o": [
+   "An RFI log",
+   "The daily log",
+   "The submittal register",
+   "The schedule of values"
+  ],
+  "e": "Common practice is to keep an RFI log that lists every RFI with its number, date sent, response due date, date answered and any cost or time effect. It shows which questions are still open and supports later change orders or delay claims. A submittal register tracks shop drawings and product data, and a schedule of values divides the contract sum for billing.",
+  "r": "Common practice (contract administration, RFI log)"
+ },
+ {
+  "id": "FCE06",
+  "t": 4,
+  "q": "A Florida contractor needs electrical switchgear on site by Monday, August 2, 2027. The engineer's submittal review takes 14 calendar days, and fabrication plus delivery takes 10 weeks after approval. Assuming approval on the first submittal and no float, what is the latest date to submit the shop drawings?",
+  "o": [
+   "Monday, May 10, 2027",
+   "Monday, May 24, 2027",
+   "Monday, May 17, 2027",
+   "Monday, April 26, 2027"
+  ],
+  "e": "Work backward from the need date: 10 weeks = 70 days plus 14 days of review = 84 calendar days. August 2, 2027 minus 84 days is Monday, May 10, 2027. A submittal log tracks these dates so long-lead items are submitted in time.",
+  "r": "Common practice (submittal scheduling)"
+ },
+ {
+  "id": "FCE07",
+  "t": 4,
+  "q": "A Florida superintendent finds that last Tuesday's daily log entry shows the wrong crew count for the drywall subcontractor. What is the best practice for the log?",
+  "o": [
+   "Add a dated correction entry and leave the original entry readable",
+   "Rewrite last Tuesday's page so the log looks clean and complete",
+   "Delete the entry so that no wrong number remains in the record",
+   "Leave it as is, since daily logs can never be corrected later"
+  ],
+  "e": "Common practice is to keep daily logs as records made at the time. A mistake is corrected with a new, dated and initialed entry that points to the error, while the original stays readable. Rewriting or erasing entries makes the whole log look unreliable if it is later used as evidence in a delay or payment dispute.",
+  "r": "Common practice (project documentation, daily logs)"
+ },
+ {
+  "id": "FCE08",
+  "t": 4,
+  "q": "A Florida contractor holds a 10-minute toolbox talk each Monday on hazards of the coming week's work. Which OSHA construction rule do such meetings help the employer meet?",
+  "o": [
+   "Train each worker to spot and avoid unsafe conditions",
+   "Post the OSHA 300A summary from February 1 to April 30",
+   "Keep a written hazard communication program at the site",
+   "Have a competent person inspect excavations each day"
+  ],
+  "e": "29 CFR 1926.21(b)(2) requires the employer to instruct each employee in recognizing and avoiding unsafe conditions and in the rules for the work environment. Regular toolbox (safety) meetings are a common way to deliver and document that training.",
+  "r": "29 CFR 1926.21(b)(2); Common practice (toolbox talks)"
+ },
+ {
+  "id": "FCE09",
+  "t": 4,
+  "q": "A Florida contractor will pour a slab 80 ft long, 50 ft wide and 5 in thick and adds 5% for waste. Each ready-mix truck carries 10 cubic yards. How many truckloads must be scheduled?",
+  "o": [
+   "7",
+   "6",
+   "8",
+   "5"
+  ],
+  "e": "Volume = 80 × 50 × (5 ÷ 12) = 1,666.7 cu ft ÷ 27 = 61.7 cu yd. With 5% waste: 61.7 × 1.05 = 64.8 cu yd. 64.8 ÷ 10 = 6.48, so 7 truckloads are needed.",
+  "r": "Common practice (material quantity and delivery planning)"
+ }
+]

@@ -263,6 +263,7 @@ def llms(chs):
             f'- [Georgia Business and Law practice]({SITE}/ga/business-law.html): all 9 areas, 50-question timed mock, Georgia statutes and Board rules checked',
             f'- [North Carolina Business and Law practice]({SITE}/nc/business-law.html): all 5 areas, 40-question timed mock, NC statutes and Board rules checked',
             f'- [Florida Business and Finance practice]({SITE}/fl/business-finance.html): all 6 outline areas, 120-question timed mock, Florida statutes, IRS and OSHA rules checked',
+            f'- [Florida Contract Administration practice]({SITE}/fl/contract-administration.html): general, building and residential contractor exams, 3 timed mocks, Florida lien law, Chapter 558, licensing and permit statutes checked',
             f'- [Florida Project Management practice]({SITE}/fl/project-management.html): general, building and residential contractor exams, 3 timed mocks, OSHA 1926, 2023 Florida Building Code and ADA checked',
             '', '## About', '',
             f'- [Site home]({SITE}/): All exam sections on this site',

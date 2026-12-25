@@ -174,7 +174,7 @@ SOURCES = [("TDLR: Electrician examination information", "https://www.tdlr.texas
            ("EC&M: Changes to dwelling unit calculations in the 2026 NEC", "https://www.ecmweb.com/national-electrical-code/article/55371139/changes-to-dwelling-unit-calculations-in-the-2026-nec")]
 
 EXTRA_CSS = r"""
-.xsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--surface);margin:2px 0 14px}
+.xsw{display:inline-flex;flex-wrap:wrap;max-width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:20px;padding:3px;background:var(--surface);margin:2px 0 14px}
 .xsw a{font-weight:700;font-size:.92rem;text-decoration:none;color:var(--muted);padding:.4rem .95rem;border-radius:999px}
 .xsw a[aria-current]{background:var(--navy);color:#fff}
 .eyebrow{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:700;margin:0 0 4px}

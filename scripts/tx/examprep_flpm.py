@@ -146,6 +146,7 @@ CFG = dict(
     bankfile="flpm-bank.js", totals=("60", ""), jsrc="exam-prep-flpm",
     about="Florida contractor Project Management exam",
     family=[("florida-business-finance", {"en": "Florida Business & Finance", "es": "Florida Negocios y Finanzas", "zh": "Florida 商务与财务"}),
+            ("florida-contract-administration", {"en": "Florida Contract Administration", "es": "Florida Administración de Contratos", "zh": "Florida 合同管理"}),
             (SLUG, {"en": "Florida Project Management", "es": "Florida Administración de Proyectos", "zh": "Florida 项目管理"})],
     eyebrow="Florida · CILB · project management", guide_href="https://www2.myfloridalicense.com/examination-information/construction-examinations/",
     checked={"en": "December 25, 2026", "es": "25 de diciembre de 2026", "zh": "2026 年 12 月 25 日"}, modified="2026-12-25",

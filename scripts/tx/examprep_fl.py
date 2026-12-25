@@ -143,6 +143,7 @@ CFG = dict(
     bankfile="fl-bank.js", totals=("120", ""), jsrc="exam-prep-fl",
     about="Florida contractor Business and Finance exam",
     family=[(SLUG, {"en": "Florida Business & Finance", "es": "Florida Negocios y Finanzas", "zh": "Florida 商务与财务"}),
+            ("florida-contract-administration", {"en": "Florida Contract Administration", "es": "Florida Administración de Contratos", "zh": "Florida 合同管理"}),
             ("florida-project-management", {"en": "Florida Project Management", "es": "Florida Administración de Proyectos", "zh": "Florida 项目管理"})],
     eyebrow="Florida · CILB · business and finance", guide_href="https://www2.myfloridalicense.com/construction-industry/examination-information/",
     checked={"en": "December 22, 2026", "es": "22 de diciembre de 2026", "zh": "2026 年 12 月 22 日"}, modified="2026-12-22",
