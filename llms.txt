@@ -46,6 +46,7 @@ The California section is at https://constructionexam.org/ca/; every page there 
 ## About
 
 - [Site home](https://constructionexam.org/): All exam sections on this site
+- [Privacy policy](https://constructionexam.org/privacy.html): What the site collects and which services handle it
 - [California home](https://constructionexam.org/ca/): What the Law & Business and General Building (B) exams cover, with section weights from the official CSLB study guides
 - [Source on GitHub](https://github.com/sissit/cslb): Code MIT; questions and notes CC BY-NC-SA 4.0
 - [CSLB official website](https://www.cslb.ca.gov): The official source for applications and exams

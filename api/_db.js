@@ -5,4 +5,4 @@ export function body(req) {
   if (b && typeof b === 'object') return b;
   try { return JSON.parse(b || '{}'); } catch { return {}; }
 }
-export const PAGES = ['index', 'practice', 'exam', 'notes', 'guide'];
+export const PAGES = ['index', 'practice', 'exam', 'notes', 'guide', 'privacy'];

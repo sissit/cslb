@@ -50,6 +50,8 @@ const UI={zh:{skip:'跳到正文',menu:'菜单',close:'关闭',groups:[['练习'
 const PAGES=['index.html','practice.html','exam.html','notes.html','guide.html'];
 /* site home (/, /zh/, /es/) lists every exam section; the California (CSLB) section lives under ca/ */
 const HUB=document.body&&document.body.hasAttribute('data-hub');
+const SUB=HUB&&document.body.dataset.page||''; /* site-level page other than the home, e.g. privacy */
+const PRIV={zh:'隐私政策',en:'Privacy policy',es:'Política de privacidad'}[lang],privHref=HUB?'privacy.html':'../privacy.html';
 const HUBT={zh:{brand:'ConstructionExam<span class="tld">.org</span>',nav:[['./','首页'],['tx/','德州'],['ca/','加州 CSLB'],['us/nascla-commercial.html','NASCLA'],['./#state-bl','各州商务法律']],all:'全部考试',
     groups:[['德州',[['tx/','德州考试目录'],['tx/journeyman-electrician.html','学徒电工'],['tx/master-electrician.html','电工师傅'],['tx/journeyman-plumber.html','水管工'],['tx/hvac-acr-license.html','暖通 ACR'],['us/epa-608-certification.html','EPA 608']]],['多州通用',[['us/nascla-commercial.html','NASCLA 商业总包'],['us/epa-608-certification.html','EPA 608 冷媒证'],['nv/business-law.html','Nevada 商务与法律'],['az/statutes-rules.html','Arizona 法规考试'],['ga/business-law.html','Georgia 商务与法律'],['nc/business-law.html','North Carolina 商务与法律'],['fl/business-finance.html','Florida 商务与财务']]],['加州 CSLB',[['ca/','加州首页'],['ca/practice.html','章节练习'],['ca/exam.html','模拟考试'],['ca/notes.html','知识点讲义'],['ca/guide.html','申请指南']]]],
     foot1:'本站为独立的备考学习网站，与任何州的执照管理机构无关。题目为根据公开法规原创编写的练习题，不是真题；正式申请和考试请以各州官方网站为准。本站内容不构成法律意见。'},
@@ -61,11 +63,11 @@ const HUBT={zh:{brand:'ConstructionExam<span class="tld">.org</span>',nav:[['./'
     foot1:'Sitio de estudio independiente, sin relación con ninguna junta estatal de licencias. Las preguntas son de práctica, escritas a partir de leyes públicas; no son preguntas reales. Para solicitudes y exámenes oficiales, consulte el sitio oficial de cada estado. Nada aquí es asesoría legal.'}}[lang];
 if(HUB){t.brand=HUBT.brand;t.foot1=HUBT.foot1;UI.groups=HUBT.groups}
 let here=location.pathname.split('/').pop()||'index.html';if(!here.endsWith('.html'))here+='.html';
-const section=HUB?'hub':/^notes-/.test(here)?'notes.html':/^questions/.test(here)?'practice.html':here;
+const section=HUB?(SUB||'hub'):/^notes-/.test(here)?'notes.html':/^questions/.test(here)?'practice.html':here;
 
 document.addEventListener('DOMContentLoaded',()=>{
   const h=document.getElementById('top');
-  const navItems=HUB?HUBT.nav.map(([u,n],k)=>[u,n,k===0]):PAGES.map((u,k)=>[u==='index.html'?'./':u,t.nav[k],section===u]);
+  const navItems=HUB?HUBT.nav.map(([u,n],k)=>[u,n,k===0&&!SUB]):PAGES.map((u,k)=>[u==='index.html'?'./':u,t.nav[k],section===u]);
   /* California pages: the brand goes back to the ConstructionExam.org home; first nav item is the California home */
   const markHref=HUB?'./':'../',markTxt=HUB?t.brand:HUBT.brand;
   const menuAll=HUB?'':`<a class="big" href="../">${HUBT.all}</a>`;
@@ -90,7 +92,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const f=document.getElementById('foot');
   const upd=(document.querySelector('meta[name=updated]')||{}).content||'';
   if(f){f.innerHTML=`<div class="wrap"><div class="footcols">${UI.groups.map(([g,items])=>`<div><h2>${g}</h2><ul>${items.map(([u,n])=>`<li><a href="${u}"${/^http/.test(u)?' target="_blank" rel="noopener"':''}>${n}</a></li>`).join('')}</ul></div>`).join('')}</div>
-    <div class="footlegal"><p>${t.foot1}</p><p>${HUB?'':`<a href="../">ConstructionExam.org · ${HUBT.all}</a> · `}${upd?t.foot2.replace(/\d{4}-\d{2}-\d{2}/,upd):t.foot2.replace(/^[^·]*· /,'')} · <button type="button" class="linkbtn footfb">${t.fb}</button></p></div></div>`;
+    <div class="footlegal"><p>${t.foot1}</p><p>${HUB?'':`<a href="../">ConstructionExam.org · ${HUBT.all}</a> · `}${upd?t.foot2.replace(/\d{4}-\d{2}-\d{2}/,upd):t.foot2.replace(/^[^·]*· /,'')} · <a href="${privHref}">${PRIV}</a> · <button type="button" class="linkbtn footfb">${t.fb}</button></p></div></div>`;
     f.querySelector('.footfb').onclick=()=>openFeedback();}
   const tt=document.querySelector(`meta[name=title-${lang}]`);if(lang!=='en'&&tt)document.title=tt.content;
   if(h)feedbackUI();
@@ -118,6 +120,7 @@ function feedbackUI(){
     <label>${t.fbMsg}<textarea name="message" rows="5" maxlength="2000" required placeholder="${t.fbPh}"></textarea></label>
     <label>${t.fbContact}<input name="contact" maxlength="120" autocomplete="email"></label>
     <input name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+    <p class="small fbpriv"><a href="${privHref}" target="_blank" rel="noopener">${PRIV}</a></p>
     <p class="fbmsg" role="status"></p>
     <div class="qnav"><button class="btn" value="cancel" formnovalidate>${t.fbCancel}</button><button class="btn pri" id="fbsend" value="send">${t.fbSend}</button></div></form>`;
   document.body.appendChild(d);
@@ -129,7 +132,7 @@ function feedbackUI(){
       if(!r.ok)throw 0;track({type:'ev',name:'feedback',detail:f.kind.value+(f.qid.value.trim()?' '+f.qid.value.trim().toUpperCase():'')});m.textContent=t.fbThanks;f.message.value='';setTimeout(()=>d.close(),1600)}
     catch(_){m.textContent=t.fbErr}finally{btn.disabled=false}
   };
-  document.addEventListener('click',e=>{const q=e.target.closest('[data-fb]');if(q)openFeedback(q.dataset.fb)});
+  document.addEventListener('click',e=>{const q=e.target.closest('[data-fb]');if(q)openFeedback(q.dataset.fb);else if(e.target.closest('[data-fb-open]'))openFeedback()});
 }
 function openFeedback(qid){
   const d=document.querySelector('.fbdlg');if(!d)return;const f=d.querySelector('form');

@@ -267,6 +267,7 @@ def llms(chs):
             f'- [Florida Project Management practice]({SITE}/fl/project-management.html): general, building and residential contractor exams, 3 timed mocks, OSHA 1926, 2023 Florida Building Code and ADA checked',
             '', '## About', '',
             f'- [Site home]({SITE}/): All exam sections on this site',
+            f'- [Privacy policy]({SITE}/privacy.html): What the site collects and which services handle it',
             f'- [California home]({url("en", "index")}): What the {law} and {b} exams cover, with section weights from the '
             'official CSLB study guides',
             '- [Source on GitHub](https://github.com/sissit/cslb): Code MIT; questions and notes CC BY-NC-SA 4.0',
@@ -299,6 +300,32 @@ HUB_TITLE = {'en': 'Free Contractor & Trade License Exam Practice Tests',
 HUB_DESC = {'en': 'Free practice tests for U.S. license exams: California CSLB contractor, Texas electrician, plumber and HVAC, and EPA 608. English, Chinese and Spanish.',
             'zh': '免费的美国承包商和工种执照考试备考网站：加州 CSLB 总包，德州电工、水管工、暖通执照，EPA 608 冷媒证。中英西三语题库和限时模考，不用注册。',
             'es': 'Exámenes de práctica gratis: contratista CSLB de California, electricista, plomero y HVAC de Texas, y EPA 608. En español, inglés y chino.'}
+
+
+PRIV_DATE = '2026-12-25'  # effective date shown on the privacy page; change it whenever the policy text changes
+PRIV_TITLE = {'en': 'Privacy Policy | ConstructionExam.org', 'zh': '隐私政策 | ConstructionExam.org', 'es': 'Política de privacidad | ConstructionExam.org'}
+PRIV_DESC = {'en': 'What ConstructionExam.org collects when you visit or send feedback, which services handle it, and how to have your feedback corrected or deleted.',
+             'zh': 'ConstructionExam.org 在你访问或提意见时收集哪些信息、由哪些服务商处理，以及怎么更正或删除你提交的意见。',
+             'es': 'Qué información recopila ConstructionExam.org cuando visita el sitio o envía comentarios, qué servicios la procesan y cómo pedir que se corrija o borre.'}
+
+
+def build_privacy(sitemap):
+    """Privacy policy at /privacy.html, /zh/privacy.html, /es/privacy.html from src/privacy.html."""
+    y, m, d = map(int, PRIV_DATE.split('-'))
+    en = 'January February March April May June July August September October November December'.split()
+    es = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
+    src = clean_head(open(os.path.join(ROOT, 'src', 'privacy.html')).read())
+    for k, v in {'EN': f'{en[m-1]} {d}, {y}', 'ZH': f'{y} 年 {m} 月 {d} 日', 'ES': f'{d} de {es[m-1]} de {y}'}.items():
+        src = src.replace(f'@@PRIVDATE_{k}@@', v)
+    alts = {l: SITE + HUBP[l] + 'privacy.html' for l in LANGS}
+    for lang in LANGS:
+        home, u = SITE + HUBP[lang], alts[lang]
+        nodes = [{'@type': 'Organization', '@id': ORG_ID, 'name': SITE_NAME, 'url': SITE + '/', 'description': HUB_NOT['en']},
+                 {'@type': 'WebPage', '@id': u + '#webpage', 'url': u, 'name': PRIV_TITLE[lang], 'description': PRIV_DESC[lang],
+                  'inLanguage': HTML_LANG[lang], 'isPartOf': {'@id': home + '#website'}, 'publisher': {'@id': ORG_ID}}]
+        s = put_head(strip_langs(src, lang), lang, head(lang, 'privacy', PRIV_TITLE[lang], PRIV_DESC[lang], alts, nodes, site_name=SITE_NAME))
+        write(HUBP[lang].lstrip('/') + 'privacy.html', s)
+    sitemap.append((alts, lastmod(['src/privacy.html'])))
 
 
 def build_hub(sitemap, n_questions):
@@ -399,6 +426,7 @@ def main():
     import pages_extra
     pages_extra.build_extra(sys.modules[__name__], shell, sitemap)
     build_hub(sitemap, len(pages_extra.load_bank(ROOT)['Q']))
+    build_privacy(sitemap)
     # Texas trade and EPA 608 practice tests (moved from americafirsttrades.com): scripts/tx/
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tx'))
     import build_tx

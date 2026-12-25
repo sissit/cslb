@@ -20,7 +20,7 @@
     { "source": "/:lang(zh|es)/ca/index.html", "destination": "/:lang/ca/", "statusCode": 301 },
     { "source": "/ca", "destination": "/ca/", "statusCode": 301 },
     { "source": "/:lang(zh|es)/ca", "destination": "/:lang/ca/", "statusCode": 301 },
-    { "source": "/:page((?!api/|admin/|assets/|content/|ca/|zh/|es/)[^/]+\\.html)", "destination": "/ca/:page", "statusCode": 301 },
-    { "source": "/:lang(zh|es)/:page((?!ca/)[^/]+\\.html)", "destination": "/:lang/ca/:page", "statusCode": 301 }
+    { "source": "/:page((?!api/|admin/|assets/|content/|ca/|zh/|es/|privacy\\.html)[^/]+\\.html)", "destination": "/ca/:page", "statusCode": 301 },
+    { "source": "/:lang(zh|es)/:page((?!ca/|privacy\\.html)[^/]+\\.html)", "destination": "/:lang/ca/:page", "statusCode": 301 }
   ]
 }
